@@ -1,0 +1,17 @@
+name: Set up the build
+description: JDK, Gradle and Kotlin/Native caches. The repository has to be checked out first.
+runs:
+  using: composite
+  steps:
+    - uses: actions/cache@v4
+      with:
+        path: |
+          ~/.konan
+        key: ${{ runner.os }}-konan-${{ hashFiles('gradle/libs.versions.toml') }}
+        restore-keys: ${{ runner.os }}-konan-
+    - uses: actions/setup-java@v4
+      with:
+        java-version: '17'
+        distribution: 'temurin'
+    # Caches Gradle (only runs on main write to it) and validates the wrapper.
+    - uses: gradle/actions/setup-gradle@v4

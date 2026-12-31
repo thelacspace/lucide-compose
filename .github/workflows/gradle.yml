@@ -17,27 +17,19 @@ on:
 permissions:
   contents: read
 
+# The job names are the required checks of main. A skipped job counts as passed
+# and never asks for a runner, so a Markdown-only PR does not wait for macOS.
+# A matrix cannot be used: a skipped matrix job does not report its check names.
+# The build jobs run unless "changes" said no, so they still run if it fails.
 jobs:
-  build:
-    strategy:
-      matrix:
-        include:
-          - target: iosSimulatorArm64Test
-            os: macos-latest
-          - target: jvmTest
-            os: ubuntu-latest
-          - target: testAndroidHostTest
-            os: ubuntu-latest
-          - target: compileKotlinWasmJs
-            os: ubuntu-latest
-    runs-on: ${{ matrix.os }}
-
+  changes:
+    runs-on: ubuntu-latest
+    outputs:
+      build: ${{ steps.changes.outputs.build }}
     steps:
     - uses: actions/checkout@v4
       with:
         fetch-depth: 2 # The PR merge commit and its parent on main
-    # The required checks have to report on every PR, so the jobs still run
-    # and only skip their work when nothing but Markdown changed.
     - name: Look for changes outside Markdown
       id: changes
       env:
@@ -49,38 +41,35 @@ jobs:
           grep -qv '\.md$' <<< "$files" || build=false
         fi
         echo "build=$build" >> "$GITHUB_OUTPUT"
-    - uses: actions/cache@v4
-      if: steps.changes.outputs.build == 'true'
-      with:
-        path: |
-          ~/.konan
-        key: ${{ runner.os }}-konan-${{ hashFiles('gradle/libs.versions.toml') }}
-        restore-keys: ${{ runner.os }}-konan-
-    - name: Set up JDK 17
-      if: steps.changes.outputs.build == 'true'
-      uses: actions/setup-java@v4
-      with:
-        java-version: '17'
-        distribution: 'temurin'
-    # Caches Gradle (only runs on main write to it) and validates the wrapper.
-    - name: Set up Gradle
-      if: steps.changes.outputs.build == 'true'
-      uses: gradle/actions/setup-gradle@v4
-    - name: Build with Gradle
-      if: steps.changes.outputs.build == 'true'
-      run: ./gradlew ${{ matrix.target }}
+
+  ios:
+    name: build (iosSimulatorArm64Test, macos-latest)
+    needs: changes
+    if: ${{ !cancelled() && needs.changes.outputs.build != 'false' }}
+    runs-on: macos-latest
+    steps:
+    - uses: actions/checkout@v4
+    - uses: ./.github/actions/setup
+    - run: ./gradlew iosSimulatorArm64Test
+
+  jvm:
+    name: build (jvmTest, ubuntu-latest)
+    needs: changes
+    if: ${{ !cancelled() && needs.changes.outputs.build != 'false' }}
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - uses: ./.github/actions/setup
+    - run: ./gradlew jvmTest
 
     - name: Test icon generator
-      if: matrix.target == 'jvmTest' && steps.changes.outputs.build == 'true'
       run: ./gradlew :generator:test
 
     - name: Find the Lucide version
-      if: matrix.target == 'jvmTest' && steps.changes.outputs.build == 'true'
       id: lucide
       run: echo "version=$(grep '^lucide =' gradle/libs.versions.toml | cut -d '"' -f 2)" >> "$GITHUB_OUTPUT"
 
     - name: Check out Lucide
-      if: matrix.target == 'jvmTest' && steps.changes.outputs.build == 'true'
       uses: actions/checkout@v4
       with:
         repository: lucide-icons/lucide
@@ -90,5 +79,24 @@ jobs:
         persist-credentials: false
 
     - name: Compare icons with their SVG
-      if: matrix.target == 'jvmTest' && steps.changes.outputs.build == 'true'
       run: ./gradlew jvmTest -PlucideIconsDir=lucide-upstream/icons
+
+  android:
+    name: build (testAndroidHostTest, ubuntu-latest)
+    needs: changes
+    if: ${{ !cancelled() && needs.changes.outputs.build != 'false' }}
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - uses: ./.github/actions/setup
+    - run: ./gradlew testAndroidHostTest
+
+  wasm:
+    name: build (compileKotlinWasmJs, ubuntu-latest)
+    needs: changes
+    if: ${{ !cancelled() && needs.changes.outputs.build != 'false' }}
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - uses: ./.github/actions/setup
+    - run: ./gradlew compileKotlinWasmJs
