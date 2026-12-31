@@ -7,7 +7,7 @@ A Kotlin Multiplatform library providing [Lucide Icons](https://lucide.dev/) (v1
 ## Features
 
 - **Up-to-date**: Includes icons from **Lucide v1.98.0**.
-- **Multiplatform support**: Works on Android, iOS, and JVM (Desktop).
+- **Multiplatform support**: Works on Android, iOS, JVM (Desktop), and Web (Wasm).
 - **Fully Customizable**: Adjust stroke width, color, and size globally or per icon.
 - **Categorized**: Icons are organized into categories for easier discovery.
 - **Type-safe**: Use icons directly as `ImageVector` objects.
