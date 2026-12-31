@@ -4,7 +4,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 group = "io.github.thelacspace"
 val lucideVersion = libs.versions.lucide.get()
-val libraryPostfix = ""
+val libraryPostfix = "-1"
 version = "$lucideVersion$libraryPostfix"
 
 val generateLucide by tasks.registering {
