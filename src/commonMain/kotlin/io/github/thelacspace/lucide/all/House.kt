@@ -36,3 +36,12 @@ public val LucideIcons.All.HouseDefinition: LucideIconDefinition
 
 public val LucideIcons.All.House: ImageVector
     @Composable get() = HouseDefinition.asImageVector()
+
+
+@Deprecated("Renamed to House", ReplaceWith("HouseDefinition", "io.github.thelacspace.lucide.all.HouseDefinition"))
+public val LucideIcons.All.HomeDefinition: LucideIconDefinition
+    get() = HouseDefinition
+
+@Deprecated("Renamed to House", ReplaceWith("House", "io.github.thelacspace.lucide.all.House"))
+public val LucideIcons.All.Home: ImageVector
+    @Composable get() = House

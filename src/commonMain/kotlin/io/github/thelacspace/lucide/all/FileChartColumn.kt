@@ -46,3 +46,12 @@ public val LucideIcons.All.FileChartColumnDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FileChartColumn: ImageVector
     @Composable get() = FileChartColumnDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FileChartColumn", ReplaceWith("FileChartColumnDefinition", "io.github.thelacspace.lucide.all.FileChartColumnDefinition"))
+public val LucideIcons.All.FileBarChart2Definition: LucideIconDefinition
+    get() = FileChartColumnDefinition
+
+@Deprecated("Renamed to FileChartColumn", ReplaceWith("FileChartColumn", "io.github.thelacspace.lucide.all.FileChartColumn"))
+public val LucideIcons.All.FileBarChart2: ImageVector
+    @Composable get() = FileChartColumn

@@ -44,3 +44,12 @@ public val LucideIcons.All.BetweenHorizontalEndDefinition: LucideIconDefinition
 
 public val LucideIcons.All.BetweenHorizontalEnd: ImageVector
     @Composable get() = BetweenHorizontalEndDefinition.asImageVector()
+
+
+@Deprecated("Renamed to BetweenHorizontalEnd", ReplaceWith("BetweenHorizontalEndDefinition", "io.github.thelacspace.lucide.all.BetweenHorizontalEndDefinition"))
+public val LucideIcons.All.BetweenHorizonalEndDefinition: LucideIconDefinition
+    get() = BetweenHorizontalEndDefinition
+
+@Deprecated("Renamed to BetweenHorizontalEnd", ReplaceWith("BetweenHorizontalEnd", "io.github.thelacspace.lucide.all.BetweenHorizontalEnd"))
+public val LucideIcons.All.BetweenHorizonalEnd: ImageVector
+    @Composable get() = BetweenHorizontalEnd

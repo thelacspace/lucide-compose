@@ -41,3 +41,12 @@ public val LucideIcons.All.MailQuestionMarkDefinition: LucideIconDefinition
 
 public val LucideIcons.All.MailQuestionMark: ImageVector
     @Composable get() = MailQuestionMarkDefinition.asImageVector()
+
+
+@Deprecated("Renamed to MailQuestionMark", ReplaceWith("MailQuestionMarkDefinition", "io.github.thelacspace.lucide.all.MailQuestionMarkDefinition"))
+public val LucideIcons.All.MailQuestionDefinition: LucideIconDefinition
+    get() = MailQuestionMarkDefinition
+
+@Deprecated("Renamed to MailQuestionMark", ReplaceWith("MailQuestionMark", "io.github.thelacspace.lucide.all.MailQuestionMark"))
+public val LucideIcons.All.MailQuestion: ImageVector
+    @Composable get() = MailQuestionMark

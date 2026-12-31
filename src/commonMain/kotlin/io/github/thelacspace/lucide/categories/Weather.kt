@@ -148,4 +148,15 @@ object LucideIconsWeather {
     val ZapDefinition get() = LucideIcons.All.ZapDefinition
     val Zap: ImageVector @Composable get() = LucideIcons.All.Zap
     
+    
+    @Deprecated("Renamed to CloudExclamationPoint", ReplaceWith("CloudExclamationPointDefinition"))
+    val CloudAlertDefinition get() = LucideIcons.All.CloudExclamationPointDefinition
+    @Deprecated("Renamed to CloudExclamationPoint", ReplaceWith("CloudExclamationPoint"))
+    val CloudAlert: ImageVector @Composable get() = LucideIcons.All.CloudExclamationPoint
+    
+    @Deprecated("Renamed to WavesHorizontal", ReplaceWith("WavesHorizontalDefinition"))
+    val WavesDefinition get() = LucideIcons.All.WavesHorizontalDefinition
+    @Deprecated("Renamed to WavesHorizontal", ReplaceWith("WavesHorizontal"))
+    val Waves: ImageVector @Composable get() = LucideIcons.All.WavesHorizontal
+    
 }

@@ -35,3 +35,12 @@ public val LucideIcons.All.BookExclamationPointDefinition: LucideIconDefinition
 
 public val LucideIcons.All.BookExclamationPoint: ImageVector
     @Composable get() = BookExclamationPointDefinition.asImageVector()
+
+
+@Deprecated("Renamed to BookExclamationPoint", ReplaceWith("BookExclamationPointDefinition", "io.github.thelacspace.lucide.all.BookExclamationPointDefinition"))
+public val LucideIcons.All.BookAlertDefinition: LucideIconDefinition
+    get() = BookExclamationPointDefinition
+
+@Deprecated("Renamed to BookExclamationPoint", ReplaceWith("BookExclamationPoint", "io.github.thelacspace.lucide.all.BookExclamationPoint"))
+public val LucideIcons.All.BookAlert: ImageVector
+    @Composable get() = BookExclamationPoint

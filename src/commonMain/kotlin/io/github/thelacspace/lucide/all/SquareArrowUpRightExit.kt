@@ -34,3 +34,21 @@ public val LucideIcons.All.SquareArrowUpRightExitDefinition: LucideIconDefinitio
 
 public val LucideIcons.All.SquareArrowUpRightExit: ImageVector
     @Composable get() = SquareArrowUpRightExitDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareArrowUpRightExit", ReplaceWith("SquareArrowUpRightExitDefinition", "io.github.thelacspace.lucide.all.SquareArrowUpRightExitDefinition"))
+public val LucideIcons.All.ArrowUpRightFromSquareDefinition: LucideIconDefinition
+    get() = SquareArrowUpRightExitDefinition
+
+@Deprecated("Renamed to SquareArrowUpRightExit", ReplaceWith("SquareArrowUpRightExit", "io.github.thelacspace.lucide.all.SquareArrowUpRightExit"))
+public val LucideIcons.All.ArrowUpRightFromSquare: ImageVector
+    @Composable get() = SquareArrowUpRightExit
+
+
+@Deprecated("Renamed to SquareArrowUpRightExit", ReplaceWith("SquareArrowUpRightExitDefinition", "io.github.thelacspace.lucide.all.SquareArrowUpRightExitDefinition"))
+public val LucideIcons.All.SquareArrowOutUpRightDefinition: LucideIconDefinition
+    get() = SquareArrowUpRightExitDefinition
+
+@Deprecated("Renamed to SquareArrowUpRightExit", ReplaceWith("SquareArrowUpRightExit", "io.github.thelacspace.lucide.all.SquareArrowUpRightExit"))
+public val LucideIcons.All.SquareArrowOutUpRight: ImageVector
+    @Composable get() = SquareArrowUpRightExit

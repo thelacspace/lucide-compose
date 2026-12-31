@@ -42,3 +42,12 @@ public val LucideIcons.All.OctagonXDefinition: LucideIconDefinition
 
 public val LucideIcons.All.OctagonX: ImageVector
     @Composable get() = OctagonXDefinition.asImageVector()
+
+
+@Deprecated("Renamed to OctagonX", ReplaceWith("OctagonXDefinition", "io.github.thelacspace.lucide.all.OctagonXDefinition"))
+public val LucideIcons.All.XOctagonDefinition: LucideIconDefinition
+    get() = OctagonXDefinition
+
+@Deprecated("Renamed to OctagonX", ReplaceWith("OctagonX", "io.github.thelacspace.lucide.all.OctagonX"))
+public val LucideIcons.All.XOctagon: ImageVector
+    @Composable get() = OctagonX

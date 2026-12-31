@@ -97,4 +97,5 @@ object LucideIconsAnimals {
     val WormDefinition get() = LucideIcons.All.WormDefinition
     val Worm: ImageVector @Composable get() = LucideIcons.All.Worm
     
+    
 }

@@ -36,3 +36,12 @@ public val LucideIcons.All.ShieldXDefinition: LucideIconDefinition
 
 public val LucideIcons.All.ShieldX: ImageVector
     @Composable get() = ShieldXDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ShieldX", ReplaceWith("ShieldXDefinition", "io.github.thelacspace.lucide.all.ShieldXDefinition"))
+public val LucideIcons.All.ShieldCloseDefinition: LucideIconDefinition
+    get() = ShieldXDefinition
+
+@Deprecated("Renamed to ShieldX", ReplaceWith("ShieldX", "io.github.thelacspace.lucide.all.ShieldX"))
+public val LucideIcons.All.ShieldClose: ImageVector
+    @Composable get() = ShieldX

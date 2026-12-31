@@ -32,3 +32,12 @@ public val LucideIcons.All.SearchExclamationPointDefinition: LucideIconDefinitio
 
 public val LucideIcons.All.SearchExclamationPoint: ImageVector
     @Composable get() = SearchExclamationPointDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SearchExclamationPoint", ReplaceWith("SearchExclamationPointDefinition", "io.github.thelacspace.lucide.all.SearchExclamationPointDefinition"))
+public val LucideIcons.All.SearchAlertDefinition: LucideIconDefinition
+    get() = SearchExclamationPointDefinition
+
+@Deprecated("Renamed to SearchExclamationPoint", ReplaceWith("SearchExclamationPoint", "io.github.thelacspace.lucide.all.SearchExclamationPoint"))
+public val LucideIcons.All.SearchAlert: ImageVector
+    @Composable get() = SearchExclamationPoint

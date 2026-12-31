@@ -136,4 +136,20 @@ object LucideIconsSports {
     val WhistleDefinition get() = LucideIcons.All.WhistleDefinition
     val Whistle: ImageVector @Composable get() = LucideIcons.All.Whistle
     
+    
+    @Deprecated("Renamed to PersonCycling", ReplaceWith("PersonCyclingDefinition"))
+    val BikeDefinition get() = LucideIcons.All.PersonCyclingDefinition
+    @Deprecated("Renamed to PersonCycling", ReplaceWith("PersonCycling"))
+    val Bike: ImageVector @Composable get() = LucideIcons.All.PersonCycling
+    
+    @Deprecated("Renamed to CircleGauge", ReplaceWith("CircleGaugeDefinition"))
+    val GaugeCircleDefinition get() = LucideIcons.All.CircleGaugeDefinition
+    @Deprecated("Renamed to CircleGauge", ReplaceWith("CircleGauge"))
+    val GaugeCircle: ImageVector @Composable get() = LucideIcons.All.CircleGauge
+    
+    @Deprecated("Renamed to HockeyStick", ReplaceWith("HockeyStickDefinition"))
+    val IceHockeyDefinition get() = LucideIcons.All.HockeyStickDefinition
+    @Deprecated("Renamed to HockeyStick", ReplaceWith("HockeyStick"))
+    val IceHockey: ImageVector @Composable get() = LucideIcons.All.HockeyStick
+    
 }

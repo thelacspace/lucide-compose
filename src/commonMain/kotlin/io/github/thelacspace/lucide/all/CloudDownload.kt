@@ -30,3 +30,12 @@ public val LucideIcons.All.CloudDownloadDefinition: LucideIconDefinition
 
 public val LucideIcons.All.CloudDownload: ImageVector
     @Composable get() = CloudDownloadDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CloudDownload", ReplaceWith("CloudDownloadDefinition", "io.github.thelacspace.lucide.all.CloudDownloadDefinition"))
+public val LucideIcons.All.DownloadCloudDefinition: LucideIconDefinition
+    get() = CloudDownloadDefinition
+
+@Deprecated("Renamed to CloudDownload", ReplaceWith("CloudDownload", "io.github.thelacspace.lucide.all.CloudDownload"))
+public val LucideIcons.All.DownloadCloud: ImageVector
+    @Composable get() = CloudDownload

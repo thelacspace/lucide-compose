@@ -39,3 +39,21 @@ public val LucideIcons.All.MailExclamationPointDefinition: LucideIconDefinition
 
 public val LucideIcons.All.MailExclamationPoint: ImageVector
     @Composable get() = MailExclamationPointDefinition.asImageVector()
+
+
+@Deprecated("Renamed to MailExclamationPoint", ReplaceWith("MailExclamationPointDefinition", "io.github.thelacspace.lucide.all.MailExclamationPointDefinition"))
+public val LucideIcons.All.MailWarningDefinition: LucideIconDefinition
+    get() = MailExclamationPointDefinition
+
+@Deprecated("Renamed to MailExclamationPoint", ReplaceWith("MailExclamationPoint", "io.github.thelacspace.lucide.all.MailExclamationPoint"))
+public val LucideIcons.All.MailWarning: ImageVector
+    @Composable get() = MailExclamationPoint
+
+
+@Deprecated("Renamed to MailExclamationPoint", ReplaceWith("MailExclamationPointDefinition", "io.github.thelacspace.lucide.all.MailExclamationPointDefinition"))
+public val LucideIcons.All.MailAlertDefinition: LucideIconDefinition
+    get() = MailExclamationPointDefinition
+
+@Deprecated("Renamed to MailExclamationPoint", ReplaceWith("MailExclamationPoint", "io.github.thelacspace.lucide.all.MailExclamationPoint"))
+public val LucideIcons.All.MailAlert: ImageVector
+    @Composable get() = MailExclamationPoint

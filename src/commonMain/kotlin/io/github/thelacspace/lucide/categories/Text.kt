@@ -874,4 +874,325 @@ object LucideIconsText {
     val WholeWordDefinition get() = LucideIcons.All.WholeWordDefinition
     val WholeWord: ImageVector @Composable get() = LucideIcons.All.WholeWord
     
+    
+    @Deprecated("Renamed to TextAlignCenter", ReplaceWith("TextAlignCenterDefinition"))
+    val AlignCenterDefinition get() = LucideIcons.All.TextAlignCenterDefinition
+    @Deprecated("Renamed to TextAlignCenter", ReplaceWith("TextAlignCenter"))
+    val AlignCenter: ImageVector @Composable get() = LucideIcons.All.TextAlignCenter
+    
+    @Deprecated("Renamed to TextAlignJustify", ReplaceWith("TextAlignJustifyDefinition"))
+    val AlignJustifyDefinition get() = LucideIcons.All.TextAlignJustifyDefinition
+    @Deprecated("Renamed to TextAlignJustify", ReplaceWith("TextAlignJustify"))
+    val AlignJustify: ImageVector @Composable get() = LucideIcons.All.TextAlignJustify
+    
+    @Deprecated("Renamed to TextAlignStart", ReplaceWith("TextAlignStartDefinition"))
+    val AlignLeftDefinition get() = LucideIcons.All.TextAlignStartDefinition
+    @Deprecated("Renamed to TextAlignStart", ReplaceWith("TextAlignStart"))
+    val AlignLeft: ImageVector @Composable get() = LucideIcons.All.TextAlignStart
+    
+    @Deprecated("Renamed to TextAlignEnd", ReplaceWith("TextAlignEndDefinition"))
+    val AlignRightDefinition get() = LucideIcons.All.TextAlignEndDefinition
+    @Deprecated("Renamed to TextAlignEnd", ReplaceWith("TextAlignEnd"))
+    val AlignRight: ImageVector @Composable get() = LucideIcons.All.TextAlignEnd
+    
+    @Deprecated("Renamed to ArrowDownAZ", ReplaceWith("ArrowDownAZDefinition"))
+    val ArrowDownAzDefinition get() = LucideIcons.All.ArrowDownAZDefinition
+    @Deprecated("Renamed to ArrowDownAZ", ReplaceWith("ArrowDownAZ"))
+    val ArrowDownAz: ImageVector @Composable get() = LucideIcons.All.ArrowDownAZ
+    
+    @Deprecated("Renamed to ArrowDownZA", ReplaceWith("ArrowDownZADefinition"))
+    val ArrowDownZaDefinition get() = LucideIcons.All.ArrowDownZADefinition
+    @Deprecated("Renamed to ArrowDownZA", ReplaceWith("ArrowDownZA"))
+    val ArrowDownZa: ImageVector @Composable get() = LucideIcons.All.ArrowDownZA
+    
+    @Deprecated("Renamed to ArrowUpAZ", ReplaceWith("ArrowUpAZDefinition"))
+    val ArrowUpAzDefinition get() = LucideIcons.All.ArrowUpAZDefinition
+    @Deprecated("Renamed to ArrowUpAZ", ReplaceWith("ArrowUpAZ"))
+    val ArrowUpAz: ImageVector @Composable get() = LucideIcons.All.ArrowUpAZ
+    
+    @Deprecated("Renamed to ArrowUpZA", ReplaceWith("ArrowUpZADefinition"))
+    val ArrowUpZaDefinition get() = LucideIcons.All.ArrowUpZADefinition
+    @Deprecated("Renamed to ArrowUpZA", ReplaceWith("ArrowUpZA"))
+    val ArrowUpZa: ImageVector @Composable get() = LucideIcons.All.ArrowUpZA
+    
+    @Deprecated("Renamed to SquareAsterisk", ReplaceWith("SquareAsteriskDefinition"))
+    val AsteriskSquareDefinition get() = LucideIcons.All.SquareAsteriskDefinition
+    @Deprecated("Renamed to SquareAsterisk", ReplaceWith("SquareAsterisk"))
+    val AsteriskSquare: ImageVector @Composable get() = LucideIcons.All.SquareAsterisk
+    
+    @Deprecated("Renamed to LetterB", ReplaceWith("LetterBDefinition"))
+    val BoldDefinition get() = LucideIcons.All.LetterBDefinition
+    @Deprecated("Renamed to LetterB", ReplaceWith("LetterB"))
+    val Bold: ImageVector @Composable get() = LucideIcons.All.LetterB
+    
+    @Deprecated("Renamed to BookExclamationPoint", ReplaceWith("BookExclamationPointDefinition"))
+    val BookAlertDefinition get() = LucideIcons.All.BookExclamationPointDefinition
+    @Deprecated("Renamed to BookExclamationPoint", ReplaceWith("BookExclamationPoint"))
+    val BookAlert: ImageVector @Composable get() = LucideIcons.All.BookExclamationPoint
+    
+    @Deprecated("Renamed to BookBookmark", ReplaceWith("BookBookmarkDefinition"))
+    val BookMarkedDefinition get() = LucideIcons.All.BookBookmarkDefinition
+    @Deprecated("Renamed to BookBookmark", ReplaceWith("BookBookmark"))
+    val BookMarked: ImageVector @Composable get() = LucideIcons.All.BookBookmark
+    
+    @Deprecated("Renamed to BookDashed", ReplaceWith("BookDashedDefinition"))
+    val BookTemplateDefinition get() = LucideIcons.All.BookDashedDefinition
+    @Deprecated("Renamed to BookDashed", ReplaceWith("BookDashed"))
+    val BookTemplate: ImageVector @Composable get() = LucideIcons.All.BookDashed
+    
+    @Deprecated("Renamed to CircleQuestionMark", ReplaceWith("CircleQuestionMarkDefinition"))
+    val CircleHelpDefinition get() = LucideIcons.All.CircleQuestionMarkDefinition
+    @Deprecated("Renamed to CircleQuestionMark", ReplaceWith("CircleQuestionMark"))
+    val CircleHelp: ImageVector @Composable get() = LucideIcons.All.CircleQuestionMark
+    
+    @Deprecated("Renamed to ClipboardPen", ReplaceWith("ClipboardPenDefinition"))
+    val ClipboardEditDefinition get() = LucideIcons.All.ClipboardPenDefinition
+    @Deprecated("Renamed to ClipboardPen", ReplaceWith("ClipboardPen"))
+    val ClipboardEdit: ImageVector @Composable get() = LucideIcons.All.ClipboardPen
+    
+    @Deprecated("Renamed to ClipboardPenLine", ReplaceWith("ClipboardPenLineDefinition"))
+    val ClipboardSignatureDefinition get() = LucideIcons.All.ClipboardPenLineDefinition
+    @Deprecated("Renamed to ClipboardPenLine", ReplaceWith("ClipboardPenLine"))
+    val ClipboardSignature: ImageVector @Composable get() = LucideIcons.All.ClipboardPenLine
+    
+    @Deprecated("Renamed to CodeXml", ReplaceWith("CodeXmlDefinition"))
+    val Code2Definition get() = LucideIcons.All.CodeXmlDefinition
+    @Deprecated("Renamed to CodeXml", ReplaceWith("CodeXml"))
+    val Code2: ImageVector @Composable get() = LucideIcons.All.CodeXml
+    
+    @Deprecated("Renamed to SquareCode", ReplaceWith("SquareCodeDefinition"))
+    val CodeSquareDefinition get() = LucideIcons.All.SquareCodeDefinition
+    @Deprecated("Renamed to SquareCode", ReplaceWith("SquareCode"))
+    val CodeSquare: ImageVector @Composable get() = LucideIcons.All.SquareCode
+    
+    @Deprecated("Renamed to Columns2", ReplaceWith("Columns2Definition"))
+    val ColumnsDefinition get() = LucideIcons.All.Columns2Definition
+    @Deprecated("Renamed to Columns2", ReplaceWith("Columns2"))
+    val Columns: ImageVector @Composable get() = LucideIcons.All.Columns2
+    
+    @Deprecated("Renamed to CircleLetterC", ReplaceWith("CircleLetterCDefinition"))
+    val CopyrightDefinition get() = LucideIcons.All.CircleLetterCDefinition
+    @Deprecated("Renamed to CircleLetterC", ReplaceWith("CircleLetterC"))
+    val Copyright: ImageVector @Composable get() = LucideIcons.All.CircleLetterC
+    
+    @Deprecated("Renamed to SquarePen", ReplaceWith("SquarePenDefinition"))
+    val EditDefinition get() = LucideIcons.All.SquarePenDefinition
+    @Deprecated("Renamed to SquarePen", ReplaceWith("SquarePen"))
+    val Edit: ImageVector @Composable get() = LucideIcons.All.SquarePen
+    
+    @Deprecated("Renamed to Pen", ReplaceWith("PenDefinition"))
+    val Edit2Definition get() = LucideIcons.All.PenDefinition
+    @Deprecated("Renamed to Pen", ReplaceWith("Pen"))
+    val Edit2: ImageVector @Composable get() = LucideIcons.All.Pen
+    
+    @Deprecated("Renamed to PenLine", ReplaceWith("PenLineDefinition"))
+    val Edit3Definition get() = LucideIcons.All.PenLineDefinition
+    @Deprecated("Renamed to PenLine", ReplaceWith("PenLine"))
+    val Edit3: ImageVector @Composable get() = LucideIcons.All.PenLine
+    
+    @Deprecated("Renamed to FileTypeCorner", ReplaceWith("FileTypeCornerDefinition"))
+    val FileType2Definition get() = LucideIcons.All.FileTypeCornerDefinition
+    @Deprecated("Renamed to FileTypeCorner", ReplaceWith("FileTypeCorner"))
+    val FileType2: ImageVector @Composable get() = LucideIcons.All.FileTypeCorner
+    
+    @Deprecated("Renamed to RectangleEllipsis", ReplaceWith("RectangleEllipsisDefinition"))
+    val FormInputDefinition get() = LucideIcons.All.RectangleEllipsisDefinition
+    @Deprecated("Renamed to RectangleEllipsis", ReplaceWith("RectangleEllipsis"))
+    val FormInput: ImageVector @Composable get() = LucideIcons.All.RectangleEllipsis
+    
+    @Deprecated("Renamed to Grid3x3", ReplaceWith("Grid3x3Definition"))
+    val GridDefinition get() = LucideIcons.All.Grid3x3Definition
+    @Deprecated("Renamed to Grid3x3", ReplaceWith("Grid3x3"))
+    val Grid: ImageVector @Composable get() = LucideIcons.All.Grid3x3
+    
+    @Deprecated("Renamed to Grid2x2", ReplaceWith("Grid2x2Definition"))
+    val Grid2X2Definition get() = LucideIcons.All.Grid2x2Definition
+    @Deprecated("Renamed to Grid2x2", ReplaceWith("Grid2x2"))
+    val Grid2X2: ImageVector @Composable get() = LucideIcons.All.Grid2x2
+    
+    @Deprecated("Renamed to Grid2x2Check", ReplaceWith("Grid2x2CheckDefinition"))
+    val Grid2X2CheckDefinition get() = LucideIcons.All.Grid2x2CheckDefinition
+    @Deprecated("Renamed to Grid2x2Check", ReplaceWith("Grid2x2Check"))
+    val Grid2X2Check: ImageVector @Composable get() = LucideIcons.All.Grid2x2Check
+    
+    @Deprecated("Renamed to Grid2x2Plus", ReplaceWith("Grid2x2PlusDefinition"))
+    val Grid2X2PlusDefinition get() = LucideIcons.All.Grid2x2PlusDefinition
+    @Deprecated("Renamed to Grid2x2Plus", ReplaceWith("Grid2x2Plus"))
+    val Grid2X2Plus: ImageVector @Composable get() = LucideIcons.All.Grid2x2Plus
+    
+    @Deprecated("Renamed to Grid2x2X", ReplaceWith("Grid2x2XDefinition"))
+    val Grid2X2XDefinition get() = LucideIcons.All.Grid2x2XDefinition
+    @Deprecated("Renamed to Grid2x2X", ReplaceWith("Grid2x2X"))
+    val Grid2X2X: ImageVector @Composable get() = LucideIcons.All.Grid2x2X
+    
+    @Deprecated("Renamed to Grid3x2", ReplaceWith("Grid3x2Definition"))
+    val Grid3X2Definition get() = LucideIcons.All.Grid3x2Definition
+    @Deprecated("Renamed to Grid3x2", ReplaceWith("Grid3x2"))
+    val Grid3X2: ImageVector @Composable get() = LucideIcons.All.Grid3x2
+    
+    @Deprecated("Renamed to Grid3x3", ReplaceWith("Grid3x3Definition"))
+    val Grid3X3Definition get() = LucideIcons.All.Grid3x3Definition
+    @Deprecated("Renamed to Grid3x3", ReplaceWith("Grid3x3"))
+    val Grid3X3: ImageVector @Composable get() = LucideIcons.All.Grid3x3
+    
+    @Deprecated("Renamed to Grid3x3Off", ReplaceWith("Grid3x3OffDefinition"))
+    val Grid3X3OffDefinition get() = LucideIcons.All.Grid3x3OffDefinition
+    @Deprecated("Renamed to Grid3x3Off", ReplaceWith("Grid3x3Off"))
+    val Grid3X3Off: ImageVector @Composable get() = LucideIcons.All.Grid3x3Off
+    
+    @Deprecated("Renamed to LetterH", ReplaceWith("LetterHDefinition"))
+    val HeadingDefinition get() = LucideIcons.All.LetterHDefinition
+    @Deprecated("Renamed to LetterH", ReplaceWith("LetterH"))
+    val Heading: ImageVector @Composable get() = LucideIcons.All.LetterH
+    
+    @Deprecated("Renamed to CircleQuestionMark", ReplaceWith("CircleQuestionMarkDefinition"))
+    val HelpCircleDefinition get() = LucideIcons.All.CircleQuestionMarkDefinition
+    @Deprecated("Renamed to CircleQuestionMark", ReplaceWith("CircleQuestionMark"))
+    val HelpCircle: ImageVector @Composable get() = LucideIcons.All.CircleQuestionMark
+    
+    @Deprecated("Renamed to ListIndentIncrease", ReplaceWith("ListIndentIncreaseDefinition"))
+    val IndentDefinition get() = LucideIcons.All.ListIndentIncreaseDefinition
+    @Deprecated("Renamed to ListIndentIncrease", ReplaceWith("ListIndentIncrease"))
+    val Indent: ImageVector @Composable get() = LucideIcons.All.ListIndentIncrease
+    
+    @Deprecated("Renamed to ListIndentDecrease", ReplaceWith("ListIndentDecreaseDefinition"))
+    val IndentDecreaseDefinition get() = LucideIcons.All.ListIndentDecreaseDefinition
+    @Deprecated("Renamed to ListIndentDecrease", ReplaceWith("ListIndentDecrease"))
+    val IndentDecrease: ImageVector @Composable get() = LucideIcons.All.ListIndentDecrease
+    
+    @Deprecated("Renamed to ListIndentIncrease", ReplaceWith("ListIndentIncreaseDefinition"))
+    val IndentIncreaseDefinition get() = LucideIcons.All.ListIndentIncreaseDefinition
+    @Deprecated("Renamed to ListIndentIncrease", ReplaceWith("ListIndentIncrease"))
+    val IndentIncrease: ImageVector @Composable get() = LucideIcons.All.ListIndentIncrease
+    
+    @Deprecated("Renamed to TextInitial", ReplaceWith("TextInitialDefinition"))
+    val LetterTextDefinition get() = LucideIcons.All.TextInitialDefinition
+    @Deprecated("Renamed to TextInitial", ReplaceWith("TextInitial"))
+    val LetterText: ImageVector @Composable get() = LucideIcons.All.TextInitial
+    
+    @Deprecated("Renamed to SquareLibrary", ReplaceWith("SquareLibraryDefinition"))
+    val LibrarySquareDefinition get() = LucideIcons.All.SquareLibraryDefinition
+    @Deprecated("Renamed to SquareLibrary", ReplaceWith("SquareLibrary"))
+    val LibrarySquare: ImageVector @Composable get() = LucideIcons.All.SquareLibrary
+    
+    @Deprecated("Renamed to LinkHorizontal", ReplaceWith("LinkHorizontalDefinition"))
+    val Link2Definition get() = LucideIcons.All.LinkHorizontalDefinition
+    @Deprecated("Renamed to LinkHorizontal", ReplaceWith("LinkHorizontal"))
+    val Link2: ImageVector @Composable get() = LucideIcons.All.LinkHorizontal
+    
+    @Deprecated("Renamed to LinkHorizontalOff", ReplaceWith("LinkHorizontalOffDefinition"))
+    val Link2OffDefinition get() = LucideIcons.All.LinkHorizontalOffDefinition
+    @Deprecated("Renamed to LinkHorizontalOff", ReplaceWith("LinkHorizontalOff"))
+    val Link2Off: ImageVector @Composable get() = LucideIcons.All.LinkHorizontalOff
+    
+    @Deprecated("Renamed to SquareMinus", ReplaceWith("SquareMinusDefinition"))
+    val MinusSquareDefinition get() = LucideIcons.All.SquareMinusDefinition
+    @Deprecated("Renamed to SquareMinus", ReplaceWith("SquareMinus"))
+    val MinusSquare: ImageVector @Composable get() = LucideIcons.All.SquareMinus
+    
+    @Deprecated("Renamed to ListIndentDecrease", ReplaceWith("ListIndentDecreaseDefinition"))
+    val OutdentDefinition get() = LucideIcons.All.ListIndentDecreaseDefinition
+    @Deprecated("Renamed to ListIndentDecrease", ReplaceWith("ListIndentDecrease"))
+    val Outdent: ImageVector @Composable get() = LucideIcons.All.ListIndentDecrease
+    
+    @Deprecated("Renamed to PaintbrushVertical", ReplaceWith("PaintbrushVerticalDefinition"))
+    val Paintbrush2Definition get() = LucideIcons.All.PaintbrushVerticalDefinition
+    @Deprecated("Renamed to PaintbrushVertical", ReplaceWith("PaintbrushVertical"))
+    val Paintbrush2: ImageVector @Composable get() = LucideIcons.All.PaintbrushVertical
+    
+    @Deprecated("Renamed to Columns3", ReplaceWith("Columns3Definition"))
+    val PanelsLeftRightDefinition get() = LucideIcons.All.Columns3Definition
+    @Deprecated("Renamed to Columns3", ReplaceWith("Columns3"))
+    val PanelsLeftRight: ImageVector @Composable get() = LucideIcons.All.Columns3
+    
+    @Deprecated("Renamed to Rows3", ReplaceWith("Rows3Definition"))
+    val PanelsTopBottomDefinition get() = LucideIcons.All.Rows3Definition
+    @Deprecated("Renamed to Rows3", ReplaceWith("Rows3"))
+    val PanelsTopBottom: ImageVector @Composable get() = LucideIcons.All.Rows3
+    
+    @Deprecated("Renamed to SquarePen", ReplaceWith("SquarePenDefinition"))
+    val PenBoxDefinition get() = LucideIcons.All.SquarePenDefinition
+    @Deprecated("Renamed to SquarePen", ReplaceWith("SquarePen"))
+    val PenBox: ImageVector @Composable get() = LucideIcons.All.SquarePen
+    
+    @Deprecated("Renamed to SquarePen", ReplaceWith("SquarePenDefinition"))
+    val PenSquareDefinition get() = LucideIcons.All.SquarePenDefinition
+    @Deprecated("Renamed to SquarePen", ReplaceWith("SquarePen"))
+    val PenSquare: ImageVector @Composable get() = LucideIcons.All.SquarePen
+    
+    @Deprecated("Renamed to SquarePilcrow", ReplaceWith("SquarePilcrowDefinition"))
+    val PilcrowSquareDefinition get() = LucideIcons.All.SquarePilcrowDefinition
+    @Deprecated("Renamed to SquarePilcrow", ReplaceWith("SquarePilcrow"))
+    val PilcrowSquare: ImageVector @Composable get() = LucideIcons.All.SquarePilcrow
+    
+    @Deprecated("Renamed to SquarePlus", ReplaceWith("SquarePlusDefinition"))
+    val PlusSquareDefinition get() = LucideIcons.All.SquarePlusDefinition
+    @Deprecated("Renamed to SquarePlus", ReplaceWith("SquarePlus"))
+    val PlusSquare: ImageVector @Composable get() = LucideIcons.All.SquarePlus
+    
+    @Deprecated("Renamed to Rows2", ReplaceWith("Rows2Definition"))
+    val RowsDefinition get() = LucideIcons.All.Rows2Definition
+    @Deprecated("Renamed to Rows2", ReplaceWith("Rows2"))
+    val Rows: ImageVector @Composable get() = LucideIcons.All.Rows2
+    
+    @Deprecated("Renamed to SquareScissors", ReplaceWith("SquareScissorsDefinition"))
+    val ScissorsSquareDefinition get() = LucideIcons.All.SquareScissorsDefinition
+    @Deprecated("Renamed to SquareScissors", ReplaceWith("SquareScissors"))
+    val ScissorsSquare: ImageVector @Composable get() = LucideIcons.All.SquareScissors
+    
+    @Deprecated("Renamed to SquareBottomDashedScissors", ReplaceWith("SquareBottomDashedScissorsDefinition"))
+    val ScissorsSquareDashedBottomDefinition get() = LucideIcons.All.SquareBottomDashedScissorsDefinition
+    @Deprecated("Renamed to SquareBottomDashedScissors", ReplaceWith("SquareBottomDashedScissors"))
+    val ScissorsSquareDashedBottom: ImageVector @Composable get() = LucideIcons.All.SquareBottomDashedScissors
+    
+    @Deprecated("Renamed to SearchExclamationPoint", ReplaceWith("SearchExclamationPointDefinition"))
+    val SearchAlertDefinition get() = LucideIcons.All.SearchExclamationPointDefinition
+    @Deprecated("Renamed to SearchExclamationPoint", ReplaceWith("SearchExclamationPoint"))
+    val SearchAlert: ImageVector @Composable get() = LucideIcons.All.SearchExclamationPoint
+    
+    @Deprecated("Renamed to SquareSigma", ReplaceWith("SquareSigmaDefinition"))
+    val SigmaSquareDefinition get() = LucideIcons.All.SquareSigmaDefinition
+    @Deprecated("Renamed to SquareSigma", ReplaceWith("SquareSigma"))
+    val SigmaSquare: ImageVector @Composable get() = LucideIcons.All.SquareSigma
+    
+    @Deprecated("Renamed to ArrowUpNarrowWide", ReplaceWith("ArrowUpNarrowWideDefinition"))
+    val SortAscDefinition get() = LucideIcons.All.ArrowUpNarrowWideDefinition
+    @Deprecated("Renamed to ArrowUpNarrowWide", ReplaceWith("ArrowUpNarrowWide"))
+    val SortAsc: ImageVector @Composable get() = LucideIcons.All.ArrowUpNarrowWide
+    
+    @Deprecated("Renamed to ArrowDownWideNarrow", ReplaceWith("ArrowDownWideNarrowDefinition"))
+    val SortDescDefinition get() = LucideIcons.All.ArrowDownWideNarrowDefinition
+    @Deprecated("Renamed to ArrowDownWideNarrow", ReplaceWith("ArrowDownWideNarrow"))
+    val SortDesc: ImageVector @Composable get() = LucideIcons.All.ArrowDownWideNarrow
+    
+    @Deprecated("Renamed to TextAlignStart", ReplaceWith("TextAlignStartDefinition"))
+    val TextDefinition get() = LucideIcons.All.TextAlignStartDefinition
+    @Deprecated("Renamed to TextAlignStart", ReplaceWith("TextAlignStart"))
+    val Text: ImageVector @Composable get() = LucideIcons.All.TextAlignStart
+    
+    @Deprecated("Renamed to SquareDashedText", ReplaceWith("SquareDashedTextDefinition"))
+    val TextSelectDefinition get() = LucideIcons.All.SquareDashedTextDefinition
+    @Deprecated("Renamed to SquareDashedText", ReplaceWith("SquareDashedText"))
+    val TextSelect: ImageVector @Composable get() = LucideIcons.All.SquareDashedText
+    
+    @Deprecated("Renamed to SquareDashedText", ReplaceWith("SquareDashedTextDefinition"))
+    val TextSelectionDefinition get() = LucideIcons.All.SquareDashedTextDefinition
+    @Deprecated("Renamed to SquareDashedText", ReplaceWith("SquareDashedText"))
+    val TextSelection: ImageVector @Composable get() = LucideIcons.All.SquareDashedText
+    
+    @Deprecated("Renamed to LinkBroken", ReplaceWith("LinkBrokenDefinition"))
+    val UnlinkDefinition get() = LucideIcons.All.LinkBrokenDefinition
+    @Deprecated("Renamed to LinkBroken", ReplaceWith("LinkBroken"))
+    val Unlink: ImageVector @Composable get() = LucideIcons.All.LinkBroken
+    
+    @Deprecated("Renamed to LinkHorizontalBroken", ReplaceWith("LinkHorizontalBrokenDefinition"))
+    val Unlink2Definition get() = LucideIcons.All.LinkHorizontalBrokenDefinition
+    @Deprecated("Renamed to LinkHorizontalBroken", ReplaceWith("LinkHorizontalBroken"))
+    val Unlink2: ImageVector @Composable get() = LucideIcons.All.LinkHorizontalBroken
+    
+    @Deprecated("Renamed to TextWrap", ReplaceWith("TextWrapDefinition"))
+    val WrapTextDefinition get() = LucideIcons.All.TextWrapDefinition
+    @Deprecated("Renamed to TextWrap", ReplaceWith("TextWrap"))
+    val WrapText: ImageVector @Composable get() = LucideIcons.All.TextWrap
+    
 }

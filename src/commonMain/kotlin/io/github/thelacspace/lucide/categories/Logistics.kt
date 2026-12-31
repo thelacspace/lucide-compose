@@ -103,4 +103,5 @@ object LucideIconsLogistics {
     val WarehousePlugDefinition get() = LucideIcons.All.WarehousePlugDefinition
     val WarehousePlug: ImageVector @Composable get() = LucideIcons.All.WarehousePlug
     
+    
 }

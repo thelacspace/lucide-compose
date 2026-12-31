@@ -28,3 +28,21 @@ public val LucideIcons.All.CircleArrowDownLeftExitDefinition: LucideIconDefiniti
 
 public val LucideIcons.All.CircleArrowDownLeftExit: ImageVector
     @Composable get() = CircleArrowDownLeftExitDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CircleArrowDownLeftExit", ReplaceWith("CircleArrowDownLeftExitDefinition", "io.github.thelacspace.lucide.all.CircleArrowDownLeftExitDefinition"))
+public val LucideIcons.All.ArrowDownLeftFromCircleDefinition: LucideIconDefinition
+    get() = CircleArrowDownLeftExitDefinition
+
+@Deprecated("Renamed to CircleArrowDownLeftExit", ReplaceWith("CircleArrowDownLeftExit", "io.github.thelacspace.lucide.all.CircleArrowDownLeftExit"))
+public val LucideIcons.All.ArrowDownLeftFromCircle: ImageVector
+    @Composable get() = CircleArrowDownLeftExit
+
+
+@Deprecated("Renamed to CircleArrowDownLeftExit", ReplaceWith("CircleArrowDownLeftExitDefinition", "io.github.thelacspace.lucide.all.CircleArrowDownLeftExitDefinition"))
+public val LucideIcons.All.CircleArrowOutDownLeftDefinition: LucideIconDefinition
+    get() = CircleArrowDownLeftExitDefinition
+
+@Deprecated("Renamed to CircleArrowDownLeftExit", ReplaceWith("CircleArrowDownLeftExit", "io.github.thelacspace.lucide.all.CircleArrowDownLeftExit"))
+public val LucideIcons.All.CircleArrowOutDownLeft: ImageVector
+    @Composable get() = CircleArrowDownLeftExit

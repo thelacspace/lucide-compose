@@ -32,3 +32,12 @@ public val LucideIcons.All.ClockExclamationPointDefinition: LucideIconDefinition
 
 public val LucideIcons.All.ClockExclamationPoint: ImageVector
     @Composable get() = ClockExclamationPointDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ClockExclamationPoint", ReplaceWith("ClockExclamationPointDefinition", "io.github.thelacspace.lucide.all.ClockExclamationPointDefinition"))
+public val LucideIcons.All.ClockAlertDefinition: LucideIconDefinition
+    get() = ClockExclamationPointDefinition
+
+@Deprecated("Renamed to ClockExclamationPoint", ReplaceWith("ClockExclamationPoint", "io.github.thelacspace.lucide.all.ClockExclamationPoint"))
+public val LucideIcons.All.ClockAlert: ImageVector
+    @Composable get() = ClockExclamationPoint

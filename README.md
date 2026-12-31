@@ -93,6 +93,11 @@ val customIcon = LucideIcons.Animals.BirdDefinition.asImageVector(
 Icon(imageVector = customIcon, contentDescription = "Custom Bird")
 ```
 
+## Renamed Icons
+
+When Lucide renames an icon, the old name keeps working as a `@Deprecated` alias, so your IDE can replace it.
+An old name disappears once Lucide drops it from its metadata.
+
 ## Categories
 
 Icons are grouped into various categories including:
@@ -123,7 +128,7 @@ The generated sources are committed to this repository.
 
 #### Automatic updates
 
-The [Update Lucide icons](https://github.com/thelacspace/lucide-compose/actions/workflows/update-lucide.yml) workflow runs every Monday.
+The [Update Lucide icons](https://github.com/thelacspace/lucide-compose/actions/workflows/update-lucide.yml) workflow checks for a new Lucide release every day.
 To update right away, open it and click **Run workflow** (leave the version empty for the latest one).
 It opens a pull request. Click **Approve workflows to run** on the PR, then merge it once the checks pass.
 

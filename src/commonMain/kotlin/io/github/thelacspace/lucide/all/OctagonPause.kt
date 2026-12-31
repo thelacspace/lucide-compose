@@ -42,3 +42,12 @@ public val LucideIcons.All.OctagonPauseDefinition: LucideIconDefinition
 
 public val LucideIcons.All.OctagonPause: ImageVector
     @Composable get() = OctagonPauseDefinition.asImageVector()
+
+
+@Deprecated("Renamed to OctagonPause", ReplaceWith("OctagonPauseDefinition", "io.github.thelacspace.lucide.all.OctagonPauseDefinition"))
+public val LucideIcons.All.PauseOctagonDefinition: LucideIconDefinition
+    get() = OctagonPauseDefinition
+
+@Deprecated("Renamed to OctagonPause", ReplaceWith("OctagonPause", "io.github.thelacspace.lucide.all.OctagonPause"))
+public val LucideIcons.All.PauseOctagon: ImageVector
+    @Composable get() = OctagonPause

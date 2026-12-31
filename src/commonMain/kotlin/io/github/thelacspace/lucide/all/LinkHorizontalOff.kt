@@ -33,3 +33,12 @@ public val LucideIcons.All.LinkHorizontalOffDefinition: LucideIconDefinition
 
 public val LucideIcons.All.LinkHorizontalOff: ImageVector
     @Composable get() = LinkHorizontalOffDefinition.asImageVector()
+
+
+@Deprecated("Renamed to LinkHorizontalOff", ReplaceWith("LinkHorizontalOffDefinition", "io.github.thelacspace.lucide.all.LinkHorizontalOffDefinition"))
+public val LucideIcons.All.Link2OffDefinition: LucideIconDefinition
+    get() = LinkHorizontalOffDefinition
+
+@Deprecated("Renamed to LinkHorizontalOff", ReplaceWith("LinkHorizontalOff", "io.github.thelacspace.lucide.all.LinkHorizontalOff"))
+public val LucideIcons.All.Link2Off: ImageVector
+    @Composable get() = LinkHorizontalOff

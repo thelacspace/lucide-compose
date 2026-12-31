@@ -32,3 +32,12 @@ public val LucideIcons.All.SquareChevronLeftDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareChevronLeft: ImageVector
     @Composable get() = SquareChevronLeftDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareChevronLeft", ReplaceWith("SquareChevronLeftDefinition", "io.github.thelacspace.lucide.all.SquareChevronLeftDefinition"))
+public val LucideIcons.All.ChevronLeftSquareDefinition: LucideIconDefinition
+    get() = SquareChevronLeftDefinition
+
+@Deprecated("Renamed to SquareChevronLeft", ReplaceWith("SquareChevronLeft", "io.github.thelacspace.lucide.all.SquareChevronLeft"))
+public val LucideIcons.All.ChevronLeftSquare: ImageVector
+    @Composable get() = SquareChevronLeft

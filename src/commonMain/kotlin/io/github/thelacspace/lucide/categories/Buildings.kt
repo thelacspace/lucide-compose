@@ -148,4 +148,20 @@ object LucideIconsBuildings {
     val WarehouseWavesDefinition get() = LucideIcons.All.WarehouseWavesDefinition
     val WarehouseWaves: ImageVector @Composable get() = LucideIcons.All.WarehouseWaves
     
+    
+    @Deprecated("Renamed to BuildingComplex", ReplaceWith("BuildingComplexDefinition"))
+    val Building2Definition get() = LucideIcons.All.BuildingComplexDefinition
+    @Deprecated("Renamed to BuildingComplex", ReplaceWith("BuildingComplex"))
+    val Building2: ImageVector @Composable get() = LucideIcons.All.BuildingComplex
+    
+    @Deprecated("Renamed to House", ReplaceWith("HouseDefinition"))
+    val HomeDefinition get() = LucideIcons.All.HouseDefinition
+    @Deprecated("Renamed to House", ReplaceWith("House"))
+    val Home: ImageVector @Composable get() = LucideIcons.All.House
+    
+    @Deprecated("Renamed to University", ReplaceWith("UniversityDefinition"))
+    val School2Definition get() = LucideIcons.All.UniversityDefinition
+    @Deprecated("Renamed to University", ReplaceWith("University"))
+    val School2: ImageVector @Composable get() = LucideIcons.All.University
+    
 }

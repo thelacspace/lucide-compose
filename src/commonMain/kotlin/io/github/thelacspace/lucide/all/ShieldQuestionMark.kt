@@ -37,3 +37,12 @@ public val LucideIcons.All.ShieldQuestionMarkDefinition: LucideIconDefinition
 
 public val LucideIcons.All.ShieldQuestionMark: ImageVector
     @Composable get() = ShieldQuestionMarkDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ShieldQuestionMark", ReplaceWith("ShieldQuestionMarkDefinition", "io.github.thelacspace.lucide.all.ShieldQuestionMarkDefinition"))
+public val LucideIcons.All.ShieldQuestionDefinition: LucideIconDefinition
+    get() = ShieldQuestionMarkDefinition
+
+@Deprecated("Renamed to ShieldQuestionMark", ReplaceWith("ShieldQuestionMark", "io.github.thelacspace.lucide.all.ShieldQuestionMark"))
+public val LucideIcons.All.ShieldQuestion: ImageVector
+    @Composable get() = ShieldQuestionMark

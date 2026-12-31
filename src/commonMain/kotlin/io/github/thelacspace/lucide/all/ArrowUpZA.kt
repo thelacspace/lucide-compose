@@ -40,3 +40,12 @@ public val LucideIcons.All.ArrowUpZADefinition: LucideIconDefinition
 
 public val LucideIcons.All.ArrowUpZA: ImageVector
     @Composable get() = ArrowUpZADefinition.asImageVector()
+
+
+@Deprecated("Renamed to ArrowUpZA", ReplaceWith("ArrowUpZADefinition", "io.github.thelacspace.lucide.all.ArrowUpZADefinition"))
+public val LucideIcons.All.ArrowUpZaDefinition: LucideIconDefinition
+    get() = ArrowUpZADefinition
+
+@Deprecated("Renamed to ArrowUpZA", ReplaceWith("ArrowUpZA", "io.github.thelacspace.lucide.all.ArrowUpZA"))
+public val LucideIcons.All.ArrowUpZa: ImageVector
+    @Composable get() = ArrowUpZA

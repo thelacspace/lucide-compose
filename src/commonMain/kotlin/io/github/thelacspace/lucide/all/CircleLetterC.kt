@@ -24,3 +24,12 @@ public val LucideIcons.All.CircleLetterCDefinition: LucideIconDefinition
 
 public val LucideIcons.All.CircleLetterC: ImageVector
     @Composable get() = CircleLetterCDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CircleLetterC", ReplaceWith("CircleLetterCDefinition", "io.github.thelacspace.lucide.all.CircleLetterCDefinition"))
+public val LucideIcons.All.CopyrightDefinition: LucideIconDefinition
+    get() = CircleLetterCDefinition
+
+@Deprecated("Renamed to CircleLetterC", ReplaceWith("CircleLetterC", "io.github.thelacspace.lucide.all.CircleLetterC"))
+public val LucideIcons.All.Copyright: ImageVector
+    @Composable get() = CircleLetterC

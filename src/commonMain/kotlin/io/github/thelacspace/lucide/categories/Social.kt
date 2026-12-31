@@ -403,4 +403,95 @@ object LucideIconsSocial {
     val ZodiacVirgoDefinition get() = LucideIcons.All.ZodiacVirgoDefinition
     val ZodiacVirgo: ImageVector @Composable get() = LucideIcons.All.ZodiacVirgo
     
+    
+    @Deprecated("Renamed to SquareActivity", ReplaceWith("SquareActivityDefinition"))
+    val ActivitySquareDefinition get() = LucideIcons.All.SquareActivityDefinition
+    @Deprecated("Renamed to SquareActivity", ReplaceWith("SquareActivity"))
+    val ActivitySquare: ImageVector @Composable get() = LucideIcons.All.SquareActivity
+    
+    @Deprecated("Renamed to SquareArrowUpRightExit", ReplaceWith("SquareArrowUpRightExitDefinition"))
+    val ArrowUpRightFromSquareDefinition get() = LucideIcons.All.SquareArrowUpRightExitDefinition
+    @Deprecated("Renamed to SquareArrowUpRightExit", ReplaceWith("SquareArrowUpRightExit"))
+    val ArrowUpRightFromSquare: ImageVector @Composable get() = LucideIcons.All.SquareArrowUpRightExit
+    
+    @Deprecated("Renamed to SquareArrowUpRight", ReplaceWith("SquareArrowUpRightDefinition"))
+    val ArrowUpRightSquareDefinition get() = LucideIcons.All.SquareArrowUpRightDefinition
+    @Deprecated("Renamed to SquareArrowUpRight", ReplaceWith("SquareArrowUpRight"))
+    val ArrowUpRightSquare: ImageVector @Composable get() = LucideIcons.All.SquareArrowUpRight
+    
+    @Deprecated("Renamed to BadgeExclamationPoint", ReplaceWith("BadgeExclamationPointDefinition"))
+    val BadgeAlertDefinition get() = LucideIcons.All.BadgeExclamationPointDefinition
+    @Deprecated("Renamed to BadgeExclamationPoint", ReplaceWith("BadgeExclamationPoint"))
+    val BadgeAlert: ImageVector @Composable get() = LucideIcons.All.BadgeExclamationPoint
+    
+    @Deprecated("Renamed to BadgeQuestionMark", ReplaceWith("BadgeQuestionMarkDefinition"))
+    val BadgeHelpDefinition get() = LucideIcons.All.BadgeQuestionMarkDefinition
+    @Deprecated("Renamed to BadgeQuestionMark", ReplaceWith("BadgeQuestionMark"))
+    val BadgeHelp: ImageVector @Composable get() = LucideIcons.All.BadgeQuestionMark
+    
+    @Deprecated("Renamed to ContactRound", ReplaceWith("ContactRoundDefinition"))
+    val Contact2Definition get() = LucideIcons.All.ContactRoundDefinition
+    @Deprecated("Renamed to ContactRound", ReplaceWith("ContactRound"))
+    val Contact2: ImageVector @Composable get() = LucideIcons.All.ContactRound
+    
+    @Deprecated("Renamed to HandHelping", ReplaceWith("HandHelpingDefinition"))
+    val HelpingHandDefinition get() = LucideIcons.All.HandHelpingDefinition
+    @Deprecated("Renamed to HandHelping", ReplaceWith("HandHelping"))
+    val HelpingHand: ImageVector @Composable get() = LucideIcons.All.HandHelping
+    
+    @Deprecated("Renamed to MessageCircleExclamationPoint", ReplaceWith("MessageCircleExclamationPointDefinition"))
+    val MessageCircleAlertDefinition get() = LucideIcons.All.MessageCircleExclamationPointDefinition
+    @Deprecated("Renamed to MessageCircleExclamationPoint", ReplaceWith("MessageCircleExclamationPoint"))
+    val MessageCircleAlert: ImageVector @Composable get() = LucideIcons.All.MessageCircleExclamationPoint
+    
+    @Deprecated("Renamed to MessageCircleQuestionMark", ReplaceWith("MessageCircleQuestionMarkDefinition"))
+    val MessageCircleQuestionDefinition get() = LucideIcons.All.MessageCircleQuestionMarkDefinition
+    @Deprecated("Renamed to MessageCircleQuestionMark", ReplaceWith("MessageCircleQuestionMark"))
+    val MessageCircleQuestion: ImageVector @Composable get() = LucideIcons.All.MessageCircleQuestionMark
+    
+    @Deprecated("Renamed to MessageCircleExclamationPoint", ReplaceWith("MessageCircleExclamationPointDefinition"))
+    val MessageCircleWarningDefinition get() = LucideIcons.All.MessageCircleExclamationPointDefinition
+    @Deprecated("Renamed to MessageCircleExclamationPoint", ReplaceWith("MessageCircleExclamationPoint"))
+    val MessageCircleWarning: ImageVector @Composable get() = LucideIcons.All.MessageCircleExclamationPoint
+    
+    @Deprecated("Renamed to MessageSquareExclamationPoint", ReplaceWith("MessageSquareExclamationPointDefinition"))
+    val MessageSquareAlertDefinition get() = LucideIcons.All.MessageSquareExclamationPointDefinition
+    @Deprecated("Renamed to MessageSquareExclamationPoint", ReplaceWith("MessageSquareExclamationPoint"))
+    val MessageSquareAlert: ImageVector @Composable get() = LucideIcons.All.MessageSquareExclamationPoint
+    
+    @Deprecated("Renamed to MessageSquareExclamationPoint", ReplaceWith("MessageSquareExclamationPointDefinition"))
+    val MessageSquareWarningDefinition get() = LucideIcons.All.MessageSquareExclamationPointDefinition
+    @Deprecated("Renamed to MessageSquareExclamationPoint", ReplaceWith("MessageSquareExclamationPoint"))
+    val MessageSquareWarning: ImageVector @Composable get() = LucideIcons.All.MessageSquareExclamationPoint
+    
+    @Deprecated("Renamed to CirclePercent", ReplaceWith("CirclePercentDefinition"))
+    val PercentCircleDefinition get() = LucideIcons.All.CirclePercentDefinition
+    @Deprecated("Renamed to CirclePercent", ReplaceWith("CirclePercent"))
+    val PercentCircle: ImageVector @Composable get() = LucideIcons.All.CirclePercent
+    
+    @Deprecated("Renamed to DiamondPercent", ReplaceWith("DiamondPercentDefinition"))
+    val PercentDiamondDefinition get() = LucideIcons.All.DiamondPercentDefinition
+    @Deprecated("Renamed to DiamondPercent", ReplaceWith("DiamondPercent"))
+    val PercentDiamond: ImageVector @Composable get() = LucideIcons.All.DiamondPercent
+    
+    @Deprecated("Renamed to SquarePercent", ReplaceWith("SquarePercentDefinition"))
+    val PercentSquareDefinition get() = LucideIcons.All.SquarePercentDefinition
+    @Deprecated("Renamed to SquarePercent", ReplaceWith("SquarePercent"))
+    val PercentSquare: ImageVector @Composable get() = LucideIcons.All.SquarePercent
+    
+    @Deprecated("Renamed to FaceSlightlySmilingPlus", ReplaceWith("FaceSlightlySmilingPlusDefinition"))
+    val SmilePlusDefinition get() = LucideIcons.All.FaceSlightlySmilingPlusDefinition
+    @Deprecated("Renamed to FaceSlightlySmilingPlus", ReplaceWith("FaceSlightlySmilingPlus"))
+    val SmilePlus: ImageVector @Composable get() = LucideIcons.All.FaceSlightlySmilingPlus
+    
+    @Deprecated("Renamed to SquareArrowUpRightExit", ReplaceWith("SquareArrowUpRightExitDefinition"))
+    val SquareArrowOutUpRightDefinition get() = LucideIcons.All.SquareArrowUpRightExitDefinition
+    @Deprecated("Renamed to SquareArrowUpRightExit", ReplaceWith("SquareArrowUpRightExit"))
+    val SquareArrowOutUpRight: ImageVector @Composable get() = LucideIcons.All.SquareArrowUpRightExit
+    
+    @Deprecated("Renamed to BadgeCheck", ReplaceWith("BadgeCheckDefinition"))
+    val VerifiedDefinition get() = LucideIcons.All.BadgeCheckDefinition
+    @Deprecated("Renamed to BadgeCheck", ReplaceWith("BadgeCheck"))
+    val Verified: ImageVector @Composable get() = LucideIcons.All.BadgeCheck
+    
 }

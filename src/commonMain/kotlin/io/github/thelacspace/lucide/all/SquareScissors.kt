@@ -49,3 +49,12 @@ public val LucideIcons.All.SquareScissorsDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareScissors: ImageVector
     @Composable get() = SquareScissorsDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareScissors", ReplaceWith("SquareScissorsDefinition", "io.github.thelacspace.lucide.all.SquareScissorsDefinition"))
+public val LucideIcons.All.ScissorsSquareDefinition: LucideIconDefinition
+    get() = SquareScissorsDefinition
+
+@Deprecated("Renamed to SquareScissors", ReplaceWith("SquareScissors", "io.github.thelacspace.lucide.all.SquareScissors"))
+public val LucideIcons.All.ScissorsSquare: ImageVector
+    @Composable get() = SquareScissors

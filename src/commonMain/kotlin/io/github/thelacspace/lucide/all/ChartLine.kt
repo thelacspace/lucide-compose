@@ -27,3 +27,12 @@ public val LucideIcons.All.ChartLineDefinition: LucideIconDefinition
 
 public val LucideIcons.All.ChartLine: ImageVector
     @Composable get() = ChartLineDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ChartLine", ReplaceWith("ChartLineDefinition", "io.github.thelacspace.lucide.all.ChartLineDefinition"))
+public val LucideIcons.All.LineChartDefinition: LucideIconDefinition
+    get() = ChartLineDefinition
+
+@Deprecated("Renamed to ChartLine", ReplaceWith("ChartLine", "io.github.thelacspace.lucide.all.ChartLine"))
+public val LucideIcons.All.LineChart: ImageVector
+    @Composable get() = ChartLine

@@ -27,3 +27,12 @@ public val LucideIcons.All.ChartNoAxesGanttDefinition: LucideIconDefinition
 
 public val LucideIcons.All.ChartNoAxesGantt: ImageVector
     @Composable get() = ChartNoAxesGanttDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ChartNoAxesGantt", ReplaceWith("ChartNoAxesGanttDefinition", "io.github.thelacspace.lucide.all.ChartNoAxesGanttDefinition"))
+public val LucideIcons.All.GanttChartDefinition: LucideIconDefinition
+    get() = ChartNoAxesGanttDefinition
+
+@Deprecated("Renamed to ChartNoAxesGantt", ReplaceWith("ChartNoAxesGantt", "io.github.thelacspace.lucide.all.ChartNoAxesGantt"))
+public val LucideIcons.All.GanttChart: ImageVector
+    @Composable get() = ChartNoAxesGantt

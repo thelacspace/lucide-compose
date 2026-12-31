@@ -44,3 +44,12 @@ public val LucideIcons.All.ContactRoundDefinition: LucideIconDefinition
 
 public val LucideIcons.All.ContactRound: ImageVector
     @Composable get() = ContactRoundDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ContactRound", ReplaceWith("ContactRoundDefinition", "io.github.thelacspace.lucide.all.ContactRoundDefinition"))
+public val LucideIcons.All.Contact2Definition: LucideIconDefinition
+    get() = ContactRoundDefinition
+
+@Deprecated("Renamed to ContactRound", ReplaceWith("ContactRound", "io.github.thelacspace.lucide.all.ContactRound"))
+public val LucideIcons.All.Contact2: ImageVector
+    @Composable get() = ContactRound

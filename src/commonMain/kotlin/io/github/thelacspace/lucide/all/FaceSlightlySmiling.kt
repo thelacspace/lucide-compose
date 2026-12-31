@@ -32,3 +32,12 @@ public val LucideIcons.All.FaceSlightlySmilingDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FaceSlightlySmiling: ImageVector
     @Composable get() = FaceSlightlySmilingDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FaceSlightlySmiling", ReplaceWith("FaceSlightlySmilingDefinition", "io.github.thelacspace.lucide.all.FaceSlightlySmilingDefinition"))
+public val LucideIcons.All.SmileDefinition: LucideIconDefinition
+    get() = FaceSlightlySmilingDefinition
+
+@Deprecated("Renamed to FaceSlightlySmiling", ReplaceWith("FaceSlightlySmiling", "io.github.thelacspace.lucide.all.FaceSlightlySmiling"))
+public val LucideIcons.All.Smile: ImageVector
+    @Composable get() = FaceSlightlySmiling

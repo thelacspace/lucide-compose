@@ -66,3 +66,12 @@ public val LucideIcons.All.BookDashedDefinition: LucideIconDefinition
 
 public val LucideIcons.All.BookDashed: ImageVector
     @Composable get() = BookDashedDefinition.asImageVector()
+
+
+@Deprecated("Renamed to BookDashed", ReplaceWith("BookDashedDefinition", "io.github.thelacspace.lucide.all.BookDashedDefinition"))
+public val LucideIcons.All.BookTemplateDefinition: LucideIconDefinition
+    get() = BookDashedDefinition
+
+@Deprecated("Renamed to BookDashed", ReplaceWith("BookDashed", "io.github.thelacspace.lucide.all.BookDashed"))
+public val LucideIcons.All.BookTemplate: ImageVector
+    @Composable get() = BookDashed

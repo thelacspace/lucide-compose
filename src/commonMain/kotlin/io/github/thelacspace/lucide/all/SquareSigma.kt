@@ -39,3 +39,12 @@ public val LucideIcons.All.SquareSigmaDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareSigma: ImageVector
     @Composable get() = SquareSigmaDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareSigma", ReplaceWith("SquareSigmaDefinition", "io.github.thelacspace.lucide.all.SquareSigmaDefinition"))
+public val LucideIcons.All.SigmaSquareDefinition: LucideIconDefinition
+    get() = SquareSigmaDefinition
+
+@Deprecated("Renamed to SquareSigma", ReplaceWith("SquareSigma", "io.github.thelacspace.lucide.all.SquareSigma"))
+public val LucideIcons.All.SigmaSquare: ImageVector
+    @Composable get() = SquareSigma

@@ -34,3 +34,12 @@ public val LucideIcons.All.NavigationVerticalOffDefinition: LucideIconDefinition
 
 public val LucideIcons.All.NavigationVerticalOff: ImageVector
     @Composable get() = NavigationVerticalOffDefinition.asImageVector()
+
+
+@Deprecated("Renamed to NavigationVerticalOff", ReplaceWith("NavigationVerticalOffDefinition", "io.github.thelacspace.lucide.all.NavigationVerticalOffDefinition"))
+public val LucideIcons.All.Navigation2OffDefinition: LucideIconDefinition
+    get() = NavigationVerticalOffDefinition
+
+@Deprecated("Renamed to NavigationVerticalOff", ReplaceWith("NavigationVerticalOff", "io.github.thelacspace.lucide.all.NavigationVerticalOff"))
+public val LucideIcons.All.Navigation2Off: ImageVector
+    @Composable get() = NavigationVerticalOff

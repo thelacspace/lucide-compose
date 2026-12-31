@@ -25,3 +25,12 @@ public val LucideIcons.All.CircleChevronUpDefinition: LucideIconDefinition
 
 public val LucideIcons.All.CircleChevronUp: ImageVector
     @Composable get() = CircleChevronUpDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CircleChevronUp", ReplaceWith("CircleChevronUpDefinition", "io.github.thelacspace.lucide.all.CircleChevronUpDefinition"))
+public val LucideIcons.All.ChevronUpCircleDefinition: LucideIconDefinition
+    get() = CircleChevronUpDefinition
+
+@Deprecated("Renamed to CircleChevronUp", ReplaceWith("CircleChevronUp", "io.github.thelacspace.lucide.all.CircleChevronUp"))
+public val LucideIcons.All.ChevronUpCircle: ImageVector
+    @Composable get() = CircleChevronUp

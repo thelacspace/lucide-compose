@@ -28,3 +28,12 @@ public val LucideIcons.All.Rotate3dDefinition: LucideIconDefinition
 
 public val LucideIcons.All.Rotate3d: ImageVector
     @Composable get() = Rotate3dDefinition.asImageVector()
+
+
+@Deprecated("Renamed to Rotate3d", ReplaceWith("Rotate3dDefinition", "io.github.thelacspace.lucide.all.Rotate3dDefinition"))
+public val LucideIcons.All.Rotate3DDefinition: LucideIconDefinition
+    get() = Rotate3dDefinition
+
+@Deprecated("Renamed to Rotate3d", ReplaceWith("Rotate3d", "io.github.thelacspace.lucide.all.Rotate3d"))
+public val LucideIcons.All.Rotate3D: ImageVector
+    @Composable get() = Rotate3d

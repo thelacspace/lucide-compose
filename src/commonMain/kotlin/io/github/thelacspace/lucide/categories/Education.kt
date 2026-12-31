@@ -100,4 +100,25 @@ object LucideIconsEducation {
     val UniversityDefinition get() = LucideIcons.All.UniversityDefinition
     val University: ImageVector @Composable get() = LucideIcons.All.University
     
+    
+    @Deprecated("Renamed to BookExclamationPoint", ReplaceWith("BookExclamationPointDefinition"))
+    val BookAlertDefinition get() = LucideIcons.All.BookExclamationPointDefinition
+    @Deprecated("Renamed to BookExclamationPoint", ReplaceWith("BookExclamationPoint"))
+    val BookAlert: ImageVector @Composable get() = LucideIcons.All.BookExclamationPoint
+    
+    @Deprecated("Renamed to BookBookmark", ReplaceWith("BookBookmarkDefinition"))
+    val BookMarkedDefinition get() = LucideIcons.All.BookBookmarkDefinition
+    @Deprecated("Renamed to BookBookmark", ReplaceWith("BookBookmark"))
+    val BookMarked: ImageVector @Composable get() = LucideIcons.All.BookBookmark
+    
+    @Deprecated("Renamed to SquareLibrary", ReplaceWith("SquareLibraryDefinition"))
+    val LibrarySquareDefinition get() = LucideIcons.All.SquareLibraryDefinition
+    @Deprecated("Renamed to SquareLibrary", ReplaceWith("SquareLibrary"))
+    val LibrarySquare: ImageVector @Composable get() = LucideIcons.All.SquareLibrary
+    
+    @Deprecated("Renamed to University", ReplaceWith("UniversityDefinition"))
+    val School2Definition get() = LucideIcons.All.UniversityDefinition
+    @Deprecated("Renamed to University", ReplaceWith("University"))
+    val School2: ImageVector @Composable get() = LucideIcons.All.University
+    
 }

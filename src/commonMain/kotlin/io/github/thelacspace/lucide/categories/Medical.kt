@@ -178,4 +178,15 @@ object LucideIconsMedical {
     val VirusOffDefinition get() = LucideIcons.All.VirusOffDefinition
     val VirusOff: ImageVector @Composable get() = LucideIcons.All.VirusOff
     
+    
+    @Deprecated("Renamed to PersonWheelchairMobility", ReplaceWith("PersonWheelchairMobilityDefinition"))
+    val AccessibilityDefinition get() = LucideIcons.All.PersonWheelchairMobilityDefinition
+    @Deprecated("Renamed to PersonWheelchairMobility", ReplaceWith("PersonWheelchairMobility"))
+    val Accessibility: ImageVector @Composable get() = LucideIcons.All.PersonWheelchairMobility
+    
+    @Deprecated("Renamed to SquareActivity", ReplaceWith("SquareActivityDefinition"))
+    val ActivitySquareDefinition get() = LucideIcons.All.SquareActivityDefinition
+    @Deprecated("Renamed to SquareActivity", ReplaceWith("SquareActivity"))
+    val ActivitySquare: ImageVector @Composable get() = LucideIcons.All.SquareActivity
+    
 }

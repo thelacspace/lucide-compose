@@ -19,3 +19,12 @@ public val LucideIcons.All.LoaderCircleDefinition: LucideIconDefinition
 
 public val LucideIcons.All.LoaderCircle: ImageVector
     @Composable get() = LoaderCircleDefinition.asImageVector()
+
+
+@Deprecated("Renamed to LoaderCircle", ReplaceWith("LoaderCircleDefinition", "io.github.thelacspace.lucide.all.LoaderCircleDefinition"))
+public val LucideIcons.All.Loader2Definition: LucideIconDefinition
+    get() = LoaderCircleDefinition
+
+@Deprecated("Renamed to LoaderCircle", ReplaceWith("LoaderCircle", "io.github.thelacspace.lucide.all.LoaderCircle"))
+public val LucideIcons.All.Loader2: ImageVector
+    @Composable get() = LoaderCircle

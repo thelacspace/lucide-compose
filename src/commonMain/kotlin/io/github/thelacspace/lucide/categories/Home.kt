@@ -271,4 +271,15 @@ object LucideIconsHome {
     val WavesLadderDefinition get() = LucideIcons.All.WavesLadderDefinition
     val WavesLadder: ImageVector @Composable get() = LucideIcons.All.WavesLadder
     
+    
+    @Deprecated("Renamed to House", ReplaceWith("HouseDefinition"))
+    val HomeDefinition get() = LucideIcons.All.HouseDefinition
+    @Deprecated("Renamed to House", ReplaceWith("House"))
+    val Home: ImageVector @Composable get() = LucideIcons.All.House
+    
+    @Deprecated("Renamed to PaintbrushVertical", ReplaceWith("PaintbrushVerticalDefinition"))
+    val Paintbrush2Definition get() = LucideIcons.All.PaintbrushVerticalDefinition
+    @Deprecated("Renamed to PaintbrushVertical", ReplaceWith("PaintbrushVertical"))
+    val Paintbrush2: ImageVector @Composable get() = LucideIcons.All.PaintbrushVertical
+    
 }

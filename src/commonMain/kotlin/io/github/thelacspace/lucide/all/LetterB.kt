@@ -26,3 +26,12 @@ public val LucideIcons.All.LetterBDefinition: LucideIconDefinition
 
 public val LucideIcons.All.LetterB: ImageVector
     @Composable get() = LetterBDefinition.asImageVector()
+
+
+@Deprecated("Renamed to LetterB", ReplaceWith("LetterBDefinition", "io.github.thelacspace.lucide.all.LetterBDefinition"))
+public val LucideIcons.All.BoldDefinition: LucideIconDefinition
+    get() = LetterBDefinition
+
+@Deprecated("Renamed to LetterB", ReplaceWith("LetterB", "io.github.thelacspace.lucide.all.LetterB"))
+public val LucideIcons.All.Bold: ImageVector
+    @Composable get() = LetterB

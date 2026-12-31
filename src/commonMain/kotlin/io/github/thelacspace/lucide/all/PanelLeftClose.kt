@@ -36,3 +36,12 @@ public val LucideIcons.All.PanelLeftCloseDefinition: LucideIconDefinition
 
 public val LucideIcons.All.PanelLeftClose: ImageVector
     @Composable get() = PanelLeftCloseDefinition.asImageVector()
+
+
+@Deprecated("Renamed to PanelLeftClose", ReplaceWith("PanelLeftCloseDefinition", "io.github.thelacspace.lucide.all.PanelLeftCloseDefinition"))
+public val LucideIcons.All.SidebarCloseDefinition: LucideIconDefinition
+    get() = PanelLeftCloseDefinition
+
+@Deprecated("Renamed to PanelLeftClose", ReplaceWith("PanelLeftClose", "io.github.thelacspace.lucide.all.PanelLeftClose"))
+public val LucideIcons.All.SidebarClose: ImageVector
+    @Composable get() = PanelLeftClose

@@ -36,3 +36,12 @@ public val LucideIcons.All.RectangleHorizontalPlayDefinition: LucideIconDefiniti
 
 public val LucideIcons.All.RectangleHorizontalPlay: ImageVector
     @Composable get() = RectangleHorizontalPlayDefinition.asImageVector()
+
+
+@Deprecated("Renamed to RectangleHorizontalPlay", ReplaceWith("RectangleHorizontalPlayDefinition", "io.github.thelacspace.lucide.all.RectangleHorizontalPlayDefinition"))
+public val LucideIcons.All.RectangleLandscapePlayDefinition: LucideIconDefinition
+    get() = RectangleHorizontalPlayDefinition
+
+@Deprecated("Renamed to RectangleHorizontalPlay", ReplaceWith("RectangleHorizontalPlay", "io.github.thelacspace.lucide.all.RectangleHorizontalPlay"))
+public val LucideIcons.All.RectangleLandscapePlay: ImageVector
+    @Composable get() = RectangleHorizontalPlay

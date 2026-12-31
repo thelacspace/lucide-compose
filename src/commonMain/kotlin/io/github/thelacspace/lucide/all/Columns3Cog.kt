@@ -70,3 +70,21 @@ public val LucideIcons.All.Columns3CogDefinition: LucideIconDefinition
 
 public val LucideIcons.All.Columns3Cog: ImageVector
     @Composable get() = Columns3CogDefinition.asImageVector()
+
+
+@Deprecated("Renamed to Columns3Cog", ReplaceWith("Columns3CogDefinition", "io.github.thelacspace.lucide.all.Columns3CogDefinition"))
+public val LucideIcons.All.ColumnsSettingsDefinition: LucideIconDefinition
+    get() = Columns3CogDefinition
+
+@Deprecated("Renamed to Columns3Cog", ReplaceWith("Columns3Cog", "io.github.thelacspace.lucide.all.Columns3Cog"))
+public val LucideIcons.All.ColumnsSettings: ImageVector
+    @Composable get() = Columns3Cog
+
+
+@Deprecated("Renamed to Columns3Cog", ReplaceWith("Columns3CogDefinition", "io.github.thelacspace.lucide.all.Columns3CogDefinition"))
+public val LucideIcons.All.TableConfigDefinition: LucideIconDefinition
+    get() = Columns3CogDefinition
+
+@Deprecated("Renamed to Columns3Cog", ReplaceWith("Columns3Cog", "io.github.thelacspace.lucide.all.Columns3Cog"))
+public val LucideIcons.All.TableConfig: ImageVector
+    @Composable get() = Columns3Cog

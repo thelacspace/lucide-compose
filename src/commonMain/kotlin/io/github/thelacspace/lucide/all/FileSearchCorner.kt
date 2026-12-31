@@ -42,3 +42,12 @@ public val LucideIcons.All.FileSearchCornerDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FileSearchCorner: ImageVector
     @Composable get() = FileSearchCornerDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FileSearchCorner", ReplaceWith("FileSearchCornerDefinition", "io.github.thelacspace.lucide.all.FileSearchCornerDefinition"))
+public val LucideIcons.All.FileSearch2Definition: LucideIconDefinition
+    get() = FileSearchCornerDefinition
+
+@Deprecated("Renamed to FileSearchCorner", ReplaceWith("FileSearchCorner", "io.github.thelacspace.lucide.all.FileSearchCorner"))
+public val LucideIcons.All.FileSearch2: ImageVector
+    @Composable get() = FileSearchCorner

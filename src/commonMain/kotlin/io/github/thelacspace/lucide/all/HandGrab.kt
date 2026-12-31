@@ -50,3 +50,12 @@ public val LucideIcons.All.HandGrabDefinition: LucideIconDefinition
 
 public val LucideIcons.All.HandGrab: ImageVector
     @Composable get() = HandGrabDefinition.asImageVector()
+
+
+@Deprecated("Renamed to HandGrab", ReplaceWith("HandGrabDefinition", "io.github.thelacspace.lucide.all.HandGrabDefinition"))
+public val LucideIcons.All.GrabDefinition: LucideIconDefinition
+    get() = HandGrabDefinition
+
+@Deprecated("Renamed to HandGrab", ReplaceWith("HandGrab", "io.github.thelacspace.lucide.all.HandGrab"))
+public val LucideIcons.All.Grab: ImageVector
+    @Composable get() = HandGrab

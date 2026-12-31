@@ -280,4 +280,50 @@ object LucideIconsCommunication {
     val WebcamOffDefinition get() = LucideIcons.All.WebcamOffDefinition
     val WebcamOff: ImageVector @Composable get() = LucideIcons.All.WebcamOff
     
+    
+    @Deprecated("Renamed to ContactRound", ReplaceWith("ContactRoundDefinition"))
+    val Contact2Definition get() = LucideIcons.All.ContactRoundDefinition
+    @Deprecated("Renamed to ContactRound", ReplaceWith("ContactRound"))
+    val Contact2: ImageVector @Composable get() = LucideIcons.All.ContactRound
+    
+    @Deprecated("Renamed to MessageCircleExclamationPoint", ReplaceWith("MessageCircleExclamationPointDefinition"))
+    val MessageCircleAlertDefinition get() = LucideIcons.All.MessageCircleExclamationPointDefinition
+    @Deprecated("Renamed to MessageCircleExclamationPoint", ReplaceWith("MessageCircleExclamationPoint"))
+    val MessageCircleAlert: ImageVector @Composable get() = LucideIcons.All.MessageCircleExclamationPoint
+    
+    @Deprecated("Renamed to MessageCircleQuestionMark", ReplaceWith("MessageCircleQuestionMarkDefinition"))
+    val MessageCircleQuestionDefinition get() = LucideIcons.All.MessageCircleQuestionMarkDefinition
+    @Deprecated("Renamed to MessageCircleQuestionMark", ReplaceWith("MessageCircleQuestionMark"))
+    val MessageCircleQuestion: ImageVector @Composable get() = LucideIcons.All.MessageCircleQuestionMark
+    
+    @Deprecated("Renamed to MessageCircleExclamationPoint", ReplaceWith("MessageCircleExclamationPointDefinition"))
+    val MessageCircleWarningDefinition get() = LucideIcons.All.MessageCircleExclamationPointDefinition
+    @Deprecated("Renamed to MessageCircleExclamationPoint", ReplaceWith("MessageCircleExclamationPoint"))
+    val MessageCircleWarning: ImageVector @Composable get() = LucideIcons.All.MessageCircleExclamationPoint
+    
+    @Deprecated("Renamed to MessageSquareExclamationPoint", ReplaceWith("MessageSquareExclamationPointDefinition"))
+    val MessageSquareAlertDefinition get() = LucideIcons.All.MessageSquareExclamationPointDefinition
+    @Deprecated("Renamed to MessageSquareExclamationPoint", ReplaceWith("MessageSquareExclamationPoint"))
+    val MessageSquareAlert: ImageVector @Composable get() = LucideIcons.All.MessageSquareExclamationPoint
+    
+    @Deprecated("Renamed to MessageSquareExclamationPoint", ReplaceWith("MessageSquareExclamationPointDefinition"))
+    val MessageSquareWarningDefinition get() = LucideIcons.All.MessageSquareExclamationPointDefinition
+    @Deprecated("Renamed to MessageSquareExclamationPoint", ReplaceWith("MessageSquareExclamationPoint"))
+    val MessageSquareWarning: ImageVector @Composable get() = LucideIcons.All.MessageSquareExclamationPoint
+    
+    @Deprecated("Renamed to MicSignal", ReplaceWith("MicSignalDefinition"))
+    val PodcastDefinition get() = LucideIcons.All.MicSignalDefinition
+    @Deprecated("Renamed to MicSignal", ReplaceWith("MicSignal"))
+    val Podcast: ImageVector @Composable get() = LucideIcons.All.MicSignal
+    
+    @Deprecated("Renamed to SendHorizontal", ReplaceWith("SendHorizontalDefinition"))
+    val SendHorizonalDefinition get() = LucideIcons.All.SendHorizontalDefinition
+    @Deprecated("Renamed to SendHorizontal", ReplaceWith("SendHorizontal"))
+    val SendHorizonal: ImageVector @Composable get() = LucideIcons.All.SendHorizontal
+    
+    @Deprecated("Renamed to FaceSlightlySmilingPlus", ReplaceWith("FaceSlightlySmilingPlusDefinition"))
+    val SmilePlusDefinition get() = LucideIcons.All.FaceSlightlySmilingPlusDefinition
+    @Deprecated("Renamed to FaceSlightlySmilingPlus", ReplaceWith("FaceSlightlySmilingPlus"))
+    val SmilePlus: ImageVector @Composable get() = LucideIcons.All.FaceSlightlySmilingPlus
+    
 }

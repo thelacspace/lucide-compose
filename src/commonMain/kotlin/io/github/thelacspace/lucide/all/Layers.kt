@@ -42,3 +42,12 @@ public val LucideIcons.All.LayersDefinition: LucideIconDefinition
 
 public val LucideIcons.All.Layers: ImageVector
     @Composable get() = LayersDefinition.asImageVector()
+
+
+@Deprecated("Renamed to Layers", ReplaceWith("LayersDefinition", "io.github.thelacspace.lucide.all.LayersDefinition"))
+public val LucideIcons.All.Layers3Definition: LucideIconDefinition
+    get() = LayersDefinition
+
+@Deprecated("Renamed to Layers", ReplaceWith("Layers", "io.github.thelacspace.lucide.all.Layers"))
+public val LucideIcons.All.Layers3: ImageVector
+    @Composable get() = Layers

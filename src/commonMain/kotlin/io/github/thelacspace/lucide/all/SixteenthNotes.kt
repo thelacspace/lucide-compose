@@ -37,3 +37,12 @@ public val LucideIcons.All.SixteenthNotesDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SixteenthNotes: ImageVector
     @Composable get() = SixteenthNotesDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SixteenthNotes", ReplaceWith("SixteenthNotesDefinition", "io.github.thelacspace.lucide.all.SixteenthNotesDefinition"))
+public val LucideIcons.All.Music4Definition: LucideIconDefinition
+    get() = SixteenthNotesDefinition
+
+@Deprecated("Renamed to SixteenthNotes", ReplaceWith("SixteenthNotes", "io.github.thelacspace.lucide.all.SixteenthNotes"))
+public val LucideIcons.All.Music4: ImageVector
+    @Composable get() = SixteenthNotes

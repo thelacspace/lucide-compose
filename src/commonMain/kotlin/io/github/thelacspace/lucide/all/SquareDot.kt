@@ -32,3 +32,12 @@ public val LucideIcons.All.SquareDotDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareDot: ImageVector
     @Composable get() = SquareDotDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareDot", ReplaceWith("SquareDotDefinition", "io.github.thelacspace.lucide.all.SquareDotDefinition"))
+public val LucideIcons.All.DotSquareDefinition: LucideIconDefinition
+    get() = SquareDotDefinition
+
+@Deprecated("Renamed to SquareDot", ReplaceWith("SquareDot", "io.github.thelacspace.lucide.all.SquareDot"))
+public val LucideIcons.All.DotSquare: ImageVector
+    @Composable get() = SquareDot

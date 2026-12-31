@@ -30,3 +30,12 @@ public val LucideIcons.All.TestTubeDiagonalDefinition: LucideIconDefinition
 
 public val LucideIcons.All.TestTubeDiagonal: ImageVector
     @Composable get() = TestTubeDiagonalDefinition.asImageVector()
+
+
+@Deprecated("Renamed to TestTubeDiagonal", ReplaceWith("TestTubeDiagonalDefinition", "io.github.thelacspace.lucide.all.TestTubeDiagonalDefinition"))
+public val LucideIcons.All.TestTube2Definition: LucideIconDefinition
+    get() = TestTubeDiagonalDefinition
+
+@Deprecated("Renamed to TestTubeDiagonal", ReplaceWith("TestTubeDiagonal", "io.github.thelacspace.lucide.all.TestTubeDiagonal"))
+public val LucideIcons.All.TestTube2: ImageVector
+    @Composable get() = TestTubeDiagonal

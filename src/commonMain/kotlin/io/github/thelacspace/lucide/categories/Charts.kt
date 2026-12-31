@@ -145,4 +145,110 @@ object LucideIconsCharts {
     val TrendingUpDownDefinition get() = LucideIcons.All.TrendingUpDownDefinition
     val TrendingUpDown: ImageVector @Composable get() = LucideIcons.All.TrendingUpDown
     
+    
+    @Deprecated("Renamed to ChartArea", ReplaceWith("ChartAreaDefinition"))
+    val AreaChartDefinition get() = LucideIcons.All.ChartAreaDefinition
+    @Deprecated("Renamed to ChartArea", ReplaceWith("ChartArea"))
+    val AreaChart: ImageVector @Composable get() = LucideIcons.All.ChartArea
+    
+    @Deprecated("Renamed to ChartNoAxesColumnIncreasing", ReplaceWith("ChartNoAxesColumnIncreasingDefinition"))
+    val BarChartDefinition get() = LucideIcons.All.ChartNoAxesColumnIncreasingDefinition
+    @Deprecated("Renamed to ChartNoAxesColumnIncreasing", ReplaceWith("ChartNoAxesColumnIncreasing"))
+    val BarChart: ImageVector @Composable get() = LucideIcons.All.ChartNoAxesColumnIncreasing
+    
+    @Deprecated("Renamed to ChartNoAxesColumn", ReplaceWith("ChartNoAxesColumnDefinition"))
+    val BarChart2Definition get() = LucideIcons.All.ChartNoAxesColumnDefinition
+    @Deprecated("Renamed to ChartNoAxesColumn", ReplaceWith("ChartNoAxesColumn"))
+    val BarChart2: ImageVector @Composable get() = LucideIcons.All.ChartNoAxesColumn
+    
+    @Deprecated("Renamed to ChartColumn", ReplaceWith("ChartColumnDefinition"))
+    val BarChart3Definition get() = LucideIcons.All.ChartColumnDefinition
+    @Deprecated("Renamed to ChartColumn", ReplaceWith("ChartColumn"))
+    val BarChart3: ImageVector @Composable get() = LucideIcons.All.ChartColumn
+    
+    @Deprecated("Renamed to ChartColumnIncreasing", ReplaceWith("ChartColumnIncreasingDefinition"))
+    val BarChart4Definition get() = LucideIcons.All.ChartColumnIncreasingDefinition
+    @Deprecated("Renamed to ChartColumnIncreasing", ReplaceWith("ChartColumnIncreasing"))
+    val BarChart4: ImageVector @Composable get() = LucideIcons.All.ChartColumnIncreasing
+    
+    @Deprecated("Renamed to ChartColumnBig", ReplaceWith("ChartColumnBigDefinition"))
+    val BarChartBigDefinition get() = LucideIcons.All.ChartColumnBigDefinition
+    @Deprecated("Renamed to ChartColumnBig", ReplaceWith("ChartColumnBig"))
+    val BarChartBig: ImageVector @Composable get() = LucideIcons.All.ChartColumnBig
+    
+    @Deprecated("Renamed to ChartBar", ReplaceWith("ChartBarDefinition"))
+    val BarChartHorizontalDefinition get() = LucideIcons.All.ChartBarDefinition
+    @Deprecated("Renamed to ChartBar", ReplaceWith("ChartBar"))
+    val BarChartHorizontal: ImageVector @Composable get() = LucideIcons.All.ChartBar
+    
+    @Deprecated("Renamed to ChartBarBig", ReplaceWith("ChartBarBigDefinition"))
+    val BarChartHorizontalBigDefinition get() = LucideIcons.All.ChartBarBigDefinition
+    @Deprecated("Renamed to ChartBarBig", ReplaceWith("ChartBarBig"))
+    val BarChartHorizontalBig: ImageVector @Composable get() = LucideIcons.All.ChartBarBig
+    
+    @Deprecated("Renamed to ChartCandlestick", ReplaceWith("ChartCandlestickDefinition"))
+    val CandlestickChartDefinition get() = LucideIcons.All.ChartCandlestickDefinition
+    @Deprecated("Renamed to ChartCandlestick", ReplaceWith("ChartCandlestick"))
+    val CandlestickChart: ImageVector @Composable get() = LucideIcons.All.ChartCandlestick
+    
+    @Deprecated("Renamed to FileChartColumnIncreasing", ReplaceWith("FileChartColumnIncreasingDefinition"))
+    val FileBarChartDefinition get() = LucideIcons.All.FileChartColumnIncreasingDefinition
+    @Deprecated("Renamed to FileChartColumnIncreasing", ReplaceWith("FileChartColumnIncreasing"))
+    val FileBarChart: ImageVector @Composable get() = LucideIcons.All.FileChartColumnIncreasing
+    
+    @Deprecated("Renamed to FileChartColumn", ReplaceWith("FileChartColumnDefinition"))
+    val FileBarChart2Definition get() = LucideIcons.All.FileChartColumnDefinition
+    @Deprecated("Renamed to FileChartColumn", ReplaceWith("FileChartColumn"))
+    val FileBarChart2: ImageVector @Composable get() = LucideIcons.All.FileChartColumn
+    
+    @Deprecated("Renamed to FileChartLine", ReplaceWith("FileChartLineDefinition"))
+    val FileLineChartDefinition get() = LucideIcons.All.FileChartLineDefinition
+    @Deprecated("Renamed to FileChartLine", ReplaceWith("FileChartLine"))
+    val FileLineChart: ImageVector @Composable get() = LucideIcons.All.FileChartLine
+    
+    @Deprecated("Renamed to FileChartPie", ReplaceWith("FileChartPieDefinition"))
+    val FilePieChartDefinition get() = LucideIcons.All.FileChartPieDefinition
+    @Deprecated("Renamed to FileChartPie", ReplaceWith("FileChartPie"))
+    val FilePieChart: ImageVector @Composable get() = LucideIcons.All.FileChartPie
+    
+    @Deprecated("Renamed to ChartNoAxesGantt", ReplaceWith("ChartNoAxesGanttDefinition"))
+    val GanttChartDefinition get() = LucideIcons.All.ChartNoAxesGanttDefinition
+    @Deprecated("Renamed to ChartNoAxesGantt", ReplaceWith("ChartNoAxesGantt"))
+    val GanttChart: ImageVector @Composable get() = LucideIcons.All.ChartNoAxesGantt
+    
+    @Deprecated("Renamed to SquareChartGantt", ReplaceWith("SquareChartGanttDefinition"))
+    val GanttChartSquareDefinition get() = LucideIcons.All.SquareChartGanttDefinition
+    @Deprecated("Renamed to SquareChartGantt", ReplaceWith("SquareChartGantt"))
+    val GanttChartSquare: ImageVector @Composable get() = LucideIcons.All.SquareChartGantt
+    
+    @Deprecated("Renamed to SquareKanban", ReplaceWith("SquareKanbanDefinition"))
+    val KanbanSquareDefinition get() = LucideIcons.All.SquareKanbanDefinition
+    @Deprecated("Renamed to SquareKanban", ReplaceWith("SquareKanban"))
+    val KanbanSquare: ImageVector @Composable get() = LucideIcons.All.SquareKanban
+    
+    @Deprecated("Renamed to SquareDashedKanban", ReplaceWith("SquareDashedKanbanDefinition"))
+    val KanbanSquareDashedDefinition get() = LucideIcons.All.SquareDashedKanbanDefinition
+    @Deprecated("Renamed to SquareDashedKanban", ReplaceWith("SquareDashedKanban"))
+    val KanbanSquareDashed: ImageVector @Composable get() = LucideIcons.All.SquareDashedKanban
+    
+    @Deprecated("Renamed to ChartLine", ReplaceWith("ChartLineDefinition"))
+    val LineChartDefinition get() = LucideIcons.All.ChartLineDefinition
+    @Deprecated("Renamed to ChartLine", ReplaceWith("ChartLine"))
+    val LineChart: ImageVector @Composable get() = LucideIcons.All.ChartLine
+    
+    @Deprecated("Renamed to ChartPie", ReplaceWith("ChartPieDefinition"))
+    val PieChartDefinition get() = LucideIcons.All.ChartPieDefinition
+    @Deprecated("Renamed to ChartPie", ReplaceWith("ChartPie"))
+    val PieChart: ImageVector @Composable get() = LucideIcons.All.ChartPie
+    
+    @Deprecated("Renamed to ChartScatter", ReplaceWith("ChartScatterDefinition"))
+    val ScatterChartDefinition get() = LucideIcons.All.ChartScatterDefinition
+    @Deprecated("Renamed to ChartScatter", ReplaceWith("ChartScatter"))
+    val ScatterChart: ImageVector @Composable get() = LucideIcons.All.ChartScatter
+    
+    @Deprecated("Renamed to SquareChartGantt", ReplaceWith("SquareChartGanttDefinition"))
+    val SquareGanttChartDefinition get() = LucideIcons.All.SquareChartGanttDefinition
+    @Deprecated("Renamed to SquareChartGantt", ReplaceWith("SquareChartGantt"))
+    val SquareGanttChart: ImageVector @Composable get() = LucideIcons.All.SquareChartGantt
+    
 }

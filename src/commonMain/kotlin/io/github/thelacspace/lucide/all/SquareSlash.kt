@@ -31,3 +31,12 @@ public val LucideIcons.All.SquareSlashDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareSlash: ImageVector
     @Composable get() = SquareSlashDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareSlash", ReplaceWith("SquareSlashDefinition", "io.github.thelacspace.lucide.all.SquareSlashDefinition"))
+public val LucideIcons.All.SlashSquareDefinition: LucideIconDefinition
+    get() = SquareSlashDefinition
+
+@Deprecated("Renamed to SquareSlash", ReplaceWith("SquareSlash", "io.github.thelacspace.lucide.all.SquareSlash"))
+public val LucideIcons.All.SlashSquare: ImageVector
+    @Composable get() = SquareSlash

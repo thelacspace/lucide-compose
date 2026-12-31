@@ -37,3 +37,12 @@ public val LucideIcons.All.FunnelXDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FunnelX: ImageVector
     @Composable get() = FunnelXDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FunnelX", ReplaceWith("FunnelXDefinition", "io.github.thelacspace.lucide.all.FunnelXDefinition"))
+public val LucideIcons.All.FilterXDefinition: LucideIconDefinition
+    get() = FunnelXDefinition
+
+@Deprecated("Renamed to FunnelX", ReplaceWith("FunnelX", "io.github.thelacspace.lucide.all.FunnelX"))
+public val LucideIcons.All.FilterX: ImageVector
+    @Composable get() = FunnelX

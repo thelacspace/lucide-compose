@@ -37,3 +37,21 @@ public val LucideIcons.All.SquareLetterMDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareLetterM: ImageVector
     @Composable get() = SquareLetterMDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareLetterM", ReplaceWith("SquareLetterMDefinition", "io.github.thelacspace.lucide.all.SquareLetterMDefinition"))
+public val LucideIcons.All.MSquareDefinition: LucideIconDefinition
+    get() = SquareLetterMDefinition
+
+@Deprecated("Renamed to SquareLetterM", ReplaceWith("SquareLetterM", "io.github.thelacspace.lucide.all.SquareLetterM"))
+public val LucideIcons.All.MSquare: ImageVector
+    @Composable get() = SquareLetterM
+
+
+@Deprecated("Renamed to SquareLetterM", ReplaceWith("SquareLetterMDefinition", "io.github.thelacspace.lucide.all.SquareLetterMDefinition"))
+public val LucideIcons.All.SquareMDefinition: LucideIconDefinition
+    get() = SquareLetterMDefinition
+
+@Deprecated("Renamed to SquareLetterM", ReplaceWith("SquareLetterM", "io.github.thelacspace.lucide.all.SquareLetterM"))
+public val LucideIcons.All.SquareM: ImageVector
+    @Composable get() = SquareLetterM

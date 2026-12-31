@@ -37,3 +37,12 @@ public val LucideIcons.All.HandHelpingDefinition: LucideIconDefinition
 
 public val LucideIcons.All.HandHelping: ImageVector
     @Composable get() = HandHelpingDefinition.asImageVector()
+
+
+@Deprecated("Renamed to HandHelping", ReplaceWith("HandHelpingDefinition", "io.github.thelacspace.lucide.all.HandHelpingDefinition"))
+public val LucideIcons.All.HelpingHandDefinition: LucideIconDefinition
+    get() = HandHelpingDefinition
+
+@Deprecated("Renamed to HandHelping", ReplaceWith("HandHelping", "io.github.thelacspace.lucide.all.HandHelping"))
+public val LucideIcons.All.HelpingHand: ImageVector
+    @Composable get() = HandHelping

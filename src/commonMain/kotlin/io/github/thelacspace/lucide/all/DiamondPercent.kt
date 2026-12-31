@@ -38,3 +38,12 @@ public val LucideIcons.All.DiamondPercentDefinition: LucideIconDefinition
 
 public val LucideIcons.All.DiamondPercent: ImageVector
     @Composable get() = DiamondPercentDefinition.asImageVector()
+
+
+@Deprecated("Renamed to DiamondPercent", ReplaceWith("DiamondPercentDefinition", "io.github.thelacspace.lucide.all.DiamondPercentDefinition"))
+public val LucideIcons.All.PercentDiamondDefinition: LucideIconDefinition
+    get() = DiamondPercentDefinition
+
+@Deprecated("Renamed to DiamondPercent", ReplaceWith("DiamondPercent", "io.github.thelacspace.lucide.all.DiamondPercent"))
+public val LucideIcons.All.PercentDiamond: ImageVector
+    @Composable get() = DiamondPercent

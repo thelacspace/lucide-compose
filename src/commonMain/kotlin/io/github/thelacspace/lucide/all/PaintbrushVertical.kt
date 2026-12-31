@@ -48,3 +48,12 @@ public val LucideIcons.All.PaintbrushVerticalDefinition: LucideIconDefinition
 
 public val LucideIcons.All.PaintbrushVertical: ImageVector
     @Composable get() = PaintbrushVerticalDefinition.asImageVector()
+
+
+@Deprecated("Renamed to PaintbrushVertical", ReplaceWith("PaintbrushVerticalDefinition", "io.github.thelacspace.lucide.all.PaintbrushVerticalDefinition"))
+public val LucideIcons.All.Paintbrush2Definition: LucideIconDefinition
+    get() = PaintbrushVerticalDefinition
+
+@Deprecated("Renamed to PaintbrushVertical", ReplaceWith("PaintbrushVertical", "io.github.thelacspace.lucide.all.PaintbrushVertical"))
+public val LucideIcons.All.Paintbrush2: ImageVector
+    @Composable get() = PaintbrushVertical

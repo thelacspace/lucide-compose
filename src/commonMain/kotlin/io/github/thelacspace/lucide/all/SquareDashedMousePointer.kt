@@ -62,3 +62,12 @@ public val LucideIcons.All.SquareDashedMousePointerDefinition: LucideIconDefinit
 
 public val LucideIcons.All.SquareDashedMousePointer: ImageVector
     @Composable get() = SquareDashedMousePointerDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareDashedMousePointer", ReplaceWith("SquareDashedMousePointerDefinition", "io.github.thelacspace.lucide.all.SquareDashedMousePointerDefinition"))
+public val LucideIcons.All.MousePointerSquareDashedDefinition: LucideIconDefinition
+    get() = SquareDashedMousePointerDefinition
+
+@Deprecated("Renamed to SquareDashedMousePointer", ReplaceWith("SquareDashedMousePointer", "io.github.thelacspace.lucide.all.SquareDashedMousePointer"))
+public val LucideIcons.All.MousePointerSquareDashed: ImageVector
+    @Composable get() = SquareDashedMousePointer

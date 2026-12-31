@@ -41,3 +41,12 @@ public val LucideIcons.All.AlarmClockCheckDefinition: LucideIconDefinition
 
 public val LucideIcons.All.AlarmClockCheck: ImageVector
     @Composable get() = AlarmClockCheckDefinition.asImageVector()
+
+
+@Deprecated("Renamed to AlarmClockCheck", ReplaceWith("AlarmClockCheckDefinition", "io.github.thelacspace.lucide.all.AlarmClockCheckDefinition"))
+public val LucideIcons.All.AlarmCheckDefinition: LucideIconDefinition
+    get() = AlarmClockCheckDefinition
+
+@Deprecated("Renamed to AlarmClockCheck", ReplaceWith("AlarmClockCheck", "io.github.thelacspace.lucide.all.AlarmClockCheck"))
+public val LucideIcons.All.AlarmCheck: ImageVector
+    @Composable get() = AlarmClockCheck

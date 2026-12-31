@@ -57,3 +57,12 @@ public val LucideIcons.All.ClipboardPenLineDefinition: LucideIconDefinition
 
 public val LucideIcons.All.ClipboardPenLine: ImageVector
     @Composable get() = ClipboardPenLineDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ClipboardPenLine", ReplaceWith("ClipboardPenLineDefinition", "io.github.thelacspace.lucide.all.ClipboardPenLineDefinition"))
+public val LucideIcons.All.ClipboardSignatureDefinition: LucideIconDefinition
+    get() = ClipboardPenLineDefinition
+
+@Deprecated("Renamed to ClipboardPenLine", ReplaceWith("ClipboardPenLine", "io.github.thelacspace.lucide.all.ClipboardPenLine"))
+public val LucideIcons.All.ClipboardSignature: ImageVector
+    @Composable get() = ClipboardPenLine

@@ -37,3 +37,12 @@ public val LucideIcons.All.FileQuestionMarkDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FileQuestionMark: ImageVector
     @Composable get() = FileQuestionMarkDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FileQuestionMark", ReplaceWith("FileQuestionMarkDefinition", "io.github.thelacspace.lucide.all.FileQuestionMarkDefinition"))
+public val LucideIcons.All.FileQuestionDefinition: LucideIconDefinition
+    get() = FileQuestionMarkDefinition
+
+@Deprecated("Renamed to FileQuestionMark", ReplaceWith("FileQuestionMark", "io.github.thelacspace.lucide.all.FileQuestionMark"))
+public val LucideIcons.All.FileQuestion: ImageVector
+    @Composable get() = FileQuestionMark

@@ -31,3 +31,12 @@ public val LucideIcons.All.WalletMinimalDefinition: LucideIconDefinition
 
 public val LucideIcons.All.WalletMinimal: ImageVector
     @Composable get() = WalletMinimalDefinition.asImageVector()
+
+
+@Deprecated("Renamed to WalletMinimal", ReplaceWith("WalletMinimalDefinition", "io.github.thelacspace.lucide.all.WalletMinimalDefinition"))
+public val LucideIcons.All.Wallet2Definition: LucideIconDefinition
+    get() = WalletMinimalDefinition
+
+@Deprecated("Renamed to WalletMinimal", ReplaceWith("WalletMinimal", "io.github.thelacspace.lucide.all.WalletMinimal"))
+public val LucideIcons.All.Wallet2: ImageVector
+    @Composable get() = WalletMinimal

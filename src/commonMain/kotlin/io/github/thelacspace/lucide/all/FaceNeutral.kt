@@ -32,3 +32,12 @@ public val LucideIcons.All.FaceNeutralDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FaceNeutral: ImageVector
     @Composable get() = FaceNeutralDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FaceNeutral", ReplaceWith("FaceNeutralDefinition", "io.github.thelacspace.lucide.all.FaceNeutralDefinition"))
+public val LucideIcons.All.MehDefinition: LucideIconDefinition
+    get() = FaceNeutralDefinition
+
+@Deprecated("Renamed to FaceNeutral", ReplaceWith("FaceNeutral", "io.github.thelacspace.lucide.all.FaceNeutral"))
+public val LucideIcons.All.Meh: ImageVector
+    @Composable get() = FaceNeutral

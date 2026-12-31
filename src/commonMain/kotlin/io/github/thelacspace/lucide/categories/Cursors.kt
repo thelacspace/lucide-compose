@@ -118,4 +118,45 @@ object LucideIconsCursors {
     val WandSparklesDefinition get() = LucideIcons.All.WandSparklesDefinition
     val WandSparkles: ImageVector @Composable get() = LucideIcons.All.WandSparkles
     
+    
+    @Deprecated("Renamed to SquareDashed", ReplaceWith("SquareDashedDefinition"))
+    val BoxSelectDefinition get() = LucideIcons.All.SquareDashedDefinition
+    @Deprecated("Renamed to SquareDashed", ReplaceWith("SquareDashed"))
+    val BoxSelect: ImageVector @Composable get() = LucideIcons.All.SquareDashed
+    
+    @Deprecated("Renamed to HandGrab", ReplaceWith("HandGrabDefinition"))
+    val GrabDefinition get() = LucideIcons.All.HandGrabDefinition
+    @Deprecated("Renamed to HandGrab", ReplaceWith("HandGrab"))
+    val Grab: ImageVector @Composable get() = LucideIcons.All.HandGrab
+    
+    @Deprecated("Renamed to SquareMousePointer", ReplaceWith("SquareMousePointerDefinition"))
+    val InspectDefinition get() = LucideIcons.All.SquareMousePointerDefinition
+    @Deprecated("Renamed to SquareMousePointer", ReplaceWith("SquareMousePointer"))
+    val Inspect: ImageVector @Composable get() = LucideIcons.All.SquareMousePointer
+    
+    @Deprecated("Renamed to LoaderCircle", ReplaceWith("LoaderCircleDefinition"))
+    val Loader2Definition get() = LucideIcons.All.LoaderCircleDefinition
+    @Deprecated("Renamed to LoaderCircle", ReplaceWith("LoaderCircle"))
+    val Loader2: ImageVector @Composable get() = LucideIcons.All.LoaderCircle
+    
+    @Deprecated("Renamed to SquareDashedMousePointer", ReplaceWith("SquareDashedMousePointerDefinition"))
+    val MousePointerSquareDashedDefinition get() = LucideIcons.All.SquareDashedMousePointerDefinition
+    @Deprecated("Renamed to SquareDashedMousePointer", ReplaceWith("SquareDashedMousePointer"))
+    val MousePointerSquareDashed: ImageVector @Composable get() = LucideIcons.All.SquareDashedMousePointer
+    
+    @Deprecated("Renamed to SquareDashedText", ReplaceWith("SquareDashedTextDefinition"))
+    val TextSelectDefinition get() = LucideIcons.All.SquareDashedTextDefinition
+    @Deprecated("Renamed to SquareDashedText", ReplaceWith("SquareDashedText"))
+    val TextSelect: ImageVector @Composable get() = LucideIcons.All.SquareDashedText
+    
+    @Deprecated("Renamed to SquareDashedText", ReplaceWith("SquareDashedTextDefinition"))
+    val TextSelectionDefinition get() = LucideIcons.All.SquareDashedTextDefinition
+    @Deprecated("Renamed to SquareDashedText", ReplaceWith("SquareDashedText"))
+    val TextSelection: ImageVector @Composable get() = LucideIcons.All.SquareDashedText
+    
+    @Deprecated("Renamed to WandSparkles", ReplaceWith("WandSparklesDefinition"))
+    val Wand2Definition get() = LucideIcons.All.WandSparklesDefinition
+    @Deprecated("Renamed to WandSparkles", ReplaceWith("WandSparkles"))
+    val Wand2: ImageVector @Composable get() = LucideIcons.All.WandSparkles
+    
 }

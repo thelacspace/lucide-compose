@@ -49,3 +49,12 @@ public val LucideIcons.All.ArrowsFromAxisDashedVerticalDefinition: LucideIconDef
 
 public val LucideIcons.All.ArrowsFromAxisDashedVertical: ImageVector
     @Composable get() = ArrowsFromAxisDashedVerticalDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ArrowsFromAxisDashedVertical", ReplaceWith("ArrowsFromAxisDashedVerticalDefinition", "io.github.thelacspace.lucide.all.ArrowsFromAxisDashedVerticalDefinition"))
+public val LucideIcons.All.UnfoldHorizontalDefinition: LucideIconDefinition
+    get() = ArrowsFromAxisDashedVerticalDefinition
+
+@Deprecated("Renamed to ArrowsFromAxisDashedVertical", ReplaceWith("ArrowsFromAxisDashedVertical", "io.github.thelacspace.lucide.all.ArrowsFromAxisDashedVertical"))
+public val LucideIcons.All.UnfoldHorizontal: ImageVector
+    @Composable get() = ArrowsFromAxisDashedVertical

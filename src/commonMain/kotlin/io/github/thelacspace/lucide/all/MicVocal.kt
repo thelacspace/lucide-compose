@@ -34,3 +34,12 @@ public val LucideIcons.All.MicVocalDefinition: LucideIconDefinition
 
 public val LucideIcons.All.MicVocal: ImageVector
     @Composable get() = MicVocalDefinition.asImageVector()
+
+
+@Deprecated("Renamed to MicVocal", ReplaceWith("MicVocalDefinition", "io.github.thelacspace.lucide.all.MicVocalDefinition"))
+public val LucideIcons.All.Mic2Definition: LucideIconDefinition
+    get() = MicVocalDefinition
+
+@Deprecated("Renamed to MicVocal", ReplaceWith("MicVocal", "io.github.thelacspace.lucide.all.MicVocal"))
+public val LucideIcons.All.Mic2: ImageVector
+    @Composable get() = MicVocal

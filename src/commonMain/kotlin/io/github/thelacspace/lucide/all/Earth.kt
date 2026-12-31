@@ -45,3 +45,12 @@ public val LucideIcons.All.EarthDefinition: LucideIconDefinition
 
 public val LucideIcons.All.Earth: ImageVector
     @Composable get() = EarthDefinition.asImageVector()
+
+
+@Deprecated("Renamed to Earth", ReplaceWith("EarthDefinition", "io.github.thelacspace.lucide.all.EarthDefinition"))
+public val LucideIcons.All.Globe2Definition: LucideIconDefinition
+    get() = EarthDefinition
+
+@Deprecated("Renamed to Earth", ReplaceWith("Earth", "io.github.thelacspace.lucide.all.Earth"))
+public val LucideIcons.All.Globe2: ImageVector
+    @Composable get() = Earth

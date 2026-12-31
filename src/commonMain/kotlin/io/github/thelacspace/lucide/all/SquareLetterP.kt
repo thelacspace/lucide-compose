@@ -35,3 +35,21 @@ public val LucideIcons.All.SquareLetterPDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareLetterP: ImageVector
     @Composable get() = SquareLetterPDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareLetterP", ReplaceWith("SquareLetterPDefinition", "io.github.thelacspace.lucide.all.SquareLetterPDefinition"))
+public val LucideIcons.All.ParkingSquareDefinition: LucideIconDefinition
+    get() = SquareLetterPDefinition
+
+@Deprecated("Renamed to SquareLetterP", ReplaceWith("SquareLetterP", "io.github.thelacspace.lucide.all.SquareLetterP"))
+public val LucideIcons.All.ParkingSquare: ImageVector
+    @Composable get() = SquareLetterP
+
+
+@Deprecated("Renamed to SquareLetterP", ReplaceWith("SquareLetterPDefinition", "io.github.thelacspace.lucide.all.SquareLetterPDefinition"))
+public val LucideIcons.All.SquareParkingDefinition: LucideIconDefinition
+    get() = SquareLetterPDefinition
+
+@Deprecated("Renamed to SquareLetterP", ReplaceWith("SquareLetterP", "io.github.thelacspace.lucide.all.SquareLetterP"))
+public val LucideIcons.All.SquareParking: ImageVector
+    @Composable get() = SquareLetterP

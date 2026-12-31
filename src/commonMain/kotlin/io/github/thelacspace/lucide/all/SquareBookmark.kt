@@ -37,3 +37,12 @@ public val LucideIcons.All.SquareBookmarkDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareBookmark: ImageVector
     @Composable get() = SquareBookmarkDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareBookmark", ReplaceWith("SquareBookmarkDefinition", "io.github.thelacspace.lucide.all.SquareBookmarkDefinition"))
+public val LucideIcons.All.AlbumDefinition: LucideIconDefinition
+    get() = SquareBookmarkDefinition
+
+@Deprecated("Renamed to SquareBookmark", ReplaceWith("SquareBookmark", "io.github.thelacspace.lucide.all.SquareBookmark"))
+public val LucideIcons.All.Album: ImageVector
+    @Composable get() = SquareBookmark

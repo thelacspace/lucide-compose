@@ -28,3 +28,21 @@ public val LucideIcons.All.CircleArrowUpRightExitDefinition: LucideIconDefinitio
 
 public val LucideIcons.All.CircleArrowUpRightExit: ImageVector
     @Composable get() = CircleArrowUpRightExitDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CircleArrowUpRightExit", ReplaceWith("CircleArrowUpRightExitDefinition", "io.github.thelacspace.lucide.all.CircleArrowUpRightExitDefinition"))
+public val LucideIcons.All.ArrowUpRightFromCircleDefinition: LucideIconDefinition
+    get() = CircleArrowUpRightExitDefinition
+
+@Deprecated("Renamed to CircleArrowUpRightExit", ReplaceWith("CircleArrowUpRightExit", "io.github.thelacspace.lucide.all.CircleArrowUpRightExit"))
+public val LucideIcons.All.ArrowUpRightFromCircle: ImageVector
+    @Composable get() = CircleArrowUpRightExit
+
+
+@Deprecated("Renamed to CircleArrowUpRightExit", ReplaceWith("CircleArrowUpRightExitDefinition", "io.github.thelacspace.lucide.all.CircleArrowUpRightExitDefinition"))
+public val LucideIcons.All.CircleArrowOutUpRightDefinition: LucideIconDefinition
+    get() = CircleArrowUpRightExitDefinition
+
+@Deprecated("Renamed to CircleArrowUpRightExit", ReplaceWith("CircleArrowUpRightExit", "io.github.thelacspace.lucide.all.CircleArrowUpRightExit"))
+public val LucideIcons.All.CircleArrowOutUpRight: ImageVector
+    @Composable get() = CircleArrowUpRightExit

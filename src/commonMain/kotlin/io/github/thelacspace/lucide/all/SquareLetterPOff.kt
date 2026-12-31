@@ -45,3 +45,21 @@ public val LucideIcons.All.SquareLetterPOffDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareLetterPOff: ImageVector
     @Composable get() = SquareLetterPOffDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareLetterPOff", ReplaceWith("SquareLetterPOffDefinition", "io.github.thelacspace.lucide.all.SquareLetterPOffDefinition"))
+public val LucideIcons.All.ParkingSquareOffDefinition: LucideIconDefinition
+    get() = SquareLetterPOffDefinition
+
+@Deprecated("Renamed to SquareLetterPOff", ReplaceWith("SquareLetterPOff", "io.github.thelacspace.lucide.all.SquareLetterPOff"))
+public val LucideIcons.All.ParkingSquareOff: ImageVector
+    @Composable get() = SquareLetterPOff
+
+
+@Deprecated("Renamed to SquareLetterPOff", ReplaceWith("SquareLetterPOffDefinition", "io.github.thelacspace.lucide.all.SquareLetterPOffDefinition"))
+public val LucideIcons.All.SquareParkingOffDefinition: LucideIconDefinition
+    get() = SquareLetterPOffDefinition
+
+@Deprecated("Renamed to SquareLetterPOff", ReplaceWith("SquareLetterPOff", "io.github.thelacspace.lucide.all.SquareLetterPOff"))
+public val LucideIcons.All.SquareParkingOff: ImageVector
+    @Composable get() = SquareLetterPOff

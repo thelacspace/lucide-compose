@@ -121,4 +121,25 @@ object LucideIconsPeople {
     val VenusAndMarsDefinition get() = LucideIcons.All.VenusAndMarsDefinition
     val VenusAndMars: ImageVector @Composable get() = LucideIcons.All.VenusAndMars
     
+    
+    @Deprecated("Renamed to PersonWheelchairMobility", ReplaceWith("PersonWheelchairMobilityDefinition"))
+    val AccessibilityDefinition get() = LucideIcons.All.PersonWheelchairMobilityDefinition
+    @Deprecated("Renamed to PersonWheelchairMobility", ReplaceWith("PersonWheelchairMobility"))
+    val Accessibility: ImageVector @Composable get() = LucideIcons.All.PersonWheelchairMobility
+    
+    @Deprecated("Renamed to PersonCycling", ReplaceWith("PersonCyclingDefinition"))
+    val BikeDefinition get() = LucideIcons.All.PersonCyclingDefinition
+    @Deprecated("Renamed to PersonCycling", ReplaceWith("PersonCycling"))
+    val Bike: ImageVector @Composable get() = LucideIcons.All.PersonCycling
+    
+    @Deprecated("Renamed to PersonArmsSpread", ReplaceWith("PersonArmsSpreadDefinition"))
+    val PersonStandingDefinition get() = LucideIcons.All.PersonArmsSpreadDefinition
+    @Deprecated("Renamed to PersonArmsSpread", ReplaceWith("PersonArmsSpread"))
+    val PersonStanding: ImageVector @Composable get() = LucideIcons.All.PersonArmsSpread
+    
+    @Deprecated("Renamed to UsersRound", ReplaceWith("UsersRoundDefinition"))
+    val Users2Definition get() = LucideIcons.All.UsersRoundDefinition
+    @Deprecated("Renamed to UsersRound", ReplaceWith("UsersRound"))
+    val Users2: ImageVector @Composable get() = LucideIcons.All.UsersRound
+    
 }

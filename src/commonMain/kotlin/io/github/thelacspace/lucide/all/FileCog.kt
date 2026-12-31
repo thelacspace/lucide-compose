@@ -73,3 +73,12 @@ public val LucideIcons.All.FileCogDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FileCog: ImageVector
     @Composable get() = FileCogDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FileCog", ReplaceWith("FileCogDefinition", "io.github.thelacspace.lucide.all.FileCogDefinition"))
+public val LucideIcons.All.FileCog2Definition: LucideIconDefinition
+    get() = FileCogDefinition
+
+@Deprecated("Renamed to FileCog", ReplaceWith("FileCog", "io.github.thelacspace.lucide.all.FileCog"))
+public val LucideIcons.All.FileCog2: ImageVector
+    @Composable get() = FileCog

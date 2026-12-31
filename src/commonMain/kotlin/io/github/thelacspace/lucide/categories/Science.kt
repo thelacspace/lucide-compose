@@ -163,4 +163,20 @@ object LucideIconsScience {
     val VirusOffDefinition get() = LucideIcons.All.VirusOffDefinition
     val VirusOff: ImageVector @Composable get() = LucideIcons.All.VirusOff
     
+    
+    @Deprecated("Renamed to SquareActivity", ReplaceWith("SquareActivityDefinition"))
+    val ActivitySquareDefinition get() = LucideIcons.All.SquareActivityDefinition
+    @Deprecated("Renamed to SquareActivity", ReplaceWith("SquareActivity"))
+    val ActivitySquare: ImageVector @Composable get() = LucideIcons.All.SquareActivity
+    
+    @Deprecated("Renamed to CircleGauge", ReplaceWith("CircleGaugeDefinition"))
+    val GaugeCircleDefinition get() = LucideIcons.All.CircleGaugeDefinition
+    @Deprecated("Renamed to CircleGauge", ReplaceWith("CircleGauge"))
+    val GaugeCircle: ImageVector @Composable get() = LucideIcons.All.CircleGauge
+    
+    @Deprecated("Renamed to TestTubeDiagonal", ReplaceWith("TestTubeDiagonalDefinition"))
+    val TestTube2Definition get() = LucideIcons.All.TestTubeDiagonalDefinition
+    @Deprecated("Renamed to TestTubeDiagonal", ReplaceWith("TestTubeDiagonal"))
+    val TestTube2: ImageVector @Composable get() = LucideIcons.All.TestTubeDiagonal
+    
 }

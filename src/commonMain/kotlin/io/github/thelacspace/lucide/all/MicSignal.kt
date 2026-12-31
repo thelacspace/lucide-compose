@@ -51,3 +51,12 @@ public val LucideIcons.All.MicSignalDefinition: LucideIconDefinition
 
 public val LucideIcons.All.MicSignal: ImageVector
     @Composable get() = MicSignalDefinition.asImageVector()
+
+
+@Deprecated("Renamed to MicSignal", ReplaceWith("MicSignalDefinition", "io.github.thelacspace.lucide.all.MicSignalDefinition"))
+public val LucideIcons.All.PodcastDefinition: LucideIconDefinition
+    get() = MicSignalDefinition
+
+@Deprecated("Renamed to MicSignal", ReplaceWith("MicSignal", "io.github.thelacspace.lucide.all.MicSignal"))
+public val LucideIcons.All.Podcast: ImageVector
+    @Composable get() = MicSignal

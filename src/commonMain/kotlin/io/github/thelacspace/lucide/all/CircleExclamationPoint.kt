@@ -28,3 +28,21 @@ public val LucideIcons.All.CircleExclamationPointDefinition: LucideIconDefinitio
 
 public val LucideIcons.All.CircleExclamationPoint: ImageVector
     @Composable get() = CircleExclamationPointDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CircleExclamationPoint", ReplaceWith("CircleExclamationPointDefinition", "io.github.thelacspace.lucide.all.CircleExclamationPointDefinition"))
+public val LucideIcons.All.AlertCircleDefinition: LucideIconDefinition
+    get() = CircleExclamationPointDefinition
+
+@Deprecated("Renamed to CircleExclamationPoint", ReplaceWith("CircleExclamationPoint", "io.github.thelacspace.lucide.all.CircleExclamationPoint"))
+public val LucideIcons.All.AlertCircle: ImageVector
+    @Composable get() = CircleExclamationPoint
+
+
+@Deprecated("Renamed to CircleExclamationPoint", ReplaceWith("CircleExclamationPointDefinition", "io.github.thelacspace.lucide.all.CircleExclamationPointDefinition"))
+public val LucideIcons.All.CircleAlertDefinition: LucideIconDefinition
+    get() = CircleExclamationPointDefinition
+
+@Deprecated("Renamed to CircleExclamationPoint", ReplaceWith("CircleExclamationPoint", "io.github.thelacspace.lucide.all.CircleExclamationPoint"))
+public val LucideIcons.All.CircleAlert: ImageVector
+    @Composable get() = CircleExclamationPoint

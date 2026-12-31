@@ -42,3 +42,21 @@ public val LucideIcons.All.OctagonExclamationPointDefinition: LucideIconDefiniti
 
 public val LucideIcons.All.OctagonExclamationPoint: ImageVector
     @Composable get() = OctagonExclamationPointDefinition.asImageVector()
+
+
+@Deprecated("Renamed to OctagonExclamationPoint", ReplaceWith("OctagonExclamationPointDefinition", "io.github.thelacspace.lucide.all.OctagonExclamationPointDefinition"))
+public val LucideIcons.All.AlertOctagonDefinition: LucideIconDefinition
+    get() = OctagonExclamationPointDefinition
+
+@Deprecated("Renamed to OctagonExclamationPoint", ReplaceWith("OctagonExclamationPoint", "io.github.thelacspace.lucide.all.OctagonExclamationPoint"))
+public val LucideIcons.All.AlertOctagon: ImageVector
+    @Composable get() = OctagonExclamationPoint
+
+
+@Deprecated("Renamed to OctagonExclamationPoint", ReplaceWith("OctagonExclamationPointDefinition", "io.github.thelacspace.lucide.all.OctagonExclamationPointDefinition"))
+public val LucideIcons.All.OctagonAlertDefinition: LucideIconDefinition
+    get() = OctagonExclamationPointDefinition
+
+@Deprecated("Renamed to OctagonExclamationPoint", ReplaceWith("OctagonExclamationPoint", "io.github.thelacspace.lucide.all.OctagonExclamationPoint"))
+public val LucideIcons.All.OctagonAlert: ImageVector
+    @Composable get() = OctagonExclamationPoint

@@ -39,3 +39,12 @@ public val LucideIcons.All.SquareKanbanDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareKanban: ImageVector
     @Composable get() = SquareKanbanDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareKanban", ReplaceWith("SquareKanbanDefinition", "io.github.thelacspace.lucide.all.SquareKanbanDefinition"))
+public val LucideIcons.All.KanbanSquareDefinition: LucideIconDefinition
+    get() = SquareKanbanDefinition
+
+@Deprecated("Renamed to SquareKanban", ReplaceWith("SquareKanban", "io.github.thelacspace.lucide.all.SquareKanban"))
+public val LucideIcons.All.KanbanSquare: ImageVector
+    @Composable get() = SquareKanban

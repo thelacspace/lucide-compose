@@ -45,3 +45,21 @@ public val LucideIcons.All.FileHeadphoneDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FileHeadphone: ImageVector
     @Composable get() = FileHeadphoneDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FileHeadphone", ReplaceWith("FileHeadphoneDefinition", "io.github.thelacspace.lucide.all.FileHeadphoneDefinition"))
+public val LucideIcons.All.FileAudioDefinition: LucideIconDefinition
+    get() = FileHeadphoneDefinition
+
+@Deprecated("Renamed to FileHeadphone", ReplaceWith("FileHeadphone", "io.github.thelacspace.lucide.all.FileHeadphone"))
+public val LucideIcons.All.FileAudio: ImageVector
+    @Composable get() = FileHeadphone
+
+
+@Deprecated("Renamed to FileHeadphone", ReplaceWith("FileHeadphoneDefinition", "io.github.thelacspace.lucide.all.FileHeadphoneDefinition"))
+public val LucideIcons.All.FileAudio2Definition: LucideIconDefinition
+    get() = FileHeadphoneDefinition
+
+@Deprecated("Renamed to FileHeadphone", ReplaceWith("FileHeadphone", "io.github.thelacspace.lucide.all.FileHeadphone"))
+public val LucideIcons.All.FileAudio2: ImageVector
+    @Composable get() = FileHeadphone

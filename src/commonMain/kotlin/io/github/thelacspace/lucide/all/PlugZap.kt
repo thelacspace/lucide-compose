@@ -42,3 +42,12 @@ public val LucideIcons.All.PlugZapDefinition: LucideIconDefinition
 
 public val LucideIcons.All.PlugZap: ImageVector
     @Composable get() = PlugZapDefinition.asImageVector()
+
+
+@Deprecated("Renamed to PlugZap", ReplaceWith("PlugZapDefinition", "io.github.thelacspace.lucide.all.PlugZapDefinition"))
+public val LucideIcons.All.PlugZap2Definition: LucideIconDefinition
+    get() = PlugZapDefinition
+
+@Deprecated("Renamed to PlugZap", ReplaceWith("PlugZap", "io.github.thelacspace.lucide.all.PlugZap"))
+public val LucideIcons.All.PlugZap2: ImageVector
+    @Composable get() = PlugZap

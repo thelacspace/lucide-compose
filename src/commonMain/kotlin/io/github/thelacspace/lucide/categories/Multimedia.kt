@@ -490,4 +490,125 @@ object LucideIconsMultimedia {
     val WavesHorizontalDefinition get() = LucideIcons.All.WavesHorizontalDefinition
     val WavesHorizontal: ImageVector @Composable get() = LucideIcons.All.WavesHorizontal
     
+    
+    @Deprecated("Renamed to SquareActivity", ReplaceWith("SquareActivityDefinition"))
+    val ActivitySquareDefinition get() = LucideIcons.All.SquareActivityDefinition
+    @Deprecated("Renamed to SquareActivity", ReplaceWith("SquareActivity"))
+    val ActivitySquare: ImageVector @Composable get() = LucideIcons.All.SquareActivity
+    
+    @Deprecated("Renamed to SquareBookmark", ReplaceWith("SquareBookmarkDefinition"))
+    val AlbumDefinition get() = LucideIcons.All.SquareBookmarkDefinition
+    @Deprecated("Renamed to SquareBookmark", ReplaceWith("SquareBookmark"))
+    val Album: ImageVector @Composable get() = LucideIcons.All.SquareBookmark
+    
+    @Deprecated("Renamed to FileHeadphone", ReplaceWith("FileHeadphoneDefinition"))
+    val FileAudioDefinition get() = LucideIcons.All.FileHeadphoneDefinition
+    @Deprecated("Renamed to FileHeadphone", ReplaceWith("FileHeadphone"))
+    val FileAudio: ImageVector @Composable get() = LucideIcons.All.FileHeadphone
+    
+    @Deprecated("Renamed to FileHeadphone", ReplaceWith("FileHeadphoneDefinition"))
+    val FileAudio2Definition get() = LucideIcons.All.FileHeadphoneDefinition
+    @Deprecated("Renamed to FileHeadphone", ReplaceWith("FileHeadphone"))
+    val FileAudio2: ImageVector @Composable get() = LucideIcons.All.FileHeadphone
+    
+    @Deprecated("Renamed to FilePlay", ReplaceWith("FilePlayDefinition"))
+    val FileVideoDefinition get() = LucideIcons.All.FilePlayDefinition
+    @Deprecated("Renamed to FilePlay", ReplaceWith("FilePlay"))
+    val FileVideo: ImageVector @Composable get() = LucideIcons.All.FilePlay
+    
+    @Deprecated("Renamed to FileVideoCamera", ReplaceWith("FileVideoCameraDefinition"))
+    val FileVideo2Definition get() = LucideIcons.All.FileVideoCameraDefinition
+    @Deprecated("Renamed to FileVideoCamera", ReplaceWith("FileVideoCamera"))
+    val FileVideo2: ImageVector @Composable get() = LucideIcons.All.FileVideoCamera
+    
+    @Deprecated("Renamed to FileSignal", ReplaceWith("FileSignalDefinition"))
+    val FileVolume2Definition get() = LucideIcons.All.FileSignalDefinition
+    @Deprecated("Renamed to FileSignal", ReplaceWith("FileSignal"))
+    val FileVolume2: ImageVector @Composable get() = LucideIcons.All.FileSignal
+    
+    @Deprecated("Renamed to SquareLibrary", ReplaceWith("SquareLibraryDefinition"))
+    val LibrarySquareDefinition get() = LucideIcons.All.SquareLibraryDefinition
+    @Deprecated("Renamed to SquareLibrary", ReplaceWith("SquareLibrary"))
+    val LibrarySquare: ImageVector @Composable get() = LucideIcons.All.SquareLibrary
+    
+    @Deprecated("Renamed to MicVocal", ReplaceWith("MicVocalDefinition"))
+    val Mic2Definition get() = LucideIcons.All.MicVocalDefinition
+    @Deprecated("Renamed to MicVocal", ReplaceWith("MicVocal"))
+    val Mic2: ImageVector @Composable get() = LucideIcons.All.MicVocal
+    
+    @Deprecated("Renamed to EighthNotes", ReplaceWith("EighthNotesDefinition"))
+    val MusicDefinition get() = LucideIcons.All.EighthNotesDefinition
+    @Deprecated("Renamed to EighthNotes", ReplaceWith("EighthNotes"))
+    val Music: ImageVector @Composable get() = LucideIcons.All.EighthNotes
+    
+    @Deprecated("Renamed to EighthNote", ReplaceWith("EighthNoteDefinition"))
+    val Music2Definition get() = LucideIcons.All.EighthNoteDefinition
+    @Deprecated("Renamed to EighthNote", ReplaceWith("EighthNote"))
+    val Music2: ImageVector @Composable get() = LucideIcons.All.EighthNote
+    
+    @Deprecated("Renamed to HalfNote", ReplaceWith("HalfNoteDefinition"))
+    val Music3Definition get() = LucideIcons.All.HalfNoteDefinition
+    @Deprecated("Renamed to HalfNote", ReplaceWith("HalfNote"))
+    val Music3: ImageVector @Composable get() = LucideIcons.All.HalfNote
+    
+    @Deprecated("Renamed to SixteenthNotes", ReplaceWith("SixteenthNotesDefinition"))
+    val Music4Definition get() = LucideIcons.All.SixteenthNotesDefinition
+    @Deprecated("Renamed to SixteenthNotes", ReplaceWith("SixteenthNotes"))
+    val Music4: ImageVector @Composable get() = LucideIcons.All.SixteenthNotes
+    
+    @Deprecated("Renamed to CirclePause", ReplaceWith("CirclePauseDefinition"))
+    val PauseCircleDefinition get() = LucideIcons.All.CirclePauseDefinition
+    @Deprecated("Renamed to CirclePause", ReplaceWith("CirclePause"))
+    val PauseCircle: ImageVector @Composable get() = LucideIcons.All.CirclePause
+    
+    @Deprecated("Renamed to OctagonPause", ReplaceWith("OctagonPauseDefinition"))
+    val PauseOctagonDefinition get() = LucideIcons.All.OctagonPauseDefinition
+    @Deprecated("Renamed to OctagonPause", ReplaceWith("OctagonPause"))
+    val PauseOctagon: ImageVector @Composable get() = LucideIcons.All.OctagonPause
+    
+    @Deprecated("Renamed to CirclePlay", ReplaceWith("CirclePlayDefinition"))
+    val PlayCircleDefinition get() = LucideIcons.All.CirclePlayDefinition
+    @Deprecated("Renamed to CirclePlay", ReplaceWith("CirclePlay"))
+    val PlayCircle: ImageVector @Composable get() = LucideIcons.All.CirclePlay
+    
+    @Deprecated("Renamed to SquarePlay", ReplaceWith("SquarePlayDefinition"))
+    val PlaySquareDefinition get() = LucideIcons.All.SquarePlayDefinition
+    @Deprecated("Renamed to SquarePlay", ReplaceWith("SquarePlay"))
+    val PlaySquare: ImageVector @Composable get() = LucideIcons.All.SquarePlay
+    
+    @Deprecated("Renamed to MicSignal", ReplaceWith("MicSignalDefinition"))
+    val PodcastDefinition get() = LucideIcons.All.MicSignalDefinition
+    @Deprecated("Renamed to MicSignal", ReplaceWith("MicSignal"))
+    val Podcast: ImageVector @Composable get() = LucideIcons.All.MicSignal
+    
+    @Deprecated("Renamed to RectangleHorizontalPlay", ReplaceWith("RectangleHorizontalPlayDefinition"))
+    val RectangleLandscapePlayDefinition get() = LucideIcons.All.RectangleHorizontalPlayDefinition
+    @Deprecated("Renamed to RectangleHorizontalPlay", ReplaceWith("RectangleHorizontalPlay"))
+    val RectangleLandscapePlay: ImageVector @Composable get() = LucideIcons.All.RectangleHorizontalPlay
+    
+    @Deprecated("Renamed to Sparkles", ReplaceWith("SparklesDefinition"))
+    val StarsDefinition get() = LucideIcons.All.SparklesDefinition
+    @Deprecated("Renamed to Sparkles", ReplaceWith("Sparkles"))
+    val Stars: ImageVector @Composable get() = LucideIcons.All.Sparkles
+    
+    @Deprecated("Renamed to CircleStop", ReplaceWith("CircleStopDefinition"))
+    val StopCircleDefinition get() = LucideIcons.All.CircleStopDefinition
+    @Deprecated("Renamed to CircleStop", ReplaceWith("CircleStop"))
+    val StopCircle: ImageVector @Composable get() = LucideIcons.All.CircleStop
+    
+    @Deprecated("Renamed to Captions", ReplaceWith("CaptionsDefinition"))
+    val SubtitlesDefinition get() = LucideIcons.All.CaptionsDefinition
+    @Deprecated("Renamed to Captions", ReplaceWith("Captions"))
+    val Subtitles: ImageVector @Composable get() = LucideIcons.All.Captions
+    
+    @Deprecated("Renamed to TvMinimal", ReplaceWith("TvMinimalDefinition"))
+    val Tv2Definition get() = LucideIcons.All.TvMinimalDefinition
+    @Deprecated("Renamed to TvMinimal", ReplaceWith("TvMinimal"))
+    val Tv2: ImageVector @Composable get() = LucideIcons.All.TvMinimal
+    
+    @Deprecated("Renamed to WavesHorizontal", ReplaceWith("WavesHorizontalDefinition"))
+    val WavesDefinition get() = LucideIcons.All.WavesHorizontalDefinition
+    @Deprecated("Renamed to WavesHorizontal", ReplaceWith("WavesHorizontal"))
+    val Waves: ImageVector @Composable get() = LucideIcons.All.WavesHorizontal
+    
 }

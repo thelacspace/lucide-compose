@@ -35,3 +35,12 @@ public val LucideIcons.All.SquareEqualDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareEqual: ImageVector
     @Composable get() = SquareEqualDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareEqual", ReplaceWith("SquareEqualDefinition", "io.github.thelacspace.lucide.all.SquareEqualDefinition"))
+public val LucideIcons.All.EqualSquareDefinition: LucideIconDefinition
+    get() = SquareEqualDefinition
+
+@Deprecated("Renamed to SquareEqual", ReplaceWith("SquareEqual", "io.github.thelacspace.lucide.all.SquareEqual"))
+public val LucideIcons.All.EqualSquare: ImageVector
+    @Composable get() = SquareEqual

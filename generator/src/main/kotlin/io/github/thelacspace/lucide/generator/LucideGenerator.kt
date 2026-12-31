@@ -3,6 +3,7 @@ package io.github.thelacspace.lucide.generator
 import com.github.jknack.handlebars.Handlebars
 import com.github.jknack.handlebars.io.FileTemplateLoader
 import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
@@ -12,7 +13,8 @@ import javax.xml.parsers.DocumentBuilderFactory
 
 data class IconMetadata(
     val tags: List<String> = emptyList(),
-    val categories: List<String> = emptyList()
+    val categories: List<String> = emptyList(),
+    val aliases: List<String> = emptyList()
 )
 
 class LucideGenerator(
@@ -49,6 +51,9 @@ class LucideGenerator(
         val categoryMap = mutableMapOf<String, MutableList<String>>()
         val allIconsMetadata = mutableListOf<Map<String, Any>>()
         val usedFileNames = mutableSetOf<String>()
+        val categoryAliases = mutableMapOf<String, MutableList<Map<String, String>>>()
+        // A current icon always wins over an old name that is spelled the same in Kotlin.
+        val usedNames = svgFiles.map { it.nameWithoutExtension.toPascalCase() }.toMutableSet()
 
         svgFiles.sortedBy { it.name }.forEach { svgFile ->
             val originalName = svgFile.nameWithoutExtension
@@ -67,6 +72,14 @@ class LucideGenerator(
                 categoryMap.getOrPut(category) { mutableListOf() }.add(iconName)
             }
 
+            val aliases = rawMetadata[originalName]?.aliases.orEmpty()
+                .map { it.toPascalCase() }
+                .filter { usedNames.add(it) }
+            metadata.categories.forEach { category ->
+                categoryAliases.getOrPut(category) { mutableListOf() }
+                    .addAll(aliases.map { mapOf("oldName" to it, "newName" to iconName) })
+            }
+
             allIconsMetadata.add(
                 mapOf(
                 "name" to iconName,
@@ -79,10 +92,10 @@ class LucideGenerator(
             var fileName = iconName
             while (!usedFileNames.add(fileName.lowercase())) fileName += "Icon"
 
-            generateIconFile(svgFile, iconName, fileName)
+            generateIconFile(svgFile, iconName, fileName, aliases)
         }
 
-        generateCategories(categoryMap)
+        generateCategories(categoryMap, categoryAliases)
         generateMainObject(categoryMap.keys.sorted())
         generateMetadata(allIconsMetadata)
 
@@ -133,13 +146,18 @@ class LucideGenerator(
             val tags = element["tags"]?.jsonArray?.map { it.jsonPrimitive.content } ?: emptyList()
             val categories =
                 element["categories"]?.jsonArray?.map { it.jsonPrimitive.content } ?: emptyList()
-            IconMetadata(tags, categories)
+            // Aliases are former names. Recent renames are not flagged as deprecated yet, so take all.
+            val aliases = element["aliases"]?.jsonArray.orEmpty().mapNotNull { alias ->
+                val name = if (alias is JsonObject) alias["name"] else alias
+                name?.jsonPrimitive?.content
+            }
+            IconMetadata(tags, categories, aliases)
         } catch (_: Exception) {
             IconMetadata()
         }
     }
 
-    private fun generateIconFile(svgFile: File, iconName: String, fileName: String) {
+    private fun generateIconFile(svgFile: File, iconName: String, fileName: String, aliases: List<String>) {
         val pathsData = parseSvg(svgFile)
         val pathsCode = pathsData.joinToString("\n            ") { path ->
             val indentedPath =
@@ -153,7 +171,8 @@ class LucideGenerator(
         val content = template.apply(
             mapOf(
                 "name" to iconName,
-                "paths" to pathsCode
+                "paths" to pathsCode,
+                "aliases" to aliases
             )
         )
 
@@ -355,14 +374,18 @@ class LucideGenerator(
         return sb.toString().trim()
     }
 
-    private fun generateCategories(categoryMap: Map<String, List<String>>) {
+    private fun generateCategories(
+        categoryMap: Map<String, List<String>>,
+        categoryAliases: Map<String, List<Map<String, String>>>
+    ) {
         val template = handlebars.compile("category")
         categoryMap.forEach { (category, icons) ->
             val className = category.toPascalCase()
             val content = template.apply(
                 mapOf(
                     "className" to className,
-                    "icons" to icons.sorted()
+                    "icons" to icons.sorted(),
+                    "aliases" to categoryAliases[category].orEmpty().sortedBy { it["oldName"] }
                 )
             )
             File(outputDir, "categories/$className.kt").writeText(content.trim() + "\n")

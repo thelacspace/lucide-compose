@@ -238,4 +238,10 @@ object LucideIconsConnectivity {
     val WifiZeroDefinition get() = LucideIcons.All.WifiZeroDefinition
     val WifiZero: ImageVector @Composable get() = LucideIcons.All.WifiZero
     
+    
+    @Deprecated("Renamed to MicSignal", ReplaceWith("MicSignalDefinition"))
+    val PodcastDefinition get() = LucideIcons.All.MicSignalDefinition
+    @Deprecated("Renamed to MicSignal", ReplaceWith("MicSignal"))
+    val Podcast: ImageVector @Composable get() = LucideIcons.All.MicSignal
+    
 }

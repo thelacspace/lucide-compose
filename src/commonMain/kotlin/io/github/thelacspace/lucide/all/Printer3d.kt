@@ -60,3 +60,12 @@ public val LucideIcons.All.Printer3dDefinition: LucideIconDefinition
 
 public val LucideIcons.All.Printer3d: ImageVector
     @Composable get() = Printer3dDefinition.asImageVector()
+
+
+@Deprecated("Renamed to Printer3d", ReplaceWith("Printer3dDefinition", "io.github.thelacspace.lucide.all.Printer3dDefinition"))
+public val LucideIcons.All.Printer3DDefinition: LucideIconDefinition
+    get() = Printer3dDefinition
+
+@Deprecated("Renamed to Printer3d", ReplaceWith("Printer3d", "io.github.thelacspace.lucide.all.Printer3d"))
+public val LucideIcons.All.Printer3D: ImageVector
+    @Composable get() = Printer3d

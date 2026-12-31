@@ -33,3 +33,12 @@ public val LucideIcons.All.ChartColumnDefinition: LucideIconDefinition
 
 public val LucideIcons.All.ChartColumn: ImageVector
     @Composable get() = ChartColumnDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ChartColumn", ReplaceWith("ChartColumnDefinition", "io.github.thelacspace.lucide.all.ChartColumnDefinition"))
+public val LucideIcons.All.BarChart3Definition: LucideIconDefinition
+    get() = ChartColumnDefinition
+
+@Deprecated("Renamed to ChartColumn", ReplaceWith("ChartColumn", "io.github.thelacspace.lucide.all.ChartColumn"))
+public val LucideIcons.All.BarChart3: ImageVector
+    @Composable get() = ChartColumn

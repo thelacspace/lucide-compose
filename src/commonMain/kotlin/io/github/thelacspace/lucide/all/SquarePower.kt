@@ -35,3 +35,12 @@ public val LucideIcons.All.SquarePowerDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquarePower: ImageVector
     @Composable get() = SquarePowerDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquarePower", ReplaceWith("SquarePowerDefinition", "io.github.thelacspace.lucide.all.SquarePowerDefinition"))
+public val LucideIcons.All.PowerSquareDefinition: LucideIconDefinition
+    get() = SquarePowerDefinition
+
+@Deprecated("Renamed to SquarePower", ReplaceWith("SquarePower", "io.github.thelacspace.lucide.all.SquarePower"))
+public val LucideIcons.All.PowerSquare: ImageVector
+    @Composable get() = SquarePower

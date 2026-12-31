@@ -43,3 +43,12 @@ public val LucideIcons.All.PanelRightDashedDefinition: LucideIconDefinition
 
 public val LucideIcons.All.PanelRightDashed: ImageVector
     @Composable get() = PanelRightDashedDefinition.asImageVector()
+
+
+@Deprecated("Renamed to PanelRightDashed", ReplaceWith("PanelRightDashedDefinition", "io.github.thelacspace.lucide.all.PanelRightDashedDefinition"))
+public val LucideIcons.All.PanelRightInactiveDefinition: LucideIconDefinition
+    get() = PanelRightDashedDefinition
+
+@Deprecated("Renamed to PanelRightDashed", ReplaceWith("PanelRightDashed", "io.github.thelacspace.lucide.all.PanelRightDashed"))
+public val LucideIcons.All.PanelRightInactive: ImageVector
+    @Composable get() = PanelRightDashed

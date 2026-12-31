@@ -39,3 +39,12 @@ public val LucideIcons.All.SquareAsteriskDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareAsterisk: ImageVector
     @Composable get() = SquareAsteriskDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareAsterisk", ReplaceWith("SquareAsteriskDefinition", "io.github.thelacspace.lucide.all.SquareAsteriskDefinition"))
+public val LucideIcons.All.AsteriskSquareDefinition: LucideIconDefinition
+    get() = SquareAsteriskDefinition
+
+@Deprecated("Renamed to SquareAsterisk", ReplaceWith("SquareAsterisk", "io.github.thelacspace.lucide.all.SquareAsterisk"))
+public val LucideIcons.All.AsteriskSquare: ImageVector
+    @Composable get() = SquareAsterisk

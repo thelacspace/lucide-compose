@@ -39,3 +39,12 @@ public val LucideIcons.All.SquareLibraryDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareLibrary: ImageVector
     @Composable get() = SquareLibraryDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareLibrary", ReplaceWith("SquareLibraryDefinition", "io.github.thelacspace.lucide.all.SquareLibraryDefinition"))
+public val LucideIcons.All.LibrarySquareDefinition: LucideIconDefinition
+    get() = SquareLibraryDefinition
+
+@Deprecated("Renamed to SquareLibrary", ReplaceWith("SquareLibrary", "io.github.thelacspace.lucide.all.SquareLibrary"))
+public val LucideIcons.All.LibrarySquare: ImageVector
+    @Composable get() = SquareLibrary

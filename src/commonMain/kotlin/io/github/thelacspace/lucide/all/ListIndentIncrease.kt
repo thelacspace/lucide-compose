@@ -32,3 +32,21 @@ public val LucideIcons.All.ListIndentIncreaseDefinition: LucideIconDefinition
 
 public val LucideIcons.All.ListIndentIncrease: ImageVector
     @Composable get() = ListIndentIncreaseDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ListIndentIncrease", ReplaceWith("ListIndentIncreaseDefinition", "io.github.thelacspace.lucide.all.ListIndentIncreaseDefinition"))
+public val LucideIcons.All.IndentDefinition: LucideIconDefinition
+    get() = ListIndentIncreaseDefinition
+
+@Deprecated("Renamed to ListIndentIncrease", ReplaceWith("ListIndentIncrease", "io.github.thelacspace.lucide.all.ListIndentIncrease"))
+public val LucideIcons.All.Indent: ImageVector
+    @Composable get() = ListIndentIncrease
+
+
+@Deprecated("Renamed to ListIndentIncrease", ReplaceWith("ListIndentIncreaseDefinition", "io.github.thelacspace.lucide.all.ListIndentIncreaseDefinition"))
+public val LucideIcons.All.IndentIncreaseDefinition: LucideIconDefinition
+    get() = ListIndentIncreaseDefinition
+
+@Deprecated("Renamed to ListIndentIncrease", ReplaceWith("ListIndentIncrease", "io.github.thelacspace.lucide.all.ListIndentIncrease"))
+public val LucideIcons.All.IndentIncrease: ImageVector
+    @Composable get() = ListIndentIncrease

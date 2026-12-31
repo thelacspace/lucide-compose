@@ -39,3 +39,21 @@ public val LucideIcons.All.SquareChartGanttDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareChartGantt: ImageVector
     @Composable get() = SquareChartGanttDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareChartGantt", ReplaceWith("SquareChartGanttDefinition", "io.github.thelacspace.lucide.all.SquareChartGanttDefinition"))
+public val LucideIcons.All.GanttChartSquareDefinition: LucideIconDefinition
+    get() = SquareChartGanttDefinition
+
+@Deprecated("Renamed to SquareChartGantt", ReplaceWith("SquareChartGantt", "io.github.thelacspace.lucide.all.SquareChartGantt"))
+public val LucideIcons.All.GanttChartSquare: ImageVector
+    @Composable get() = SquareChartGantt
+
+
+@Deprecated("Renamed to SquareChartGantt", ReplaceWith("SquareChartGanttDefinition", "io.github.thelacspace.lucide.all.SquareChartGanttDefinition"))
+public val LucideIcons.All.SquareGanttChartDefinition: LucideIconDefinition
+    get() = SquareChartGanttDefinition
+
+@Deprecated("Renamed to SquareChartGantt", ReplaceWith("SquareChartGantt", "io.github.thelacspace.lucide.all.SquareChartGantt"))
+public val LucideIcons.All.SquareGanttChart: ImageVector
+    @Composable get() = SquareChartGantt

@@ -43,3 +43,21 @@ public val LucideIcons.All.Grid3x3Definition: LucideIconDefinition
 
 public val LucideIcons.All.Grid3x3: ImageVector
     @Composable get() = Grid3x3Definition.asImageVector()
+
+
+@Deprecated("Renamed to Grid3x3", ReplaceWith("Grid3x3Definition", "io.github.thelacspace.lucide.all.Grid3x3Definition"))
+public val LucideIcons.All.GridDefinition: LucideIconDefinition
+    get() = Grid3x3Definition
+
+@Deprecated("Renamed to Grid3x3", ReplaceWith("Grid3x3", "io.github.thelacspace.lucide.all.Grid3x3"))
+public val LucideIcons.All.Grid: ImageVector
+    @Composable get() = Grid3x3
+
+
+@Deprecated("Renamed to Grid3x3", ReplaceWith("Grid3x3Definition", "io.github.thelacspace.lucide.all.Grid3x3Definition"))
+public val LucideIcons.All.Grid3X3Definition: LucideIconDefinition
+    get() = Grid3x3Definition
+
+@Deprecated("Renamed to Grid3x3", ReplaceWith("Grid3x3", "io.github.thelacspace.lucide.all.Grid3x3"))
+public val LucideIcons.All.Grid3X3: ImageVector
+    @Composable get() = Grid3x3

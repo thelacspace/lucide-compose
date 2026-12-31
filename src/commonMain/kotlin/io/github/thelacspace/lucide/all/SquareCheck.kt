@@ -32,3 +32,12 @@ public val LucideIcons.All.SquareCheckDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareCheck: ImageVector
     @Composable get() = SquareCheckDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareCheck", ReplaceWith("SquareCheckDefinition", "io.github.thelacspace.lucide.all.SquareCheckDefinition"))
+public val LucideIcons.All.CheckSquare2Definition: LucideIconDefinition
+    get() = SquareCheckDefinition
+
+@Deprecated("Renamed to SquareCheck", ReplaceWith("SquareCheck", "io.github.thelacspace.lucide.all.SquareCheck"))
+public val LucideIcons.All.CheckSquare2: ImageVector
+    @Composable get() = SquareCheck

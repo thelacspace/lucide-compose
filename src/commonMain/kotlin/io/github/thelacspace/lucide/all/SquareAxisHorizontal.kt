@@ -35,3 +35,21 @@ public val LucideIcons.All.SquareAxisHorizontalDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareAxisHorizontal: ImageVector
     @Composable get() = SquareAxisHorizontalDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareAxisHorizontal", ReplaceWith("SquareAxisHorizontalDefinition", "io.github.thelacspace.lucide.all.SquareAxisHorizontalDefinition"))
+public val LucideIcons.All.SquareSplitVerticalDefinition: LucideIconDefinition
+    get() = SquareAxisHorizontalDefinition
+
+@Deprecated("Renamed to SquareAxisHorizontal", ReplaceWith("SquareAxisHorizontal", "io.github.thelacspace.lucide.all.SquareAxisHorizontal"))
+public val LucideIcons.All.SquareSplitVertical: ImageVector
+    @Composable get() = SquareAxisHorizontal
+
+
+@Deprecated("Renamed to SquareAxisHorizontal", ReplaceWith("SquareAxisHorizontalDefinition", "io.github.thelacspace.lucide.all.SquareAxisHorizontalDefinition"))
+public val LucideIcons.All.SplitSquareVerticalDefinition: LucideIconDefinition
+    get() = SquareAxisHorizontalDefinition
+
+@Deprecated("Renamed to SquareAxisHorizontal", ReplaceWith("SquareAxisHorizontal", "io.github.thelacspace.lucide.all.SquareAxisHorizontal"))
+public val LucideIcons.All.SplitSquareVertical: ImageVector
+    @Composable get() = SquareAxisHorizontal

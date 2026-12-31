@@ -127,4 +127,35 @@ object LucideIconsAccessibility {
     val ZoomOutDefinition get() = LucideIcons.All.ZoomOutDefinition
     val ZoomOut: ImageVector @Composable get() = LucideIcons.All.ZoomOut
     
+    
+    @Deprecated("Renamed to PersonWheelchairMobility", ReplaceWith("PersonWheelchairMobilityDefinition"))
+    val AccessibilityDefinition get() = LucideIcons.All.PersonWheelchairMobilityDefinition
+    @Deprecated("Renamed to PersonWheelchairMobility", ReplaceWith("PersonWheelchairMobility"))
+    val Accessibility: ImageVector @Composable get() = LucideIcons.All.PersonWheelchairMobility
+    
+    @Deprecated("Renamed to BadgeQuestionMark", ReplaceWith("BadgeQuestionMarkDefinition"))
+    val BadgeHelpDefinition get() = LucideIcons.All.BadgeQuestionMarkDefinition
+    @Deprecated("Renamed to BadgeQuestionMark", ReplaceWith("BadgeQuestionMark"))
+    val BadgeHelp: ImageVector @Composable get() = LucideIcons.All.BadgeQuestionMark
+    
+    @Deprecated("Renamed to CircleQuestionMark", ReplaceWith("CircleQuestionMarkDefinition"))
+    val CircleHelpDefinition get() = LucideIcons.All.CircleQuestionMarkDefinition
+    @Deprecated("Renamed to CircleQuestionMark", ReplaceWith("CircleQuestionMark"))
+    val CircleHelp: ImageVector @Composable get() = LucideIcons.All.CircleQuestionMark
+    
+    @Deprecated("Renamed to CircleQuestionMark", ReplaceWith("CircleQuestionMarkDefinition"))
+    val HelpCircleDefinition get() = LucideIcons.All.CircleQuestionMarkDefinition
+    @Deprecated("Renamed to CircleQuestionMark", ReplaceWith("CircleQuestionMark"))
+    val HelpCircle: ImageVector @Composable get() = LucideIcons.All.CircleQuestionMark
+    
+    @Deprecated("Renamed to PersonArmsSpread", ReplaceWith("PersonArmsSpreadDefinition"))
+    val PersonStandingDefinition get() = LucideIcons.All.PersonArmsSpreadDefinition
+    @Deprecated("Renamed to PersonArmsSpread", ReplaceWith("PersonArmsSpread"))
+    val PersonStanding: ImageVector @Composable get() = LucideIcons.All.PersonArmsSpread
+    
+    @Deprecated("Renamed to Captions", ReplaceWith("CaptionsDefinition"))
+    val SubtitlesDefinition get() = LucideIcons.All.CaptionsDefinition
+    @Deprecated("Renamed to Captions", ReplaceWith("Captions"))
+    val Subtitles: ImageVector @Composable get() = LucideIcons.All.Captions
+    
 }

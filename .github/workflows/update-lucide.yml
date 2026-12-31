@@ -2,7 +2,8 @@ name: Update Lucide icons
 
 on:
   schedule:
-    - cron: '0 2 * * 1' # Every Monday, 09:00 in Vietnam
+    # Daily. Lucide releases around 06:05 UTC, so this is 14:00 in Vietnam.
+    - cron: '0 7 * * *'
   workflow_dispatch:
     inputs:
       version:
@@ -100,18 +101,20 @@ jobs:
             exit 0
           fi
 
-          names() {
-            git diff --cached --name-only --no-renames --diff-filter="$1" -- "$ICONS_DIR/all" \
-              | sed 's|.*/||; s|\.kt$||' | paste -sd ' ' -
-          }
-          added=$(names A)
-          removed=$(names D)
+          added=$(git diff --cached --name-only --no-renames --diff-filter=A -- "$ICONS_DIR/all" \
+            | sed 's|.*/||; s|\.kt$||' | paste -sd ' ' -)
+
+          # Public names, including deprecated aliases: a renamed icon keeps its old name.
+          api() { sed -n 's/^public val LucideIcons\.All\.\([A-Za-z0-9]*\): ImageVector$/\1/p' | sort -u; }
+          git grep -h '^public val LucideIcons' HEAD -- "$ICONS_DIR/all" | api > "$RUNNER_TEMP/old.txt"
+          cat "$ICONS_DIR"/all/*.kt | api > "$RUNNER_TEMP/new.txt"
+          removed=$(comm -23 "$RUNNER_TEMP/old.txt" "$RUNNER_TEMP/new.txt" | paste -sd ' ' -)
           {
             echo "Lucide $CURRENT → $TARGET ($count icons)."
             echo
             echo "**Added ($(echo $added | wc -w)):** ${added:-none}"
             echo
-            echo "**Removed or renamed ($(echo $removed | wc -w)):** ${removed:-none}"
+            echo "**Names no longer available, breaking ($(echo $removed | wc -w)):** ${removed:-none}"
             echo
             echo "Click **Approve workflows to run** to start the tests. Merging this PR publishes to Maven Central."
           } > "$RUNNER_TEMP/body.md"

@@ -262,4 +262,80 @@ object LucideIconsPhotography {
     val ZoomOutDefinition get() = LucideIcons.All.ZoomOutDefinition
     val ZoomOut: ImageVector @Composable get() = LucideIcons.All.ZoomOut
     
+    
+    @Deprecated("Renamed to SquareBookmark", ReplaceWith("SquareBookmarkDefinition"))
+    val AlbumDefinition get() = LucideIcons.All.SquareBookmarkDefinition
+    @Deprecated("Renamed to SquareBookmark", ReplaceWith("SquareBookmark"))
+    val Album: ImageVector @Composable get() = LucideIcons.All.SquareBookmark
+    
+    @Deprecated("Renamed to SquareAxisDashedVertical", ReplaceWith("SquareAxisDashedVerticalDefinition"))
+    val FlipHorizontalDefinition get() = LucideIcons.All.SquareAxisDashedVerticalDefinition
+    @Deprecated("Renamed to SquareAxisDashedVertical", ReplaceWith("SquareAxisDashedVertical"))
+    val FlipHorizontal: ImageVector @Composable get() = LucideIcons.All.SquareAxisDashedVertical
+    
+    @Deprecated("Renamed to CaretsToAxisDashedHorizontal", ReplaceWith("CaretsToAxisDashedHorizontalDefinition"))
+    val FlipHorizontal2Definition get() = LucideIcons.All.CaretsToAxisDashedHorizontalDefinition
+    @Deprecated("Renamed to CaretsToAxisDashedHorizontal", ReplaceWith("CaretsToAxisDashedHorizontal"))
+    val FlipHorizontal2: ImageVector @Composable get() = LucideIcons.All.CaretsToAxisDashedHorizontal
+    
+    @Deprecated("Renamed to SquareAxisDashedHorizontal", ReplaceWith("SquareAxisDashedHorizontalDefinition"))
+    val FlipVerticalDefinition get() = LucideIcons.All.SquareAxisDashedHorizontalDefinition
+    @Deprecated("Renamed to SquareAxisDashedHorizontal", ReplaceWith("SquareAxisDashedHorizontal"))
+    val FlipVertical: ImageVector @Composable get() = LucideIcons.All.SquareAxisDashedHorizontal
+    
+    @Deprecated("Renamed to CaretsToAxisDashedVertical", ReplaceWith("CaretsToAxisDashedVerticalDefinition"))
+    val FlipVertical2Definition get() = LucideIcons.All.CaretsToAxisDashedVerticalDefinition
+    @Deprecated("Renamed to CaretsToAxisDashedVertical", ReplaceWith("CaretsToAxisDashedVertical"))
+    val FlipVertical2: ImageVector @Composable get() = LucideIcons.All.CaretsToAxisDashedVertical
+    
+    @Deprecated("Renamed to PaintbrushVertical", ReplaceWith("PaintbrushVerticalDefinition"))
+    val Paintbrush2Definition get() = LucideIcons.All.PaintbrushVerticalDefinition
+    @Deprecated("Renamed to PaintbrushVertical", ReplaceWith("PaintbrushVertical"))
+    val Paintbrush2: ImageVector @Composable get() = LucideIcons.All.PaintbrushVertical
+    
+    @Deprecated("Renamed to SquareAxisVertical", ReplaceWith("SquareAxisVerticalDefinition"))
+    val SplitSquareHorizontalDefinition get() = LucideIcons.All.SquareAxisVerticalDefinition
+    @Deprecated("Renamed to SquareAxisVertical", ReplaceWith("SquareAxisVertical"))
+    val SplitSquareHorizontal: ImageVector @Composable get() = LucideIcons.All.SquareAxisVertical
+    
+    @Deprecated("Renamed to SquareAxisHorizontal", ReplaceWith("SquareAxisHorizontalDefinition"))
+    val SplitSquareVerticalDefinition get() = LucideIcons.All.SquareAxisHorizontalDefinition
+    @Deprecated("Renamed to SquareAxisHorizontal", ReplaceWith("SquareAxisHorizontal"))
+    val SplitSquareVertical: ImageVector @Composable get() = LucideIcons.All.SquareAxisHorizontal
+    
+    @Deprecated("Renamed to SquareAxisDashedVertical", ReplaceWith("SquareAxisDashedVerticalDefinition"))
+    val SquareCenterlineDashedHorizontalDefinition get() = LucideIcons.All.SquareAxisDashedVerticalDefinition
+    @Deprecated("Renamed to SquareAxisDashedVertical", ReplaceWith("SquareAxisDashedVertical"))
+    val SquareCenterlineDashedHorizontal: ImageVector @Composable get() = LucideIcons.All.SquareAxisDashedVertical
+    
+    @Deprecated("Renamed to SquareAxisDashedHorizontal", ReplaceWith("SquareAxisDashedHorizontalDefinition"))
+    val SquareCenterlineDashedVerticalDefinition get() = LucideIcons.All.SquareAxisDashedHorizontalDefinition
+    @Deprecated("Renamed to SquareAxisDashedHorizontal", ReplaceWith("SquareAxisDashedHorizontal"))
+    val SquareCenterlineDashedVertical: ImageVector @Composable get() = LucideIcons.All.SquareAxisDashedHorizontal
+    
+    @Deprecated("Renamed to SquareAxisVertical", ReplaceWith("SquareAxisVerticalDefinition"))
+    val SquareSplitHorizontalDefinition get() = LucideIcons.All.SquareAxisVerticalDefinition
+    @Deprecated("Renamed to SquareAxisVertical", ReplaceWith("SquareAxisVertical"))
+    val SquareSplitHorizontal: ImageVector @Composable get() = LucideIcons.All.SquareAxisVertical
+    
+    @Deprecated("Renamed to SquareAxisHorizontal", ReplaceWith("SquareAxisHorizontalDefinition"))
+    val SquareSplitVerticalDefinition get() = LucideIcons.All.SquareAxisHorizontalDefinition
+    @Deprecated("Renamed to SquareAxisHorizontal", ReplaceWith("SquareAxisHorizontal"))
+    val SquareSplitVertical: ImageVector @Composable get() = LucideIcons.All.SquareAxisHorizontal
+    
+    @Deprecated("Renamed to CaretsToAxisDashedHorizontal", ReplaceWith("CaretsToAxisDashedHorizontalDefinition"))
+    val TrianglesCenterlineDashedHorizontalDefinition get() = LucideIcons.All.CaretsToAxisDashedHorizontalDefinition
+    @Deprecated("Renamed to CaretsToAxisDashedHorizontal", ReplaceWith("CaretsToAxisDashedHorizontal"))
+    val TrianglesCenterlineDashedHorizontal: ImageVector @Composable get() = LucideIcons.All.CaretsToAxisDashedHorizontal
+    
+    @Deprecated("Renamed to CaretsToAxisDashedVertical", ReplaceWith("CaretsToAxisDashedVerticalDefinition"))
+    val TrianglesCenterlineDashedVerticalDefinition get() = LucideIcons.All.CaretsToAxisDashedVerticalDefinition
+    @Deprecated("Renamed to CaretsToAxisDashedVertical", ReplaceWith("CaretsToAxisDashedVertical"))
+    val TrianglesCenterlineDashedVertical: ImageVector @Composable get() = LucideIcons.All.CaretsToAxisDashedVertical
+    
+    @Deprecated("Renamed to WandSparkles", ReplaceWith("WandSparklesDefinition"))
+    val Wand2Definition get() = LucideIcons.All.WandSparklesDefinition
+    @Deprecated("Renamed to WandSparkles", ReplaceWith("WandSparkles"))
+    val Wand2: ImageVector @Composable get() = LucideIcons.All.WandSparkles
+    
 }

@@ -103,4 +103,10 @@ object LucideIconsNature {
     val VolcanoDefinition get() = LucideIcons.All.VolcanoDefinition
     val Volcano: ImageVector @Composable get() = LucideIcons.All.Volcano
     
+    
+    @Deprecated("Renamed to TreePalm", ReplaceWith("TreePalmDefinition"))
+    val PalmtreeDefinition get() = LucideIcons.All.TreePalmDefinition
+    @Deprecated("Renamed to TreePalm", ReplaceWith("TreePalm"))
+    val Palmtree: ImageVector @Composable get() = LucideIcons.All.TreePalm
+    
 }

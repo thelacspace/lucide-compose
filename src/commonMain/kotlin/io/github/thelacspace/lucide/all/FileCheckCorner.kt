@@ -38,3 +38,12 @@ public val LucideIcons.All.FileCheckCornerDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FileCheckCorner: ImageVector
     @Composable get() = FileCheckCornerDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FileCheckCorner", ReplaceWith("FileCheckCornerDefinition", "io.github.thelacspace.lucide.all.FileCheckCornerDefinition"))
+public val LucideIcons.All.FileCheck2Definition: LucideIconDefinition
+    get() = FileCheckCornerDefinition
+
+@Deprecated("Renamed to FileCheckCorner", ReplaceWith("FileCheckCorner", "io.github.thelacspace.lucide.all.FileCheckCorner"))
+public val LucideIcons.All.FileCheck2: ImageVector
+    @Composable get() = FileCheckCorner

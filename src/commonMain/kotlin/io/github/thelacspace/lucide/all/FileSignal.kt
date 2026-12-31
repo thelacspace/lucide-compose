@@ -46,3 +46,12 @@ public val LucideIcons.All.FileSignalDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FileSignal: ImageVector
     @Composable get() = FileSignalDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FileSignal", ReplaceWith("FileSignalDefinition", "io.github.thelacspace.lucide.all.FileSignalDefinition"))
+public val LucideIcons.All.FileVolume2Definition: LucideIconDefinition
+    get() = FileSignalDefinition
+
+@Deprecated("Renamed to FileSignal", ReplaceWith("FileSignal", "io.github.thelacspace.lucide.all.FileSignal"))
+public val LucideIcons.All.FileVolume2: ImageVector
+    @Composable get() = FileSignal

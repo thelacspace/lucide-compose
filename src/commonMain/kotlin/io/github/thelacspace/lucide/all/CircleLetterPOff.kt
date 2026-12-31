@@ -40,3 +40,21 @@ public val LucideIcons.All.CircleLetterPOffDefinition: LucideIconDefinition
 
 public val LucideIcons.All.CircleLetterPOff: ImageVector
     @Composable get() = CircleLetterPOffDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CircleLetterPOff", ReplaceWith("CircleLetterPOffDefinition", "io.github.thelacspace.lucide.all.CircleLetterPOffDefinition"))
+public val LucideIcons.All.ParkingCircleOffDefinition: LucideIconDefinition
+    get() = CircleLetterPOffDefinition
+
+@Deprecated("Renamed to CircleLetterPOff", ReplaceWith("CircleLetterPOff", "io.github.thelacspace.lucide.all.CircleLetterPOff"))
+public val LucideIcons.All.ParkingCircleOff: ImageVector
+    @Composable get() = CircleLetterPOff
+
+
+@Deprecated("Renamed to CircleLetterPOff", ReplaceWith("CircleLetterPOffDefinition", "io.github.thelacspace.lucide.all.CircleLetterPOffDefinition"))
+public val LucideIcons.All.CircleParkingOffDefinition: LucideIconDefinition
+    get() = CircleLetterPOffDefinition
+
+@Deprecated("Renamed to CircleLetterPOff", ReplaceWith("CircleLetterPOff", "io.github.thelacspace.lucide.all.CircleLetterPOff"))
+public val LucideIcons.All.CircleParkingOff: ImageVector
+    @Composable get() = CircleLetterPOff

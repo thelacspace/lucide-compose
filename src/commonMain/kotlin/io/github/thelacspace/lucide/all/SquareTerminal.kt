@@ -36,3 +36,12 @@ public val LucideIcons.All.SquareTerminalDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareTerminal: ImageVector
     @Composable get() = SquareTerminalDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareTerminal", ReplaceWith("SquareTerminalDefinition", "io.github.thelacspace.lucide.all.SquareTerminalDefinition"))
+public val LucideIcons.All.TerminalSquareDefinition: LucideIconDefinition
+    get() = SquareTerminalDefinition
+
+@Deprecated("Renamed to SquareTerminal", ReplaceWith("SquareTerminal", "io.github.thelacspace.lucide.all.SquareTerminal"))
+public val LucideIcons.All.TerminalSquare: ImageVector
+    @Composable get() = SquareTerminal

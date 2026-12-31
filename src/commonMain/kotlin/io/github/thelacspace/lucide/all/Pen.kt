@@ -26,3 +26,12 @@ public val LucideIcons.All.PenDefinition: LucideIconDefinition
 
 public val LucideIcons.All.Pen: ImageVector
     @Composable get() = PenDefinition.asImageVector()
+
+
+@Deprecated("Renamed to Pen", ReplaceWith("PenDefinition", "io.github.thelacspace.lucide.all.PenDefinition"))
+public val LucideIcons.All.Edit2Definition: LucideIconDefinition
+    get() = PenDefinition
+
+@Deprecated("Renamed to Pen", ReplaceWith("Pen", "io.github.thelacspace.lucide.all.Pen"))
+public val LucideIcons.All.Edit2: ImageVector
+    @Composable get() = Pen

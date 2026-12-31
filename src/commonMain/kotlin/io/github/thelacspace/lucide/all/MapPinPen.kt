@@ -36,3 +36,12 @@ public val LucideIcons.All.MapPinPenDefinition: LucideIconDefinition
 
 public val LucideIcons.All.MapPinPen: ImageVector
     @Composable get() = MapPinPenDefinition.asImageVector()
+
+
+@Deprecated("Renamed to MapPinPen", ReplaceWith("MapPinPenDefinition", "io.github.thelacspace.lucide.all.MapPinPenDefinition"))
+public val LucideIcons.All.LocationEditDefinition: LucideIconDefinition
+    get() = MapPinPenDefinition
+
+@Deprecated("Renamed to MapPinPen", ReplaceWith("MapPinPen", "io.github.thelacspace.lucide.all.MapPinPen"))
+public val LucideIcons.All.LocationEdit: ImageVector
+    @Composable get() = MapPinPen

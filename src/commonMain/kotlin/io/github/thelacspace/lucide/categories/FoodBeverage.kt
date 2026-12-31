@@ -271,4 +271,25 @@ object LucideIconsFoodBeverage {
     val WineOffDefinition get() = LucideIcons.All.WineOffDefinition
     val WineOff: ImageVector @Composable get() = LucideIcons.All.WineOff
     
+    
+    @Deprecated("Renamed to Utensils", ReplaceWith("UtensilsDefinition"))
+    val ForkKnifeDefinition get() = LucideIcons.All.UtensilsDefinition
+    @Deprecated("Renamed to Utensils", ReplaceWith("Utensils"))
+    val ForkKnife: ImageVector @Composable get() = LucideIcons.All.Utensils
+    
+    @Deprecated("Renamed to UtensilsCrossed", ReplaceWith("UtensilsCrossedDefinition"))
+    val ForkKnifeCrossedDefinition get() = LucideIcons.All.UtensilsCrossedDefinition
+    @Deprecated("Renamed to UtensilsCrossed", ReplaceWith("UtensilsCrossed"))
+    val ForkKnifeCrossed: ImageVector @Composable get() = LucideIcons.All.UtensilsCrossed
+    
+    @Deprecated("Renamed to IceCreamCone", ReplaceWith("IceCreamConeDefinition"))
+    val IceCreamDefinition get() = LucideIcons.All.IceCreamConeDefinition
+    @Deprecated("Renamed to IceCreamCone", ReplaceWith("IceCreamCone"))
+    val IceCream: ImageVector @Composable get() = LucideIcons.All.IceCreamCone
+    
+    @Deprecated("Renamed to IceCreamBowl", ReplaceWith("IceCreamBowlDefinition"))
+    val IceCream2Definition get() = LucideIcons.All.IceCreamBowlDefinition
+    @Deprecated("Renamed to IceCreamBowl", ReplaceWith("IceCreamBowl"))
+    val IceCream2: ImageVector @Composable get() = LucideIcons.All.IceCreamBowl
+    
 }

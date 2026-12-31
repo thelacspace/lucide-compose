@@ -39,3 +39,12 @@ public val LucideIcons.All.SquarePercentDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquarePercent: ImageVector
     @Composable get() = SquarePercentDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquarePercent", ReplaceWith("SquarePercentDefinition", "io.github.thelacspace.lucide.all.SquarePercentDefinition"))
+public val LucideIcons.All.PercentSquareDefinition: LucideIconDefinition
+    get() = SquarePercentDefinition
+
+@Deprecated("Renamed to SquarePercent", ReplaceWith("SquarePercent", "io.github.thelacspace.lucide.all.SquarePercent"))
+public val LucideIcons.All.PercentSquare: ImageVector
+    @Composable get() = SquarePercent

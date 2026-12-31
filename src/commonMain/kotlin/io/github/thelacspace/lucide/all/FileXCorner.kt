@@ -41,3 +41,12 @@ public val LucideIcons.All.FileXCornerDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FileXCorner: ImageVector
     @Composable get() = FileXCornerDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FileXCorner", ReplaceWith("FileXCornerDefinition", "io.github.thelacspace.lucide.all.FileXCornerDefinition"))
+public val LucideIcons.All.FileX2Definition: LucideIconDefinition
+    get() = FileXCornerDefinition
+
+@Deprecated("Renamed to FileXCorner", ReplaceWith("FileXCorner", "io.github.thelacspace.lucide.all.FileXCorner"))
+public val LucideIcons.All.FileX2: ImageVector
+    @Composable get() = FileXCorner

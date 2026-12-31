@@ -28,3 +28,12 @@ public val LucideIcons.All.CirclePowerDefinition: LucideIconDefinition
 
 public val LucideIcons.All.CirclePower: ImageVector
     @Composable get() = CirclePowerDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CirclePower", ReplaceWith("CirclePowerDefinition", "io.github.thelacspace.lucide.all.CirclePowerDefinition"))
+public val LucideIcons.All.PowerCircleDefinition: LucideIconDefinition
+    get() = CirclePowerDefinition
+
+@Deprecated("Renamed to CirclePower", ReplaceWith("CirclePower", "io.github.thelacspace.lucide.all.CirclePower"))
+public val LucideIcons.All.PowerCircle: ImageVector
+    @Composable get() = CirclePower

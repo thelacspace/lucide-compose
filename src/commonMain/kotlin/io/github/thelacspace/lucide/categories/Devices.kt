@@ -598,4 +598,65 @@ object LucideIconsDevices {
     val ZapOffDefinition get() = LucideIcons.All.ZapOffDefinition
     val ZapOff: ImageVector @Composable get() = LucideIcons.All.ZapOff
     
+    
+    @Deprecated("Renamed to AlarmClockCheck", ReplaceWith("AlarmClockCheckDefinition"))
+    val AlarmCheckDefinition get() = LucideIcons.All.AlarmClockCheckDefinition
+    @Deprecated("Renamed to AlarmClockCheck", ReplaceWith("AlarmClockCheck"))
+    val AlarmCheck: ImageVector @Composable get() = LucideIcons.All.AlarmClockCheck
+    
+    @Deprecated("Renamed to AlarmClockMinus", ReplaceWith("AlarmClockMinusDefinition"))
+    val AlarmMinusDefinition get() = LucideIcons.All.AlarmClockMinusDefinition
+    @Deprecated("Renamed to AlarmClockMinus", ReplaceWith("AlarmClockMinus"))
+    val AlarmMinus: ImageVector @Composable get() = LucideIcons.All.AlarmClockMinus
+    
+    @Deprecated("Renamed to AlarmClockPlus", ReplaceWith("AlarmClockPlusDefinition"))
+    val AlarmPlusDefinition get() = LucideIcons.All.AlarmClockPlusDefinition
+    @Deprecated("Renamed to AlarmClockPlus", ReplaceWith("AlarmClockPlus"))
+    val AlarmPlus: ImageVector @Composable get() = LucideIcons.All.AlarmClockPlus
+    
+    @Deprecated("Renamed to BatteryExclamationPoint", ReplaceWith("BatteryExclamationPointDefinition"))
+    val BatteryWarningDefinition get() = LucideIcons.All.BatteryExclamationPointDefinition
+    @Deprecated("Renamed to BatteryExclamationPoint", ReplaceWith("BatteryExclamationPoint"))
+    val BatteryWarning: ImageVector @Composable get() = LucideIcons.All.BatteryExclamationPoint
+    
+    @Deprecated("Renamed to LaptopMinimal", ReplaceWith("LaptopMinimalDefinition"))
+    val Laptop2Definition get() = LucideIcons.All.LaptopMinimalDefinition
+    @Deprecated("Renamed to LaptopMinimal", ReplaceWith("LaptopMinimal"))
+    val Laptop2: ImageVector @Composable get() = LucideIcons.All.LaptopMinimal
+    
+    @Deprecated("Renamed to MicVocal", ReplaceWith("MicVocalDefinition"))
+    val Mic2Definition get() = LucideIcons.All.MicVocalDefinition
+    @Deprecated("Renamed to MicVocal", ReplaceWith("MicVocal"))
+    val Mic2: ImageVector @Composable get() = LucideIcons.All.MicVocal
+    
+    @Deprecated("Renamed to PlugZap", ReplaceWith("PlugZapDefinition"))
+    val PlugZap2Definition get() = LucideIcons.All.PlugZapDefinition
+    @Deprecated("Renamed to PlugZap", ReplaceWith("PlugZap"))
+    val PlugZap2: ImageVector @Composable get() = LucideIcons.All.PlugZap
+    
+    @Deprecated("Renamed to MicSignal", ReplaceWith("MicSignalDefinition"))
+    val PodcastDefinition get() = LucideIcons.All.MicSignalDefinition
+    @Deprecated("Renamed to MicSignal", ReplaceWith("MicSignal"))
+    val Podcast: ImageVector @Composable get() = LucideIcons.All.MicSignal
+    
+    @Deprecated("Renamed to CirclePower", ReplaceWith("CirclePowerDefinition"))
+    val PowerCircleDefinition get() = LucideIcons.All.CirclePowerDefinition
+    @Deprecated("Renamed to CirclePower", ReplaceWith("CirclePower"))
+    val PowerCircle: ImageVector @Composable get() = LucideIcons.All.CirclePower
+    
+    @Deprecated("Renamed to SquarePower", ReplaceWith("SquarePowerDefinition"))
+    val PowerSquareDefinition get() = LucideIcons.All.SquarePowerDefinition
+    @Deprecated("Renamed to SquarePower", ReplaceWith("SquarePower"))
+    val PowerSquare: ImageVector @Composable get() = LucideIcons.All.SquarePower
+    
+    @Deprecated("Renamed to Printer3d", ReplaceWith("Printer3dDefinition"))
+    val Printer3DDefinition get() = LucideIcons.All.Printer3dDefinition
+    @Deprecated("Renamed to Printer3d", ReplaceWith("Printer3d"))
+    val Printer3D: ImageVector @Composable get() = LucideIcons.All.Printer3d
+    
+    @Deprecated("Renamed to TvMinimal", ReplaceWith("TvMinimalDefinition"))
+    val Tv2Definition get() = LucideIcons.All.TvMinimalDefinition
+    @Deprecated("Renamed to TvMinimal", ReplaceWith("TvMinimal"))
+    val Tv2: ImageVector @Composable get() = LucideIcons.All.TvMinimal
+    
 }

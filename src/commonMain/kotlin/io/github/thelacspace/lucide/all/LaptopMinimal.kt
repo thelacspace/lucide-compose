@@ -31,3 +31,12 @@ public val LucideIcons.All.LaptopMinimalDefinition: LucideIconDefinition
 
 public val LucideIcons.All.LaptopMinimal: ImageVector
     @Composable get() = LaptopMinimalDefinition.asImageVector()
+
+
+@Deprecated("Renamed to LaptopMinimal", ReplaceWith("LaptopMinimalDefinition", "io.github.thelacspace.lucide.all.LaptopMinimalDefinition"))
+public val LucideIcons.All.Laptop2Definition: LucideIconDefinition
+    get() = LaptopMinimalDefinition
+
+@Deprecated("Renamed to LaptopMinimal", ReplaceWith("LaptopMinimal", "io.github.thelacspace.lucide.all.LaptopMinimal"))
+public val LucideIcons.All.Laptop2: ImageVector
+    @Composable get() = LaptopMinimal

@@ -238,4 +238,30 @@ object LucideIconsFinance {
     val WalletMinimalDefinition get() = LucideIcons.All.WalletMinimalDefinition
     val WalletMinimal: ImageVector @Composable get() = LucideIcons.All.WalletMinimal
     
+    
+    @Deprecated("Renamed to ChartCandlestick", ReplaceWith("ChartCandlestickDefinition"))
+    val CandlestickChartDefinition get() = LucideIcons.All.ChartCandlestickDefinition
+    @Deprecated("Renamed to ChartCandlestick", ReplaceWith("ChartCandlestick"))
+    val CandlestickChart: ImageVector @Composable get() = LucideIcons.All.ChartCandlestick
+    
+    @Deprecated("Renamed to CirclePercent", ReplaceWith("CirclePercentDefinition"))
+    val PercentCircleDefinition get() = LucideIcons.All.CirclePercentDefinition
+    @Deprecated("Renamed to CirclePercent", ReplaceWith("CirclePercent"))
+    val PercentCircle: ImageVector @Composable get() = LucideIcons.All.CirclePercent
+    
+    @Deprecated("Renamed to DiamondPercent", ReplaceWith("DiamondPercentDefinition"))
+    val PercentDiamondDefinition get() = LucideIcons.All.DiamondPercentDefinition
+    @Deprecated("Renamed to DiamondPercent", ReplaceWith("DiamondPercent"))
+    val PercentDiamond: ImageVector @Composable get() = LucideIcons.All.DiamondPercent
+    
+    @Deprecated("Renamed to SquarePercent", ReplaceWith("SquarePercentDefinition"))
+    val PercentSquareDefinition get() = LucideIcons.All.SquarePercentDefinition
+    @Deprecated("Renamed to SquarePercent", ReplaceWith("SquarePercent"))
+    val PercentSquare: ImageVector @Composable get() = LucideIcons.All.SquarePercent
+    
+    @Deprecated("Renamed to WalletMinimal", ReplaceWith("WalletMinimalDefinition"))
+    val Wallet2Definition get() = LucideIcons.All.WalletMinimalDefinition
+    @Deprecated("Renamed to WalletMinimal", ReplaceWith("WalletMinimal"))
+    val Wallet2: ImageVector @Composable get() = LucideIcons.All.WalletMinimal
+    
 }

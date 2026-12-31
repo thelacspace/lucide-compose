@@ -27,3 +27,12 @@ public val LucideIcons.All.LetterHDefinition: LucideIconDefinition
 
 public val LucideIcons.All.LetterH: ImageVector
     @Composable get() = LetterHDefinition.asImageVector()
+
+
+@Deprecated("Renamed to LetterH", ReplaceWith("LetterHDefinition", "io.github.thelacspace.lucide.all.LetterHDefinition"))
+public val LucideIcons.All.HeadingDefinition: LucideIconDefinition
+    get() = LetterHDefinition
+
+@Deprecated("Renamed to LetterH", ReplaceWith("LetterH", "io.github.thelacspace.lucide.all.LetterH"))
+public val LucideIcons.All.Heading: ImageVector
+    @Composable get() = LetterH

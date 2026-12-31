@@ -250,4 +250,45 @@ object LucideIconsTime {
     val WatchDefinition get() = LucideIcons.All.WatchDefinition
     val Watch: ImageVector @Composable get() = LucideIcons.All.Watch
     
+    
+    @Deprecated("Renamed to AlarmClockCheck", ReplaceWith("AlarmClockCheckDefinition"))
+    val AlarmCheckDefinition get() = LucideIcons.All.AlarmClockCheckDefinition
+    @Deprecated("Renamed to AlarmClockCheck", ReplaceWith("AlarmClockCheck"))
+    val AlarmCheck: ImageVector @Composable get() = LucideIcons.All.AlarmClockCheck
+    
+    @Deprecated("Renamed to AlarmClockMinus", ReplaceWith("AlarmClockMinusDefinition"))
+    val AlarmMinusDefinition get() = LucideIcons.All.AlarmClockMinusDefinition
+    @Deprecated("Renamed to AlarmClockMinus", ReplaceWith("AlarmClockMinus"))
+    val AlarmMinus: ImageVector @Composable get() = LucideIcons.All.AlarmClockMinus
+    
+    @Deprecated("Renamed to AlarmClockPlus", ReplaceWith("AlarmClockPlusDefinition"))
+    val AlarmPlusDefinition get() = LucideIcons.All.AlarmClockPlusDefinition
+    @Deprecated("Renamed to AlarmClockPlus", ReplaceWith("AlarmClockPlus"))
+    val AlarmPlus: ImageVector @Composable get() = LucideIcons.All.AlarmClockPlus
+    
+    @Deprecated("Renamed to ClockExclamationPoint", ReplaceWith("ClockExclamationPointDefinition"))
+    val ClockAlertDefinition get() = LucideIcons.All.ClockExclamationPointDefinition
+    @Deprecated("Renamed to ClockExclamationPoint", ReplaceWith("ClockExclamationPoint"))
+    val ClockAlert: ImageVector @Composable get() = LucideIcons.All.ClockExclamationPoint
+    
+    @Deprecated("Renamed to ChartNoAxesGantt", ReplaceWith("ChartNoAxesGanttDefinition"))
+    val GanttChartDefinition get() = LucideIcons.All.ChartNoAxesGanttDefinition
+    @Deprecated("Renamed to ChartNoAxesGantt", ReplaceWith("ChartNoAxesGantt"))
+    val GanttChart: ImageVector @Composable get() = LucideIcons.All.ChartNoAxesGantt
+    
+    @Deprecated("Renamed to SquareChartGantt", ReplaceWith("SquareChartGanttDefinition"))
+    val GanttChartSquareDefinition get() = LucideIcons.All.SquareChartGanttDefinition
+    @Deprecated("Renamed to SquareChartGantt", ReplaceWith("SquareChartGantt"))
+    val GanttChartSquare: ImageVector @Composable get() = LucideIcons.All.SquareChartGantt
+    
+    @Deprecated("Renamed to RotateCcwClock", ReplaceWith("RotateCcwClockDefinition"))
+    val HistoryDefinition get() = LucideIcons.All.RotateCcwClockDefinition
+    @Deprecated("Renamed to RotateCcwClock", ReplaceWith("RotateCcwClock"))
+    val History: ImageVector @Composable get() = LucideIcons.All.RotateCcwClock
+    
+    @Deprecated("Renamed to SquareChartGantt", ReplaceWith("SquareChartGanttDefinition"))
+    val SquareGanttChartDefinition get() = LucideIcons.All.SquareChartGanttDefinition
+    @Deprecated("Renamed to SquareChartGantt", ReplaceWith("SquareChartGantt"))
+    val SquareGanttChart: ImageVector @Composable get() = LucideIcons.All.SquareChartGantt
+    
 }

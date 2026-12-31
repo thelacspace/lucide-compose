@@ -37,3 +37,12 @@ public val LucideIcons.All.BracesDefinition: LucideIconDefinition
 
 public val LucideIcons.All.Braces: ImageVector
     @Composable get() = BracesDefinition.asImageVector()
+
+
+@Deprecated("Renamed to Braces", ReplaceWith("BracesDefinition", "io.github.thelacspace.lucide.all.BracesDefinition"))
+public val LucideIcons.All.CurlyBracesDefinition: LucideIconDefinition
+    get() = BracesDefinition
+
+@Deprecated("Renamed to Braces", ReplaceWith("Braces", "io.github.thelacspace.lucide.all.Braces"))
+public val LucideIcons.All.CurlyBraces: ImageVector
+    @Composable get() = Braces

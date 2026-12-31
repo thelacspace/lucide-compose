@@ -130,6 +130,30 @@ class GeneratorTest {
         assertTrue(metadata.contains(""""ClockPlus", listOf("time", "add"), listOf("devices")"""), metadata)
     }
 
+    @Test
+    fun testAliasesKeepOldNames() {
+        val source = File(tempOutputDir, "aliased").apply { mkdirs() }
+        val shape = """<svg><path d="M 1 1 L 2 2" /></svg>"""
+        File(source, "house.svg").writeText(shape)
+        File(source, "house.json").writeText(
+            """{"categories": ["home"], "aliases": [
+                {"name": "home", "deprecated": true},
+                {"name": "dwelling"},
+                {"name": "hut", "deprecated": true}
+            ]}"""
+        )
+        File(source, "hut.svg").writeText(shape)
+
+        LucideGenerator(source, tempOutputDir, templateDir, "1.0.0").generate()
+
+        val icon = File(tempOutputDir, "all/House.kt").readText()
+        assertTrue(icon.contains("LucideIcons.All.Home: ImageVector"), icon)
+        assertTrue(icon.contains("@Composable get() = House\n"), icon)
+        assertTrue(icon.contains("LucideIcons.All.Dwelling: ImageVector"), "Unflagged aliases count too")
+        assertTrue("LucideIcons.All.Hut" !in icon, "A current icon wins over an alias")
+        assertTrue(File(tempOutputDir, "categories/Home.kt").readText().contains("val Home: ImageVector"))
+    }
+
     private fun svg(body: String) =
         File(tempOutputDir, "shape.svg").apply { writeText("<svg>$body</svg>") }
 

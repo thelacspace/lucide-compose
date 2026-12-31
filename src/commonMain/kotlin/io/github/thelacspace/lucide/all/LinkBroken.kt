@@ -45,3 +45,12 @@ public val LucideIcons.All.LinkBrokenDefinition: LucideIconDefinition
 
 public val LucideIcons.All.LinkBroken: ImageVector
     @Composable get() = LinkBrokenDefinition.asImageVector()
+
+
+@Deprecated("Renamed to LinkBroken", ReplaceWith("LinkBrokenDefinition", "io.github.thelacspace.lucide.all.LinkBrokenDefinition"))
+public val LucideIcons.All.UnlinkDefinition: LucideIconDefinition
+    get() = LinkBrokenDefinition
+
+@Deprecated("Renamed to LinkBroken", ReplaceWith("LinkBroken", "io.github.thelacspace.lucide.all.LinkBroken"))
+public val LucideIcons.All.Unlink: ImageVector
+    @Composable get() = LinkBroken

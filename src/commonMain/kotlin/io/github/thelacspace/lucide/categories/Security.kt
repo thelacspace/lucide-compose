@@ -226,4 +226,50 @@ object LucideIconsSecurity {
     val WormDefinition get() = LucideIcons.All.WormDefinition
     val Worm: ImageVector @Composable get() = LucideIcons.All.Worm
     
+    
+    @Deprecated("Renamed to SquareAsterisk", ReplaceWith("SquareAsteriskDefinition"))
+    val AsteriskSquareDefinition get() = LucideIcons.All.SquareAsteriskDefinition
+    @Deprecated("Renamed to SquareAsterisk", ReplaceWith("SquareAsterisk"))
+    val AsteriskSquare: ImageVector @Composable get() = LucideIcons.All.SquareAsterisk
+    
+    @Deprecated("Renamed to FileKey", ReplaceWith("FileKeyDefinition"))
+    val FileKey2Definition get() = LucideIcons.All.FileKeyDefinition
+    @Deprecated("Renamed to FileKey", ReplaceWith("FileKey"))
+    val FileKey2: ImageVector @Composable get() = LucideIcons.All.FileKey
+    
+    @Deprecated("Renamed to FileLock", ReplaceWith("FileLockDefinition"))
+    val FileLock2Definition get() = LucideIcons.All.FileLockDefinition
+    @Deprecated("Renamed to FileLock", ReplaceWith("FileLock"))
+    val FileLock2: ImageVector @Composable get() = LucideIcons.All.FileLock
+    
+    @Deprecated("Renamed to FingerprintPattern", ReplaceWith("FingerprintPatternDefinition"))
+    val FingerprintDefinition get() = LucideIcons.All.FingerprintPatternDefinition
+    @Deprecated("Renamed to FingerprintPattern", ReplaceWith("FingerprintPattern"))
+    val Fingerprint: ImageVector @Composable get() = LucideIcons.All.FingerprintPattern
+    
+    @Deprecated("Renamed to ShieldExclamationPoint", ReplaceWith("ShieldExclamationPointDefinition"))
+    val ShieldAlertDefinition get() = LucideIcons.All.ShieldExclamationPointDefinition
+    @Deprecated("Renamed to ShieldExclamationPoint", ReplaceWith("ShieldExclamationPoint"))
+    val ShieldAlert: ImageVector @Composable get() = LucideIcons.All.ShieldExclamationPoint
+    
+    @Deprecated("Renamed to ShieldX", ReplaceWith("ShieldXDefinition"))
+    val ShieldCloseDefinition get() = LucideIcons.All.ShieldXDefinition
+    @Deprecated("Renamed to ShieldX", ReplaceWith("ShieldX"))
+    val ShieldClose: ImageVector @Composable get() = LucideIcons.All.ShieldX
+    
+    @Deprecated("Renamed to ShieldQuestionMark", ReplaceWith("ShieldQuestionMarkDefinition"))
+    val ShieldQuestionDefinition get() = LucideIcons.All.ShieldQuestionMarkDefinition
+    @Deprecated("Renamed to ShieldQuestionMark", ReplaceWith("ShieldQuestionMark"))
+    val ShieldQuestion: ImageVector @Composable get() = LucideIcons.All.ShieldQuestionMark
+    
+    @Deprecated("Renamed to LockOpen", ReplaceWith("LockOpenDefinition"))
+    val UnlockDefinition get() = LucideIcons.All.LockOpenDefinition
+    @Deprecated("Renamed to LockOpen", ReplaceWith("LockOpen"))
+    val Unlock: ImageVector @Composable get() = LucideIcons.All.LockOpen
+    
+    @Deprecated("Renamed to LockKeyholeOpen", ReplaceWith("LockKeyholeOpenDefinition"))
+    val UnlockKeyholeDefinition get() = LucideIcons.All.LockKeyholeOpenDefinition
+    @Deprecated("Renamed to LockKeyholeOpen", ReplaceWith("LockKeyholeOpen"))
+    val UnlockKeyhole: ImageVector @Composable get() = LucideIcons.All.LockKeyholeOpen
+    
 }

@@ -42,3 +42,12 @@ public val LucideIcons.All.PersonWheelchairMobilityDefinition: LucideIconDefinit
 
 public val LucideIcons.All.PersonWheelchairMobility: ImageVector
     @Composable get() = PersonWheelchairMobilityDefinition.asImageVector()
+
+
+@Deprecated("Renamed to PersonWheelchairMobility", ReplaceWith("PersonWheelchairMobilityDefinition", "io.github.thelacspace.lucide.all.PersonWheelchairMobilityDefinition"))
+public val LucideIcons.All.AccessibilityDefinition: LucideIconDefinition
+    get() = PersonWheelchairMobilityDefinition
+
+@Deprecated("Renamed to PersonWheelchairMobility", ReplaceWith("PersonWheelchairMobility", "io.github.thelacspace.lucide.all.PersonWheelchairMobility"))
+public val LucideIcons.All.Accessibility: ImageVector
+    @Composable get() = PersonWheelchairMobility

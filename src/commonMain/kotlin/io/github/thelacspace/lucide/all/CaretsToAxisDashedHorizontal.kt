@@ -49,3 +49,21 @@ public val LucideIcons.All.CaretsToAxisDashedHorizontalDefinition: LucideIconDef
 
 public val LucideIcons.All.CaretsToAxisDashedHorizontal: ImageVector
     @Composable get() = CaretsToAxisDashedHorizontalDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CaretsToAxisDashedHorizontal", ReplaceWith("CaretsToAxisDashedHorizontalDefinition", "io.github.thelacspace.lucide.all.CaretsToAxisDashedHorizontalDefinition"))
+public val LucideIcons.All.FlipHorizontal2Definition: LucideIconDefinition
+    get() = CaretsToAxisDashedHorizontalDefinition
+
+@Deprecated("Renamed to CaretsToAxisDashedHorizontal", ReplaceWith("CaretsToAxisDashedHorizontal", "io.github.thelacspace.lucide.all.CaretsToAxisDashedHorizontal"))
+public val LucideIcons.All.FlipHorizontal2: ImageVector
+    @Composable get() = CaretsToAxisDashedHorizontal
+
+
+@Deprecated("Renamed to CaretsToAxisDashedHorizontal", ReplaceWith("CaretsToAxisDashedHorizontalDefinition", "io.github.thelacspace.lucide.all.CaretsToAxisDashedHorizontalDefinition"))
+public val LucideIcons.All.TrianglesCenterlineDashedHorizontalDefinition: LucideIconDefinition
+    get() = CaretsToAxisDashedHorizontalDefinition
+
+@Deprecated("Renamed to CaretsToAxisDashedHorizontal", ReplaceWith("CaretsToAxisDashedHorizontal", "io.github.thelacspace.lucide.all.CaretsToAxisDashedHorizontal"))
+public val LucideIcons.All.TrianglesCenterlineDashedHorizontal: ImageVector
+    @Composable get() = CaretsToAxisDashedHorizontal

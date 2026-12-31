@@ -35,3 +35,12 @@ public val LucideIcons.All.Grid2x2Definition: LucideIconDefinition
 
 public val LucideIcons.All.Grid2x2: ImageVector
     @Composable get() = Grid2x2Definition.asImageVector()
+
+
+@Deprecated("Renamed to Grid2x2", ReplaceWith("Grid2x2Definition", "io.github.thelacspace.lucide.all.Grid2x2Definition"))
+public val LucideIcons.All.Grid2X2Definition: LucideIconDefinition
+    get() = Grid2x2Definition
+
+@Deprecated("Renamed to Grid2x2", ReplaceWith("Grid2x2", "io.github.thelacspace.lucide.all.Grid2x2"))
+public val LucideIcons.All.Grid2X2: ImageVector
+    @Composable get() = Grid2x2

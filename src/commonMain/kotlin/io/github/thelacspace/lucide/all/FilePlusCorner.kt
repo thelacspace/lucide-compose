@@ -41,3 +41,12 @@ public val LucideIcons.All.FilePlusCornerDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FilePlusCorner: ImageVector
     @Composable get() = FilePlusCornerDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FilePlusCorner", ReplaceWith("FilePlusCornerDefinition", "io.github.thelacspace.lucide.all.FilePlusCornerDefinition"))
+public val LucideIcons.All.FilePlus2Definition: LucideIconDefinition
+    get() = FilePlusCornerDefinition
+
+@Deprecated("Renamed to FilePlusCorner", ReplaceWith("FilePlusCorner", "io.github.thelacspace.lucide.all.FilePlusCorner"))
+public val LucideIcons.All.FilePlus2: ImageVector
+    @Composable get() = FilePlusCorner

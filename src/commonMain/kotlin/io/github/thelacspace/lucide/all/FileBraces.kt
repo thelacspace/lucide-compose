@@ -52,3 +52,12 @@ public val LucideIcons.All.FileBracesDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FileBraces: ImageVector
     @Composable get() = FileBracesDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FileBraces", ReplaceWith("FileBracesDefinition", "io.github.thelacspace.lucide.all.FileBracesDefinition"))
+public val LucideIcons.All.FileJsonDefinition: LucideIconDefinition
+    get() = FileBracesDefinition
+
+@Deprecated("Renamed to FileBraces", ReplaceWith("FileBraces", "io.github.thelacspace.lucide.all.FileBraces"))
+public val LucideIcons.All.FileJson: ImageVector
+    @Composable get() = FileBraces

@@ -34,3 +34,12 @@ public val LucideIcons.All.TextWrapDefinition: LucideIconDefinition
 
 public val LucideIcons.All.TextWrap: ImageVector
     @Composable get() = TextWrapDefinition.asImageVector()
+
+
+@Deprecated("Renamed to TextWrap", ReplaceWith("TextWrapDefinition", "io.github.thelacspace.lucide.all.TextWrapDefinition"))
+public val LucideIcons.All.WrapTextDefinition: LucideIconDefinition
+    get() = TextWrapDefinition
+
+@Deprecated("Renamed to TextWrap", ReplaceWith("TextWrap", "io.github.thelacspace.lucide.all.TextWrap"))
+public val LucideIcons.All.WrapText: ImageVector
+    @Composable get() = TextWrap

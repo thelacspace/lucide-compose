@@ -42,3 +42,12 @@ public val LucideIcons.All.PersonCyclingDefinition: LucideIconDefinition
 
 public val LucideIcons.All.PersonCycling: ImageVector
     @Composable get() = PersonCyclingDefinition.asImageVector()
+
+
+@Deprecated("Renamed to PersonCycling", ReplaceWith("PersonCyclingDefinition", "io.github.thelacspace.lucide.all.PersonCyclingDefinition"))
+public val LucideIcons.All.BikeDefinition: LucideIconDefinition
+    get() = PersonCyclingDefinition
+
+@Deprecated("Renamed to PersonCycling", ReplaceWith("PersonCycling", "io.github.thelacspace.lucide.all.PersonCycling"))
+public val LucideIcons.All.Bike: ImageVector
+    @Composable get() = PersonCycling

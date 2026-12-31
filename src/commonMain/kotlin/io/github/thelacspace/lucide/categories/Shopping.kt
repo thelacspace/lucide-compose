@@ -199,4 +199,20 @@ object LucideIconsShopping {
     val WardrobeDefinition get() = LucideIcons.All.WardrobeDefinition
     val Wardrobe: ImageVector @Composable get() = LucideIcons.All.Wardrobe
     
+    
+    @Deprecated("Renamed to CirclePercent", ReplaceWith("CirclePercentDefinition"))
+    val PercentCircleDefinition get() = LucideIcons.All.CirclePercentDefinition
+    @Deprecated("Renamed to CirclePercent", ReplaceWith("CirclePercent"))
+    val PercentCircle: ImageVector @Composable get() = LucideIcons.All.CirclePercent
+    
+    @Deprecated("Renamed to DiamondPercent", ReplaceWith("DiamondPercentDefinition"))
+    val PercentDiamondDefinition get() = LucideIcons.All.DiamondPercentDefinition
+    @Deprecated("Renamed to DiamondPercent", ReplaceWith("DiamondPercent"))
+    val PercentDiamond: ImageVector @Composable get() = LucideIcons.All.DiamondPercent
+    
+    @Deprecated("Renamed to SquarePercent", ReplaceWith("SquarePercentDefinition"))
+    val PercentSquareDefinition get() = LucideIcons.All.SquarePercentDefinition
+    @Deprecated("Renamed to SquarePercent", ReplaceWith("SquarePercent"))
+    val PercentSquare: ImageVector @Composable get() = LucideIcons.All.SquarePercent
+    
 }

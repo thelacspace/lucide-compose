@@ -36,3 +36,12 @@ public val LucideIcons.All.ShieldExclamationPointDefinition: LucideIconDefinitio
 
 public val LucideIcons.All.ShieldExclamationPoint: ImageVector
     @Composable get() = ShieldExclamationPointDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ShieldExclamationPoint", ReplaceWith("ShieldExclamationPointDefinition", "io.github.thelacspace.lucide.all.ShieldExclamationPointDefinition"))
+public val LucideIcons.All.ShieldAlertDefinition: LucideIconDefinition
+    get() = ShieldExclamationPointDefinition
+
+@Deprecated("Renamed to ShieldExclamationPoint", ReplaceWith("ShieldExclamationPoint", "io.github.thelacspace.lucide.all.ShieldExclamationPoint"))
+public val LucideIcons.All.ShieldAlert: ImageVector
+    @Composable get() = ShieldExclamationPoint

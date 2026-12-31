@@ -55,3 +55,12 @@ public val LucideIcons.All.SquareBottomDashedScissorsDefinition: LucideIconDefin
 
 public val LucideIcons.All.SquareBottomDashedScissors: ImageVector
     @Composable get() = SquareBottomDashedScissorsDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareBottomDashedScissors", ReplaceWith("SquareBottomDashedScissorsDefinition", "io.github.thelacspace.lucide.all.SquareBottomDashedScissorsDefinition"))
+public val LucideIcons.All.ScissorsSquareDashedBottomDefinition: LucideIconDefinition
+    get() = SquareBottomDashedScissorsDefinition
+
+@Deprecated("Renamed to SquareBottomDashedScissors", ReplaceWith("SquareBottomDashedScissors", "io.github.thelacspace.lucide.all.SquareBottomDashedScissors"))
+public val LucideIcons.All.ScissorsSquareDashedBottom: ImageVector
+    @Composable get() = SquareBottomDashedScissors

@@ -36,3 +36,30 @@ public val LucideIcons.All.SquarePenDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquarePen: ImageVector
     @Composable get() = SquarePenDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquarePen", ReplaceWith("SquarePenDefinition", "io.github.thelacspace.lucide.all.SquarePenDefinition"))
+public val LucideIcons.All.PenBoxDefinition: LucideIconDefinition
+    get() = SquarePenDefinition
+
+@Deprecated("Renamed to SquarePen", ReplaceWith("SquarePen", "io.github.thelacspace.lucide.all.SquarePen"))
+public val LucideIcons.All.PenBox: ImageVector
+    @Composable get() = SquarePen
+
+
+@Deprecated("Renamed to SquarePen", ReplaceWith("SquarePenDefinition", "io.github.thelacspace.lucide.all.SquarePenDefinition"))
+public val LucideIcons.All.EditDefinition: LucideIconDefinition
+    get() = SquarePenDefinition
+
+@Deprecated("Renamed to SquarePen", ReplaceWith("SquarePen", "io.github.thelacspace.lucide.all.SquarePen"))
+public val LucideIcons.All.Edit: ImageVector
+    @Composable get() = SquarePen
+
+
+@Deprecated("Renamed to SquarePen", ReplaceWith("SquarePenDefinition", "io.github.thelacspace.lucide.all.SquarePenDefinition"))
+public val LucideIcons.All.PenSquareDefinition: LucideIconDefinition
+    get() = SquarePenDefinition
+
+@Deprecated("Renamed to SquarePen", ReplaceWith("SquarePen", "io.github.thelacspace.lucide.all.SquarePen"))
+public val LucideIcons.All.PenSquare: ImageVector
+    @Composable get() = SquarePen

@@ -35,3 +35,12 @@ public val LucideIcons.All.SquareActivityDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareActivity: ImageVector
     @Composable get() = SquareActivityDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareActivity", ReplaceWith("SquareActivityDefinition", "io.github.thelacspace.lucide.all.SquareActivityDefinition"))
+public val LucideIcons.All.ActivitySquareDefinition: LucideIconDefinition
+    get() = SquareActivityDefinition
+
+@Deprecated("Renamed to SquareActivity", ReplaceWith("SquareActivity", "io.github.thelacspace.lucide.all.SquareActivity"))
+public val LucideIcons.All.ActivitySquare: ImageVector
+    @Composable get() = SquareActivity

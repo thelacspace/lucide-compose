@@ -33,3 +33,12 @@ public val LucideIcons.All.CircleUserDefinition: LucideIconDefinition
 
 public val LucideIcons.All.CircleUser: ImageVector
     @Composable get() = CircleUserDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CircleUser", ReplaceWith("CircleUserDefinition", "io.github.thelacspace.lucide.all.CircleUserDefinition"))
+public val LucideIcons.All.UserCircleDefinition: LucideIconDefinition
+    get() = CircleUserDefinition
+
+@Deprecated("Renamed to CircleUser", ReplaceWith("CircleUser", "io.github.thelacspace.lucide.all.CircleUser"))
+public val LucideIcons.All.UserCircle: ImageVector
+    @Composable get() = CircleUser

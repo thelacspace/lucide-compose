@@ -66,3 +66,12 @@ public val LucideIcons.All.FolderCogDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FolderCog: ImageVector
     @Composable get() = FolderCogDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FolderCog", ReplaceWith("FolderCogDefinition", "io.github.thelacspace.lucide.all.FolderCogDefinition"))
+public val LucideIcons.All.FolderCog2Definition: LucideIconDefinition
+    get() = FolderCogDefinition
+
+@Deprecated("Renamed to FolderCog", ReplaceWith("FolderCog", "io.github.thelacspace.lucide.all.FolderCog"))
+public val LucideIcons.All.FolderCog2: ImageVector
+    @Composable get() = FolderCog

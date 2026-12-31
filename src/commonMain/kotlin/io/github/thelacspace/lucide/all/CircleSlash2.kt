@@ -24,3 +24,12 @@ public val LucideIcons.All.CircleSlash2Definition: LucideIconDefinition
 
 public val LucideIcons.All.CircleSlash2: ImageVector
     @Composable get() = CircleSlash2Definition.asImageVector()
+
+
+@Deprecated("Renamed to CircleSlash2", ReplaceWith("CircleSlash2Definition", "io.github.thelacspace.lucide.all.CircleSlash2Definition"))
+public val LucideIcons.All.CircleSlashedDefinition: LucideIconDefinition
+    get() = CircleSlash2Definition
+
+@Deprecated("Renamed to CircleSlash2", ReplaceWith("CircleSlash2", "io.github.thelacspace.lucide.all.CircleSlash2"))
+public val LucideIcons.All.CircleSlashed: ImageVector
+    @Composable get() = CircleSlash2

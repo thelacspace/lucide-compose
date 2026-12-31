@@ -33,3 +33,12 @@ public val LucideIcons.All.MessageCircleQuestionMarkDefinition: LucideIconDefini
 
 public val LucideIcons.All.MessageCircleQuestionMark: ImageVector
     @Composable get() = MessageCircleQuestionMarkDefinition.asImageVector()
+
+
+@Deprecated("Renamed to MessageCircleQuestionMark", ReplaceWith("MessageCircleQuestionMarkDefinition", "io.github.thelacspace.lucide.all.MessageCircleQuestionMarkDefinition"))
+public val LucideIcons.All.MessageCircleQuestionDefinition: LucideIconDefinition
+    get() = MessageCircleQuestionMarkDefinition
+
+@Deprecated("Renamed to MessageCircleQuestionMark", ReplaceWith("MessageCircleQuestionMark", "io.github.thelacspace.lucide.all.MessageCircleQuestionMark"))
+public val LucideIcons.All.MessageCircleQuestion: ImageVector
+    @Composable get() = MessageCircleQuestionMark

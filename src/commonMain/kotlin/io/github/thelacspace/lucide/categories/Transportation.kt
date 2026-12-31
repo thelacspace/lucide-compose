@@ -247,4 +247,75 @@ object LucideIconsTransportation {
     val VanDefinition get() = LucideIcons.All.VanDefinition
     val Van: ImageVector @Composable get() = LucideIcons.All.Van
     
+    
+    @Deprecated("Renamed to PersonWheelchairMobility", ReplaceWith("PersonWheelchairMobilityDefinition"))
+    val AccessibilityDefinition get() = LucideIcons.All.PersonWheelchairMobilityDefinition
+    @Deprecated("Renamed to PersonWheelchairMobility", ReplaceWith("PersonWheelchairMobility"))
+    val Accessibility: ImageVector @Composable get() = LucideIcons.All.PersonWheelchairMobility
+    
+    @Deprecated("Renamed to PersonCycling", ReplaceWith("PersonCyclingDefinition"))
+    val BikeDefinition get() = LucideIcons.All.PersonCyclingDefinition
+    @Deprecated("Renamed to PersonCycling", ReplaceWith("PersonCycling"))
+    val Bike: ImageVector @Composable get() = LucideIcons.All.PersonCycling
+    
+    @Deprecated("Renamed to CircleLetterP", ReplaceWith("CircleLetterPDefinition"))
+    val CircleParkingDefinition get() = LucideIcons.All.CircleLetterPDefinition
+    @Deprecated("Renamed to CircleLetterP", ReplaceWith("CircleLetterP"))
+    val CircleParking: ImageVector @Composable get() = LucideIcons.All.CircleLetterP
+    
+    @Deprecated("Renamed to CircleLetterPOff", ReplaceWith("CircleLetterPOffDefinition"))
+    val CircleParkingOffDefinition get() = LucideIcons.All.CircleLetterPOffDefinition
+    @Deprecated("Renamed to CircleLetterPOff", ReplaceWith("CircleLetterPOff"))
+    val CircleParkingOff: ImageVector @Composable get() = LucideIcons.All.CircleLetterPOff
+    
+    @Deprecated("Renamed to CircleGauge", ReplaceWith("CircleGaugeDefinition"))
+    val GaugeCircleDefinition get() = LucideIcons.All.CircleGaugeDefinition
+    @Deprecated("Renamed to CircleGauge", ReplaceWith("CircleGauge"))
+    val GaugeCircle: ImageVector @Composable get() = LucideIcons.All.CircleGauge
+    
+    @Deprecated("Renamed to SquareLetterM", ReplaceWith("SquareLetterMDefinition"))
+    val MSquareDefinition get() = LucideIcons.All.SquareLetterMDefinition
+    @Deprecated("Renamed to SquareLetterM", ReplaceWith("SquareLetterM"))
+    val MSquare: ImageVector @Composable get() = LucideIcons.All.SquareLetterM
+    
+    @Deprecated("Renamed to CircleLetterP", ReplaceWith("CircleLetterPDefinition"))
+    val ParkingCircleDefinition get() = LucideIcons.All.CircleLetterPDefinition
+    @Deprecated("Renamed to CircleLetterP", ReplaceWith("CircleLetterP"))
+    val ParkingCircle: ImageVector @Composable get() = LucideIcons.All.CircleLetterP
+    
+    @Deprecated("Renamed to CircleLetterPOff", ReplaceWith("CircleLetterPOffDefinition"))
+    val ParkingCircleOffDefinition get() = LucideIcons.All.CircleLetterPOffDefinition
+    @Deprecated("Renamed to CircleLetterPOff", ReplaceWith("CircleLetterPOff"))
+    val ParkingCircleOff: ImageVector @Composable get() = LucideIcons.All.CircleLetterPOff
+    
+    @Deprecated("Renamed to SquareLetterP", ReplaceWith("SquareLetterPDefinition"))
+    val ParkingSquareDefinition get() = LucideIcons.All.SquareLetterPDefinition
+    @Deprecated("Renamed to SquareLetterP", ReplaceWith("SquareLetterP"))
+    val ParkingSquare: ImageVector @Composable get() = LucideIcons.All.SquareLetterP
+    
+    @Deprecated("Renamed to SquareLetterPOff", ReplaceWith("SquareLetterPOffDefinition"))
+    val ParkingSquareOffDefinition get() = LucideIcons.All.SquareLetterPOffDefinition
+    @Deprecated("Renamed to SquareLetterPOff", ReplaceWith("SquareLetterPOff"))
+    val ParkingSquareOff: ImageVector @Composable get() = LucideIcons.All.SquareLetterPOff
+    
+    @Deprecated("Renamed to SquareLetterM", ReplaceWith("SquareLetterMDefinition"))
+    val SquareMDefinition get() = LucideIcons.All.SquareLetterMDefinition
+    @Deprecated("Renamed to SquareLetterM", ReplaceWith("SquareLetterM"))
+    val SquareM: ImageVector @Composable get() = LucideIcons.All.SquareLetterM
+    
+    @Deprecated("Renamed to SquareLetterP", ReplaceWith("SquareLetterPDefinition"))
+    val SquareParkingDefinition get() = LucideIcons.All.SquareLetterPDefinition
+    @Deprecated("Renamed to SquareLetterP", ReplaceWith("SquareLetterP"))
+    val SquareParking: ImageVector @Composable get() = LucideIcons.All.SquareLetterP
+    
+    @Deprecated("Renamed to SquareLetterPOff", ReplaceWith("SquareLetterPOffDefinition"))
+    val SquareParkingOffDefinition get() = LucideIcons.All.SquareLetterPOffDefinition
+    @Deprecated("Renamed to SquareLetterPOff", ReplaceWith("SquareLetterPOff"))
+    val SquareParkingOff: ImageVector @Composable get() = LucideIcons.All.SquareLetterPOff
+    
+    @Deprecated("Renamed to TramFront", ReplaceWith("TramFrontDefinition"))
+    val TrainDefinition get() = LucideIcons.All.TramFrontDefinition
+    @Deprecated("Renamed to TramFront", ReplaceWith("TramFront"))
+    val Train: ImageVector @Composable get() = LucideIcons.All.TramFront
+    
 }

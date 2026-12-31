@@ -436,4 +436,40 @@ object LucideIconsGaming {
     val WandSparklesDefinition get() = LucideIcons.All.WandSparklesDefinition
     val WandSparkles: ImageVector @Composable get() = LucideIcons.All.WandSparkles
     
+    
+    @Deprecated("Renamed to BookExclamationPoint", ReplaceWith("BookExclamationPointDefinition"))
+    val BookAlertDefinition get() = LucideIcons.All.BookExclamationPointDefinition
+    @Deprecated("Renamed to BookExclamationPoint", ReplaceWith("BookExclamationPoint"))
+    val BookAlert: ImageVector @Composable get() = LucideIcons.All.BookExclamationPoint
+    
+    @Deprecated("Renamed to BookBookmark", ReplaceWith("BookBookmarkDefinition"))
+    val BookMarkedDefinition get() = LucideIcons.All.BookBookmarkDefinition
+    @Deprecated("Renamed to BookBookmark", ReplaceWith("BookBookmark"))
+    val BookMarked: ImageVector @Composable get() = LucideIcons.All.BookBookmark
+    
+    @Deprecated("Renamed to ShieldExclamationPoint", ReplaceWith("ShieldExclamationPointDefinition"))
+    val ShieldAlertDefinition get() = LucideIcons.All.ShieldExclamationPointDefinition
+    @Deprecated("Renamed to ShieldExclamationPoint", ReplaceWith("ShieldExclamationPoint"))
+    val ShieldAlert: ImageVector @Composable get() = LucideIcons.All.ShieldExclamationPoint
+    
+    @Deprecated("Renamed to ShieldX", ReplaceWith("ShieldXDefinition"))
+    val ShieldCloseDefinition get() = LucideIcons.All.ShieldXDefinition
+    @Deprecated("Renamed to ShieldX", ReplaceWith("ShieldX"))
+    val ShieldClose: ImageVector @Composable get() = LucideIcons.All.ShieldX
+    
+    @Deprecated("Renamed to ShieldQuestionMark", ReplaceWith("ShieldQuestionMarkDefinition"))
+    val ShieldQuestionDefinition get() = LucideIcons.All.ShieldQuestionMarkDefinition
+    @Deprecated("Renamed to ShieldQuestionMark", ReplaceWith("ShieldQuestionMark"))
+    val ShieldQuestion: ImageVector @Composable get() = LucideIcons.All.ShieldQuestionMark
+    
+    @Deprecated("Renamed to Sparkles", ReplaceWith("SparklesDefinition"))
+    val StarsDefinition get() = LucideIcons.All.SparklesDefinition
+    @Deprecated("Renamed to Sparkles", ReplaceWith("Sparkles"))
+    val Stars: ImageVector @Composable get() = LucideIcons.All.Sparkles
+    
+    @Deprecated("Renamed to WandSparkles", ReplaceWith("WandSparklesDefinition"))
+    val Wand2Definition get() = LucideIcons.All.WandSparklesDefinition
+    @Deprecated("Renamed to WandSparkles", ReplaceWith("WandSparkles"))
+    val Wand2: ImageVector @Composable get() = LucideIcons.All.WandSparkles
+    
 }

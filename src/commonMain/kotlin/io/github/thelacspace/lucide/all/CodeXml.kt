@@ -29,3 +29,12 @@ public val LucideIcons.All.CodeXmlDefinition: LucideIconDefinition
 
 public val LucideIcons.All.CodeXml: ImageVector
     @Composable get() = CodeXmlDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CodeXml", ReplaceWith("CodeXmlDefinition", "io.github.thelacspace.lucide.all.CodeXmlDefinition"))
+public val LucideIcons.All.Code2Definition: LucideIconDefinition
+    get() = CodeXmlDefinition
+
+@Deprecated("Renamed to CodeXml", ReplaceWith("CodeXml", "io.github.thelacspace.lucide.all.CodeXml"))
+public val LucideIcons.All.Code2: ImageVector
+    @Composable get() = CodeXml

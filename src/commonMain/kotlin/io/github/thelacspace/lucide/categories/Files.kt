@@ -550,4 +550,185 @@ object LucideIconsFiles {
     val VideotapeDefinition get() = LucideIcons.All.VideotapeDefinition
     val Videotape: ImageVector @Composable get() = LucideIcons.All.Videotape
     
+    
+    @Deprecated("Renamed to ArchiveArrowUp", ReplaceWith("ArchiveArrowUpDefinition"))
+    val ArchiveRestoreDefinition get() = LucideIcons.All.ArchiveArrowUpDefinition
+    @Deprecated("Renamed to ArchiveArrowUp", ReplaceWith("ArchiveArrowUp"))
+    val ArchiveRestore: ImageVector @Composable get() = LucideIcons.All.ArchiveArrowUp
+    
+    @Deprecated("Renamed to Braces", ReplaceWith("BracesDefinition"))
+    val CurlyBracesDefinition get() = LucideIcons.All.BracesDefinition
+    @Deprecated("Renamed to Braces", ReplaceWith("Braces"))
+    val CurlyBraces: ImageVector @Composable get() = LucideIcons.All.Braces
+    
+    @Deprecated("Renamed to CloudDownload", ReplaceWith("CloudDownloadDefinition"))
+    val DownloadCloudDefinition get() = LucideIcons.All.CloudDownloadDefinition
+    @Deprecated("Renamed to CloudDownload", ReplaceWith("CloudDownload"))
+    val DownloadCloud: ImageVector @Composable get() = LucideIcons.All.CloudDownload
+    
+    @Deprecated("Renamed to FileHeadphone", ReplaceWith("FileHeadphoneDefinition"))
+    val FileAudioDefinition get() = LucideIcons.All.FileHeadphoneDefinition
+    @Deprecated("Renamed to FileHeadphone", ReplaceWith("FileHeadphone"))
+    val FileAudio: ImageVector @Composable get() = LucideIcons.All.FileHeadphone
+    
+    @Deprecated("Renamed to FileHeadphone", ReplaceWith("FileHeadphoneDefinition"))
+    val FileAudio2Definition get() = LucideIcons.All.FileHeadphoneDefinition
+    @Deprecated("Renamed to FileHeadphone", ReplaceWith("FileHeadphone"))
+    val FileAudio2: ImageVector @Composable get() = LucideIcons.All.FileHeadphone
+    
+    @Deprecated("Renamed to FileAxis3d", ReplaceWith("FileAxis3dDefinition"))
+    val FileAxis3DDefinition get() = LucideIcons.All.FileAxis3dDefinition
+    @Deprecated("Renamed to FileAxis3d", ReplaceWith("FileAxis3d"))
+    val FileAxis3D: ImageVector @Composable get() = LucideIcons.All.FileAxis3d
+    
+    @Deprecated("Renamed to FileBadge", ReplaceWith("FileBadgeDefinition"))
+    val FileBadge2Definition get() = LucideIcons.All.FileBadgeDefinition
+    @Deprecated("Renamed to FileBadge", ReplaceWith("FileBadge"))
+    val FileBadge2: ImageVector @Composable get() = LucideIcons.All.FileBadge
+    
+    @Deprecated("Renamed to FileChartColumnIncreasing", ReplaceWith("FileChartColumnIncreasingDefinition"))
+    val FileBarChartDefinition get() = LucideIcons.All.FileChartColumnIncreasingDefinition
+    @Deprecated("Renamed to FileChartColumnIncreasing", ReplaceWith("FileChartColumnIncreasing"))
+    val FileBarChart: ImageVector @Composable get() = LucideIcons.All.FileChartColumnIncreasing
+    
+    @Deprecated("Renamed to FileChartColumn", ReplaceWith("FileChartColumnDefinition"))
+    val FileBarChart2Definition get() = LucideIcons.All.FileChartColumnDefinition
+    @Deprecated("Renamed to FileChartColumn", ReplaceWith("FileChartColumn"))
+    val FileBarChart2: ImageVector @Composable get() = LucideIcons.All.FileChartColumn
+    
+    @Deprecated("Renamed to FileCheckCorner", ReplaceWith("FileCheckCornerDefinition"))
+    val FileCheck2Definition get() = LucideIcons.All.FileCheckCornerDefinition
+    @Deprecated("Renamed to FileCheckCorner", ReplaceWith("FileCheckCorner"))
+    val FileCheck2: ImageVector @Composable get() = LucideIcons.All.FileCheckCorner
+    
+    @Deprecated("Renamed to FileCodeCorner", ReplaceWith("FileCodeCornerDefinition"))
+    val FileCode2Definition get() = LucideIcons.All.FileCodeCornerDefinition
+    @Deprecated("Renamed to FileCodeCorner", ReplaceWith("FileCodeCorner"))
+    val FileCode2: ImageVector @Composable get() = LucideIcons.All.FileCodeCorner
+    
+    @Deprecated("Renamed to FileCog", ReplaceWith("FileCogDefinition"))
+    val FileCog2Definition get() = LucideIcons.All.FileCogDefinition
+    @Deprecated("Renamed to FileCog", ReplaceWith("FileCog"))
+    val FileCog2: ImageVector @Composable get() = LucideIcons.All.FileCog
+    
+    @Deprecated("Renamed to FilePen", ReplaceWith("FilePenDefinition"))
+    val FileEditDefinition get() = LucideIcons.All.FilePenDefinition
+    @Deprecated("Renamed to FilePen", ReplaceWith("FilePen"))
+    val FileEdit: ImageVector @Composable get() = LucideIcons.All.FilePen
+    
+    @Deprecated("Renamed to FileBraces", ReplaceWith("FileBracesDefinition"))
+    val FileJsonDefinition get() = LucideIcons.All.FileBracesDefinition
+    @Deprecated("Renamed to FileBraces", ReplaceWith("FileBraces"))
+    val FileJson: ImageVector @Composable get() = LucideIcons.All.FileBraces
+    
+    @Deprecated("Renamed to FileBracesCorner", ReplaceWith("FileBracesCornerDefinition"))
+    val FileJson2Definition get() = LucideIcons.All.FileBracesCornerDefinition
+    @Deprecated("Renamed to FileBracesCorner", ReplaceWith("FileBracesCorner"))
+    val FileJson2: ImageVector @Composable get() = LucideIcons.All.FileBracesCorner
+    
+    @Deprecated("Renamed to FileKey", ReplaceWith("FileKeyDefinition"))
+    val FileKey2Definition get() = LucideIcons.All.FileKeyDefinition
+    @Deprecated("Renamed to FileKey", ReplaceWith("FileKey"))
+    val FileKey2: ImageVector @Composable get() = LucideIcons.All.FileKey
+    
+    @Deprecated("Renamed to FileChartLine", ReplaceWith("FileChartLineDefinition"))
+    val FileLineChartDefinition get() = LucideIcons.All.FileChartLineDefinition
+    @Deprecated("Renamed to FileChartLine", ReplaceWith("FileChartLine"))
+    val FileLineChart: ImageVector @Composable get() = LucideIcons.All.FileChartLine
+    
+    @Deprecated("Renamed to FileLock", ReplaceWith("FileLockDefinition"))
+    val FileLock2Definition get() = LucideIcons.All.FileLockDefinition
+    @Deprecated("Renamed to FileLock", ReplaceWith("FileLock"))
+    val FileLock2: ImageVector @Composable get() = LucideIcons.All.FileLock
+    
+    @Deprecated("Renamed to FileMinusCorner", ReplaceWith("FileMinusCornerDefinition"))
+    val FileMinus2Definition get() = LucideIcons.All.FileMinusCornerDefinition
+    @Deprecated("Renamed to FileMinusCorner", ReplaceWith("FileMinusCorner"))
+    val FileMinus2: ImageVector @Composable get() = LucideIcons.All.FileMinusCorner
+    
+    @Deprecated("Renamed to FileChartPie", ReplaceWith("FileChartPieDefinition"))
+    val FilePieChartDefinition get() = LucideIcons.All.FileChartPieDefinition
+    @Deprecated("Renamed to FileChartPie", ReplaceWith("FileChartPie"))
+    val FilePieChart: ImageVector @Composable get() = LucideIcons.All.FileChartPie
+    
+    @Deprecated("Renamed to FilePlusCorner", ReplaceWith("FilePlusCornerDefinition"))
+    val FilePlus2Definition get() = LucideIcons.All.FilePlusCornerDefinition
+    @Deprecated("Renamed to FilePlusCorner", ReplaceWith("FilePlusCorner"))
+    val FilePlus2: ImageVector @Composable get() = LucideIcons.All.FilePlusCorner
+    
+    @Deprecated("Renamed to FileQuestionMark", ReplaceWith("FileQuestionMarkDefinition"))
+    val FileQuestionDefinition get() = LucideIcons.All.FileQuestionMarkDefinition
+    @Deprecated("Renamed to FileQuestionMark", ReplaceWith("FileQuestionMark"))
+    val FileQuestion: ImageVector @Composable get() = LucideIcons.All.FileQuestionMark
+    
+    @Deprecated("Renamed to FileSearchCorner", ReplaceWith("FileSearchCornerDefinition"))
+    val FileSearch2Definition get() = LucideIcons.All.FileSearchCornerDefinition
+    @Deprecated("Renamed to FileSearchCorner", ReplaceWith("FileSearchCorner"))
+    val FileSearch2: ImageVector @Composable get() = LucideIcons.All.FileSearchCorner
+    
+    @Deprecated("Renamed to FilePenLine", ReplaceWith("FilePenLineDefinition"))
+    val FileSignatureDefinition get() = LucideIcons.All.FilePenLineDefinition
+    @Deprecated("Renamed to FilePenLine", ReplaceWith("FilePenLine"))
+    val FileSignature: ImageVector @Composable get() = LucideIcons.All.FilePenLine
+    
+    @Deprecated("Renamed to FileTypeCorner", ReplaceWith("FileTypeCornerDefinition"))
+    val FileType2Definition get() = LucideIcons.All.FileTypeCornerDefinition
+    @Deprecated("Renamed to FileTypeCorner", ReplaceWith("FileTypeCorner"))
+    val FileType2: ImageVector @Composable get() = LucideIcons.All.FileTypeCorner
+    
+    @Deprecated("Renamed to FilePlay", ReplaceWith("FilePlayDefinition"))
+    val FileVideoDefinition get() = LucideIcons.All.FilePlayDefinition
+    @Deprecated("Renamed to FilePlay", ReplaceWith("FilePlay"))
+    val FileVideo: ImageVector @Composable get() = LucideIcons.All.FilePlay
+    
+    @Deprecated("Renamed to FileVideoCamera", ReplaceWith("FileVideoCameraDefinition"))
+    val FileVideo2Definition get() = LucideIcons.All.FileVideoCameraDefinition
+    @Deprecated("Renamed to FileVideoCamera", ReplaceWith("FileVideoCamera"))
+    val FileVideo2: ImageVector @Composable get() = LucideIcons.All.FileVideoCamera
+    
+    @Deprecated("Renamed to FileSignal", ReplaceWith("FileSignalDefinition"))
+    val FileVolume2Definition get() = LucideIcons.All.FileSignalDefinition
+    @Deprecated("Renamed to FileSignal", ReplaceWith("FileSignal"))
+    val FileVolume2: ImageVector @Composable get() = LucideIcons.All.FileSignal
+    
+    @Deprecated("Renamed to FileExclamationPoint", ReplaceWith("FileExclamationPointDefinition"))
+    val FileWarningDefinition get() = LucideIcons.All.FileExclamationPointDefinition
+    @Deprecated("Renamed to FileExclamationPoint", ReplaceWith("FileExclamationPoint"))
+    val FileWarning: ImageVector @Composable get() = LucideIcons.All.FileExclamationPoint
+    
+    @Deprecated("Renamed to FileXCorner", ReplaceWith("FileXCornerDefinition"))
+    val FileX2Definition get() = LucideIcons.All.FileXCornerDefinition
+    @Deprecated("Renamed to FileXCorner", ReplaceWith("FileXCorner"))
+    val FileX2: ImageVector @Composable get() = LucideIcons.All.FileXCorner
+    
+    @Deprecated("Renamed to FolderCog", ReplaceWith("FolderCogDefinition"))
+    val FolderCog2Definition get() = LucideIcons.All.FolderCogDefinition
+    @Deprecated("Renamed to FolderCog", ReplaceWith("FolderCog"))
+    val FolderCog2: ImageVector @Composable get() = LucideIcons.All.FolderCog
+    
+    @Deprecated("Renamed to FolderPen", ReplaceWith("FolderPenDefinition"))
+    val FolderEditDefinition get() = LucideIcons.All.FolderPenDefinition
+    @Deprecated("Renamed to FolderPen", ReplaceWith("FolderPen"))
+    val FolderEdit: ImageVector @Composable get() = LucideIcons.All.FolderPen
+    
+    @Deprecated("Renamed to SquareScissors", ReplaceWith("SquareScissorsDefinition"))
+    val ScissorsSquareDefinition get() = LucideIcons.All.SquareScissorsDefinition
+    @Deprecated("Renamed to SquareScissors", ReplaceWith("SquareScissors"))
+    val ScissorsSquare: ImageVector @Composable get() = LucideIcons.All.SquareScissors
+    
+    @Deprecated("Renamed to SquareBottomDashedScissors", ReplaceWith("SquareBottomDashedScissorsDefinition"))
+    val ScissorsSquareDashedBottomDefinition get() = LucideIcons.All.SquareBottomDashedScissorsDefinition
+    @Deprecated("Renamed to SquareBottomDashedScissors", ReplaceWith("SquareBottomDashedScissors"))
+    val ScissorsSquareDashedBottom: ImageVector @Composable get() = LucideIcons.All.SquareBottomDashedScissors
+    
+    @Deprecated("Renamed to Trash", ReplaceWith("TrashDefinition"))
+    val Trash2Definition get() = LucideIcons.All.TrashDefinition
+    @Deprecated("Renamed to Trash", ReplaceWith("Trash"))
+    val Trash2: ImageVector @Composable get() = LucideIcons.All.Trash
+    
+    @Deprecated("Renamed to CloudUpload", ReplaceWith("CloudUploadDefinition"))
+    val UploadCloudDefinition get() = LucideIcons.All.CloudUploadDefinition
+    @Deprecated("Renamed to CloudUpload", ReplaceWith("CloudUpload"))
+    val UploadCloud: ImageVector @Composable get() = LucideIcons.All.CloudUpload
+    
 }

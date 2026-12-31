@@ -124,4 +124,45 @@ object LucideIconsEmoji {
     val ZodiacVirgoDefinition get() = LucideIcons.All.ZodiacVirgoDefinition
     val ZodiacVirgo: ImageVector @Composable get() = LucideIcons.All.ZodiacVirgo
     
+    
+    @Deprecated("Renamed to FaceAngry", ReplaceWith("FaceAngryDefinition"))
+    val AngryDefinition get() = LucideIcons.All.FaceAngryDefinition
+    @Deprecated("Renamed to FaceAngry", ReplaceWith("FaceAngry"))
+    val Angry: ImageVector @Composable get() = LucideIcons.All.FaceAngry
+    
+    @Deprecated("Renamed to FaceExpressionless", ReplaceWith("FaceExpressionlessDefinition"))
+    val AnnoyedDefinition get() = LucideIcons.All.FaceExpressionlessDefinition
+    @Deprecated("Renamed to FaceExpressionless", ReplaceWith("FaceExpressionless"))
+    val Annoyed: ImageVector @Composable get() = LucideIcons.All.FaceExpressionless
+    
+    @Deprecated("Renamed to FaceSlightlyFrowning", ReplaceWith("FaceSlightlyFrowningDefinition"))
+    val FrownDefinition get() = LucideIcons.All.FaceSlightlyFrowningDefinition
+    @Deprecated("Renamed to FaceSlightlyFrowning", ReplaceWith("FaceSlightlyFrowning"))
+    val Frown: ImageVector @Composable get() = LucideIcons.All.FaceSlightlyFrowning
+    
+    @Deprecated("Renamed to HandHelping", ReplaceWith("HandHelpingDefinition"))
+    val HelpingHandDefinition get() = LucideIcons.All.HandHelpingDefinition
+    @Deprecated("Renamed to HandHelping", ReplaceWith("HandHelping"))
+    val HelpingHand: ImageVector @Composable get() = LucideIcons.All.HandHelping
+    
+    @Deprecated("Renamed to FaceGrinning", ReplaceWith("FaceGrinningDefinition"))
+    val LaughDefinition get() = LucideIcons.All.FaceGrinningDefinition
+    @Deprecated("Renamed to FaceGrinning", ReplaceWith("FaceGrinning"))
+    val Laugh: ImageVector @Composable get() = LucideIcons.All.FaceGrinning
+    
+    @Deprecated("Renamed to FaceNeutral", ReplaceWith("FaceNeutralDefinition"))
+    val MehDefinition get() = LucideIcons.All.FaceNeutralDefinition
+    @Deprecated("Renamed to FaceNeutral", ReplaceWith("FaceNeutral"))
+    val Meh: ImageVector @Composable get() = LucideIcons.All.FaceNeutral
+    
+    @Deprecated("Renamed to FaceSlightlySmiling", ReplaceWith("FaceSlightlySmilingDefinition"))
+    val SmileDefinition get() = LucideIcons.All.FaceSlightlySmilingDefinition
+    @Deprecated("Renamed to FaceSlightlySmiling", ReplaceWith("FaceSlightlySmiling"))
+    val Smile: ImageVector @Composable get() = LucideIcons.All.FaceSlightlySmiling
+    
+    @Deprecated("Renamed to FaceSlightlySmilingPlus", ReplaceWith("FaceSlightlySmilingPlusDefinition"))
+    val SmilePlusDefinition get() = LucideIcons.All.FaceSlightlySmilingPlusDefinition
+    @Deprecated("Renamed to FaceSlightlySmilingPlus", ReplaceWith("FaceSlightlySmilingPlus"))
+    val SmilePlus: ImageVector @Composable get() = LucideIcons.All.FaceSlightlySmilingPlus
+    
 }

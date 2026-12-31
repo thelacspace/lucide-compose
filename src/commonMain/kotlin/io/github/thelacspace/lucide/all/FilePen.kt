@@ -44,3 +44,12 @@ public val LucideIcons.All.FilePenDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FilePen: ImageVector
     @Composable get() = FilePenDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FilePen", ReplaceWith("FilePenDefinition", "io.github.thelacspace.lucide.all.FilePenDefinition"))
+public val LucideIcons.All.FileEditDefinition: LucideIconDefinition
+    get() = FilePenDefinition
+
+@Deprecated("Renamed to FilePen", ReplaceWith("FilePen", "io.github.thelacspace.lucide.all.FilePen"))
+public val LucideIcons.All.FileEdit: ImageVector
+    @Composable get() = FilePen

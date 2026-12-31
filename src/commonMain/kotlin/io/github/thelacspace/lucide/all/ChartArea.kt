@@ -36,3 +36,12 @@ public val LucideIcons.All.ChartAreaDefinition: LucideIconDefinition
 
 public val LucideIcons.All.ChartArea: ImageVector
     @Composable get() = ChartAreaDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ChartArea", ReplaceWith("ChartAreaDefinition", "io.github.thelacspace.lucide.all.ChartAreaDefinition"))
+public val LucideIcons.All.AreaChartDefinition: LucideIconDefinition
+    get() = ChartAreaDefinition
+
+@Deprecated("Renamed to ChartArea", ReplaceWith("ChartArea", "io.github.thelacspace.lucide.all.ChartArea"))
+public val LucideIcons.All.AreaChart: ImageVector
+    @Composable get() = ChartArea

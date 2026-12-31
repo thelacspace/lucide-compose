@@ -59,3 +59,12 @@ public val LucideIcons.All.UniversityDefinition: LucideIconDefinition
 
 public val LucideIcons.All.University: ImageVector
     @Composable get() = UniversityDefinition.asImageVector()
+
+
+@Deprecated("Renamed to University", ReplaceWith("UniversityDefinition", "io.github.thelacspace.lucide.all.UniversityDefinition"))
+public val LucideIcons.All.School2Definition: LucideIconDefinition
+    get() = UniversityDefinition
+
+@Deprecated("Renamed to University", ReplaceWith("University", "io.github.thelacspace.lucide.all.University"))
+public val LucideIcons.All.School2: ImageVector
+    @Composable get() = University

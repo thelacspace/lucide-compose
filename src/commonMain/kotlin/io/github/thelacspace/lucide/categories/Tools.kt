@@ -196,4 +196,35 @@ object LucideIconsTools {
     val WrenchOffDefinition get() = LucideIcons.All.WrenchOffDefinition
     val WrenchOff: ImageVector @Composable get() = LucideIcons.All.WrenchOff
     
+    
+    @Deprecated("Renamed to Pen", ReplaceWith("PenDefinition"))
+    val Edit2Definition get() = LucideIcons.All.PenDefinition
+    @Deprecated("Renamed to Pen", ReplaceWith("Pen"))
+    val Edit2: ImageVector @Composable get() = LucideIcons.All.Pen
+    
+    @Deprecated("Renamed to PenLine", ReplaceWith("PenLineDefinition"))
+    val Edit3Definition get() = LucideIcons.All.PenLineDefinition
+    @Deprecated("Renamed to PenLine", ReplaceWith("PenLine"))
+    val Edit3: ImageVector @Composable get() = LucideIcons.All.PenLine
+    
+    @Deprecated("Renamed to PaintbrushVertical", ReplaceWith("PaintbrushVerticalDefinition"))
+    val Paintbrush2Definition get() = LucideIcons.All.PaintbrushVerticalDefinition
+    @Deprecated("Renamed to PaintbrushVertical", ReplaceWith("PaintbrushVertical"))
+    val Paintbrush2: ImageVector @Composable get() = LucideIcons.All.PaintbrushVertical
+    
+    @Deprecated("Renamed to Printer3d", ReplaceWith("Printer3dDefinition"))
+    val Printer3DDefinition get() = LucideIcons.All.Printer3dDefinition
+    @Deprecated("Renamed to Printer3d", ReplaceWith("Printer3d"))
+    val Printer3D: ImageVector @Composable get() = LucideIcons.All.Printer3d
+    
+    @Deprecated("Renamed to SquareScissors", ReplaceWith("SquareScissorsDefinition"))
+    val ScissorsSquareDefinition get() = LucideIcons.All.SquareScissorsDefinition
+    @Deprecated("Renamed to SquareScissors", ReplaceWith("SquareScissors"))
+    val ScissorsSquare: ImageVector @Composable get() = LucideIcons.All.SquareScissors
+    
+    @Deprecated("Renamed to SquareBottomDashedScissors", ReplaceWith("SquareBottomDashedScissorsDefinition"))
+    val ScissorsSquareDashedBottomDefinition get() = LucideIcons.All.SquareBottomDashedScissorsDefinition
+    @Deprecated("Renamed to SquareBottomDashedScissors", ReplaceWith("SquareBottomDashedScissors"))
+    val ScissorsSquareDashedBottom: ImageVector @Composable get() = LucideIcons.All.SquareBottomDashedScissors
+    
 }

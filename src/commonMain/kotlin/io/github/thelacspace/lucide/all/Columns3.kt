@@ -35,3 +35,12 @@ public val LucideIcons.All.Columns3Definition: LucideIconDefinition
 
 public val LucideIcons.All.Columns3: ImageVector
     @Composable get() = Columns3Definition.asImageVector()
+
+
+@Deprecated("Renamed to Columns3", ReplaceWith("Columns3Definition", "io.github.thelacspace.lucide.all.Columns3Definition"))
+public val LucideIcons.All.PanelsLeftRightDefinition: LucideIconDefinition
+    get() = Columns3Definition
+
+@Deprecated("Renamed to Columns3", ReplaceWith("Columns3", "io.github.thelacspace.lucide.all.Columns3"))
+public val LucideIcons.All.PanelsLeftRight: ImageVector
+    @Composable get() = Columns3

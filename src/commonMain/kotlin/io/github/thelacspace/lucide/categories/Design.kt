@@ -613,4 +613,205 @@ object LucideIconsDesign {
     val ZoomOutDefinition get() = LucideIcons.All.ZoomOutDefinition
     val ZoomOut: ImageVector @Composable get() = LucideIcons.All.ZoomOut
     
+    
+    @Deprecated("Renamed to Axis3d", ReplaceWith("Axis3dDefinition"))
+    val Axis3DDefinition get() = LucideIcons.All.Axis3dDefinition
+    @Deprecated("Renamed to Axis3d", ReplaceWith("Axis3d"))
+    val Axis3D: ImageVector @Composable get() = LucideIcons.All.Axis3d
+    
+    @Deprecated("Renamed to BetweenHorizontalEnd", ReplaceWith("BetweenHorizontalEndDefinition"))
+    val BetweenHorizonalEndDefinition get() = LucideIcons.All.BetweenHorizontalEndDefinition
+    @Deprecated("Renamed to BetweenHorizontalEnd", ReplaceWith("BetweenHorizontalEnd"))
+    val BetweenHorizonalEnd: ImageVector @Composable get() = LucideIcons.All.BetweenHorizontalEnd
+    
+    @Deprecated("Renamed to BetweenHorizontalStart", ReplaceWith("BetweenHorizontalStartDefinition"))
+    val BetweenHorizonalStartDefinition get() = LucideIcons.All.BetweenHorizontalStartDefinition
+    @Deprecated("Renamed to BetweenHorizontalStart", ReplaceWith("BetweenHorizontalStart"))
+    val BetweenHorizonalStart: ImageVector @Composable get() = LucideIcons.All.BetweenHorizontalStart
+    
+    @Deprecated("Renamed to SquareDashed", ReplaceWith("SquareDashedDefinition"))
+    val BoxSelectDefinition get() = LucideIcons.All.SquareDashedDefinition
+    @Deprecated("Renamed to SquareDashed", ReplaceWith("SquareDashed"))
+    val BoxSelect: ImageVector @Composable get() = LucideIcons.All.SquareDashed
+    
+    @Deprecated("Renamed to Columns2", ReplaceWith("Columns2Definition"))
+    val ColumnsDefinition get() = LucideIcons.All.Columns2Definition
+    @Deprecated("Renamed to Columns2", ReplaceWith("Columns2"))
+    val Columns: ImageVector @Composable get() = LucideIcons.All.Columns2
+    
+    @Deprecated("Renamed to Columns3Cog", ReplaceWith("Columns3CogDefinition"))
+    val ColumnsSettingsDefinition get() = LucideIcons.All.Columns3CogDefinition
+    @Deprecated("Renamed to Columns3Cog", ReplaceWith("Columns3Cog"))
+    val ColumnsSettings: ImageVector @Composable get() = LucideIcons.All.Columns3Cog
+    
+    @Deprecated("Renamed to Pen", ReplaceWith("PenDefinition"))
+    val Edit2Definition get() = LucideIcons.All.PenDefinition
+    @Deprecated("Renamed to Pen", ReplaceWith("Pen"))
+    val Edit2: ImageVector @Composable get() = LucideIcons.All.Pen
+    
+    @Deprecated("Renamed to PenLine", ReplaceWith("PenLineDefinition"))
+    val Edit3Definition get() = LucideIcons.All.PenLineDefinition
+    @Deprecated("Renamed to PenLine", ReplaceWith("PenLine"))
+    val Edit3: ImageVector @Composable get() = LucideIcons.All.PenLine
+    
+    @Deprecated("Renamed to FileAxis3d", ReplaceWith("FileAxis3dDefinition"))
+    val FileAxis3DDefinition get() = LucideIcons.All.FileAxis3dDefinition
+    @Deprecated("Renamed to FileAxis3d", ReplaceWith("FileAxis3d"))
+    val FileAxis3D: ImageVector @Composable get() = LucideIcons.All.FileAxis3d
+    
+    @Deprecated("Renamed to SquareAxisDashedVertical", ReplaceWith("SquareAxisDashedVerticalDefinition"))
+    val FlipHorizontalDefinition get() = LucideIcons.All.SquareAxisDashedVerticalDefinition
+    @Deprecated("Renamed to SquareAxisDashedVertical", ReplaceWith("SquareAxisDashedVertical"))
+    val FlipHorizontal: ImageVector @Composable get() = LucideIcons.All.SquareAxisDashedVertical
+    
+    @Deprecated("Renamed to CaretsToAxisDashedHorizontal", ReplaceWith("CaretsToAxisDashedHorizontalDefinition"))
+    val FlipHorizontal2Definition get() = LucideIcons.All.CaretsToAxisDashedHorizontalDefinition
+    @Deprecated("Renamed to CaretsToAxisDashedHorizontal", ReplaceWith("CaretsToAxisDashedHorizontal"))
+    val FlipHorizontal2: ImageVector @Composable get() = LucideIcons.All.CaretsToAxisDashedHorizontal
+    
+    @Deprecated("Renamed to SquareAxisDashedHorizontal", ReplaceWith("SquareAxisDashedHorizontalDefinition"))
+    val FlipVerticalDefinition get() = LucideIcons.All.SquareAxisDashedHorizontalDefinition
+    @Deprecated("Renamed to SquareAxisDashedHorizontal", ReplaceWith("SquareAxisDashedHorizontal"))
+    val FlipVertical: ImageVector @Composable get() = LucideIcons.All.SquareAxisDashedHorizontal
+    
+    @Deprecated("Renamed to CaretsToAxisDashedVertical", ReplaceWith("CaretsToAxisDashedVerticalDefinition"))
+    val FlipVertical2Definition get() = LucideIcons.All.CaretsToAxisDashedVerticalDefinition
+    @Deprecated("Renamed to CaretsToAxisDashedVertical", ReplaceWith("CaretsToAxisDashedVertical"))
+    val FlipVertical2: ImageVector @Composable get() = LucideIcons.All.CaretsToAxisDashedVertical
+    
+    @Deprecated("Renamed to HandGrab", ReplaceWith("HandGrabDefinition"))
+    val GrabDefinition get() = LucideIcons.All.HandGrabDefinition
+    @Deprecated("Renamed to HandGrab", ReplaceWith("HandGrab"))
+    val Grab: ImageVector @Composable get() = LucideIcons.All.HandGrab
+    
+    @Deprecated("Renamed to Grid3x3", ReplaceWith("Grid3x3Definition"))
+    val GridDefinition get() = LucideIcons.All.Grid3x3Definition
+    @Deprecated("Renamed to Grid3x3", ReplaceWith("Grid3x3"))
+    val Grid: ImageVector @Composable get() = LucideIcons.All.Grid3x3
+    
+    @Deprecated("Renamed to Grid2x2", ReplaceWith("Grid2x2Definition"))
+    val Grid2X2Definition get() = LucideIcons.All.Grid2x2Definition
+    @Deprecated("Renamed to Grid2x2", ReplaceWith("Grid2x2"))
+    val Grid2X2: ImageVector @Composable get() = LucideIcons.All.Grid2x2
+    
+    @Deprecated("Renamed to Grid3x2", ReplaceWith("Grid3x2Definition"))
+    val Grid3X2Definition get() = LucideIcons.All.Grid3x2Definition
+    @Deprecated("Renamed to Grid3x2", ReplaceWith("Grid3x2"))
+    val Grid3X2: ImageVector @Composable get() = LucideIcons.All.Grid3x2
+    
+    @Deprecated("Renamed to Grid3x3", ReplaceWith("Grid3x3Definition"))
+    val Grid3X3Definition get() = LucideIcons.All.Grid3x3Definition
+    @Deprecated("Renamed to Grid3x3", ReplaceWith("Grid3x3"))
+    val Grid3X3: ImageVector @Composable get() = LucideIcons.All.Grid3x3
+    
+    @Deprecated("Renamed to Grid3x3Off", ReplaceWith("Grid3x3OffDefinition"))
+    val Grid3X3OffDefinition get() = LucideIcons.All.Grid3x3OffDefinition
+    @Deprecated("Renamed to Grid3x3Off", ReplaceWith("Grid3x3Off"))
+    val Grid3X3Off: ImageVector @Composable get() = LucideIcons.All.Grid3x3Off
+    
+    @Deprecated("Renamed to Layers", ReplaceWith("LayersDefinition"))
+    val Layers3Definition get() = LucideIcons.All.LayersDefinition
+    @Deprecated("Renamed to Layers", ReplaceWith("Layers"))
+    val Layers3: ImageVector @Composable get() = LucideIcons.All.Layers
+    
+    @Deprecated("Renamed to PanelsTopLeft", ReplaceWith("PanelsTopLeftDefinition"))
+    val LayoutDefinition get() = LucideIcons.All.PanelsTopLeftDefinition
+    @Deprecated("Renamed to PanelsTopLeft", ReplaceWith("PanelsTopLeft"))
+    val Layout: ImageVector @Composable get() = LucideIcons.All.PanelsTopLeft
+    
+    @Deprecated("Renamed to Move3d", ReplaceWith("Move3dDefinition"))
+    val Move3DDefinition get() = LucideIcons.All.Move3dDefinition
+    @Deprecated("Renamed to Move3d", ReplaceWith("Move3d"))
+    val Move3D: ImageVector @Composable get() = LucideIcons.All.Move3d
+    
+    @Deprecated("Renamed to PaintbrushVertical", ReplaceWith("PaintbrushVerticalDefinition"))
+    val Paintbrush2Definition get() = LucideIcons.All.PaintbrushVerticalDefinition
+    @Deprecated("Renamed to PaintbrushVertical", ReplaceWith("PaintbrushVertical"))
+    val Paintbrush2: ImageVector @Composable get() = LucideIcons.All.PaintbrushVertical
+    
+    @Deprecated("Renamed to Columns3", ReplaceWith("Columns3Definition"))
+    val PanelsLeftRightDefinition get() = LucideIcons.All.Columns3Definition
+    @Deprecated("Renamed to Columns3", ReplaceWith("Columns3"))
+    val PanelsLeftRight: ImageVector @Composable get() = LucideIcons.All.Columns3
+    
+    @Deprecated("Renamed to Rows3", ReplaceWith("Rows3Definition"))
+    val PanelsTopBottomDefinition get() = LucideIcons.All.Rows3Definition
+    @Deprecated("Renamed to Rows3", ReplaceWith("Rows3"))
+    val PanelsTopBottom: ImageVector @Composable get() = LucideIcons.All.Rows3
+    
+    @Deprecated("Renamed to Rotate3d", ReplaceWith("Rotate3dDefinition"))
+    val Rotate3DDefinition get() = LucideIcons.All.Rotate3dDefinition
+    @Deprecated("Renamed to Rotate3d", ReplaceWith("Rotate3d"))
+    val Rotate3D: ImageVector @Composable get() = LucideIcons.All.Rotate3d
+    
+    @Deprecated("Renamed to Rows2", ReplaceWith("Rows2Definition"))
+    val RowsDefinition get() = LucideIcons.All.Rows2Definition
+    @Deprecated("Renamed to Rows2", ReplaceWith("Rows2"))
+    val Rows: ImageVector @Composable get() = LucideIcons.All.Rows2
+    
+    @Deprecated("Renamed to Scale3d", ReplaceWith("Scale3dDefinition"))
+    val Scale3DDefinition get() = LucideIcons.All.Scale3dDefinition
+    @Deprecated("Renamed to Scale3d", ReplaceWith("Scale3d"))
+    val Scale3D: ImageVector @Composable get() = LucideIcons.All.Scale3d
+    
+    @Deprecated("Renamed to SquareScissors", ReplaceWith("SquareScissorsDefinition"))
+    val ScissorsSquareDefinition get() = LucideIcons.All.SquareScissorsDefinition
+    @Deprecated("Renamed to SquareScissors", ReplaceWith("SquareScissors"))
+    val ScissorsSquare: ImageVector @Composable get() = LucideIcons.All.SquareScissors
+    
+    @Deprecated("Renamed to SquareBottomDashedScissors", ReplaceWith("SquareBottomDashedScissorsDefinition"))
+    val ScissorsSquareDashedBottomDefinition get() = LucideIcons.All.SquareBottomDashedScissorsDefinition
+    @Deprecated("Renamed to SquareBottomDashedScissors", ReplaceWith("SquareBottomDashedScissors"))
+    val ScissorsSquareDashedBottom: ImageVector @Composable get() = LucideIcons.All.SquareBottomDashedScissors
+    
+    @Deprecated("Renamed to SquareAxisVertical", ReplaceWith("SquareAxisVerticalDefinition"))
+    val SplitSquareHorizontalDefinition get() = LucideIcons.All.SquareAxisVerticalDefinition
+    @Deprecated("Renamed to SquareAxisVertical", ReplaceWith("SquareAxisVertical"))
+    val SplitSquareHorizontal: ImageVector @Composable get() = LucideIcons.All.SquareAxisVertical
+    
+    @Deprecated("Renamed to SquareAxisHorizontal", ReplaceWith("SquareAxisHorizontalDefinition"))
+    val SplitSquareVerticalDefinition get() = LucideIcons.All.SquareAxisHorizontalDefinition
+    @Deprecated("Renamed to SquareAxisHorizontal", ReplaceWith("SquareAxisHorizontal"))
+    val SplitSquareVertical: ImageVector @Composable get() = LucideIcons.All.SquareAxisHorizontal
+    
+    @Deprecated("Renamed to SquareAxisDashedVertical", ReplaceWith("SquareAxisDashedVerticalDefinition"))
+    val SquareCenterlineDashedHorizontalDefinition get() = LucideIcons.All.SquareAxisDashedVerticalDefinition
+    @Deprecated("Renamed to SquareAxisDashedVertical", ReplaceWith("SquareAxisDashedVertical"))
+    val SquareCenterlineDashedHorizontal: ImageVector @Composable get() = LucideIcons.All.SquareAxisDashedVertical
+    
+    @Deprecated("Renamed to SquareAxisDashedHorizontal", ReplaceWith("SquareAxisDashedHorizontalDefinition"))
+    val SquareCenterlineDashedVerticalDefinition get() = LucideIcons.All.SquareAxisDashedHorizontalDefinition
+    @Deprecated("Renamed to SquareAxisDashedHorizontal", ReplaceWith("SquareAxisDashedHorizontal"))
+    val SquareCenterlineDashedVertical: ImageVector @Composable get() = LucideIcons.All.SquareAxisDashedHorizontal
+    
+    @Deprecated("Renamed to SquareAxisVertical", ReplaceWith("SquareAxisVerticalDefinition"))
+    val SquareSplitHorizontalDefinition get() = LucideIcons.All.SquareAxisVerticalDefinition
+    @Deprecated("Renamed to SquareAxisVertical", ReplaceWith("SquareAxisVertical"))
+    val SquareSplitHorizontal: ImageVector @Composable get() = LucideIcons.All.SquareAxisVertical
+    
+    @Deprecated("Renamed to SquareAxisHorizontal", ReplaceWith("SquareAxisHorizontalDefinition"))
+    val SquareSplitVerticalDefinition get() = LucideIcons.All.SquareAxisHorizontalDefinition
+    @Deprecated("Renamed to SquareAxisHorizontal", ReplaceWith("SquareAxisHorizontal"))
+    val SquareSplitVertical: ImageVector @Composable get() = LucideIcons.All.SquareAxisHorizontal
+    
+    @Deprecated("Renamed to Columns3Cog", ReplaceWith("Columns3CogDefinition"))
+    val TableConfigDefinition get() = LucideIcons.All.Columns3CogDefinition
+    @Deprecated("Renamed to Columns3Cog", ReplaceWith("Columns3Cog"))
+    val TableConfig: ImageVector @Composable get() = LucideIcons.All.Columns3Cog
+    
+    @Deprecated("Renamed to CaretsToAxisDashedHorizontal", ReplaceWith("CaretsToAxisDashedHorizontalDefinition"))
+    val TrianglesCenterlineDashedHorizontalDefinition get() = LucideIcons.All.CaretsToAxisDashedHorizontalDefinition
+    @Deprecated("Renamed to CaretsToAxisDashedHorizontal", ReplaceWith("CaretsToAxisDashedHorizontal"))
+    val TrianglesCenterlineDashedHorizontal: ImageVector @Composable get() = LucideIcons.All.CaretsToAxisDashedHorizontal
+    
+    @Deprecated("Renamed to CaretsToAxisDashedVertical", ReplaceWith("CaretsToAxisDashedVerticalDefinition"))
+    val TrianglesCenterlineDashedVerticalDefinition get() = LucideIcons.All.CaretsToAxisDashedVerticalDefinition
+    @Deprecated("Renamed to CaretsToAxisDashedVertical", ReplaceWith("CaretsToAxisDashedVertical"))
+    val TrianglesCenterlineDashedVertical: ImageVector @Composable get() = LucideIcons.All.CaretsToAxisDashedVertical
+    
+    @Deprecated("Renamed to WandSparkles", ReplaceWith("WandSparklesDefinition"))
+    val Wand2Definition get() = LucideIcons.All.WandSparklesDefinition
+    @Deprecated("Renamed to WandSparkles", ReplaceWith("WandSparkles"))
+    val Wand2: ImageVector @Composable get() = LucideIcons.All.WandSparkles
+    
 }

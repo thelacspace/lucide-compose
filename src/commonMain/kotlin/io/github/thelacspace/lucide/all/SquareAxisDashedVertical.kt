@@ -47,3 +47,21 @@ public val LucideIcons.All.SquareAxisDashedVerticalDefinition: LucideIconDefinit
 
 public val LucideIcons.All.SquareAxisDashedVertical: ImageVector
     @Composable get() = SquareAxisDashedVerticalDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareAxisDashedVertical", ReplaceWith("SquareAxisDashedVerticalDefinition", "io.github.thelacspace.lucide.all.SquareAxisDashedVerticalDefinition"))
+public val LucideIcons.All.FlipHorizontalDefinition: LucideIconDefinition
+    get() = SquareAxisDashedVerticalDefinition
+
+@Deprecated("Renamed to SquareAxisDashedVertical", ReplaceWith("SquareAxisDashedVertical", "io.github.thelacspace.lucide.all.SquareAxisDashedVertical"))
+public val LucideIcons.All.FlipHorizontal: ImageVector
+    @Composable get() = SquareAxisDashedVertical
+
+
+@Deprecated("Renamed to SquareAxisDashedVertical", ReplaceWith("SquareAxisDashedVerticalDefinition", "io.github.thelacspace.lucide.all.SquareAxisDashedVerticalDefinition"))
+public val LucideIcons.All.SquareCenterlineDashedHorizontalDefinition: LucideIconDefinition
+    get() = SquareAxisDashedVerticalDefinition
+
+@Deprecated("Renamed to SquareAxisDashedVertical", ReplaceWith("SquareAxisDashedVertical", "io.github.thelacspace.lucide.all.SquareAxisDashedVertical"))
+public val LucideIcons.All.SquareCenterlineDashedHorizontal: ImageVector
+    @Composable get() = SquareAxisDashedVertical

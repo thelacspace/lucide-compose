@@ -51,3 +51,12 @@ public val LucideIcons.All.TramFrontDefinition: LucideIconDefinition
 
 public val LucideIcons.All.TramFront: ImageVector
     @Composable get() = TramFrontDefinition.asImageVector()
+
+
+@Deprecated("Renamed to TramFront", ReplaceWith("TramFrontDefinition", "io.github.thelacspace.lucide.all.TramFrontDefinition"))
+public val LucideIcons.All.TrainDefinition: LucideIconDefinition
+    get() = TramFrontDefinition
+
+@Deprecated("Renamed to TramFront", ReplaceWith("TramFront", "io.github.thelacspace.lucide.all.TramFront"))
+public val LucideIcons.All.Train: ImageVector
+    @Composable get() = TramFront

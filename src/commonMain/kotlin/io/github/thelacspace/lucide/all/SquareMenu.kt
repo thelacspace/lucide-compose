@@ -39,3 +39,12 @@ public val LucideIcons.All.SquareMenuDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareMenu: ImageVector
     @Composable get() = SquareMenuDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareMenu", ReplaceWith("SquareMenuDefinition", "io.github.thelacspace.lucide.all.SquareMenuDefinition"))
+public val LucideIcons.All.MenuSquareDefinition: LucideIconDefinition
+    get() = SquareMenuDefinition
+
+@Deprecated("Renamed to SquareMenu", ReplaceWith("SquareMenu", "io.github.thelacspace.lucide.all.SquareMenu"))
+public val LucideIcons.All.MenuSquare: ImageVector
+    @Composable get() = SquareMenu

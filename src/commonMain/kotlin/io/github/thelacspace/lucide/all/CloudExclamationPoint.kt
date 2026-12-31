@@ -30,3 +30,12 @@ public val LucideIcons.All.CloudExclamationPointDefinition: LucideIconDefinition
 
 public val LucideIcons.All.CloudExclamationPoint: ImageVector
     @Composable get() = CloudExclamationPointDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CloudExclamationPoint", ReplaceWith("CloudExclamationPointDefinition", "io.github.thelacspace.lucide.all.CloudExclamationPointDefinition"))
+public val LucideIcons.All.CloudAlertDefinition: LucideIconDefinition
+    get() = CloudExclamationPointDefinition
+
+@Deprecated("Renamed to CloudExclamationPoint", ReplaceWith("CloudExclamationPoint", "io.github.thelacspace.lucide.all.CloudExclamationPoint"))
+public val LucideIcons.All.CloudAlert: ImageVector
+    @Composable get() = CloudExclamationPoint

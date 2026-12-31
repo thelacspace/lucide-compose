@@ -400,4 +400,105 @@ object LucideIconsAccount {
     val WrenchOffDefinition get() = LucideIcons.All.WrenchOffDefinition
     val WrenchOff: ImageVector @Composable get() = LucideIcons.All.WrenchOff
     
+    
+    @Deprecated("Renamed to BadgeExclamationPoint", ReplaceWith("BadgeExclamationPointDefinition"))
+    val BadgeAlertDefinition get() = LucideIcons.All.BadgeExclamationPointDefinition
+    @Deprecated("Renamed to BadgeExclamationPoint", ReplaceWith("BadgeExclamationPoint"))
+    val BadgeAlert: ImageVector @Composable get() = LucideIcons.All.BadgeExclamationPoint
+    
+    @Deprecated("Renamed to BuildingComplex", ReplaceWith("BuildingComplexDefinition"))
+    val Building2Definition get() = LucideIcons.All.BuildingComplexDefinition
+    @Deprecated("Renamed to BuildingComplex", ReplaceWith("BuildingComplex"))
+    val Building2: ImageVector @Composable get() = LucideIcons.All.BuildingComplex
+    
+    @Deprecated("Renamed to ContactRound", ReplaceWith("ContactRoundDefinition"))
+    val Contact2Definition get() = LucideIcons.All.ContactRoundDefinition
+    @Deprecated("Renamed to ContactRound", ReplaceWith("ContactRound"))
+    val Contact2: ImageVector @Composable get() = LucideIcons.All.ContactRound
+    
+    @Deprecated("Renamed to FingerprintPattern", ReplaceWith("FingerprintPatternDefinition"))
+    val FingerprintDefinition get() = LucideIcons.All.FingerprintPatternDefinition
+    @Deprecated("Renamed to FingerprintPattern", ReplaceWith("FingerprintPattern"))
+    val Fingerprint: ImageVector @Composable get() = LucideIcons.All.FingerprintPattern
+    
+    @Deprecated("Renamed to ShieldExclamationPoint", ReplaceWith("ShieldExclamationPointDefinition"))
+    val ShieldAlertDefinition get() = LucideIcons.All.ShieldExclamationPointDefinition
+    @Deprecated("Renamed to ShieldExclamationPoint", ReplaceWith("ShieldExclamationPoint"))
+    val ShieldAlert: ImageVector @Composable get() = LucideIcons.All.ShieldExclamationPoint
+    
+    @Deprecated("Renamed to ShieldX", ReplaceWith("ShieldXDefinition"))
+    val ShieldCloseDefinition get() = LucideIcons.All.ShieldXDefinition
+    @Deprecated("Renamed to ShieldX", ReplaceWith("ShieldX"))
+    val ShieldClose: ImageVector @Composable get() = LucideIcons.All.ShieldX
+    
+    @Deprecated("Renamed to ShieldQuestionMark", ReplaceWith("ShieldQuestionMarkDefinition"))
+    val ShieldQuestionDefinition get() = LucideIcons.All.ShieldQuestionMarkDefinition
+    @Deprecated("Renamed to ShieldQuestionMark", ReplaceWith("ShieldQuestionMark"))
+    val ShieldQuestion: ImageVector @Composable get() = LucideIcons.All.ShieldQuestionMark
+    
+    @Deprecated("Renamed to SlidersVertical", ReplaceWith("SlidersVerticalDefinition"))
+    val SlidersDefinition get() = LucideIcons.All.SlidersVerticalDefinition
+    @Deprecated("Renamed to SlidersVertical", ReplaceWith("SlidersVertical"))
+    val Sliders: ImageVector @Composable get() = LucideIcons.All.SlidersVertical
+    
+    @Deprecated("Renamed to UserRound", ReplaceWith("UserRoundDefinition"))
+    val User2Definition get() = LucideIcons.All.UserRoundDefinition
+    @Deprecated("Renamed to UserRound", ReplaceWith("UserRound"))
+    val User2: ImageVector @Composable get() = LucideIcons.All.UserRound
+    
+    @Deprecated("Renamed to UserRoundCheck", ReplaceWith("UserRoundCheckDefinition"))
+    val UserCheck2Definition get() = LucideIcons.All.UserRoundCheckDefinition
+    @Deprecated("Renamed to UserRoundCheck", ReplaceWith("UserRoundCheck"))
+    val UserCheck2: ImageVector @Composable get() = LucideIcons.All.UserRoundCheck
+    
+    @Deprecated("Renamed to CircleUser", ReplaceWith("CircleUserDefinition"))
+    val UserCircleDefinition get() = LucideIcons.All.CircleUserDefinition
+    @Deprecated("Renamed to CircleUser", ReplaceWith("CircleUser"))
+    val UserCircle: ImageVector @Composable get() = LucideIcons.All.CircleUser
+    
+    @Deprecated("Renamed to CircleUserRound", ReplaceWith("CircleUserRoundDefinition"))
+    val UserCircle2Definition get() = LucideIcons.All.CircleUserRoundDefinition
+    @Deprecated("Renamed to CircleUserRound", ReplaceWith("CircleUserRound"))
+    val UserCircle2: ImageVector @Composable get() = LucideIcons.All.CircleUserRound
+    
+    @Deprecated("Renamed to UserRoundCog", ReplaceWith("UserRoundCogDefinition"))
+    val UserCog2Definition get() = LucideIcons.All.UserRoundCogDefinition
+    @Deprecated("Renamed to UserRoundCog", ReplaceWith("UserRoundCog"))
+    val UserCog2: ImageVector @Composable get() = LucideIcons.All.UserRoundCog
+    
+    @Deprecated("Renamed to UserRoundMinus", ReplaceWith("UserRoundMinusDefinition"))
+    val UserMinus2Definition get() = LucideIcons.All.UserRoundMinusDefinition
+    @Deprecated("Renamed to UserRoundMinus", ReplaceWith("UserRoundMinus"))
+    val UserMinus2: ImageVector @Composable get() = LucideIcons.All.UserRoundMinus
+    
+    @Deprecated("Renamed to UserRoundPlus", ReplaceWith("UserRoundPlusDefinition"))
+    val UserPlus2Definition get() = LucideIcons.All.UserRoundPlusDefinition
+    @Deprecated("Renamed to UserRoundPlus", ReplaceWith("UserRoundPlus"))
+    val UserPlus2: ImageVector @Composable get() = LucideIcons.All.UserRoundPlus
+    
+    @Deprecated("Renamed to SquareUser", ReplaceWith("SquareUserDefinition"))
+    val UserSquareDefinition get() = LucideIcons.All.SquareUserDefinition
+    @Deprecated("Renamed to SquareUser", ReplaceWith("SquareUser"))
+    val UserSquare: ImageVector @Composable get() = LucideIcons.All.SquareUser
+    
+    @Deprecated("Renamed to SquareUserRound", ReplaceWith("SquareUserRoundDefinition"))
+    val UserSquare2Definition get() = LucideIcons.All.SquareUserRoundDefinition
+    @Deprecated("Renamed to SquareUserRound", ReplaceWith("SquareUserRound"))
+    val UserSquare2: ImageVector @Composable get() = LucideIcons.All.SquareUserRound
+    
+    @Deprecated("Renamed to UserRoundX", ReplaceWith("UserRoundXDefinition"))
+    val UserX2Definition get() = LucideIcons.All.UserRoundXDefinition
+    @Deprecated("Renamed to UserRoundX", ReplaceWith("UserRoundX"))
+    val UserX2: ImageVector @Composable get() = LucideIcons.All.UserRoundX
+    
+    @Deprecated("Renamed to UsersRound", ReplaceWith("UsersRoundDefinition"))
+    val Users2Definition get() = LucideIcons.All.UsersRoundDefinition
+    @Deprecated("Renamed to UsersRound", ReplaceWith("UsersRound"))
+    val Users2: ImageVector @Composable get() = LucideIcons.All.UsersRound
+    
+    @Deprecated("Renamed to WalletMinimal", ReplaceWith("WalletMinimalDefinition"))
+    val Wallet2Definition get() = LucideIcons.All.WalletMinimalDefinition
+    @Deprecated("Renamed to WalletMinimal", ReplaceWith("WalletMinimal"))
+    val Wallet2: ImageVector @Composable get() = LucideIcons.All.WalletMinimal
+    
 }

@@ -46,3 +46,12 @@ public val LucideIcons.All.ChartScatterDefinition: LucideIconDefinition
 
 public val LucideIcons.All.ChartScatter: ImageVector
     @Composable get() = ChartScatterDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ChartScatter", ReplaceWith("ChartScatterDefinition", "io.github.thelacspace.lucide.all.ChartScatterDefinition"))
+public val LucideIcons.All.ScatterChartDefinition: LucideIconDefinition
+    get() = ChartScatterDefinition
+
+@Deprecated("Renamed to ChartScatter", ReplaceWith("ChartScatter", "io.github.thelacspace.lucide.all.ChartScatter"))
+public val LucideIcons.All.ScatterChart: ImageVector
+    @Composable get() = ChartScatter

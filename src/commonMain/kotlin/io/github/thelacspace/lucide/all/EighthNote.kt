@@ -26,3 +26,12 @@ public val LucideIcons.All.EighthNoteDefinition: LucideIconDefinition
 
 public val LucideIcons.All.EighthNote: ImageVector
     @Composable get() = EighthNoteDefinition.asImageVector()
+
+
+@Deprecated("Renamed to EighthNote", ReplaceWith("EighthNoteDefinition", "io.github.thelacspace.lucide.all.EighthNoteDefinition"))
+public val LucideIcons.All.Music2Definition: LucideIconDefinition
+    get() = EighthNoteDefinition
+
+@Deprecated("Renamed to EighthNote", ReplaceWith("EighthNote", "io.github.thelacspace.lucide.all.EighthNote"))
+public val LucideIcons.All.Music2: ImageVector
+    @Composable get() = EighthNote

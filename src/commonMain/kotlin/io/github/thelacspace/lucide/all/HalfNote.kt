@@ -24,3 +24,12 @@ public val LucideIcons.All.HalfNoteDefinition: LucideIconDefinition
 
 public val LucideIcons.All.HalfNote: ImageVector
     @Composable get() = HalfNoteDefinition.asImageVector()
+
+
+@Deprecated("Renamed to HalfNote", ReplaceWith("HalfNoteDefinition", "io.github.thelacspace.lucide.all.HalfNoteDefinition"))
+public val LucideIcons.All.Music3Definition: LucideIconDefinition
+    get() = HalfNoteDefinition
+
+@Deprecated("Renamed to HalfNote", ReplaceWith("HalfNote", "io.github.thelacspace.lucide.all.HalfNote"))
+public val LucideIcons.All.Music3: ImageVector
+    @Composable get() = HalfNote

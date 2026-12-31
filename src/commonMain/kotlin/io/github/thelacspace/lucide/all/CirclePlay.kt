@@ -29,3 +29,12 @@ public val LucideIcons.All.CirclePlayDefinition: LucideIconDefinition
 
 public val LucideIcons.All.CirclePlay: ImageVector
     @Composable get() = CirclePlayDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CirclePlay", ReplaceWith("CirclePlayDefinition", "io.github.thelacspace.lucide.all.CirclePlayDefinition"))
+public val LucideIcons.All.PlayCircleDefinition: LucideIconDefinition
+    get() = CirclePlayDefinition
+
+@Deprecated("Renamed to CirclePlay", ReplaceWith("CirclePlay", "io.github.thelacspace.lucide.all.CirclePlay"))
+public val LucideIcons.All.PlayCircle: ImageVector
+    @Composable get() = CirclePlay
