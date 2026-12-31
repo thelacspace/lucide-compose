@@ -45,10 +45,10 @@ public val LucideIcons.All.BatteryExclamationPoint: ImageVector
     @Composable get() = BatteryExclamationPointDefinition.asImageVector()
 
 
-@Deprecated("Renamed to BatteryExclamationPoint", ReplaceWith("BatteryExclamationPointDefinition", "io.github.thelacspace.lucide.all.BatteryExclamationPointDefinition"))
+@Deprecated("Renamed to BatteryExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BatteryExclamationPointDefinition", "io.github.thelacspace.lucide.all.BatteryExclamationPointDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.BatteryWarningDefinition: LucideIconDefinition
     get() = BatteryExclamationPointDefinition
 
-@Deprecated("Renamed to BatteryExclamationPoint", ReplaceWith("BatteryExclamationPoint", "io.github.thelacspace.lucide.all.BatteryExclamationPoint"))
+@Deprecated("Renamed to BatteryExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BatteryExclamationPoint", "io.github.thelacspace.lucide.all.BatteryExclamationPoint"), DeprecationLevel.WARNING)
 public val LucideIcons.All.BatteryWarning: ImageVector
     @Composable get() = BatteryExclamationPoint

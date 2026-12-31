@@ -647,229 +647,229 @@ object LucideIconsLayout {
     val ZoomOut: ImageVector @Composable get() = LucideIcons.All.ZoomOut
     
     
-    @Deprecated("Renamed to ArrowDownAZ", ReplaceWith("ArrowDownAZDefinition"))
+    @Deprecated("Renamed to ArrowDownAZ. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowDownAZDefinition"), DeprecationLevel.WARNING)
     val ArrowDownAzDefinition get() = LucideIcons.All.ArrowDownAZDefinition
-    @Deprecated("Renamed to ArrowDownAZ", ReplaceWith("ArrowDownAZ"))
+    @Deprecated("Renamed to ArrowDownAZ. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowDownAZ"), DeprecationLevel.WARNING)
     val ArrowDownAz: ImageVector @Composable get() = LucideIcons.All.ArrowDownAZ
     
-    @Deprecated("Renamed to ArrowDownZA", ReplaceWith("ArrowDownZADefinition"))
+    @Deprecated("Renamed to ArrowDownZA. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowDownZADefinition"), DeprecationLevel.WARNING)
     val ArrowDownZaDefinition get() = LucideIcons.All.ArrowDownZADefinition
-    @Deprecated("Renamed to ArrowDownZA", ReplaceWith("ArrowDownZA"))
+    @Deprecated("Renamed to ArrowDownZA. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowDownZA"), DeprecationLevel.WARNING)
     val ArrowDownZa: ImageVector @Composable get() = LucideIcons.All.ArrowDownZA
     
-    @Deprecated("Renamed to ArrowUpAZ", ReplaceWith("ArrowUpAZDefinition"))
+    @Deprecated("Renamed to ArrowUpAZ. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowUpAZDefinition"), DeprecationLevel.WARNING)
     val ArrowUpAzDefinition get() = LucideIcons.All.ArrowUpAZDefinition
-    @Deprecated("Renamed to ArrowUpAZ", ReplaceWith("ArrowUpAZ"))
+    @Deprecated("Renamed to ArrowUpAZ. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowUpAZ"), DeprecationLevel.WARNING)
     val ArrowUpAz: ImageVector @Composable get() = LucideIcons.All.ArrowUpAZ
     
-    @Deprecated("Renamed to ArrowUpZA", ReplaceWith("ArrowUpZADefinition"))
+    @Deprecated("Renamed to ArrowUpZA. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowUpZADefinition"), DeprecationLevel.WARNING)
     val ArrowUpZaDefinition get() = LucideIcons.All.ArrowUpZADefinition
-    @Deprecated("Renamed to ArrowUpZA", ReplaceWith("ArrowUpZA"))
+    @Deprecated("Renamed to ArrowUpZA. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowUpZA"), DeprecationLevel.WARNING)
     val ArrowUpZa: ImageVector @Composable get() = LucideIcons.All.ArrowUpZA
     
-    @Deprecated("Renamed to BetweenHorizontalEnd", ReplaceWith("BetweenHorizontalEndDefinition"))
+    @Deprecated("Renamed to BetweenHorizontalEnd. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BetweenHorizontalEndDefinition"), DeprecationLevel.WARNING)
     val BetweenHorizonalEndDefinition get() = LucideIcons.All.BetweenHorizontalEndDefinition
-    @Deprecated("Renamed to BetweenHorizontalEnd", ReplaceWith("BetweenHorizontalEnd"))
+    @Deprecated("Renamed to BetweenHorizontalEnd. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BetweenHorizontalEnd"), DeprecationLevel.WARNING)
     val BetweenHorizonalEnd: ImageVector @Composable get() = LucideIcons.All.BetweenHorizontalEnd
     
-    @Deprecated("Renamed to BetweenHorizontalStart", ReplaceWith("BetweenHorizontalStartDefinition"))
+    @Deprecated("Renamed to BetweenHorizontalStart. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BetweenHorizontalStartDefinition"), DeprecationLevel.WARNING)
     val BetweenHorizonalStartDefinition get() = LucideIcons.All.BetweenHorizontalStartDefinition
-    @Deprecated("Renamed to BetweenHorizontalStart", ReplaceWith("BetweenHorizontalStart"))
+    @Deprecated("Renamed to BetweenHorizontalStart. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BetweenHorizontalStart"), DeprecationLevel.WARNING)
     val BetweenHorizonalStart: ImageVector @Composable get() = LucideIcons.All.BetweenHorizontalStart
     
-    @Deprecated("Renamed to Columns2", ReplaceWith("Columns2Definition"))
+    @Deprecated("Renamed to Columns2. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Columns2Definition"), DeprecationLevel.WARNING)
     val ColumnsDefinition get() = LucideIcons.All.Columns2Definition
-    @Deprecated("Renamed to Columns2", ReplaceWith("Columns2"))
+    @Deprecated("Renamed to Columns2. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Columns2"), DeprecationLevel.WARNING)
     val Columns: ImageVector @Composable get() = LucideIcons.All.Columns2
     
-    @Deprecated("Renamed to Columns3Cog", ReplaceWith("Columns3CogDefinition"))
+    @Deprecated("Renamed to Columns3Cog. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Columns3CogDefinition"), DeprecationLevel.WARNING)
     val ColumnsSettingsDefinition get() = LucideIcons.All.Columns3CogDefinition
-    @Deprecated("Renamed to Columns3Cog", ReplaceWith("Columns3Cog"))
+    @Deprecated("Renamed to Columns3Cog. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Columns3Cog"), DeprecationLevel.WARNING)
     val ColumnsSettings: ImageVector @Composable get() = LucideIcons.All.Columns3Cog
     
-    @Deprecated("Renamed to Funnel", ReplaceWith("FunnelDefinition"))
+    @Deprecated("Renamed to Funnel. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FunnelDefinition"), DeprecationLevel.WARNING)
     val FilterDefinition get() = LucideIcons.All.FunnelDefinition
-    @Deprecated("Renamed to Funnel", ReplaceWith("Funnel"))
+    @Deprecated("Renamed to Funnel. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Funnel"), DeprecationLevel.WARNING)
     val Filter: ImageVector @Composable get() = LucideIcons.All.Funnel
     
-    @Deprecated("Renamed to FunnelX", ReplaceWith("FunnelXDefinition"))
+    @Deprecated("Renamed to FunnelX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FunnelXDefinition"), DeprecationLevel.WARNING)
     val FilterXDefinition get() = LucideIcons.All.FunnelXDefinition
-    @Deprecated("Renamed to FunnelX", ReplaceWith("FunnelX"))
+    @Deprecated("Renamed to FunnelX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FunnelX"), DeprecationLevel.WARNING)
     val FilterX: ImageVector @Composable get() = LucideIcons.All.FunnelX
     
-    @Deprecated("Renamed to ArrowsToAxisDashedVertical", ReplaceWith("ArrowsToAxisDashedVerticalDefinition"))
+    @Deprecated("Renamed to ArrowsToAxisDashedVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowsToAxisDashedVerticalDefinition"), DeprecationLevel.WARNING)
     val FoldHorizontalDefinition get() = LucideIcons.All.ArrowsToAxisDashedVerticalDefinition
-    @Deprecated("Renamed to ArrowsToAxisDashedVertical", ReplaceWith("ArrowsToAxisDashedVertical"))
+    @Deprecated("Renamed to ArrowsToAxisDashedVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowsToAxisDashedVertical"), DeprecationLevel.WARNING)
     val FoldHorizontal: ImageVector @Composable get() = LucideIcons.All.ArrowsToAxisDashedVertical
     
-    @Deprecated("Renamed to ArrowsToAxisDashedHorizontal", ReplaceWith("ArrowsToAxisDashedHorizontalDefinition"))
+    @Deprecated("Renamed to ArrowsToAxisDashedHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowsToAxisDashedHorizontalDefinition"), DeprecationLevel.WARNING)
     val FoldVerticalDefinition get() = LucideIcons.All.ArrowsToAxisDashedHorizontalDefinition
-    @Deprecated("Renamed to ArrowsToAxisDashedHorizontal", ReplaceWith("ArrowsToAxisDashedHorizontal"))
+    @Deprecated("Renamed to ArrowsToAxisDashedHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowsToAxisDashedHorizontal"), DeprecationLevel.WARNING)
     val FoldVertical: ImageVector @Composable get() = LucideIcons.All.ArrowsToAxisDashedHorizontal
     
-    @Deprecated("Renamed to HandGrab", ReplaceWith("HandGrabDefinition"))
+    @Deprecated("Renamed to HandGrab. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("HandGrabDefinition"), DeprecationLevel.WARNING)
     val GrabDefinition get() = LucideIcons.All.HandGrabDefinition
-    @Deprecated("Renamed to HandGrab", ReplaceWith("HandGrab"))
+    @Deprecated("Renamed to HandGrab. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("HandGrab"), DeprecationLevel.WARNING)
     val Grab: ImageVector @Composable get() = LucideIcons.All.HandGrab
     
-    @Deprecated("Renamed to Grid3x3", ReplaceWith("Grid3x3Definition"))
+    @Deprecated("Renamed to Grid3x3. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid3x3Definition"), DeprecationLevel.WARNING)
     val GridDefinition get() = LucideIcons.All.Grid3x3Definition
-    @Deprecated("Renamed to Grid3x3", ReplaceWith("Grid3x3"))
+    @Deprecated("Renamed to Grid3x3. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid3x3"), DeprecationLevel.WARNING)
     val Grid: ImageVector @Composable get() = LucideIcons.All.Grid3x3
     
-    @Deprecated("Renamed to Grid2x2", ReplaceWith("Grid2x2Definition"))
+    @Deprecated("Renamed to Grid2x2. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid2x2Definition"), DeprecationLevel.WARNING)
     val Grid2X2Definition get() = LucideIcons.All.Grid2x2Definition
-    @Deprecated("Renamed to Grid2x2", ReplaceWith("Grid2x2"))
+    @Deprecated("Renamed to Grid2x2. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid2x2"), DeprecationLevel.WARNING)
     val Grid2X2: ImageVector @Composable get() = LucideIcons.All.Grid2x2
     
-    @Deprecated("Renamed to Grid2x2Check", ReplaceWith("Grid2x2CheckDefinition"))
+    @Deprecated("Renamed to Grid2x2Check. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid2x2CheckDefinition"), DeprecationLevel.WARNING)
     val Grid2X2CheckDefinition get() = LucideIcons.All.Grid2x2CheckDefinition
-    @Deprecated("Renamed to Grid2x2Check", ReplaceWith("Grid2x2Check"))
+    @Deprecated("Renamed to Grid2x2Check. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid2x2Check"), DeprecationLevel.WARNING)
     val Grid2X2Check: ImageVector @Composable get() = LucideIcons.All.Grid2x2Check
     
-    @Deprecated("Renamed to Grid2x2Plus", ReplaceWith("Grid2x2PlusDefinition"))
+    @Deprecated("Renamed to Grid2x2Plus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid2x2PlusDefinition"), DeprecationLevel.WARNING)
     val Grid2X2PlusDefinition get() = LucideIcons.All.Grid2x2PlusDefinition
-    @Deprecated("Renamed to Grid2x2Plus", ReplaceWith("Grid2x2Plus"))
+    @Deprecated("Renamed to Grid2x2Plus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid2x2Plus"), DeprecationLevel.WARNING)
     val Grid2X2Plus: ImageVector @Composable get() = LucideIcons.All.Grid2x2Plus
     
-    @Deprecated("Renamed to Grid2x2X", ReplaceWith("Grid2x2XDefinition"))
+    @Deprecated("Renamed to Grid2x2X. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid2x2XDefinition"), DeprecationLevel.WARNING)
     val Grid2X2XDefinition get() = LucideIcons.All.Grid2x2XDefinition
-    @Deprecated("Renamed to Grid2x2X", ReplaceWith("Grid2x2X"))
+    @Deprecated("Renamed to Grid2x2X. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid2x2X"), DeprecationLevel.WARNING)
     val Grid2X2X: ImageVector @Composable get() = LucideIcons.All.Grid2x2X
     
-    @Deprecated("Renamed to Grid3x2", ReplaceWith("Grid3x2Definition"))
+    @Deprecated("Renamed to Grid3x2. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid3x2Definition"), DeprecationLevel.WARNING)
     val Grid3X2Definition get() = LucideIcons.All.Grid3x2Definition
-    @Deprecated("Renamed to Grid3x2", ReplaceWith("Grid3x2"))
+    @Deprecated("Renamed to Grid3x2. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid3x2"), DeprecationLevel.WARNING)
     val Grid3X2: ImageVector @Composable get() = LucideIcons.All.Grid3x2
     
-    @Deprecated("Renamed to Grid3x3", ReplaceWith("Grid3x3Definition"))
+    @Deprecated("Renamed to Grid3x3. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid3x3Definition"), DeprecationLevel.WARNING)
     val Grid3X3Definition get() = LucideIcons.All.Grid3x3Definition
-    @Deprecated("Renamed to Grid3x3", ReplaceWith("Grid3x3"))
+    @Deprecated("Renamed to Grid3x3. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid3x3"), DeprecationLevel.WARNING)
     val Grid3X3: ImageVector @Composable get() = LucideIcons.All.Grid3x3
     
-    @Deprecated("Renamed to Grid3x3Off", ReplaceWith("Grid3x3OffDefinition"))
+    @Deprecated("Renamed to Grid3x3Off. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid3x3OffDefinition"), DeprecationLevel.WARNING)
     val Grid3X3OffDefinition get() = LucideIcons.All.Grid3x3OffDefinition
-    @Deprecated("Renamed to Grid3x3Off", ReplaceWith("Grid3x3Off"))
+    @Deprecated("Renamed to Grid3x3Off. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid3x3Off"), DeprecationLevel.WARNING)
     val Grid3X3Off: ImageVector @Composable get() = LucideIcons.All.Grid3x3Off
     
-    @Deprecated("Renamed to Layers", ReplaceWith("LayersDefinition"))
+    @Deprecated("Renamed to Layers. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LayersDefinition"), DeprecationLevel.WARNING)
     val Layers3Definition get() = LucideIcons.All.LayersDefinition
-    @Deprecated("Renamed to Layers", ReplaceWith("Layers"))
+    @Deprecated("Renamed to Layers. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Layers"), DeprecationLevel.WARNING)
     val Layers3: ImageVector @Composable get() = LucideIcons.All.Layers
     
-    @Deprecated("Renamed to PanelsTopLeft", ReplaceWith("PanelsTopLeftDefinition"))
+    @Deprecated("Renamed to PanelsTopLeft. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelsTopLeftDefinition"), DeprecationLevel.WARNING)
     val LayoutDefinition get() = LucideIcons.All.PanelsTopLeftDefinition
-    @Deprecated("Renamed to PanelsTopLeft", ReplaceWith("PanelsTopLeft"))
+    @Deprecated("Renamed to PanelsTopLeft. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelsTopLeft"), DeprecationLevel.WARNING)
     val Layout: ImageVector @Composable get() = LucideIcons.All.PanelsTopLeft
     
-    @Deprecated("Renamed to SquareMenu", ReplaceWith("SquareMenuDefinition"))
+    @Deprecated("Renamed to SquareMenu. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareMenuDefinition"), DeprecationLevel.WARNING)
     val MenuSquareDefinition get() = LucideIcons.All.SquareMenuDefinition
-    @Deprecated("Renamed to SquareMenu", ReplaceWith("SquareMenu"))
+    @Deprecated("Renamed to SquareMenu. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareMenu"), DeprecationLevel.WARNING)
     val MenuSquare: ImageVector @Composable get() = LucideIcons.All.SquareMenu
     
-    @Deprecated("Renamed to Ellipsis", ReplaceWith("EllipsisDefinition"))
+    @Deprecated("Renamed to Ellipsis. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("EllipsisDefinition"), DeprecationLevel.WARNING)
     val MoreHorizontalDefinition get() = LucideIcons.All.EllipsisDefinition
-    @Deprecated("Renamed to Ellipsis", ReplaceWith("Ellipsis"))
+    @Deprecated("Renamed to Ellipsis. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Ellipsis"), DeprecationLevel.WARNING)
     val MoreHorizontal: ImageVector @Composable get() = LucideIcons.All.Ellipsis
     
-    @Deprecated("Renamed to EllipsisVertical", ReplaceWith("EllipsisVerticalDefinition"))
+    @Deprecated("Renamed to EllipsisVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("EllipsisVerticalDefinition"), DeprecationLevel.WARNING)
     val MoreVerticalDefinition get() = LucideIcons.All.EllipsisVerticalDefinition
-    @Deprecated("Renamed to EllipsisVertical", ReplaceWith("EllipsisVertical"))
+    @Deprecated("Renamed to EllipsisVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("EllipsisVertical"), DeprecationLevel.WARNING)
     val MoreVertical: ImageVector @Composable get() = LucideIcons.All.EllipsisVertical
     
-    @Deprecated("Renamed to PanelBottomDashed", ReplaceWith("PanelBottomDashedDefinition"))
+    @Deprecated("Renamed to PanelBottomDashed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelBottomDashedDefinition"), DeprecationLevel.WARNING)
     val PanelBottomInactiveDefinition get() = LucideIcons.All.PanelBottomDashedDefinition
-    @Deprecated("Renamed to PanelBottomDashed", ReplaceWith("PanelBottomDashed"))
+    @Deprecated("Renamed to PanelBottomDashed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelBottomDashed"), DeprecationLevel.WARNING)
     val PanelBottomInactive: ImageVector @Composable get() = LucideIcons.All.PanelBottomDashed
     
-    @Deprecated("Renamed to PanelLeftDashed", ReplaceWith("PanelLeftDashedDefinition"))
+    @Deprecated("Renamed to PanelLeftDashed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelLeftDashedDefinition"), DeprecationLevel.WARNING)
     val PanelLeftInactiveDefinition get() = LucideIcons.All.PanelLeftDashedDefinition
-    @Deprecated("Renamed to PanelLeftDashed", ReplaceWith("PanelLeftDashed"))
+    @Deprecated("Renamed to PanelLeftDashed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelLeftDashed"), DeprecationLevel.WARNING)
     val PanelLeftInactive: ImageVector @Composable get() = LucideIcons.All.PanelLeftDashed
     
-    @Deprecated("Renamed to PanelRightDashed", ReplaceWith("PanelRightDashedDefinition"))
+    @Deprecated("Renamed to PanelRightDashed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelRightDashedDefinition"), DeprecationLevel.WARNING)
     val PanelRightInactiveDefinition get() = LucideIcons.All.PanelRightDashedDefinition
-    @Deprecated("Renamed to PanelRightDashed", ReplaceWith("PanelRightDashed"))
+    @Deprecated("Renamed to PanelRightDashed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelRightDashed"), DeprecationLevel.WARNING)
     val PanelRightInactive: ImageVector @Composable get() = LucideIcons.All.PanelRightDashed
     
-    @Deprecated("Renamed to PanelTopDashed", ReplaceWith("PanelTopDashedDefinition"))
+    @Deprecated("Renamed to PanelTopDashed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelTopDashedDefinition"), DeprecationLevel.WARNING)
     val PanelTopInactiveDefinition get() = LucideIcons.All.PanelTopDashedDefinition
-    @Deprecated("Renamed to PanelTopDashed", ReplaceWith("PanelTopDashed"))
+    @Deprecated("Renamed to PanelTopDashed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelTopDashed"), DeprecationLevel.WARNING)
     val PanelTopInactive: ImageVector @Composable get() = LucideIcons.All.PanelTopDashed
     
-    @Deprecated("Renamed to Columns3", ReplaceWith("Columns3Definition"))
+    @Deprecated("Renamed to Columns3. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Columns3Definition"), DeprecationLevel.WARNING)
     val PanelsLeftRightDefinition get() = LucideIcons.All.Columns3Definition
-    @Deprecated("Renamed to Columns3", ReplaceWith("Columns3"))
+    @Deprecated("Renamed to Columns3. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Columns3"), DeprecationLevel.WARNING)
     val PanelsLeftRight: ImageVector @Composable get() = LucideIcons.All.Columns3
     
-    @Deprecated("Renamed to Rows3", ReplaceWith("Rows3Definition"))
+    @Deprecated("Renamed to Rows3. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Rows3Definition"), DeprecationLevel.WARNING)
     val PanelsTopBottomDefinition get() = LucideIcons.All.Rows3Definition
-    @Deprecated("Renamed to Rows3", ReplaceWith("Rows3"))
+    @Deprecated("Renamed to Rows3. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Rows3"), DeprecationLevel.WARNING)
     val PanelsTopBottom: ImageVector @Composable get() = LucideIcons.All.Rows3
     
-    @Deprecated("Renamed to Rows2", ReplaceWith("Rows2Definition"))
+    @Deprecated("Renamed to Rows2. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Rows2Definition"), DeprecationLevel.WARNING)
     val RowsDefinition get() = LucideIcons.All.Rows2Definition
-    @Deprecated("Renamed to Rows2", ReplaceWith("Rows2"))
+    @Deprecated("Renamed to Rows2. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Rows2"), DeprecationLevel.WARNING)
     val Rows: ImageVector @Composable get() = LucideIcons.All.Rows2
     
-    @Deprecated("Renamed to PanelLeft", ReplaceWith("PanelLeftDefinition"))
+    @Deprecated("Renamed to PanelLeft. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelLeftDefinition"), DeprecationLevel.WARNING)
     val SidebarDefinition get() = LucideIcons.All.PanelLeftDefinition
-    @Deprecated("Renamed to PanelLeft", ReplaceWith("PanelLeft"))
+    @Deprecated("Renamed to PanelLeft. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelLeft"), DeprecationLevel.WARNING)
     val Sidebar: ImageVector @Composable get() = LucideIcons.All.PanelLeft
     
-    @Deprecated("Renamed to PanelLeftClose", ReplaceWith("PanelLeftCloseDefinition"))
+    @Deprecated("Renamed to PanelLeftClose. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelLeftCloseDefinition"), DeprecationLevel.WARNING)
     val SidebarCloseDefinition get() = LucideIcons.All.PanelLeftCloseDefinition
-    @Deprecated("Renamed to PanelLeftClose", ReplaceWith("PanelLeftClose"))
+    @Deprecated("Renamed to PanelLeftClose. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelLeftClose"), DeprecationLevel.WARNING)
     val SidebarClose: ImageVector @Composable get() = LucideIcons.All.PanelLeftClose
     
-    @Deprecated("Renamed to PanelLeftOpen", ReplaceWith("PanelLeftOpenDefinition"))
+    @Deprecated("Renamed to PanelLeftOpen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelLeftOpenDefinition"), DeprecationLevel.WARNING)
     val SidebarOpenDefinition get() = LucideIcons.All.PanelLeftOpenDefinition
-    @Deprecated("Renamed to PanelLeftOpen", ReplaceWith("PanelLeftOpen"))
+    @Deprecated("Renamed to PanelLeftOpen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelLeftOpen"), DeprecationLevel.WARNING)
     val SidebarOpen: ImageVector @Composable get() = LucideIcons.All.PanelLeftOpen
     
-    @Deprecated("Renamed to ArrowUpNarrowWide", ReplaceWith("ArrowUpNarrowWideDefinition"))
+    @Deprecated("Renamed to ArrowUpNarrowWide. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowUpNarrowWideDefinition"), DeprecationLevel.WARNING)
     val SortAscDefinition get() = LucideIcons.All.ArrowUpNarrowWideDefinition
-    @Deprecated("Renamed to ArrowUpNarrowWide", ReplaceWith("ArrowUpNarrowWide"))
+    @Deprecated("Renamed to ArrowUpNarrowWide. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowUpNarrowWide"), DeprecationLevel.WARNING)
     val SortAsc: ImageVector @Composable get() = LucideIcons.All.ArrowUpNarrowWide
     
-    @Deprecated("Renamed to ArrowDownWideNarrow", ReplaceWith("ArrowDownWideNarrowDefinition"))
+    @Deprecated("Renamed to ArrowDownWideNarrow. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowDownWideNarrowDefinition"), DeprecationLevel.WARNING)
     val SortDescDefinition get() = LucideIcons.All.ArrowDownWideNarrowDefinition
-    @Deprecated("Renamed to ArrowDownWideNarrow", ReplaceWith("ArrowDownWideNarrow"))
+    @Deprecated("Renamed to ArrowDownWideNarrow. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowDownWideNarrow"), DeprecationLevel.WARNING)
     val SortDesc: ImageVector @Composable get() = LucideIcons.All.ArrowDownWideNarrow
     
-    @Deprecated("Renamed to SquareAxisVertical", ReplaceWith("SquareAxisVerticalDefinition"))
+    @Deprecated("Renamed to SquareAxisVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAxisVerticalDefinition"), DeprecationLevel.WARNING)
     val SplitSquareHorizontalDefinition get() = LucideIcons.All.SquareAxisVerticalDefinition
-    @Deprecated("Renamed to SquareAxisVertical", ReplaceWith("SquareAxisVertical"))
+    @Deprecated("Renamed to SquareAxisVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAxisVertical"), DeprecationLevel.WARNING)
     val SplitSquareHorizontal: ImageVector @Composable get() = LucideIcons.All.SquareAxisVertical
     
-    @Deprecated("Renamed to SquareAxisHorizontal", ReplaceWith("SquareAxisHorizontalDefinition"))
+    @Deprecated("Renamed to SquareAxisHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAxisHorizontalDefinition"), DeprecationLevel.WARNING)
     val SplitSquareVerticalDefinition get() = LucideIcons.All.SquareAxisHorizontalDefinition
-    @Deprecated("Renamed to SquareAxisHorizontal", ReplaceWith("SquareAxisHorizontal"))
+    @Deprecated("Renamed to SquareAxisHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAxisHorizontal"), DeprecationLevel.WARNING)
     val SplitSquareVertical: ImageVector @Composable get() = LucideIcons.All.SquareAxisHorizontal
     
-    @Deprecated("Renamed to SquareAxisVertical", ReplaceWith("SquareAxisVerticalDefinition"))
+    @Deprecated("Renamed to SquareAxisVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAxisVerticalDefinition"), DeprecationLevel.WARNING)
     val SquareSplitHorizontalDefinition get() = LucideIcons.All.SquareAxisVerticalDefinition
-    @Deprecated("Renamed to SquareAxisVertical", ReplaceWith("SquareAxisVertical"))
+    @Deprecated("Renamed to SquareAxisVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAxisVertical"), DeprecationLevel.WARNING)
     val SquareSplitHorizontal: ImageVector @Composable get() = LucideIcons.All.SquareAxisVertical
     
-    @Deprecated("Renamed to SquareAxisHorizontal", ReplaceWith("SquareAxisHorizontalDefinition"))
+    @Deprecated("Renamed to SquareAxisHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAxisHorizontalDefinition"), DeprecationLevel.WARNING)
     val SquareSplitVerticalDefinition get() = LucideIcons.All.SquareAxisHorizontalDefinition
-    @Deprecated("Renamed to SquareAxisHorizontal", ReplaceWith("SquareAxisHorizontal"))
+    @Deprecated("Renamed to SquareAxisHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAxisHorizontal"), DeprecationLevel.WARNING)
     val SquareSplitVertical: ImageVector @Composable get() = LucideIcons.All.SquareAxisHorizontal
     
-    @Deprecated("Renamed to Columns3Cog", ReplaceWith("Columns3CogDefinition"))
+    @Deprecated("Renamed to Columns3Cog. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Columns3CogDefinition"), DeprecationLevel.WARNING)
     val TableConfigDefinition get() = LucideIcons.All.Columns3CogDefinition
-    @Deprecated("Renamed to Columns3Cog", ReplaceWith("Columns3Cog"))
+    @Deprecated("Renamed to Columns3Cog. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Columns3Cog"), DeprecationLevel.WARNING)
     val TableConfig: ImageVector @Composable get() = LucideIcons.All.Columns3Cog
     
-    @Deprecated("Renamed to ArrowsFromAxisDashedVertical", ReplaceWith("ArrowsFromAxisDashedVerticalDefinition"))
+    @Deprecated("Renamed to ArrowsFromAxisDashedVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowsFromAxisDashedVerticalDefinition"), DeprecationLevel.WARNING)
     val UnfoldHorizontalDefinition get() = LucideIcons.All.ArrowsFromAxisDashedVerticalDefinition
-    @Deprecated("Renamed to ArrowsFromAxisDashedVertical", ReplaceWith("ArrowsFromAxisDashedVertical"))
+    @Deprecated("Renamed to ArrowsFromAxisDashedVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowsFromAxisDashedVertical"), DeprecationLevel.WARNING)
     val UnfoldHorizontal: ImageVector @Composable get() = LucideIcons.All.ArrowsFromAxisDashedVertical
     
-    @Deprecated("Renamed to ArrowsFromAxisDashedHorizontal", ReplaceWith("ArrowsFromAxisDashedHorizontalDefinition"))
+    @Deprecated("Renamed to ArrowsFromAxisDashedHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowsFromAxisDashedHorizontalDefinition"), DeprecationLevel.WARNING)
     val UnfoldVerticalDefinition get() = LucideIcons.All.ArrowsFromAxisDashedHorizontalDefinition
-    @Deprecated("Renamed to ArrowsFromAxisDashedHorizontal", ReplaceWith("ArrowsFromAxisDashedHorizontal"))
+    @Deprecated("Renamed to ArrowsFromAxisDashedHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowsFromAxisDashedHorizontal"), DeprecationLevel.WARNING)
     val UnfoldVertical: ImageVector @Composable get() = LucideIcons.All.ArrowsFromAxisDashedHorizontal
     
 }

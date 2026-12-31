@@ -35,10 +35,10 @@ public val LucideIcons.All.EighthNotes: ImageVector
     @Composable get() = EighthNotesDefinition.asImageVector()
 
 
-@Deprecated("Renamed to EighthNotes", ReplaceWith("EighthNotesDefinition", "io.github.thelacspace.lucide.all.EighthNotesDefinition"))
+@Deprecated("Renamed to EighthNotes. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("EighthNotesDefinition", "io.github.thelacspace.lucide.all.EighthNotesDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.MusicDefinition: LucideIconDefinition
     get() = EighthNotesDefinition
 
-@Deprecated("Renamed to EighthNotes", ReplaceWith("EighthNotes", "io.github.thelacspace.lucide.all.EighthNotes"))
+@Deprecated("Renamed to EighthNotes. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("EighthNotes", "io.github.thelacspace.lucide.all.EighthNotes"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Music: ImageVector
     @Composable get() = EighthNotes

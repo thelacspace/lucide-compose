@@ -39,10 +39,10 @@ public val LucideIcons.All.SquareCode: ImageVector
     @Composable get() = SquareCodeDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SquareCode", ReplaceWith("SquareCodeDefinition", "io.github.thelacspace.lucide.all.SquareCodeDefinition"))
+@Deprecated("Renamed to SquareCode. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareCodeDefinition", "io.github.thelacspace.lucide.all.SquareCodeDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.CodeSquareDefinition: LucideIconDefinition
     get() = SquareCodeDefinition
 
-@Deprecated("Renamed to SquareCode", ReplaceWith("SquareCode", "io.github.thelacspace.lucide.all.SquareCode"))
+@Deprecated("Renamed to SquareCode. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareCode", "io.github.thelacspace.lucide.all.SquareCode"), DeprecationLevel.WARNING)
 public val LucideIcons.All.CodeSquare: ImageVector
     @Composable get() = SquareCode

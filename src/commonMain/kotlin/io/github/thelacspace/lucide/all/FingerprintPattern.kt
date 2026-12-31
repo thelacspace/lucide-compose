@@ -56,10 +56,10 @@ public val LucideIcons.All.FingerprintPattern: ImageVector
     @Composable get() = FingerprintPatternDefinition.asImageVector()
 
 
-@Deprecated("Renamed to FingerprintPattern", ReplaceWith("FingerprintPatternDefinition", "io.github.thelacspace.lucide.all.FingerprintPatternDefinition"))
+@Deprecated("Renamed to FingerprintPattern. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FingerprintPatternDefinition", "io.github.thelacspace.lucide.all.FingerprintPatternDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FingerprintDefinition: LucideIconDefinition
     get() = FingerprintPatternDefinition
 
-@Deprecated("Renamed to FingerprintPattern", ReplaceWith("FingerprintPattern", "io.github.thelacspace.lucide.all.FingerprintPattern"))
+@Deprecated("Renamed to FingerprintPattern. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FingerprintPattern", "io.github.thelacspace.lucide.all.FingerprintPattern"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Fingerprint: ImageVector
     @Composable get() = FingerprintPattern

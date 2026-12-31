@@ -101,24 +101,24 @@ object LucideIconsEducation {
     val University: ImageVector @Composable get() = LucideIcons.All.University
     
     
-    @Deprecated("Renamed to BookExclamationPoint", ReplaceWith("BookExclamationPointDefinition"))
+    @Deprecated("Renamed to BookExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BookExclamationPointDefinition"), DeprecationLevel.WARNING)
     val BookAlertDefinition get() = LucideIcons.All.BookExclamationPointDefinition
-    @Deprecated("Renamed to BookExclamationPoint", ReplaceWith("BookExclamationPoint"))
+    @Deprecated("Renamed to BookExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BookExclamationPoint"), DeprecationLevel.WARNING)
     val BookAlert: ImageVector @Composable get() = LucideIcons.All.BookExclamationPoint
     
-    @Deprecated("Renamed to BookBookmark", ReplaceWith("BookBookmarkDefinition"))
+    @Deprecated("Renamed to BookBookmark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BookBookmarkDefinition"), DeprecationLevel.WARNING)
     val BookMarkedDefinition get() = LucideIcons.All.BookBookmarkDefinition
-    @Deprecated("Renamed to BookBookmark", ReplaceWith("BookBookmark"))
+    @Deprecated("Renamed to BookBookmark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BookBookmark"), DeprecationLevel.WARNING)
     val BookMarked: ImageVector @Composable get() = LucideIcons.All.BookBookmark
     
-    @Deprecated("Renamed to SquareLibrary", ReplaceWith("SquareLibraryDefinition"))
+    @Deprecated("Renamed to SquareLibrary. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLibraryDefinition"), DeprecationLevel.WARNING)
     val LibrarySquareDefinition get() = LucideIcons.All.SquareLibraryDefinition
-    @Deprecated("Renamed to SquareLibrary", ReplaceWith("SquareLibrary"))
+    @Deprecated("Renamed to SquareLibrary. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLibrary"), DeprecationLevel.WARNING)
     val LibrarySquare: ImageVector @Composable get() = LucideIcons.All.SquareLibrary
     
-    @Deprecated("Renamed to University", ReplaceWith("UniversityDefinition"))
+    @Deprecated("Renamed to University. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UniversityDefinition"), DeprecationLevel.WARNING)
     val School2Definition get() = LucideIcons.All.UniversityDefinition
-    @Deprecated("Renamed to University", ReplaceWith("University"))
+    @Deprecated("Renamed to University. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("University"), DeprecationLevel.WARNING)
     val School2: ImageVector @Composable get() = LucideIcons.All.University
     
 }

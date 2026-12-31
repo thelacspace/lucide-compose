@@ -47,19 +47,19 @@ public val LucideIcons.All.SquareLetterPOff: ImageVector
     @Composable get() = SquareLetterPOffDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SquareLetterPOff", ReplaceWith("SquareLetterPOffDefinition", "io.github.thelacspace.lucide.all.SquareLetterPOffDefinition"))
+@Deprecated("Renamed to SquareLetterPOff. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLetterPOffDefinition", "io.github.thelacspace.lucide.all.SquareLetterPOffDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ParkingSquareOffDefinition: LucideIconDefinition
     get() = SquareLetterPOffDefinition
 
-@Deprecated("Renamed to SquareLetterPOff", ReplaceWith("SquareLetterPOff", "io.github.thelacspace.lucide.all.SquareLetterPOff"))
+@Deprecated("Renamed to SquareLetterPOff. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLetterPOff", "io.github.thelacspace.lucide.all.SquareLetterPOff"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ParkingSquareOff: ImageVector
     @Composable get() = SquareLetterPOff
 
 
-@Deprecated("Renamed to SquareLetterPOff", ReplaceWith("SquareLetterPOffDefinition", "io.github.thelacspace.lucide.all.SquareLetterPOffDefinition"))
+@Deprecated("Renamed to SquareLetterPOff. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLetterPOffDefinition", "io.github.thelacspace.lucide.all.SquareLetterPOffDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SquareParkingOffDefinition: LucideIconDefinition
     get() = SquareLetterPOffDefinition
 
-@Deprecated("Renamed to SquareLetterPOff", ReplaceWith("SquareLetterPOff", "io.github.thelacspace.lucide.all.SquareLetterPOff"))
+@Deprecated("Renamed to SquareLetterPOff. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLetterPOff", "io.github.thelacspace.lucide.all.SquareLetterPOff"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SquareParkingOff: ImageVector
     @Composable get() = SquareLetterPOff

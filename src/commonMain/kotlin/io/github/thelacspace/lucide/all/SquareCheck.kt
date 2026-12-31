@@ -34,10 +34,10 @@ public val LucideIcons.All.SquareCheck: ImageVector
     @Composable get() = SquareCheckDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SquareCheck", ReplaceWith("SquareCheckDefinition", "io.github.thelacspace.lucide.all.SquareCheckDefinition"))
+@Deprecated("Renamed to SquareCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareCheckDefinition", "io.github.thelacspace.lucide.all.SquareCheckDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.CheckSquare2Definition: LucideIconDefinition
     get() = SquareCheckDefinition
 
-@Deprecated("Renamed to SquareCheck", ReplaceWith("SquareCheck", "io.github.thelacspace.lucide.all.SquareCheck"))
+@Deprecated("Renamed to SquareCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareCheck", "io.github.thelacspace.lucide.all.SquareCheck"), DeprecationLevel.WARNING)
 public val LucideIcons.All.CheckSquare2: ImageVector
     @Composable get() = SquareCheck

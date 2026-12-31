@@ -104,34 +104,34 @@ object LucideIconsMail {
     val TrashRotateCcw: ImageVector @Composable get() = LucideIcons.All.TrashRotateCcw
     
     
-    @Deprecated("Renamed to ArchiveArrowUp", ReplaceWith("ArchiveArrowUpDefinition"))
+    @Deprecated("Renamed to ArchiveArrowUp. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArchiveArrowUpDefinition"), DeprecationLevel.WARNING)
     val ArchiveRestoreDefinition get() = LucideIcons.All.ArchiveArrowUpDefinition
-    @Deprecated("Renamed to ArchiveArrowUp", ReplaceWith("ArchiveArrowUp"))
+    @Deprecated("Renamed to ArchiveArrowUp. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArchiveArrowUp"), DeprecationLevel.WARNING)
     val ArchiveRestore: ImageVector @Composable get() = LucideIcons.All.ArchiveArrowUp
     
-    @Deprecated("Renamed to MailExclamationPoint", ReplaceWith("MailExclamationPointDefinition"))
+    @Deprecated("Renamed to MailExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MailExclamationPointDefinition"), DeprecationLevel.WARNING)
     val MailAlertDefinition get() = LucideIcons.All.MailExclamationPointDefinition
-    @Deprecated("Renamed to MailExclamationPoint", ReplaceWith("MailExclamationPoint"))
+    @Deprecated("Renamed to MailExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MailExclamationPoint"), DeprecationLevel.WARNING)
     val MailAlert: ImageVector @Composable get() = LucideIcons.All.MailExclamationPoint
     
-    @Deprecated("Renamed to MailQuestionMark", ReplaceWith("MailQuestionMarkDefinition"))
+    @Deprecated("Renamed to MailQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MailQuestionMarkDefinition"), DeprecationLevel.WARNING)
     val MailQuestionDefinition get() = LucideIcons.All.MailQuestionMarkDefinition
-    @Deprecated("Renamed to MailQuestionMark", ReplaceWith("MailQuestionMark"))
+    @Deprecated("Renamed to MailQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MailQuestionMark"), DeprecationLevel.WARNING)
     val MailQuestion: ImageVector @Composable get() = LucideIcons.All.MailQuestionMark
     
-    @Deprecated("Renamed to MailExclamationPoint", ReplaceWith("MailExclamationPointDefinition"))
+    @Deprecated("Renamed to MailExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MailExclamationPointDefinition"), DeprecationLevel.WARNING)
     val MailWarningDefinition get() = LucideIcons.All.MailExclamationPointDefinition
-    @Deprecated("Renamed to MailExclamationPoint", ReplaceWith("MailExclamationPoint"))
+    @Deprecated("Renamed to MailExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MailExclamationPoint"), DeprecationLevel.WARNING)
     val MailWarning: ImageVector @Composable get() = LucideIcons.All.MailExclamationPoint
     
-    @Deprecated("Renamed to SendHorizontal", ReplaceWith("SendHorizontalDefinition"))
+    @Deprecated("Renamed to SendHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SendHorizontalDefinition"), DeprecationLevel.WARNING)
     val SendHorizonalDefinition get() = LucideIcons.All.SendHorizontalDefinition
-    @Deprecated("Renamed to SendHorizontal", ReplaceWith("SendHorizontal"))
+    @Deprecated("Renamed to SendHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SendHorizontal"), DeprecationLevel.WARNING)
     val SendHorizonal: ImageVector @Composable get() = LucideIcons.All.SendHorizontal
     
-    @Deprecated("Renamed to Trash", ReplaceWith("TrashDefinition"))
+    @Deprecated("Renamed to Trash. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TrashDefinition"), DeprecationLevel.WARNING)
     val Trash2Definition get() = LucideIcons.All.TrashDefinition
-    @Deprecated("Renamed to Trash", ReplaceWith("Trash"))
+    @Deprecated("Renamed to Trash. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Trash"), DeprecationLevel.WARNING)
     val Trash2: ImageVector @Composable get() = LucideIcons.All.Trash
     
 }

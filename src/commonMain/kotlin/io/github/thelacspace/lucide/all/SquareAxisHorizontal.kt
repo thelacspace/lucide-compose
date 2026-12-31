@@ -37,19 +37,19 @@ public val LucideIcons.All.SquareAxisHorizontal: ImageVector
     @Composable get() = SquareAxisHorizontalDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SquareAxisHorizontal", ReplaceWith("SquareAxisHorizontalDefinition", "io.github.thelacspace.lucide.all.SquareAxisHorizontalDefinition"))
-public val LucideIcons.All.SquareSplitVerticalDefinition: LucideIconDefinition
-    get() = SquareAxisHorizontalDefinition
-
-@Deprecated("Renamed to SquareAxisHorizontal", ReplaceWith("SquareAxisHorizontal", "io.github.thelacspace.lucide.all.SquareAxisHorizontal"))
-public val LucideIcons.All.SquareSplitVertical: ImageVector
-    @Composable get() = SquareAxisHorizontal
-
-
-@Deprecated("Renamed to SquareAxisHorizontal", ReplaceWith("SquareAxisHorizontalDefinition", "io.github.thelacspace.lucide.all.SquareAxisHorizontalDefinition"))
+@Deprecated("Renamed to SquareAxisHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAxisHorizontalDefinition", "io.github.thelacspace.lucide.all.SquareAxisHorizontalDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SplitSquareVerticalDefinition: LucideIconDefinition
     get() = SquareAxisHorizontalDefinition
 
-@Deprecated("Renamed to SquareAxisHorizontal", ReplaceWith("SquareAxisHorizontal", "io.github.thelacspace.lucide.all.SquareAxisHorizontal"))
+@Deprecated("Renamed to SquareAxisHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAxisHorizontal", "io.github.thelacspace.lucide.all.SquareAxisHorizontal"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SplitSquareVertical: ImageVector
+    @Composable get() = SquareAxisHorizontal
+
+
+@Deprecated("Renamed to SquareAxisHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAxisHorizontalDefinition", "io.github.thelacspace.lucide.all.SquareAxisHorizontalDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.SquareSplitVerticalDefinition: LucideIconDefinition
+    get() = SquareAxisHorizontalDefinition
+
+@Deprecated("Renamed to SquareAxisHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAxisHorizontal", "io.github.thelacspace.lucide.all.SquareAxisHorizontal"), DeprecationLevel.WARNING)
+public val LucideIcons.All.SquareSplitVertical: ImageVector
     @Composable get() = SquareAxisHorizontal

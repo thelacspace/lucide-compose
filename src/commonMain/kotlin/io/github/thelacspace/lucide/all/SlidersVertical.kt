@@ -53,10 +53,10 @@ public val LucideIcons.All.SlidersVertical: ImageVector
     @Composable get() = SlidersVerticalDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SlidersVertical", ReplaceWith("SlidersVerticalDefinition", "io.github.thelacspace.lucide.all.SlidersVerticalDefinition"))
+@Deprecated("Renamed to SlidersVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SlidersVerticalDefinition", "io.github.thelacspace.lucide.all.SlidersVerticalDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SlidersDefinition: LucideIconDefinition
     get() = SlidersVerticalDefinition
 
-@Deprecated("Renamed to SlidersVertical", ReplaceWith("SlidersVertical", "io.github.thelacspace.lucide.all.SlidersVertical"))
+@Deprecated("Renamed to SlidersVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SlidersVertical", "io.github.thelacspace.lucide.all.SlidersVertical"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Sliders: ImageVector
     @Composable get() = SlidersVertical

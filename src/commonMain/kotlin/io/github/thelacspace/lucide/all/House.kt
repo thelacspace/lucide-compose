@@ -38,10 +38,10 @@ public val LucideIcons.All.House: ImageVector
     @Composable get() = HouseDefinition.asImageVector()
 
 
-@Deprecated("Renamed to House", ReplaceWith("HouseDefinition", "io.github.thelacspace.lucide.all.HouseDefinition"))
+@Deprecated("Renamed to House. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("HouseDefinition", "io.github.thelacspace.lucide.all.HouseDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.HomeDefinition: LucideIconDefinition
     get() = HouseDefinition
 
-@Deprecated("Renamed to House", ReplaceWith("House", "io.github.thelacspace.lucide.all.House"))
+@Deprecated("Renamed to House. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("House", "io.github.thelacspace.lucide.all.House"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Home: ImageVector
     @Composable get() = House

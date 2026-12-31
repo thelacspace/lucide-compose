@@ -30,10 +30,10 @@ public val LucideIcons.All.GitCommitHorizontal: ImageVector
     @Composable get() = GitCommitHorizontalDefinition.asImageVector()
 
 
-@Deprecated("Renamed to GitCommitHorizontal", ReplaceWith("GitCommitHorizontalDefinition", "io.github.thelacspace.lucide.all.GitCommitHorizontalDefinition"))
+@Deprecated("Renamed to GitCommitHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("GitCommitHorizontalDefinition", "io.github.thelacspace.lucide.all.GitCommitHorizontalDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.GitCommitDefinition: LucideIconDefinition
     get() = GitCommitHorizontalDefinition
 
-@Deprecated("Renamed to GitCommitHorizontal", ReplaceWith("GitCommitHorizontal", "io.github.thelacspace.lucide.all.GitCommitHorizontal"))
+@Deprecated("Renamed to GitCommitHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("GitCommitHorizontal", "io.github.thelacspace.lucide.all.GitCommitHorizontal"), DeprecationLevel.WARNING)
 public val LucideIcons.All.GitCommit: ImageVector
     @Composable get() = GitCommitHorizontal

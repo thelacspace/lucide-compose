@@ -43,10 +43,10 @@ public val LucideIcons.All.SquarePilcrow: ImageVector
     @Composable get() = SquarePilcrowDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SquarePilcrow", ReplaceWith("SquarePilcrowDefinition", "io.github.thelacspace.lucide.all.SquarePilcrowDefinition"))
+@Deprecated("Renamed to SquarePilcrow. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePilcrowDefinition", "io.github.thelacspace.lucide.all.SquarePilcrowDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.PilcrowSquareDefinition: LucideIconDefinition
     get() = SquarePilcrowDefinition
 
-@Deprecated("Renamed to SquarePilcrow", ReplaceWith("SquarePilcrow", "io.github.thelacspace.lucide.all.SquarePilcrow"))
+@Deprecated("Renamed to SquarePilcrow. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePilcrow", "io.github.thelacspace.lucide.all.SquarePilcrow"), DeprecationLevel.WARNING)
 public val LucideIcons.All.PilcrowSquare: ImageVector
     @Composable get() = SquarePilcrow

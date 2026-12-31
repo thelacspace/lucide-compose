@@ -38,10 +38,10 @@ public val LucideIcons.All.ShieldX: ImageVector
     @Composable get() = ShieldXDefinition.asImageVector()
 
 
-@Deprecated("Renamed to ShieldX", ReplaceWith("ShieldXDefinition", "io.github.thelacspace.lucide.all.ShieldXDefinition"))
+@Deprecated("Renamed to ShieldX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldXDefinition", "io.github.thelacspace.lucide.all.ShieldXDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ShieldCloseDefinition: LucideIconDefinition
     get() = ShieldXDefinition
 
-@Deprecated("Renamed to ShieldX", ReplaceWith("ShieldX", "io.github.thelacspace.lucide.all.ShieldX"))
+@Deprecated("Renamed to ShieldX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldX", "io.github.thelacspace.lucide.all.ShieldX"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ShieldClose: ImageVector
     @Composable get() = ShieldX

@@ -34,10 +34,10 @@ public val LucideIcons.All.UserRoundPlus: ImageVector
     @Composable get() = UserRoundPlusDefinition.asImageVector()
 
 
-@Deprecated("Renamed to UserRoundPlus", ReplaceWith("UserRoundPlusDefinition", "io.github.thelacspace.lucide.all.UserRoundPlusDefinition"))
+@Deprecated("Renamed to UserRoundPlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundPlusDefinition", "io.github.thelacspace.lucide.all.UserRoundPlusDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.UserPlus2Definition: LucideIconDefinition
     get() = UserRoundPlusDefinition
 
-@Deprecated("Renamed to UserRoundPlus", ReplaceWith("UserRoundPlus", "io.github.thelacspace.lucide.all.UserRoundPlus"))
+@Deprecated("Renamed to UserRoundPlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundPlus", "io.github.thelacspace.lucide.all.UserRoundPlus"), DeprecationLevel.WARNING)
 public val LucideIcons.All.UserPlus2: ImageVector
     @Composable get() = UserRoundPlus

@@ -29,10 +29,10 @@ public val LucideIcons.All.LetterH: ImageVector
     @Composable get() = LetterHDefinition.asImageVector()
 
 
-@Deprecated("Renamed to LetterH", ReplaceWith("LetterHDefinition", "io.github.thelacspace.lucide.all.LetterHDefinition"))
+@Deprecated("Renamed to LetterH. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LetterHDefinition", "io.github.thelacspace.lucide.all.LetterHDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.HeadingDefinition: LucideIconDefinition
     get() = LetterHDefinition
 
-@Deprecated("Renamed to LetterH", ReplaceWith("LetterH", "io.github.thelacspace.lucide.all.LetterH"))
+@Deprecated("Renamed to LetterH. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LetterH", "io.github.thelacspace.lucide.all.LetterH"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Heading: ImageVector
     @Composable get() = LetterH

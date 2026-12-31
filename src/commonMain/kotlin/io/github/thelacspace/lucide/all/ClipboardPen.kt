@@ -54,10 +54,10 @@ public val LucideIcons.All.ClipboardPen: ImageVector
     @Composable get() = ClipboardPenDefinition.asImageVector()
 
 
-@Deprecated("Renamed to ClipboardPen", ReplaceWith("ClipboardPenDefinition", "io.github.thelacspace.lucide.all.ClipboardPenDefinition"))
+@Deprecated("Renamed to ClipboardPen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ClipboardPenDefinition", "io.github.thelacspace.lucide.all.ClipboardPenDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ClipboardEditDefinition: LucideIconDefinition
     get() = ClipboardPenDefinition
 
-@Deprecated("Renamed to ClipboardPen", ReplaceWith("ClipboardPen", "io.github.thelacspace.lucide.all.ClipboardPen"))
+@Deprecated("Renamed to ClipboardPen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ClipboardPen", "io.github.thelacspace.lucide.all.ClipboardPen"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ClipboardEdit: ImageVector
     @Composable get() = ClipboardPen

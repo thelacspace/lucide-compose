@@ -239,29 +239,29 @@ object LucideIconsFinance {
     val WalletMinimal: ImageVector @Composable get() = LucideIcons.All.WalletMinimal
     
     
-    @Deprecated("Renamed to ChartCandlestick", ReplaceWith("ChartCandlestickDefinition"))
+    @Deprecated("Renamed to ChartCandlestick. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartCandlestickDefinition"), DeprecationLevel.WARNING)
     val CandlestickChartDefinition get() = LucideIcons.All.ChartCandlestickDefinition
-    @Deprecated("Renamed to ChartCandlestick", ReplaceWith("ChartCandlestick"))
+    @Deprecated("Renamed to ChartCandlestick. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartCandlestick"), DeprecationLevel.WARNING)
     val CandlestickChart: ImageVector @Composable get() = LucideIcons.All.ChartCandlestick
     
-    @Deprecated("Renamed to CirclePercent", ReplaceWith("CirclePercentDefinition"))
+    @Deprecated("Renamed to CirclePercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePercentDefinition"), DeprecationLevel.WARNING)
     val PercentCircleDefinition get() = LucideIcons.All.CirclePercentDefinition
-    @Deprecated("Renamed to CirclePercent", ReplaceWith("CirclePercent"))
+    @Deprecated("Renamed to CirclePercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePercent"), DeprecationLevel.WARNING)
     val PercentCircle: ImageVector @Composable get() = LucideIcons.All.CirclePercent
     
-    @Deprecated("Renamed to DiamondPercent", ReplaceWith("DiamondPercentDefinition"))
+    @Deprecated("Renamed to DiamondPercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("DiamondPercentDefinition"), DeprecationLevel.WARNING)
     val PercentDiamondDefinition get() = LucideIcons.All.DiamondPercentDefinition
-    @Deprecated("Renamed to DiamondPercent", ReplaceWith("DiamondPercent"))
+    @Deprecated("Renamed to DiamondPercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("DiamondPercent"), DeprecationLevel.WARNING)
     val PercentDiamond: ImageVector @Composable get() = LucideIcons.All.DiamondPercent
     
-    @Deprecated("Renamed to SquarePercent", ReplaceWith("SquarePercentDefinition"))
+    @Deprecated("Renamed to SquarePercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePercentDefinition"), DeprecationLevel.WARNING)
     val PercentSquareDefinition get() = LucideIcons.All.SquarePercentDefinition
-    @Deprecated("Renamed to SquarePercent", ReplaceWith("SquarePercent"))
+    @Deprecated("Renamed to SquarePercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePercent"), DeprecationLevel.WARNING)
     val PercentSquare: ImageVector @Composable get() = LucideIcons.All.SquarePercent
     
-    @Deprecated("Renamed to WalletMinimal", ReplaceWith("WalletMinimalDefinition"))
+    @Deprecated("Renamed to WalletMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("WalletMinimalDefinition"), DeprecationLevel.WARNING)
     val Wallet2Definition get() = LucideIcons.All.WalletMinimalDefinition
-    @Deprecated("Renamed to WalletMinimal", ReplaceWith("WalletMinimal"))
+    @Deprecated("Renamed to WalletMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("WalletMinimal"), DeprecationLevel.WARNING)
     val Wallet2: ImageVector @Composable get() = LucideIcons.All.WalletMinimal
     
 }

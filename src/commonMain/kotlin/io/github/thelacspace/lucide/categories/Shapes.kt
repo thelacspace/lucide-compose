@@ -206,34 +206,34 @@ object LucideIconsShapes {
     val VectorSquare: ImageVector @Composable get() = LucideIcons.All.VectorSquare
     
     
-    @Deprecated("Renamed to OctagonExclamationPoint", ReplaceWith("OctagonExclamationPointDefinition"))
+    @Deprecated("Renamed to OctagonExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("OctagonExclamationPointDefinition"), DeprecationLevel.WARNING)
     val AlertOctagonDefinition get() = LucideIcons.All.OctagonExclamationPointDefinition
-    @Deprecated("Renamed to OctagonExclamationPoint", ReplaceWith("OctagonExclamationPoint"))
+    @Deprecated("Renamed to OctagonExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("OctagonExclamationPoint"), DeprecationLevel.WARNING)
     val AlertOctagon: ImageVector @Composable get() = LucideIcons.All.OctagonExclamationPoint
     
-    @Deprecated("Renamed to TriangleExclamationPoint", ReplaceWith("TriangleExclamationPointDefinition"))
+    @Deprecated("Renamed to TriangleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TriangleExclamationPointDefinition"), DeprecationLevel.WARNING)
     val AlertTriangleDefinition get() = LucideIcons.All.TriangleExclamationPointDefinition
-    @Deprecated("Renamed to TriangleExclamationPoint", ReplaceWith("TriangleExclamationPoint"))
+    @Deprecated("Renamed to TriangleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TriangleExclamationPoint"), DeprecationLevel.WARNING)
     val AlertTriangle: ImageVector @Composable get() = LucideIcons.All.TriangleExclamationPoint
     
-    @Deprecated("Renamed to CircleSlash2", ReplaceWith("CircleSlash2Definition"))
+    @Deprecated("Renamed to CircleSlash2. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleSlash2Definition"), DeprecationLevel.WARNING)
     val CircleSlashedDefinition get() = LucideIcons.All.CircleSlash2Definition
-    @Deprecated("Renamed to CircleSlash2", ReplaceWith("CircleSlash2"))
+    @Deprecated("Renamed to CircleSlash2. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleSlash2"), DeprecationLevel.WARNING)
     val CircleSlashed: ImageVector @Composable get() = LucideIcons.All.CircleSlash2
     
-    @Deprecated("Renamed to OctagonExclamationPoint", ReplaceWith("OctagonExclamationPointDefinition"))
+    @Deprecated("Renamed to OctagonExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("OctagonExclamationPointDefinition"), DeprecationLevel.WARNING)
     val OctagonAlertDefinition get() = LucideIcons.All.OctagonExclamationPointDefinition
-    @Deprecated("Renamed to OctagonExclamationPoint", ReplaceWith("OctagonExclamationPoint"))
+    @Deprecated("Renamed to OctagonExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("OctagonExclamationPoint"), DeprecationLevel.WARNING)
     val OctagonAlert: ImageVector @Composable get() = LucideIcons.All.OctagonExclamationPoint
     
-    @Deprecated("Renamed to OctagonPause", ReplaceWith("OctagonPauseDefinition"))
+    @Deprecated("Renamed to OctagonPause. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("OctagonPauseDefinition"), DeprecationLevel.WARNING)
     val PauseOctagonDefinition get() = LucideIcons.All.OctagonPauseDefinition
-    @Deprecated("Renamed to OctagonPause", ReplaceWith("OctagonPause"))
+    @Deprecated("Renamed to OctagonPause. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("OctagonPause"), DeprecationLevel.WARNING)
     val PauseOctagon: ImageVector @Composable get() = LucideIcons.All.OctagonPause
     
-    @Deprecated("Renamed to TriangleExclamationPoint", ReplaceWith("TriangleExclamationPointDefinition"))
+    @Deprecated("Renamed to TriangleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TriangleExclamationPointDefinition"), DeprecationLevel.WARNING)
     val TriangleAlertDefinition get() = LucideIcons.All.TriangleExclamationPointDefinition
-    @Deprecated("Renamed to TriangleExclamationPoint", ReplaceWith("TriangleExclamationPoint"))
+    @Deprecated("Renamed to TriangleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TriangleExclamationPoint"), DeprecationLevel.WARNING)
     val TriangleAlert: ImageVector @Composable get() = LucideIcons.All.TriangleExclamationPoint
     
 }

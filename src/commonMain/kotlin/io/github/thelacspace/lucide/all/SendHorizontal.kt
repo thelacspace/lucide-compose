@@ -32,10 +32,10 @@ public val LucideIcons.All.SendHorizontal: ImageVector
     @Composable get() = SendHorizontalDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SendHorizontal", ReplaceWith("SendHorizontalDefinition", "io.github.thelacspace.lucide.all.SendHorizontalDefinition"))
+@Deprecated("Renamed to SendHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SendHorizontalDefinition", "io.github.thelacspace.lucide.all.SendHorizontalDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SendHorizonalDefinition: LucideIconDefinition
     get() = SendHorizontalDefinition
 
-@Deprecated("Renamed to SendHorizontal", ReplaceWith("SendHorizontal", "io.github.thelacspace.lucide.all.SendHorizontal"))
+@Deprecated("Renamed to SendHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SendHorizontal", "io.github.thelacspace.lucide.all.SendHorizontal"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SendHorizonal: ImageVector
     @Composable get() = SendHorizontal

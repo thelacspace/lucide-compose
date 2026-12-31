@@ -37,10 +37,10 @@ public val LucideIcons.All.SquareEqual: ImageVector
     @Composable get() = SquareEqualDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SquareEqual", ReplaceWith("SquareEqualDefinition", "io.github.thelacspace.lucide.all.SquareEqualDefinition"))
+@Deprecated("Renamed to SquareEqual. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareEqualDefinition", "io.github.thelacspace.lucide.all.SquareEqualDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.EqualSquareDefinition: LucideIconDefinition
     get() = SquareEqualDefinition
 
-@Deprecated("Renamed to SquareEqual", ReplaceWith("SquareEqual", "io.github.thelacspace.lucide.all.SquareEqual"))
+@Deprecated("Renamed to SquareEqual. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareEqual", "io.github.thelacspace.lucide.all.SquareEqual"), DeprecationLevel.WARNING)
 public val LucideIcons.All.EqualSquare: ImageVector
     @Composable get() = SquareEqual

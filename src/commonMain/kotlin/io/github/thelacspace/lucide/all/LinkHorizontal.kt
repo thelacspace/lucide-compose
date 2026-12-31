@@ -33,10 +33,10 @@ public val LucideIcons.All.LinkHorizontal: ImageVector
     @Composable get() = LinkHorizontalDefinition.asImageVector()
 
 
-@Deprecated("Renamed to LinkHorizontal", ReplaceWith("LinkHorizontalDefinition", "io.github.thelacspace.lucide.all.LinkHorizontalDefinition"))
+@Deprecated("Renamed to LinkHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LinkHorizontalDefinition", "io.github.thelacspace.lucide.all.LinkHorizontalDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Link2Definition: LucideIconDefinition
     get() = LinkHorizontalDefinition
 
-@Deprecated("Renamed to LinkHorizontal", ReplaceWith("LinkHorizontal", "io.github.thelacspace.lucide.all.LinkHorizontal"))
+@Deprecated("Renamed to LinkHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LinkHorizontal", "io.github.thelacspace.lucide.all.LinkHorizontal"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Link2: ImageVector
     @Composable get() = LinkHorizontal

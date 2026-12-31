@@ -401,104 +401,104 @@ object LucideIconsAccount {
     val WrenchOff: ImageVector @Composable get() = LucideIcons.All.WrenchOff
     
     
-    @Deprecated("Renamed to BadgeExclamationPoint", ReplaceWith("BadgeExclamationPointDefinition"))
+    @Deprecated("Renamed to BadgeExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeExclamationPointDefinition"), DeprecationLevel.WARNING)
     val BadgeAlertDefinition get() = LucideIcons.All.BadgeExclamationPointDefinition
-    @Deprecated("Renamed to BadgeExclamationPoint", ReplaceWith("BadgeExclamationPoint"))
+    @Deprecated("Renamed to BadgeExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeExclamationPoint"), DeprecationLevel.WARNING)
     val BadgeAlert: ImageVector @Composable get() = LucideIcons.All.BadgeExclamationPoint
     
-    @Deprecated("Renamed to BuildingComplex", ReplaceWith("BuildingComplexDefinition"))
+    @Deprecated("Renamed to BuildingComplex. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BuildingComplexDefinition"), DeprecationLevel.WARNING)
     val Building2Definition get() = LucideIcons.All.BuildingComplexDefinition
-    @Deprecated("Renamed to BuildingComplex", ReplaceWith("BuildingComplex"))
+    @Deprecated("Renamed to BuildingComplex. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BuildingComplex"), DeprecationLevel.WARNING)
     val Building2: ImageVector @Composable get() = LucideIcons.All.BuildingComplex
     
-    @Deprecated("Renamed to ContactRound", ReplaceWith("ContactRoundDefinition"))
+    @Deprecated("Renamed to ContactRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ContactRoundDefinition"), DeprecationLevel.WARNING)
     val Contact2Definition get() = LucideIcons.All.ContactRoundDefinition
-    @Deprecated("Renamed to ContactRound", ReplaceWith("ContactRound"))
+    @Deprecated("Renamed to ContactRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ContactRound"), DeprecationLevel.WARNING)
     val Contact2: ImageVector @Composable get() = LucideIcons.All.ContactRound
     
-    @Deprecated("Renamed to FingerprintPattern", ReplaceWith("FingerprintPatternDefinition"))
+    @Deprecated("Renamed to FingerprintPattern. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FingerprintPatternDefinition"), DeprecationLevel.WARNING)
     val FingerprintDefinition get() = LucideIcons.All.FingerprintPatternDefinition
-    @Deprecated("Renamed to FingerprintPattern", ReplaceWith("FingerprintPattern"))
+    @Deprecated("Renamed to FingerprintPattern. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FingerprintPattern"), DeprecationLevel.WARNING)
     val Fingerprint: ImageVector @Composable get() = LucideIcons.All.FingerprintPattern
     
-    @Deprecated("Renamed to ShieldExclamationPoint", ReplaceWith("ShieldExclamationPointDefinition"))
+    @Deprecated("Renamed to ShieldExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldExclamationPointDefinition"), DeprecationLevel.WARNING)
     val ShieldAlertDefinition get() = LucideIcons.All.ShieldExclamationPointDefinition
-    @Deprecated("Renamed to ShieldExclamationPoint", ReplaceWith("ShieldExclamationPoint"))
+    @Deprecated("Renamed to ShieldExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldExclamationPoint"), DeprecationLevel.WARNING)
     val ShieldAlert: ImageVector @Composable get() = LucideIcons.All.ShieldExclamationPoint
     
-    @Deprecated("Renamed to ShieldX", ReplaceWith("ShieldXDefinition"))
+    @Deprecated("Renamed to ShieldX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldXDefinition"), DeprecationLevel.WARNING)
     val ShieldCloseDefinition get() = LucideIcons.All.ShieldXDefinition
-    @Deprecated("Renamed to ShieldX", ReplaceWith("ShieldX"))
+    @Deprecated("Renamed to ShieldX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldX"), DeprecationLevel.WARNING)
     val ShieldClose: ImageVector @Composable get() = LucideIcons.All.ShieldX
     
-    @Deprecated("Renamed to ShieldQuestionMark", ReplaceWith("ShieldQuestionMarkDefinition"))
+    @Deprecated("Renamed to ShieldQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldQuestionMarkDefinition"), DeprecationLevel.WARNING)
     val ShieldQuestionDefinition get() = LucideIcons.All.ShieldQuestionMarkDefinition
-    @Deprecated("Renamed to ShieldQuestionMark", ReplaceWith("ShieldQuestionMark"))
+    @Deprecated("Renamed to ShieldQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldQuestionMark"), DeprecationLevel.WARNING)
     val ShieldQuestion: ImageVector @Composable get() = LucideIcons.All.ShieldQuestionMark
     
-    @Deprecated("Renamed to SlidersVertical", ReplaceWith("SlidersVerticalDefinition"))
+    @Deprecated("Renamed to SlidersVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SlidersVerticalDefinition"), DeprecationLevel.WARNING)
     val SlidersDefinition get() = LucideIcons.All.SlidersVerticalDefinition
-    @Deprecated("Renamed to SlidersVertical", ReplaceWith("SlidersVertical"))
+    @Deprecated("Renamed to SlidersVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SlidersVertical"), DeprecationLevel.WARNING)
     val Sliders: ImageVector @Composable get() = LucideIcons.All.SlidersVertical
     
-    @Deprecated("Renamed to UserRound", ReplaceWith("UserRoundDefinition"))
+    @Deprecated("Renamed to UserRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundDefinition"), DeprecationLevel.WARNING)
     val User2Definition get() = LucideIcons.All.UserRoundDefinition
-    @Deprecated("Renamed to UserRound", ReplaceWith("UserRound"))
+    @Deprecated("Renamed to UserRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRound"), DeprecationLevel.WARNING)
     val User2: ImageVector @Composable get() = LucideIcons.All.UserRound
     
-    @Deprecated("Renamed to UserRoundCheck", ReplaceWith("UserRoundCheckDefinition"))
+    @Deprecated("Renamed to UserRoundCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundCheckDefinition"), DeprecationLevel.WARNING)
     val UserCheck2Definition get() = LucideIcons.All.UserRoundCheckDefinition
-    @Deprecated("Renamed to UserRoundCheck", ReplaceWith("UserRoundCheck"))
+    @Deprecated("Renamed to UserRoundCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundCheck"), DeprecationLevel.WARNING)
     val UserCheck2: ImageVector @Composable get() = LucideIcons.All.UserRoundCheck
     
-    @Deprecated("Renamed to CircleUser", ReplaceWith("CircleUserDefinition"))
+    @Deprecated("Renamed to CircleUser. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleUserDefinition"), DeprecationLevel.WARNING)
     val UserCircleDefinition get() = LucideIcons.All.CircleUserDefinition
-    @Deprecated("Renamed to CircleUser", ReplaceWith("CircleUser"))
+    @Deprecated("Renamed to CircleUser. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleUser"), DeprecationLevel.WARNING)
     val UserCircle: ImageVector @Composable get() = LucideIcons.All.CircleUser
     
-    @Deprecated("Renamed to CircleUserRound", ReplaceWith("CircleUserRoundDefinition"))
+    @Deprecated("Renamed to CircleUserRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleUserRoundDefinition"), DeprecationLevel.WARNING)
     val UserCircle2Definition get() = LucideIcons.All.CircleUserRoundDefinition
-    @Deprecated("Renamed to CircleUserRound", ReplaceWith("CircleUserRound"))
+    @Deprecated("Renamed to CircleUserRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleUserRound"), DeprecationLevel.WARNING)
     val UserCircle2: ImageVector @Composable get() = LucideIcons.All.CircleUserRound
     
-    @Deprecated("Renamed to UserRoundCog", ReplaceWith("UserRoundCogDefinition"))
+    @Deprecated("Renamed to UserRoundCog. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundCogDefinition"), DeprecationLevel.WARNING)
     val UserCog2Definition get() = LucideIcons.All.UserRoundCogDefinition
-    @Deprecated("Renamed to UserRoundCog", ReplaceWith("UserRoundCog"))
+    @Deprecated("Renamed to UserRoundCog. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundCog"), DeprecationLevel.WARNING)
     val UserCog2: ImageVector @Composable get() = LucideIcons.All.UserRoundCog
     
-    @Deprecated("Renamed to UserRoundMinus", ReplaceWith("UserRoundMinusDefinition"))
+    @Deprecated("Renamed to UserRoundMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundMinusDefinition"), DeprecationLevel.WARNING)
     val UserMinus2Definition get() = LucideIcons.All.UserRoundMinusDefinition
-    @Deprecated("Renamed to UserRoundMinus", ReplaceWith("UserRoundMinus"))
+    @Deprecated("Renamed to UserRoundMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundMinus"), DeprecationLevel.WARNING)
     val UserMinus2: ImageVector @Composable get() = LucideIcons.All.UserRoundMinus
     
-    @Deprecated("Renamed to UserRoundPlus", ReplaceWith("UserRoundPlusDefinition"))
+    @Deprecated("Renamed to UserRoundPlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundPlusDefinition"), DeprecationLevel.WARNING)
     val UserPlus2Definition get() = LucideIcons.All.UserRoundPlusDefinition
-    @Deprecated("Renamed to UserRoundPlus", ReplaceWith("UserRoundPlus"))
+    @Deprecated("Renamed to UserRoundPlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundPlus"), DeprecationLevel.WARNING)
     val UserPlus2: ImageVector @Composable get() = LucideIcons.All.UserRoundPlus
     
-    @Deprecated("Renamed to SquareUser", ReplaceWith("SquareUserDefinition"))
+    @Deprecated("Renamed to SquareUser. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareUserDefinition"), DeprecationLevel.WARNING)
     val UserSquareDefinition get() = LucideIcons.All.SquareUserDefinition
-    @Deprecated("Renamed to SquareUser", ReplaceWith("SquareUser"))
+    @Deprecated("Renamed to SquareUser. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareUser"), DeprecationLevel.WARNING)
     val UserSquare: ImageVector @Composable get() = LucideIcons.All.SquareUser
     
-    @Deprecated("Renamed to SquareUserRound", ReplaceWith("SquareUserRoundDefinition"))
+    @Deprecated("Renamed to SquareUserRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareUserRoundDefinition"), DeprecationLevel.WARNING)
     val UserSquare2Definition get() = LucideIcons.All.SquareUserRoundDefinition
-    @Deprecated("Renamed to SquareUserRound", ReplaceWith("SquareUserRound"))
+    @Deprecated("Renamed to SquareUserRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareUserRound"), DeprecationLevel.WARNING)
     val UserSquare2: ImageVector @Composable get() = LucideIcons.All.SquareUserRound
     
-    @Deprecated("Renamed to UserRoundX", ReplaceWith("UserRoundXDefinition"))
+    @Deprecated("Renamed to UserRoundX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundXDefinition"), DeprecationLevel.WARNING)
     val UserX2Definition get() = LucideIcons.All.UserRoundXDefinition
-    @Deprecated("Renamed to UserRoundX", ReplaceWith("UserRoundX"))
+    @Deprecated("Renamed to UserRoundX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundX"), DeprecationLevel.WARNING)
     val UserX2: ImageVector @Composable get() = LucideIcons.All.UserRoundX
     
-    @Deprecated("Renamed to UsersRound", ReplaceWith("UsersRoundDefinition"))
+    @Deprecated("Renamed to UsersRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UsersRoundDefinition"), DeprecationLevel.WARNING)
     val Users2Definition get() = LucideIcons.All.UsersRoundDefinition
-    @Deprecated("Renamed to UsersRound", ReplaceWith("UsersRound"))
+    @Deprecated("Renamed to UsersRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UsersRound"), DeprecationLevel.WARNING)
     val Users2: ImageVector @Composable get() = LucideIcons.All.UsersRound
     
-    @Deprecated("Renamed to WalletMinimal", ReplaceWith("WalletMinimalDefinition"))
+    @Deprecated("Renamed to WalletMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("WalletMinimalDefinition"), DeprecationLevel.WARNING)
     val Wallet2Definition get() = LucideIcons.All.WalletMinimalDefinition
-    @Deprecated("Renamed to WalletMinimal", ReplaceWith("WalletMinimal"))
+    @Deprecated("Renamed to WalletMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("WalletMinimal"), DeprecationLevel.WARNING)
     val Wallet2: ImageVector @Composable get() = LucideIcons.All.WalletMinimal
     
 }

@@ -437,39 +437,39 @@ object LucideIconsGaming {
     val WandSparkles: ImageVector @Composable get() = LucideIcons.All.WandSparkles
     
     
-    @Deprecated("Renamed to BookExclamationPoint", ReplaceWith("BookExclamationPointDefinition"))
+    @Deprecated("Renamed to BookExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BookExclamationPointDefinition"), DeprecationLevel.WARNING)
     val BookAlertDefinition get() = LucideIcons.All.BookExclamationPointDefinition
-    @Deprecated("Renamed to BookExclamationPoint", ReplaceWith("BookExclamationPoint"))
+    @Deprecated("Renamed to BookExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BookExclamationPoint"), DeprecationLevel.WARNING)
     val BookAlert: ImageVector @Composable get() = LucideIcons.All.BookExclamationPoint
     
-    @Deprecated("Renamed to BookBookmark", ReplaceWith("BookBookmarkDefinition"))
+    @Deprecated("Renamed to BookBookmark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BookBookmarkDefinition"), DeprecationLevel.WARNING)
     val BookMarkedDefinition get() = LucideIcons.All.BookBookmarkDefinition
-    @Deprecated("Renamed to BookBookmark", ReplaceWith("BookBookmark"))
+    @Deprecated("Renamed to BookBookmark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BookBookmark"), DeprecationLevel.WARNING)
     val BookMarked: ImageVector @Composable get() = LucideIcons.All.BookBookmark
     
-    @Deprecated("Renamed to ShieldExclamationPoint", ReplaceWith("ShieldExclamationPointDefinition"))
+    @Deprecated("Renamed to ShieldExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldExclamationPointDefinition"), DeprecationLevel.WARNING)
     val ShieldAlertDefinition get() = LucideIcons.All.ShieldExclamationPointDefinition
-    @Deprecated("Renamed to ShieldExclamationPoint", ReplaceWith("ShieldExclamationPoint"))
+    @Deprecated("Renamed to ShieldExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldExclamationPoint"), DeprecationLevel.WARNING)
     val ShieldAlert: ImageVector @Composable get() = LucideIcons.All.ShieldExclamationPoint
     
-    @Deprecated("Renamed to ShieldX", ReplaceWith("ShieldXDefinition"))
+    @Deprecated("Renamed to ShieldX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldXDefinition"), DeprecationLevel.WARNING)
     val ShieldCloseDefinition get() = LucideIcons.All.ShieldXDefinition
-    @Deprecated("Renamed to ShieldX", ReplaceWith("ShieldX"))
+    @Deprecated("Renamed to ShieldX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldX"), DeprecationLevel.WARNING)
     val ShieldClose: ImageVector @Composable get() = LucideIcons.All.ShieldX
     
-    @Deprecated("Renamed to ShieldQuestionMark", ReplaceWith("ShieldQuestionMarkDefinition"))
+    @Deprecated("Renamed to ShieldQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldQuestionMarkDefinition"), DeprecationLevel.WARNING)
     val ShieldQuestionDefinition get() = LucideIcons.All.ShieldQuestionMarkDefinition
-    @Deprecated("Renamed to ShieldQuestionMark", ReplaceWith("ShieldQuestionMark"))
+    @Deprecated("Renamed to ShieldQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldQuestionMark"), DeprecationLevel.WARNING)
     val ShieldQuestion: ImageVector @Composable get() = LucideIcons.All.ShieldQuestionMark
     
-    @Deprecated("Renamed to Sparkles", ReplaceWith("SparklesDefinition"))
+    @Deprecated("Renamed to Sparkles. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SparklesDefinition"), DeprecationLevel.WARNING)
     val StarsDefinition get() = LucideIcons.All.SparklesDefinition
-    @Deprecated("Renamed to Sparkles", ReplaceWith("Sparkles"))
+    @Deprecated("Renamed to Sparkles. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Sparkles"), DeprecationLevel.WARNING)
     val Stars: ImageVector @Composable get() = LucideIcons.All.Sparkles
     
-    @Deprecated("Renamed to WandSparkles", ReplaceWith("WandSparklesDefinition"))
+    @Deprecated("Renamed to WandSparkles. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("WandSparklesDefinition"), DeprecationLevel.WARNING)
     val Wand2Definition get() = LucideIcons.All.WandSparklesDefinition
-    @Deprecated("Renamed to WandSparkles", ReplaceWith("WandSparkles"))
+    @Deprecated("Renamed to WandSparkles. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("WandSparkles"), DeprecationLevel.WARNING)
     val Wand2: ImageVector @Composable get() = LucideIcons.All.WandSparkles
     
 }

@@ -179,14 +179,14 @@ object LucideIconsMedical {
     val VirusOff: ImageVector @Composable get() = LucideIcons.All.VirusOff
     
     
-    @Deprecated("Renamed to PersonWheelchairMobility", ReplaceWith("PersonWheelchairMobilityDefinition"))
+    @Deprecated("Renamed to PersonWheelchairMobility. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PersonWheelchairMobilityDefinition"), DeprecationLevel.WARNING)
     val AccessibilityDefinition get() = LucideIcons.All.PersonWheelchairMobilityDefinition
-    @Deprecated("Renamed to PersonWheelchairMobility", ReplaceWith("PersonWheelchairMobility"))
+    @Deprecated("Renamed to PersonWheelchairMobility. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PersonWheelchairMobility"), DeprecationLevel.WARNING)
     val Accessibility: ImageVector @Composable get() = LucideIcons.All.PersonWheelchairMobility
     
-    @Deprecated("Renamed to SquareActivity", ReplaceWith("SquareActivityDefinition"))
+    @Deprecated("Renamed to SquareActivity. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareActivityDefinition"), DeprecationLevel.WARNING)
     val ActivitySquareDefinition get() = LucideIcons.All.SquareActivityDefinition
-    @Deprecated("Renamed to SquareActivity", ReplaceWith("SquareActivity"))
+    @Deprecated("Renamed to SquareActivity. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareActivity"), DeprecationLevel.WARNING)
     val ActivitySquare: ImageVector @Composable get() = LucideIcons.All.SquareActivity
     
 }

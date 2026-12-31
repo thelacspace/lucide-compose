@@ -32,10 +32,10 @@ public val LucideIcons.All.PenLine: ImageVector
     @Composable get() = PenLineDefinition.asImageVector()
 
 
-@Deprecated("Renamed to PenLine", ReplaceWith("PenLineDefinition", "io.github.thelacspace.lucide.all.PenLineDefinition"))
+@Deprecated("Renamed to PenLine. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PenLineDefinition", "io.github.thelacspace.lucide.all.PenLineDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Edit3Definition: LucideIconDefinition
     get() = PenLineDefinition
 
-@Deprecated("Renamed to PenLine", ReplaceWith("PenLine", "io.github.thelacspace.lucide.all.PenLine"))
+@Deprecated("Renamed to PenLine. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PenLine", "io.github.thelacspace.lucide.all.PenLine"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Edit3: ImageVector
     @Composable get() = PenLine

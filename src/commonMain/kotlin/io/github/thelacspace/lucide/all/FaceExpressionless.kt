@@ -34,10 +34,10 @@ public val LucideIcons.All.FaceExpressionless: ImageVector
     @Composable get() = FaceExpressionlessDefinition.asImageVector()
 
 
-@Deprecated("Renamed to FaceExpressionless", ReplaceWith("FaceExpressionlessDefinition", "io.github.thelacspace.lucide.all.FaceExpressionlessDefinition"))
+@Deprecated("Renamed to FaceExpressionless. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceExpressionlessDefinition", "io.github.thelacspace.lucide.all.FaceExpressionlessDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.AnnoyedDefinition: LucideIconDefinition
     get() = FaceExpressionlessDefinition
 
-@Deprecated("Renamed to FaceExpressionless", ReplaceWith("FaceExpressionless", "io.github.thelacspace.lucide.all.FaceExpressionless"))
+@Deprecated("Renamed to FaceExpressionless. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceExpressionless", "io.github.thelacspace.lucide.all.FaceExpressionless"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Annoyed: ImageVector
     @Composable get() = FaceExpressionless

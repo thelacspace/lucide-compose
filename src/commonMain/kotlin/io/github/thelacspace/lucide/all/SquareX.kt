@@ -37,10 +37,10 @@ public val LucideIcons.All.SquareX: ImageVector
     @Composable get() = SquareXDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SquareX", ReplaceWith("SquareXDefinition", "io.github.thelacspace.lucide.all.SquareXDefinition"))
+@Deprecated("Renamed to SquareX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareXDefinition", "io.github.thelacspace.lucide.all.SquareXDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.XSquareDefinition: LucideIconDefinition
     get() = SquareXDefinition
 
-@Deprecated("Renamed to SquareX", ReplaceWith("SquareX", "io.github.thelacspace.lucide.all.SquareX"))
+@Deprecated("Renamed to SquareX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareX", "io.github.thelacspace.lucide.all.SquareX"), DeprecationLevel.WARNING)
 public val LucideIcons.All.XSquare: ImageVector
     @Composable get() = SquareX

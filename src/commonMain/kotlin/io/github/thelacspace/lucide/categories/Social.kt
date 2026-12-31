@@ -404,94 +404,94 @@ object LucideIconsSocial {
     val ZodiacVirgo: ImageVector @Composable get() = LucideIcons.All.ZodiacVirgo
     
     
-    @Deprecated("Renamed to SquareActivity", ReplaceWith("SquareActivityDefinition"))
+    @Deprecated("Renamed to SquareActivity. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareActivityDefinition"), DeprecationLevel.WARNING)
     val ActivitySquareDefinition get() = LucideIcons.All.SquareActivityDefinition
-    @Deprecated("Renamed to SquareActivity", ReplaceWith("SquareActivity"))
+    @Deprecated("Renamed to SquareActivity. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareActivity"), DeprecationLevel.WARNING)
     val ActivitySquare: ImageVector @Composable get() = LucideIcons.All.SquareActivity
     
-    @Deprecated("Renamed to SquareArrowUpRightExit", ReplaceWith("SquareArrowUpRightExitDefinition"))
+    @Deprecated("Renamed to SquareArrowUpRightExit. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareArrowUpRightExitDefinition"), DeprecationLevel.WARNING)
     val ArrowUpRightFromSquareDefinition get() = LucideIcons.All.SquareArrowUpRightExitDefinition
-    @Deprecated("Renamed to SquareArrowUpRightExit", ReplaceWith("SquareArrowUpRightExit"))
+    @Deprecated("Renamed to SquareArrowUpRightExit. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareArrowUpRightExit"), DeprecationLevel.WARNING)
     val ArrowUpRightFromSquare: ImageVector @Composable get() = LucideIcons.All.SquareArrowUpRightExit
     
-    @Deprecated("Renamed to SquareArrowUpRight", ReplaceWith("SquareArrowUpRightDefinition"))
+    @Deprecated("Renamed to SquareArrowUpRight. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareArrowUpRightDefinition"), DeprecationLevel.WARNING)
     val ArrowUpRightSquareDefinition get() = LucideIcons.All.SquareArrowUpRightDefinition
-    @Deprecated("Renamed to SquareArrowUpRight", ReplaceWith("SquareArrowUpRight"))
+    @Deprecated("Renamed to SquareArrowUpRight. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareArrowUpRight"), DeprecationLevel.WARNING)
     val ArrowUpRightSquare: ImageVector @Composable get() = LucideIcons.All.SquareArrowUpRight
     
-    @Deprecated("Renamed to BadgeExclamationPoint", ReplaceWith("BadgeExclamationPointDefinition"))
+    @Deprecated("Renamed to BadgeExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeExclamationPointDefinition"), DeprecationLevel.WARNING)
     val BadgeAlertDefinition get() = LucideIcons.All.BadgeExclamationPointDefinition
-    @Deprecated("Renamed to BadgeExclamationPoint", ReplaceWith("BadgeExclamationPoint"))
+    @Deprecated("Renamed to BadgeExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeExclamationPoint"), DeprecationLevel.WARNING)
     val BadgeAlert: ImageVector @Composable get() = LucideIcons.All.BadgeExclamationPoint
     
-    @Deprecated("Renamed to BadgeQuestionMark", ReplaceWith("BadgeQuestionMarkDefinition"))
+    @Deprecated("Renamed to BadgeQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeQuestionMarkDefinition"), DeprecationLevel.WARNING)
     val BadgeHelpDefinition get() = LucideIcons.All.BadgeQuestionMarkDefinition
-    @Deprecated("Renamed to BadgeQuestionMark", ReplaceWith("BadgeQuestionMark"))
+    @Deprecated("Renamed to BadgeQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeQuestionMark"), DeprecationLevel.WARNING)
     val BadgeHelp: ImageVector @Composable get() = LucideIcons.All.BadgeQuestionMark
     
-    @Deprecated("Renamed to ContactRound", ReplaceWith("ContactRoundDefinition"))
+    @Deprecated("Renamed to ContactRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ContactRoundDefinition"), DeprecationLevel.WARNING)
     val Contact2Definition get() = LucideIcons.All.ContactRoundDefinition
-    @Deprecated("Renamed to ContactRound", ReplaceWith("ContactRound"))
+    @Deprecated("Renamed to ContactRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ContactRound"), DeprecationLevel.WARNING)
     val Contact2: ImageVector @Composable get() = LucideIcons.All.ContactRound
     
-    @Deprecated("Renamed to HandHelping", ReplaceWith("HandHelpingDefinition"))
+    @Deprecated("Renamed to HandHelping. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("HandHelpingDefinition"), DeprecationLevel.WARNING)
     val HelpingHandDefinition get() = LucideIcons.All.HandHelpingDefinition
-    @Deprecated("Renamed to HandHelping", ReplaceWith("HandHelping"))
+    @Deprecated("Renamed to HandHelping. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("HandHelping"), DeprecationLevel.WARNING)
     val HelpingHand: ImageVector @Composable get() = LucideIcons.All.HandHelping
     
-    @Deprecated("Renamed to MessageCircleExclamationPoint", ReplaceWith("MessageCircleExclamationPointDefinition"))
+    @Deprecated("Renamed to MessageCircleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageCircleExclamationPointDefinition"), DeprecationLevel.WARNING)
     val MessageCircleAlertDefinition get() = LucideIcons.All.MessageCircleExclamationPointDefinition
-    @Deprecated("Renamed to MessageCircleExclamationPoint", ReplaceWith("MessageCircleExclamationPoint"))
+    @Deprecated("Renamed to MessageCircleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageCircleExclamationPoint"), DeprecationLevel.WARNING)
     val MessageCircleAlert: ImageVector @Composable get() = LucideIcons.All.MessageCircleExclamationPoint
     
-    @Deprecated("Renamed to MessageCircleQuestionMark", ReplaceWith("MessageCircleQuestionMarkDefinition"))
+    @Deprecated("Renamed to MessageCircleQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageCircleQuestionMarkDefinition"), DeprecationLevel.WARNING)
     val MessageCircleQuestionDefinition get() = LucideIcons.All.MessageCircleQuestionMarkDefinition
-    @Deprecated("Renamed to MessageCircleQuestionMark", ReplaceWith("MessageCircleQuestionMark"))
+    @Deprecated("Renamed to MessageCircleQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageCircleQuestionMark"), DeprecationLevel.WARNING)
     val MessageCircleQuestion: ImageVector @Composable get() = LucideIcons.All.MessageCircleQuestionMark
     
-    @Deprecated("Renamed to MessageCircleExclamationPoint", ReplaceWith("MessageCircleExclamationPointDefinition"))
+    @Deprecated("Renamed to MessageCircleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageCircleExclamationPointDefinition"), DeprecationLevel.WARNING)
     val MessageCircleWarningDefinition get() = LucideIcons.All.MessageCircleExclamationPointDefinition
-    @Deprecated("Renamed to MessageCircleExclamationPoint", ReplaceWith("MessageCircleExclamationPoint"))
+    @Deprecated("Renamed to MessageCircleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageCircleExclamationPoint"), DeprecationLevel.WARNING)
     val MessageCircleWarning: ImageVector @Composable get() = LucideIcons.All.MessageCircleExclamationPoint
     
-    @Deprecated("Renamed to MessageSquareExclamationPoint", ReplaceWith("MessageSquareExclamationPointDefinition"))
+    @Deprecated("Renamed to MessageSquareExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageSquareExclamationPointDefinition"), DeprecationLevel.WARNING)
     val MessageSquareAlertDefinition get() = LucideIcons.All.MessageSquareExclamationPointDefinition
-    @Deprecated("Renamed to MessageSquareExclamationPoint", ReplaceWith("MessageSquareExclamationPoint"))
+    @Deprecated("Renamed to MessageSquareExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageSquareExclamationPoint"), DeprecationLevel.WARNING)
     val MessageSquareAlert: ImageVector @Composable get() = LucideIcons.All.MessageSquareExclamationPoint
     
-    @Deprecated("Renamed to MessageSquareExclamationPoint", ReplaceWith("MessageSquareExclamationPointDefinition"))
+    @Deprecated("Renamed to MessageSquareExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageSquareExclamationPointDefinition"), DeprecationLevel.WARNING)
     val MessageSquareWarningDefinition get() = LucideIcons.All.MessageSquareExclamationPointDefinition
-    @Deprecated("Renamed to MessageSquareExclamationPoint", ReplaceWith("MessageSquareExclamationPoint"))
+    @Deprecated("Renamed to MessageSquareExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageSquareExclamationPoint"), DeprecationLevel.WARNING)
     val MessageSquareWarning: ImageVector @Composable get() = LucideIcons.All.MessageSquareExclamationPoint
     
-    @Deprecated("Renamed to CirclePercent", ReplaceWith("CirclePercentDefinition"))
+    @Deprecated("Renamed to CirclePercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePercentDefinition"), DeprecationLevel.WARNING)
     val PercentCircleDefinition get() = LucideIcons.All.CirclePercentDefinition
-    @Deprecated("Renamed to CirclePercent", ReplaceWith("CirclePercent"))
+    @Deprecated("Renamed to CirclePercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePercent"), DeprecationLevel.WARNING)
     val PercentCircle: ImageVector @Composable get() = LucideIcons.All.CirclePercent
     
-    @Deprecated("Renamed to DiamondPercent", ReplaceWith("DiamondPercentDefinition"))
+    @Deprecated("Renamed to DiamondPercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("DiamondPercentDefinition"), DeprecationLevel.WARNING)
     val PercentDiamondDefinition get() = LucideIcons.All.DiamondPercentDefinition
-    @Deprecated("Renamed to DiamondPercent", ReplaceWith("DiamondPercent"))
+    @Deprecated("Renamed to DiamondPercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("DiamondPercent"), DeprecationLevel.WARNING)
     val PercentDiamond: ImageVector @Composable get() = LucideIcons.All.DiamondPercent
     
-    @Deprecated("Renamed to SquarePercent", ReplaceWith("SquarePercentDefinition"))
+    @Deprecated("Renamed to SquarePercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePercentDefinition"), DeprecationLevel.WARNING)
     val PercentSquareDefinition get() = LucideIcons.All.SquarePercentDefinition
-    @Deprecated("Renamed to SquarePercent", ReplaceWith("SquarePercent"))
+    @Deprecated("Renamed to SquarePercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePercent"), DeprecationLevel.WARNING)
     val PercentSquare: ImageVector @Composable get() = LucideIcons.All.SquarePercent
     
-    @Deprecated("Renamed to FaceSlightlySmilingPlus", ReplaceWith("FaceSlightlySmilingPlusDefinition"))
+    @Deprecated("Renamed to FaceSlightlySmilingPlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceSlightlySmilingPlusDefinition"), DeprecationLevel.WARNING)
     val SmilePlusDefinition get() = LucideIcons.All.FaceSlightlySmilingPlusDefinition
-    @Deprecated("Renamed to FaceSlightlySmilingPlus", ReplaceWith("FaceSlightlySmilingPlus"))
+    @Deprecated("Renamed to FaceSlightlySmilingPlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceSlightlySmilingPlus"), DeprecationLevel.WARNING)
     val SmilePlus: ImageVector @Composable get() = LucideIcons.All.FaceSlightlySmilingPlus
     
-    @Deprecated("Renamed to SquareArrowUpRightExit", ReplaceWith("SquareArrowUpRightExitDefinition"))
+    @Deprecated("Renamed to SquareArrowUpRightExit. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareArrowUpRightExitDefinition"), DeprecationLevel.WARNING)
     val SquareArrowOutUpRightDefinition get() = LucideIcons.All.SquareArrowUpRightExitDefinition
-    @Deprecated("Renamed to SquareArrowUpRightExit", ReplaceWith("SquareArrowUpRightExit"))
+    @Deprecated("Renamed to SquareArrowUpRightExit. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareArrowUpRightExit"), DeprecationLevel.WARNING)
     val SquareArrowOutUpRight: ImageVector @Composable get() = LucideIcons.All.SquareArrowUpRightExit
     
-    @Deprecated("Renamed to BadgeCheck", ReplaceWith("BadgeCheckDefinition"))
+    @Deprecated("Renamed to BadgeCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeCheckDefinition"), DeprecationLevel.WARNING)
     val VerifiedDefinition get() = LucideIcons.All.BadgeCheckDefinition
-    @Deprecated("Renamed to BadgeCheck", ReplaceWith("BadgeCheck"))
+    @Deprecated("Renamed to BadgeCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeCheck"), DeprecationLevel.WARNING)
     val Verified: ImageVector @Composable get() = LucideIcons.All.BadgeCheck
     
 }

@@ -39,10 +39,10 @@ public val LucideIcons.All.LockKeyholeOpen: ImageVector
     @Composable get() = LockKeyholeOpenDefinition.asImageVector()
 
 
-@Deprecated("Renamed to LockKeyholeOpen", ReplaceWith("LockKeyholeOpenDefinition", "io.github.thelacspace.lucide.all.LockKeyholeOpenDefinition"))
+@Deprecated("Renamed to LockKeyholeOpen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LockKeyholeOpenDefinition", "io.github.thelacspace.lucide.all.LockKeyholeOpenDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.UnlockKeyholeDefinition: LucideIconDefinition
     get() = LockKeyholeOpenDefinition
 
-@Deprecated("Renamed to LockKeyholeOpen", ReplaceWith("LockKeyholeOpen", "io.github.thelacspace.lucide.all.LockKeyholeOpen"))
+@Deprecated("Renamed to LockKeyholeOpen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LockKeyholeOpen", "io.github.thelacspace.lucide.all.LockKeyholeOpen"), DeprecationLevel.WARNING)
 public val LucideIcons.All.UnlockKeyhole: ImageVector
     @Composable get() = LockKeyholeOpen

@@ -33,10 +33,10 @@ public val LucideIcons.All.TvMinimal: ImageVector
     @Composable get() = TvMinimalDefinition.asImageVector()
 
 
-@Deprecated("Renamed to TvMinimal", ReplaceWith("TvMinimalDefinition", "io.github.thelacspace.lucide.all.TvMinimalDefinition"))
+@Deprecated("Renamed to TvMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TvMinimalDefinition", "io.github.thelacspace.lucide.all.TvMinimalDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Tv2Definition: LucideIconDefinition
     get() = TvMinimalDefinition
 
-@Deprecated("Renamed to TvMinimal", ReplaceWith("TvMinimal", "io.github.thelacspace.lucide.all.TvMinimal"))
+@Deprecated("Renamed to TvMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TvMinimal", "io.github.thelacspace.lucide.all.TvMinimal"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Tv2: ImageVector
     @Composable get() = TvMinimal

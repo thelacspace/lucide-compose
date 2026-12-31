@@ -56,10 +56,10 @@ public val LucideIcons.All.WandSparkles: ImageVector
     @Composable get() = WandSparklesDefinition.asImageVector()
 
 
-@Deprecated("Renamed to WandSparkles", ReplaceWith("WandSparklesDefinition", "io.github.thelacspace.lucide.all.WandSparklesDefinition"))
+@Deprecated("Renamed to WandSparkles. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("WandSparklesDefinition", "io.github.thelacspace.lucide.all.WandSparklesDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Wand2Definition: LucideIconDefinition
     get() = WandSparklesDefinition
 
-@Deprecated("Renamed to WandSparkles", ReplaceWith("WandSparkles", "io.github.thelacspace.lucide.all.WandSparkles"))
+@Deprecated("Renamed to WandSparkles. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("WandSparkles", "io.github.thelacspace.lucide.all.WandSparkles"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Wand2: ImageVector
     @Composable get() = WandSparkles

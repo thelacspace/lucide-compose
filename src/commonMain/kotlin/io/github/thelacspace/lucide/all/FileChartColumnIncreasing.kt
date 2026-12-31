@@ -48,10 +48,10 @@ public val LucideIcons.All.FileChartColumnIncreasing: ImageVector
     @Composable get() = FileChartColumnIncreasingDefinition.asImageVector()
 
 
-@Deprecated("Renamed to FileChartColumnIncreasing", ReplaceWith("FileChartColumnIncreasingDefinition", "io.github.thelacspace.lucide.all.FileChartColumnIncreasingDefinition"))
+@Deprecated("Renamed to FileChartColumnIncreasing. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartColumnIncreasingDefinition", "io.github.thelacspace.lucide.all.FileChartColumnIncreasingDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FileBarChartDefinition: LucideIconDefinition
     get() = FileChartColumnIncreasingDefinition
 
-@Deprecated("Renamed to FileChartColumnIncreasing", ReplaceWith("FileChartColumnIncreasing", "io.github.thelacspace.lucide.all.FileChartColumnIncreasing"))
+@Deprecated("Renamed to FileChartColumnIncreasing. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartColumnIncreasing", "io.github.thelacspace.lucide.all.FileChartColumnIncreasing"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FileBarChart: ImageVector
     @Composable get() = FileChartColumnIncreasing

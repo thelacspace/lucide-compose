@@ -42,10 +42,10 @@ public val LucideIcons.All.ArrowUpAZ: ImageVector
     @Composable get() = ArrowUpAZDefinition.asImageVector()
 
 
-@Deprecated("Renamed to ArrowUpAZ", ReplaceWith("ArrowUpAZDefinition", "io.github.thelacspace.lucide.all.ArrowUpAZDefinition"))
+@Deprecated("Renamed to ArrowUpAZ. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowUpAZDefinition", "io.github.thelacspace.lucide.all.ArrowUpAZDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ArrowUpAzDefinition: LucideIconDefinition
     get() = ArrowUpAZDefinition
 
-@Deprecated("Renamed to ArrowUpAZ", ReplaceWith("ArrowUpAZ", "io.github.thelacspace.lucide.all.ArrowUpAZ"))
+@Deprecated("Renamed to ArrowUpAZ. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowUpAZ", "io.github.thelacspace.lucide.all.ArrowUpAZ"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ArrowUpAz: ImageVector
     @Composable get() = ArrowUpAZ

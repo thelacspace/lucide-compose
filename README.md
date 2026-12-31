@@ -95,8 +95,17 @@ Icon(imageVector = customIcon, contentDescription = "Custom Bird")
 
 ## Renamed Icons
 
-When Lucide renames an icon, the old name keeps working as a `@Deprecated` alias, so your IDE can replace it.
-An old name disappears once Lucide drops it from its metadata.
+When Lucide renames an icon, the old name stays for 9 months as a `@Deprecated` alias, so your IDE can replace it.
+
+| Time since the rename was first released | Old name |
+| --- | --- |
+| 0 to 6 months | Compiles with a deprecation warning |
+| 6 to 9 months | Compile error, with the IDE quick fix still available |
+| After 9 months | Removed |
+
+Each step takes effect with the first release on or after its date, which is written in the deprecation message.
+The dates come from [`generator/aliases.json`](generator/aliases.json), and the periods are set in
+[`AliasSchedule.kt`](generator/src/main/kotlin/io/github/thelacspace/lucide/generator/AliasSchedule.kt).
 
 ## Categories
 

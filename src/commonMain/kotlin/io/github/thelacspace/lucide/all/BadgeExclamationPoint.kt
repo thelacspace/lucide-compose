@@ -36,10 +36,10 @@ public val LucideIcons.All.BadgeExclamationPoint: ImageVector
     @Composable get() = BadgeExclamationPointDefinition.asImageVector()
 
 
-@Deprecated("Renamed to BadgeExclamationPoint", ReplaceWith("BadgeExclamationPointDefinition", "io.github.thelacspace.lucide.all.BadgeExclamationPointDefinition"))
+@Deprecated("Renamed to BadgeExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeExclamationPointDefinition", "io.github.thelacspace.lucide.all.BadgeExclamationPointDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.BadgeAlertDefinition: LucideIconDefinition
     get() = BadgeExclamationPointDefinition
 
-@Deprecated("Renamed to BadgeExclamationPoint", ReplaceWith("BadgeExclamationPoint", "io.github.thelacspace.lucide.all.BadgeExclamationPoint"))
+@Deprecated("Renamed to BadgeExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeExclamationPoint", "io.github.thelacspace.lucide.all.BadgeExclamationPoint"), DeprecationLevel.WARNING)
 public val LucideIcons.All.BadgeAlert: ImageVector
     @Composable get() = BadgeExclamationPoint

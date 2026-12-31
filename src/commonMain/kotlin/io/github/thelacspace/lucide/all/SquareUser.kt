@@ -42,10 +42,10 @@ public val LucideIcons.All.SquareUser: ImageVector
     @Composable get() = SquareUserDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SquareUser", ReplaceWith("SquareUserDefinition", "io.github.thelacspace.lucide.all.SquareUserDefinition"))
+@Deprecated("Renamed to SquareUser. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareUserDefinition", "io.github.thelacspace.lucide.all.SquareUserDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.UserSquareDefinition: LucideIconDefinition
     get() = SquareUserDefinition
 
-@Deprecated("Renamed to SquareUser", ReplaceWith("SquareUser", "io.github.thelacspace.lucide.all.SquareUser"))
+@Deprecated("Renamed to SquareUser. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareUser", "io.github.thelacspace.lucide.all.SquareUser"), DeprecationLevel.WARNING)
 public val LucideIcons.All.UserSquare: ImageVector
     @Composable get() = SquareUser

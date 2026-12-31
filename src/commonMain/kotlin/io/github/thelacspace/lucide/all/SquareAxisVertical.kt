@@ -37,19 +37,19 @@ public val LucideIcons.All.SquareAxisVertical: ImageVector
     @Composable get() = SquareAxisVerticalDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SquareAxisVertical", ReplaceWith("SquareAxisVerticalDefinition", "io.github.thelacspace.lucide.all.SquareAxisVerticalDefinition"))
-public val LucideIcons.All.SquareSplitHorizontalDefinition: LucideIconDefinition
-    get() = SquareAxisVerticalDefinition
-
-@Deprecated("Renamed to SquareAxisVertical", ReplaceWith("SquareAxisVertical", "io.github.thelacspace.lucide.all.SquareAxisVertical"))
-public val LucideIcons.All.SquareSplitHorizontal: ImageVector
-    @Composable get() = SquareAxisVertical
-
-
-@Deprecated("Renamed to SquareAxisVertical", ReplaceWith("SquareAxisVerticalDefinition", "io.github.thelacspace.lucide.all.SquareAxisVerticalDefinition"))
+@Deprecated("Renamed to SquareAxisVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAxisVerticalDefinition", "io.github.thelacspace.lucide.all.SquareAxisVerticalDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SplitSquareHorizontalDefinition: LucideIconDefinition
     get() = SquareAxisVerticalDefinition
 
-@Deprecated("Renamed to SquareAxisVertical", ReplaceWith("SquareAxisVertical", "io.github.thelacspace.lucide.all.SquareAxisVertical"))
+@Deprecated("Renamed to SquareAxisVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAxisVertical", "io.github.thelacspace.lucide.all.SquareAxisVertical"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SplitSquareHorizontal: ImageVector
+    @Composable get() = SquareAxisVertical
+
+
+@Deprecated("Renamed to SquareAxisVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAxisVerticalDefinition", "io.github.thelacspace.lucide.all.SquareAxisVerticalDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.SquareSplitHorizontalDefinition: LucideIconDefinition
+    get() = SquareAxisVerticalDefinition
+
+@Deprecated("Renamed to SquareAxisVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAxisVertical", "io.github.thelacspace.lucide.all.SquareAxisVertical"), DeprecationLevel.WARNING)
+public val LucideIcons.All.SquareSplitHorizontal: ImageVector
     @Composable get() = SquareAxisVertical

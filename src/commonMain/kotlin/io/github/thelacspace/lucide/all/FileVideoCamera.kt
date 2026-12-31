@@ -54,10 +54,10 @@ public val LucideIcons.All.FileVideoCamera: ImageVector
     @Composable get() = FileVideoCameraDefinition.asImageVector()
 
 
-@Deprecated("Renamed to FileVideoCamera", ReplaceWith("FileVideoCameraDefinition", "io.github.thelacspace.lucide.all.FileVideoCameraDefinition"))
+@Deprecated("Renamed to FileVideoCamera. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileVideoCameraDefinition", "io.github.thelacspace.lucide.all.FileVideoCameraDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FileVideo2Definition: LucideIconDefinition
     get() = FileVideoCameraDefinition
 
-@Deprecated("Renamed to FileVideoCamera", ReplaceWith("FileVideoCamera", "io.github.thelacspace.lucide.all.FileVideoCamera"))
+@Deprecated("Renamed to FileVideoCamera. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileVideoCamera", "io.github.thelacspace.lucide.all.FileVideoCamera"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FileVideo2: ImageVector
     @Composable get() = FileVideoCamera

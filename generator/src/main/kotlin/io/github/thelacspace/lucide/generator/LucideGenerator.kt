@@ -9,6 +9,7 @@ import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
 import org.w3c.dom.Element
 import java.io.File
+import java.time.LocalDate
 import javax.xml.parsers.DocumentBuilderFactory
 
 data class IconMetadata(
@@ -21,7 +22,9 @@ class LucideGenerator(
     private val sourceDir: File,
     private val outputDir: File,
     private val templateDir: File,
-    private val version: String
+    private val version: String,
+    private val aliasFile: File = File(outputDir, "aliases.json"),
+    private val today: LocalDate = LocalDate.now()
 ) {
     private val handlebars = Handlebars(FileTemplateLoader(templateDir, ".hbs"))
 
@@ -52,8 +55,16 @@ class LucideGenerator(
         val allIconsMetadata = mutableListOf<Map<String, Any>>()
         val usedFileNames = mutableSetOf<String>()
         val categoryAliases = mutableMapOf<String, MutableList<Map<String, String>>>()
-        // A current icon always wins over an old name that is spelled the same in Kotlin.
-        val usedNames = svgFiles.map { it.nameWithoutExtension.toPascalCase() }.toMutableSet()
+        val iconNames = svgFiles.map { it.nameWithoutExtension.toPascalCase() }.toSet()
+        val upstreamRenames = mutableMapOf<String, String>()
+        rawMetadata.toSortedMap().forEach { (name, metadata) ->
+            val newName = name.toPascalCase()
+            if (newName in iconNames) {
+                metadata.aliases.forEach { upstreamRenames.putIfAbsent(it.toPascalCase(), newName) }
+            }
+        }
+        val oldNames = AliasSchedule(aliasFile, today).update(upstreamRenames, iconNames)
+            .groupBy { it.newName }
 
         svgFiles.sortedBy { it.name }.forEach { svgFile ->
             val originalName = svgFile.nameWithoutExtension
@@ -72,12 +83,9 @@ class LucideGenerator(
                 categoryMap.getOrPut(category) { mutableListOf() }.add(iconName)
             }
 
-            val aliases = rawMetadata[originalName]?.aliases.orEmpty()
-                .map { it.toPascalCase() }
-                .filter { usedNames.add(it) }
+            val aliases = oldNames[iconName].orEmpty().map { it.toTemplateData() }
             metadata.categories.forEach { category ->
-                categoryAliases.getOrPut(category) { mutableListOf() }
-                    .addAll(aliases.map { mapOf("oldName" to it, "newName" to iconName) })
+                categoryAliases.getOrPut(category) { mutableListOf() }.addAll(aliases)
             }
 
             allIconsMetadata.add(
@@ -157,7 +165,23 @@ class LucideGenerator(
         }
     }
 
-    private fun generateIconFile(svgFile: File, iconName: String, fileName: String, aliases: List<String>) {
+    private fun OldName.toTemplateData() = mapOf(
+        "oldName" to oldName,
+        "newName" to newName,
+        "level" to level,
+        "message" to if (level == "WARNING") {
+            "Renamed to $newName. Compile error from $errorFrom, removed from $removeFrom."
+        } else {
+            "Renamed to $newName. Removed from $removeFrom."
+        }
+    )
+
+    private fun generateIconFile(
+        svgFile: File,
+        iconName: String,
+        fileName: String,
+        aliases: List<Map<String, String>>
+    ) {
         val pathsData = parseSvg(svgFile)
         val pathsCode = pathsData.joinToString("\n            ") { path ->
             val indentedPath =

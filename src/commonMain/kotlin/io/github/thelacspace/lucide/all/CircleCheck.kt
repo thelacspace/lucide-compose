@@ -27,10 +27,10 @@ public val LucideIcons.All.CircleCheck: ImageVector
     @Composable get() = CircleCheckDefinition.asImageVector()
 
 
-@Deprecated("Renamed to CircleCheck", ReplaceWith("CircleCheckDefinition", "io.github.thelacspace.lucide.all.CircleCheckDefinition"))
+@Deprecated("Renamed to CircleCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleCheckDefinition", "io.github.thelacspace.lucide.all.CircleCheckDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.CheckCircle2Definition: LucideIconDefinition
     get() = CircleCheckDefinition
 
-@Deprecated("Renamed to CircleCheck", ReplaceWith("CircleCheck", "io.github.thelacspace.lucide.all.CircleCheck"))
+@Deprecated("Renamed to CircleCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleCheck", "io.github.thelacspace.lucide.all.CircleCheck"), DeprecationLevel.WARNING)
 public val LucideIcons.All.CheckCircle2: ImageVector
     @Composable get() = CircleCheck

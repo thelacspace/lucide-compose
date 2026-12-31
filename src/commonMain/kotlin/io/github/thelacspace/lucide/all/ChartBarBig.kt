@@ -47,10 +47,10 @@ public val LucideIcons.All.ChartBarBig: ImageVector
     @Composable get() = ChartBarBigDefinition.asImageVector()
 
 
-@Deprecated("Renamed to ChartBarBig", ReplaceWith("ChartBarBigDefinition", "io.github.thelacspace.lucide.all.ChartBarBigDefinition"))
+@Deprecated("Renamed to ChartBarBig. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartBarBigDefinition", "io.github.thelacspace.lucide.all.ChartBarBigDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.BarChartHorizontalBigDefinition: LucideIconDefinition
     get() = ChartBarBigDefinition
 
-@Deprecated("Renamed to ChartBarBig", ReplaceWith("ChartBarBig", "io.github.thelacspace.lucide.all.ChartBarBig"))
+@Deprecated("Renamed to ChartBarBig. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartBarBig", "io.github.thelacspace.lucide.all.ChartBarBig"), DeprecationLevel.WARNING)
 public val LucideIcons.All.BarChartHorizontalBig: ImageVector
     @Composable get() = ChartBarBig

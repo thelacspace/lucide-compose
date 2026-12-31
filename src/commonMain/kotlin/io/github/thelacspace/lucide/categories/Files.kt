@@ -551,184 +551,184 @@ object LucideIconsFiles {
     val Videotape: ImageVector @Composable get() = LucideIcons.All.Videotape
     
     
-    @Deprecated("Renamed to ArchiveArrowUp", ReplaceWith("ArchiveArrowUpDefinition"))
+    @Deprecated("Renamed to ArchiveArrowUp. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArchiveArrowUpDefinition"), DeprecationLevel.WARNING)
     val ArchiveRestoreDefinition get() = LucideIcons.All.ArchiveArrowUpDefinition
-    @Deprecated("Renamed to ArchiveArrowUp", ReplaceWith("ArchiveArrowUp"))
+    @Deprecated("Renamed to ArchiveArrowUp. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArchiveArrowUp"), DeprecationLevel.WARNING)
     val ArchiveRestore: ImageVector @Composable get() = LucideIcons.All.ArchiveArrowUp
     
-    @Deprecated("Renamed to Braces", ReplaceWith("BracesDefinition"))
+    @Deprecated("Renamed to Braces. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BracesDefinition"), DeprecationLevel.WARNING)
     val CurlyBracesDefinition get() = LucideIcons.All.BracesDefinition
-    @Deprecated("Renamed to Braces", ReplaceWith("Braces"))
+    @Deprecated("Renamed to Braces. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Braces"), DeprecationLevel.WARNING)
     val CurlyBraces: ImageVector @Composable get() = LucideIcons.All.Braces
     
-    @Deprecated("Renamed to CloudDownload", ReplaceWith("CloudDownloadDefinition"))
+    @Deprecated("Renamed to CloudDownload. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CloudDownloadDefinition"), DeprecationLevel.WARNING)
     val DownloadCloudDefinition get() = LucideIcons.All.CloudDownloadDefinition
-    @Deprecated("Renamed to CloudDownload", ReplaceWith("CloudDownload"))
+    @Deprecated("Renamed to CloudDownload. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CloudDownload"), DeprecationLevel.WARNING)
     val DownloadCloud: ImageVector @Composable get() = LucideIcons.All.CloudDownload
     
-    @Deprecated("Renamed to FileHeadphone", ReplaceWith("FileHeadphoneDefinition"))
+    @Deprecated("Renamed to FileHeadphone. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileHeadphoneDefinition"), DeprecationLevel.WARNING)
     val FileAudioDefinition get() = LucideIcons.All.FileHeadphoneDefinition
-    @Deprecated("Renamed to FileHeadphone", ReplaceWith("FileHeadphone"))
+    @Deprecated("Renamed to FileHeadphone. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileHeadphone"), DeprecationLevel.WARNING)
     val FileAudio: ImageVector @Composable get() = LucideIcons.All.FileHeadphone
     
-    @Deprecated("Renamed to FileHeadphone", ReplaceWith("FileHeadphoneDefinition"))
+    @Deprecated("Renamed to FileHeadphone. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileHeadphoneDefinition"), DeprecationLevel.WARNING)
     val FileAudio2Definition get() = LucideIcons.All.FileHeadphoneDefinition
-    @Deprecated("Renamed to FileHeadphone", ReplaceWith("FileHeadphone"))
+    @Deprecated("Renamed to FileHeadphone. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileHeadphone"), DeprecationLevel.WARNING)
     val FileAudio2: ImageVector @Composable get() = LucideIcons.All.FileHeadphone
     
-    @Deprecated("Renamed to FileAxis3d", ReplaceWith("FileAxis3dDefinition"))
+    @Deprecated("Renamed to FileAxis3d. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileAxis3dDefinition"), DeprecationLevel.WARNING)
     val FileAxis3DDefinition get() = LucideIcons.All.FileAxis3dDefinition
-    @Deprecated("Renamed to FileAxis3d", ReplaceWith("FileAxis3d"))
+    @Deprecated("Renamed to FileAxis3d. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileAxis3d"), DeprecationLevel.WARNING)
     val FileAxis3D: ImageVector @Composable get() = LucideIcons.All.FileAxis3d
     
-    @Deprecated("Renamed to FileBadge", ReplaceWith("FileBadgeDefinition"))
+    @Deprecated("Renamed to FileBadge. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileBadgeDefinition"), DeprecationLevel.WARNING)
     val FileBadge2Definition get() = LucideIcons.All.FileBadgeDefinition
-    @Deprecated("Renamed to FileBadge", ReplaceWith("FileBadge"))
+    @Deprecated("Renamed to FileBadge. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileBadge"), DeprecationLevel.WARNING)
     val FileBadge2: ImageVector @Composable get() = LucideIcons.All.FileBadge
     
-    @Deprecated("Renamed to FileChartColumnIncreasing", ReplaceWith("FileChartColumnIncreasingDefinition"))
+    @Deprecated("Renamed to FileChartColumnIncreasing. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartColumnIncreasingDefinition"), DeprecationLevel.WARNING)
     val FileBarChartDefinition get() = LucideIcons.All.FileChartColumnIncreasingDefinition
-    @Deprecated("Renamed to FileChartColumnIncreasing", ReplaceWith("FileChartColumnIncreasing"))
+    @Deprecated("Renamed to FileChartColumnIncreasing. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartColumnIncreasing"), DeprecationLevel.WARNING)
     val FileBarChart: ImageVector @Composable get() = LucideIcons.All.FileChartColumnIncreasing
     
-    @Deprecated("Renamed to FileChartColumn", ReplaceWith("FileChartColumnDefinition"))
+    @Deprecated("Renamed to FileChartColumn. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartColumnDefinition"), DeprecationLevel.WARNING)
     val FileBarChart2Definition get() = LucideIcons.All.FileChartColumnDefinition
-    @Deprecated("Renamed to FileChartColumn", ReplaceWith("FileChartColumn"))
+    @Deprecated("Renamed to FileChartColumn. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartColumn"), DeprecationLevel.WARNING)
     val FileBarChart2: ImageVector @Composable get() = LucideIcons.All.FileChartColumn
     
-    @Deprecated("Renamed to FileCheckCorner", ReplaceWith("FileCheckCornerDefinition"))
+    @Deprecated("Renamed to FileCheckCorner. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileCheckCornerDefinition"), DeprecationLevel.WARNING)
     val FileCheck2Definition get() = LucideIcons.All.FileCheckCornerDefinition
-    @Deprecated("Renamed to FileCheckCorner", ReplaceWith("FileCheckCorner"))
+    @Deprecated("Renamed to FileCheckCorner. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileCheckCorner"), DeprecationLevel.WARNING)
     val FileCheck2: ImageVector @Composable get() = LucideIcons.All.FileCheckCorner
     
-    @Deprecated("Renamed to FileCodeCorner", ReplaceWith("FileCodeCornerDefinition"))
+    @Deprecated("Renamed to FileCodeCorner. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileCodeCornerDefinition"), DeprecationLevel.WARNING)
     val FileCode2Definition get() = LucideIcons.All.FileCodeCornerDefinition
-    @Deprecated("Renamed to FileCodeCorner", ReplaceWith("FileCodeCorner"))
+    @Deprecated("Renamed to FileCodeCorner. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileCodeCorner"), DeprecationLevel.WARNING)
     val FileCode2: ImageVector @Composable get() = LucideIcons.All.FileCodeCorner
     
-    @Deprecated("Renamed to FileCog", ReplaceWith("FileCogDefinition"))
+    @Deprecated("Renamed to FileCog. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileCogDefinition"), DeprecationLevel.WARNING)
     val FileCog2Definition get() = LucideIcons.All.FileCogDefinition
-    @Deprecated("Renamed to FileCog", ReplaceWith("FileCog"))
+    @Deprecated("Renamed to FileCog. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileCog"), DeprecationLevel.WARNING)
     val FileCog2: ImageVector @Composable get() = LucideIcons.All.FileCog
     
-    @Deprecated("Renamed to FilePen", ReplaceWith("FilePenDefinition"))
+    @Deprecated("Renamed to FilePen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FilePenDefinition"), DeprecationLevel.WARNING)
     val FileEditDefinition get() = LucideIcons.All.FilePenDefinition
-    @Deprecated("Renamed to FilePen", ReplaceWith("FilePen"))
+    @Deprecated("Renamed to FilePen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FilePen"), DeprecationLevel.WARNING)
     val FileEdit: ImageVector @Composable get() = LucideIcons.All.FilePen
     
-    @Deprecated("Renamed to FileBraces", ReplaceWith("FileBracesDefinition"))
+    @Deprecated("Renamed to FileBraces. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileBracesDefinition"), DeprecationLevel.WARNING)
     val FileJsonDefinition get() = LucideIcons.All.FileBracesDefinition
-    @Deprecated("Renamed to FileBraces", ReplaceWith("FileBraces"))
+    @Deprecated("Renamed to FileBraces. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileBraces"), DeprecationLevel.WARNING)
     val FileJson: ImageVector @Composable get() = LucideIcons.All.FileBraces
     
-    @Deprecated("Renamed to FileBracesCorner", ReplaceWith("FileBracesCornerDefinition"))
+    @Deprecated("Renamed to FileBracesCorner. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileBracesCornerDefinition"), DeprecationLevel.WARNING)
     val FileJson2Definition get() = LucideIcons.All.FileBracesCornerDefinition
-    @Deprecated("Renamed to FileBracesCorner", ReplaceWith("FileBracesCorner"))
+    @Deprecated("Renamed to FileBracesCorner. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileBracesCorner"), DeprecationLevel.WARNING)
     val FileJson2: ImageVector @Composable get() = LucideIcons.All.FileBracesCorner
     
-    @Deprecated("Renamed to FileKey", ReplaceWith("FileKeyDefinition"))
+    @Deprecated("Renamed to FileKey. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileKeyDefinition"), DeprecationLevel.WARNING)
     val FileKey2Definition get() = LucideIcons.All.FileKeyDefinition
-    @Deprecated("Renamed to FileKey", ReplaceWith("FileKey"))
+    @Deprecated("Renamed to FileKey. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileKey"), DeprecationLevel.WARNING)
     val FileKey2: ImageVector @Composable get() = LucideIcons.All.FileKey
     
-    @Deprecated("Renamed to FileChartLine", ReplaceWith("FileChartLineDefinition"))
+    @Deprecated("Renamed to FileChartLine. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartLineDefinition"), DeprecationLevel.WARNING)
     val FileLineChartDefinition get() = LucideIcons.All.FileChartLineDefinition
-    @Deprecated("Renamed to FileChartLine", ReplaceWith("FileChartLine"))
+    @Deprecated("Renamed to FileChartLine. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartLine"), DeprecationLevel.WARNING)
     val FileLineChart: ImageVector @Composable get() = LucideIcons.All.FileChartLine
     
-    @Deprecated("Renamed to FileLock", ReplaceWith("FileLockDefinition"))
+    @Deprecated("Renamed to FileLock. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileLockDefinition"), DeprecationLevel.WARNING)
     val FileLock2Definition get() = LucideIcons.All.FileLockDefinition
-    @Deprecated("Renamed to FileLock", ReplaceWith("FileLock"))
+    @Deprecated("Renamed to FileLock. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileLock"), DeprecationLevel.WARNING)
     val FileLock2: ImageVector @Composable get() = LucideIcons.All.FileLock
     
-    @Deprecated("Renamed to FileMinusCorner", ReplaceWith("FileMinusCornerDefinition"))
+    @Deprecated("Renamed to FileMinusCorner. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileMinusCornerDefinition"), DeprecationLevel.WARNING)
     val FileMinus2Definition get() = LucideIcons.All.FileMinusCornerDefinition
-    @Deprecated("Renamed to FileMinusCorner", ReplaceWith("FileMinusCorner"))
+    @Deprecated("Renamed to FileMinusCorner. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileMinusCorner"), DeprecationLevel.WARNING)
     val FileMinus2: ImageVector @Composable get() = LucideIcons.All.FileMinusCorner
     
-    @Deprecated("Renamed to FileChartPie", ReplaceWith("FileChartPieDefinition"))
+    @Deprecated("Renamed to FileChartPie. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartPieDefinition"), DeprecationLevel.WARNING)
     val FilePieChartDefinition get() = LucideIcons.All.FileChartPieDefinition
-    @Deprecated("Renamed to FileChartPie", ReplaceWith("FileChartPie"))
+    @Deprecated("Renamed to FileChartPie. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartPie"), DeprecationLevel.WARNING)
     val FilePieChart: ImageVector @Composable get() = LucideIcons.All.FileChartPie
     
-    @Deprecated("Renamed to FilePlusCorner", ReplaceWith("FilePlusCornerDefinition"))
+    @Deprecated("Renamed to FilePlusCorner. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FilePlusCornerDefinition"), DeprecationLevel.WARNING)
     val FilePlus2Definition get() = LucideIcons.All.FilePlusCornerDefinition
-    @Deprecated("Renamed to FilePlusCorner", ReplaceWith("FilePlusCorner"))
+    @Deprecated("Renamed to FilePlusCorner. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FilePlusCorner"), DeprecationLevel.WARNING)
     val FilePlus2: ImageVector @Composable get() = LucideIcons.All.FilePlusCorner
     
-    @Deprecated("Renamed to FileQuestionMark", ReplaceWith("FileQuestionMarkDefinition"))
+    @Deprecated("Renamed to FileQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileQuestionMarkDefinition"), DeprecationLevel.WARNING)
     val FileQuestionDefinition get() = LucideIcons.All.FileQuestionMarkDefinition
-    @Deprecated("Renamed to FileQuestionMark", ReplaceWith("FileQuestionMark"))
+    @Deprecated("Renamed to FileQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileQuestionMark"), DeprecationLevel.WARNING)
     val FileQuestion: ImageVector @Composable get() = LucideIcons.All.FileQuestionMark
     
-    @Deprecated("Renamed to FileSearchCorner", ReplaceWith("FileSearchCornerDefinition"))
+    @Deprecated("Renamed to FileSearchCorner. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileSearchCornerDefinition"), DeprecationLevel.WARNING)
     val FileSearch2Definition get() = LucideIcons.All.FileSearchCornerDefinition
-    @Deprecated("Renamed to FileSearchCorner", ReplaceWith("FileSearchCorner"))
+    @Deprecated("Renamed to FileSearchCorner. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileSearchCorner"), DeprecationLevel.WARNING)
     val FileSearch2: ImageVector @Composable get() = LucideIcons.All.FileSearchCorner
     
-    @Deprecated("Renamed to FilePenLine", ReplaceWith("FilePenLineDefinition"))
+    @Deprecated("Renamed to FilePenLine. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FilePenLineDefinition"), DeprecationLevel.WARNING)
     val FileSignatureDefinition get() = LucideIcons.All.FilePenLineDefinition
-    @Deprecated("Renamed to FilePenLine", ReplaceWith("FilePenLine"))
+    @Deprecated("Renamed to FilePenLine. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FilePenLine"), DeprecationLevel.WARNING)
     val FileSignature: ImageVector @Composable get() = LucideIcons.All.FilePenLine
     
-    @Deprecated("Renamed to FileTypeCorner", ReplaceWith("FileTypeCornerDefinition"))
+    @Deprecated("Renamed to FileTypeCorner. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileTypeCornerDefinition"), DeprecationLevel.WARNING)
     val FileType2Definition get() = LucideIcons.All.FileTypeCornerDefinition
-    @Deprecated("Renamed to FileTypeCorner", ReplaceWith("FileTypeCorner"))
+    @Deprecated("Renamed to FileTypeCorner. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileTypeCorner"), DeprecationLevel.WARNING)
     val FileType2: ImageVector @Composable get() = LucideIcons.All.FileTypeCorner
     
-    @Deprecated("Renamed to FilePlay", ReplaceWith("FilePlayDefinition"))
+    @Deprecated("Renamed to FilePlay. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FilePlayDefinition"), DeprecationLevel.WARNING)
     val FileVideoDefinition get() = LucideIcons.All.FilePlayDefinition
-    @Deprecated("Renamed to FilePlay", ReplaceWith("FilePlay"))
+    @Deprecated("Renamed to FilePlay. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FilePlay"), DeprecationLevel.WARNING)
     val FileVideo: ImageVector @Composable get() = LucideIcons.All.FilePlay
     
-    @Deprecated("Renamed to FileVideoCamera", ReplaceWith("FileVideoCameraDefinition"))
+    @Deprecated("Renamed to FileVideoCamera. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileVideoCameraDefinition"), DeprecationLevel.WARNING)
     val FileVideo2Definition get() = LucideIcons.All.FileVideoCameraDefinition
-    @Deprecated("Renamed to FileVideoCamera", ReplaceWith("FileVideoCamera"))
+    @Deprecated("Renamed to FileVideoCamera. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileVideoCamera"), DeprecationLevel.WARNING)
     val FileVideo2: ImageVector @Composable get() = LucideIcons.All.FileVideoCamera
     
-    @Deprecated("Renamed to FileSignal", ReplaceWith("FileSignalDefinition"))
+    @Deprecated("Renamed to FileSignal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileSignalDefinition"), DeprecationLevel.WARNING)
     val FileVolume2Definition get() = LucideIcons.All.FileSignalDefinition
-    @Deprecated("Renamed to FileSignal", ReplaceWith("FileSignal"))
+    @Deprecated("Renamed to FileSignal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileSignal"), DeprecationLevel.WARNING)
     val FileVolume2: ImageVector @Composable get() = LucideIcons.All.FileSignal
     
-    @Deprecated("Renamed to FileExclamationPoint", ReplaceWith("FileExclamationPointDefinition"))
+    @Deprecated("Renamed to FileExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileExclamationPointDefinition"), DeprecationLevel.WARNING)
     val FileWarningDefinition get() = LucideIcons.All.FileExclamationPointDefinition
-    @Deprecated("Renamed to FileExclamationPoint", ReplaceWith("FileExclamationPoint"))
+    @Deprecated("Renamed to FileExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileExclamationPoint"), DeprecationLevel.WARNING)
     val FileWarning: ImageVector @Composable get() = LucideIcons.All.FileExclamationPoint
     
-    @Deprecated("Renamed to FileXCorner", ReplaceWith("FileXCornerDefinition"))
+    @Deprecated("Renamed to FileXCorner. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileXCornerDefinition"), DeprecationLevel.WARNING)
     val FileX2Definition get() = LucideIcons.All.FileXCornerDefinition
-    @Deprecated("Renamed to FileXCorner", ReplaceWith("FileXCorner"))
+    @Deprecated("Renamed to FileXCorner. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileXCorner"), DeprecationLevel.WARNING)
     val FileX2: ImageVector @Composable get() = LucideIcons.All.FileXCorner
     
-    @Deprecated("Renamed to FolderCog", ReplaceWith("FolderCogDefinition"))
+    @Deprecated("Renamed to FolderCog. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FolderCogDefinition"), DeprecationLevel.WARNING)
     val FolderCog2Definition get() = LucideIcons.All.FolderCogDefinition
-    @Deprecated("Renamed to FolderCog", ReplaceWith("FolderCog"))
+    @Deprecated("Renamed to FolderCog. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FolderCog"), DeprecationLevel.WARNING)
     val FolderCog2: ImageVector @Composable get() = LucideIcons.All.FolderCog
     
-    @Deprecated("Renamed to FolderPen", ReplaceWith("FolderPenDefinition"))
+    @Deprecated("Renamed to FolderPen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FolderPenDefinition"), DeprecationLevel.WARNING)
     val FolderEditDefinition get() = LucideIcons.All.FolderPenDefinition
-    @Deprecated("Renamed to FolderPen", ReplaceWith("FolderPen"))
+    @Deprecated("Renamed to FolderPen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FolderPen"), DeprecationLevel.WARNING)
     val FolderEdit: ImageVector @Composable get() = LucideIcons.All.FolderPen
     
-    @Deprecated("Renamed to SquareScissors", ReplaceWith("SquareScissorsDefinition"))
+    @Deprecated("Renamed to SquareScissors. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareScissorsDefinition"), DeprecationLevel.WARNING)
     val ScissorsSquareDefinition get() = LucideIcons.All.SquareScissorsDefinition
-    @Deprecated("Renamed to SquareScissors", ReplaceWith("SquareScissors"))
+    @Deprecated("Renamed to SquareScissors. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareScissors"), DeprecationLevel.WARNING)
     val ScissorsSquare: ImageVector @Composable get() = LucideIcons.All.SquareScissors
     
-    @Deprecated("Renamed to SquareBottomDashedScissors", ReplaceWith("SquareBottomDashedScissorsDefinition"))
+    @Deprecated("Renamed to SquareBottomDashedScissors. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareBottomDashedScissorsDefinition"), DeprecationLevel.WARNING)
     val ScissorsSquareDashedBottomDefinition get() = LucideIcons.All.SquareBottomDashedScissorsDefinition
-    @Deprecated("Renamed to SquareBottomDashedScissors", ReplaceWith("SquareBottomDashedScissors"))
+    @Deprecated("Renamed to SquareBottomDashedScissors. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareBottomDashedScissors"), DeprecationLevel.WARNING)
     val ScissorsSquareDashedBottom: ImageVector @Composable get() = LucideIcons.All.SquareBottomDashedScissors
     
-    @Deprecated("Renamed to Trash", ReplaceWith("TrashDefinition"))
+    @Deprecated("Renamed to Trash. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TrashDefinition"), DeprecationLevel.WARNING)
     val Trash2Definition get() = LucideIcons.All.TrashDefinition
-    @Deprecated("Renamed to Trash", ReplaceWith("Trash"))
+    @Deprecated("Renamed to Trash. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Trash"), DeprecationLevel.WARNING)
     val Trash2: ImageVector @Composable get() = LucideIcons.All.Trash
     
-    @Deprecated("Renamed to CloudUpload", ReplaceWith("CloudUploadDefinition"))
+    @Deprecated("Renamed to CloudUpload. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CloudUploadDefinition"), DeprecationLevel.WARNING)
     val UploadCloudDefinition get() = LucideIcons.All.CloudUploadDefinition
-    @Deprecated("Renamed to CloudUpload", ReplaceWith("CloudUpload"))
+    @Deprecated("Renamed to CloudUpload. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CloudUpload"), DeprecationLevel.WARNING)
     val UploadCloud: ImageVector @Composable get() = LucideIcons.All.CloudUpload
     
 }

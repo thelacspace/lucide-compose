@@ -53,10 +53,10 @@ public val LucideIcons.All.FileLock: ImageVector
     @Composable get() = FileLockDefinition.asImageVector()
 
 
-@Deprecated("Renamed to FileLock", ReplaceWith("FileLockDefinition", "io.github.thelacspace.lucide.all.FileLockDefinition"))
+@Deprecated("Renamed to FileLock. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileLockDefinition", "io.github.thelacspace.lucide.all.FileLockDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FileLock2Definition: LucideIconDefinition
     get() = FileLockDefinition
 
-@Deprecated("Renamed to FileLock", ReplaceWith("FileLock", "io.github.thelacspace.lucide.all.FileLock"))
+@Deprecated("Renamed to FileLock. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileLock", "io.github.thelacspace.lucide.all.FileLock"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FileLock2: ImageVector
     @Composable get() = FileLock

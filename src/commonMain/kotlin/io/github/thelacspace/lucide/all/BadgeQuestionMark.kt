@@ -37,10 +37,10 @@ public val LucideIcons.All.BadgeQuestionMark: ImageVector
     @Composable get() = BadgeQuestionMarkDefinition.asImageVector()
 
 
-@Deprecated("Renamed to BadgeQuestionMark", ReplaceWith("BadgeQuestionMarkDefinition", "io.github.thelacspace.lucide.all.BadgeQuestionMarkDefinition"))
+@Deprecated("Renamed to BadgeQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeQuestionMarkDefinition", "io.github.thelacspace.lucide.all.BadgeQuestionMarkDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.BadgeHelpDefinition: LucideIconDefinition
     get() = BadgeQuestionMarkDefinition
 
-@Deprecated("Renamed to BadgeQuestionMark", ReplaceWith("BadgeQuestionMark", "io.github.thelacspace.lucide.all.BadgeQuestionMark"))
+@Deprecated("Renamed to BadgeQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeQuestionMark", "io.github.thelacspace.lucide.all.BadgeQuestionMark"), DeprecationLevel.WARNING)
 public val LucideIcons.All.BadgeHelp: ImageVector
     @Composable get() = BadgeQuestionMark

@@ -50,10 +50,10 @@ public val LucideIcons.All.FileBadge: ImageVector
     @Composable get() = FileBadgeDefinition.asImageVector()
 
 
-@Deprecated("Renamed to FileBadge", ReplaceWith("FileBadgeDefinition", "io.github.thelacspace.lucide.all.FileBadgeDefinition"))
+@Deprecated("Renamed to FileBadge. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileBadgeDefinition", "io.github.thelacspace.lucide.all.FileBadgeDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FileBadge2Definition: LucideIconDefinition
     get() = FileBadgeDefinition
 
-@Deprecated("Renamed to FileBadge", ReplaceWith("FileBadge", "io.github.thelacspace.lucide.all.FileBadge"))
+@Deprecated("Renamed to FileBadge. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileBadge", "io.github.thelacspace.lucide.all.FileBadge"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FileBadge2: ImageVector
     @Composable get() = FileBadge

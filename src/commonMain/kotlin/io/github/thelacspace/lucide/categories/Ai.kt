@@ -71,14 +71,14 @@ object LucideIconsAi {
     val WandSparkles: ImageVector @Composable get() = LucideIcons.All.WandSparkles
     
     
-    @Deprecated("Renamed to Sparkles", ReplaceWith("SparklesDefinition"))
+    @Deprecated("Renamed to Sparkles. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SparklesDefinition"), DeprecationLevel.WARNING)
     val StarsDefinition get() = LucideIcons.All.SparklesDefinition
-    @Deprecated("Renamed to Sparkles", ReplaceWith("Sparkles"))
+    @Deprecated("Renamed to Sparkles. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Sparkles"), DeprecationLevel.WARNING)
     val Stars: ImageVector @Composable get() = LucideIcons.All.Sparkles
     
-    @Deprecated("Renamed to WandSparkles", ReplaceWith("WandSparklesDefinition"))
+    @Deprecated("Renamed to WandSparkles. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("WandSparklesDefinition"), DeprecationLevel.WARNING)
     val Wand2Definition get() = LucideIcons.All.WandSparklesDefinition
-    @Deprecated("Renamed to WandSparkles", ReplaceWith("WandSparkles"))
+    @Deprecated("Renamed to WandSparkles. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("WandSparkles"), DeprecationLevel.WARNING)
     val Wand2: ImageVector @Composable get() = LucideIcons.All.WandSparkles
     
 }

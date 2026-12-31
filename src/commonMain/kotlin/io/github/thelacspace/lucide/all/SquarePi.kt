@@ -42,10 +42,10 @@ public val LucideIcons.All.SquarePi: ImageVector
     @Composable get() = SquarePiDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SquarePi", ReplaceWith("SquarePiDefinition", "io.github.thelacspace.lucide.all.SquarePiDefinition"))
+@Deprecated("Renamed to SquarePi. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePiDefinition", "io.github.thelacspace.lucide.all.SquarePiDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.PiSquareDefinition: LucideIconDefinition
     get() = SquarePiDefinition
 
-@Deprecated("Renamed to SquarePi", ReplaceWith("SquarePi", "io.github.thelacspace.lucide.all.SquarePi"))
+@Deprecated("Renamed to SquarePi. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePi", "io.github.thelacspace.lucide.all.SquarePi"), DeprecationLevel.WARNING)
 public val LucideIcons.All.PiSquare: ImageVector
     @Composable get() = SquarePi

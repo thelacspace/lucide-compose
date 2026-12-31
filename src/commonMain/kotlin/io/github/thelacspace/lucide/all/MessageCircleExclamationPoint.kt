@@ -34,19 +34,19 @@ public val LucideIcons.All.MessageCircleExclamationPoint: ImageVector
     @Composable get() = MessageCircleExclamationPointDefinition.asImageVector()
 
 
-@Deprecated("Renamed to MessageCircleExclamationPoint", ReplaceWith("MessageCircleExclamationPointDefinition", "io.github.thelacspace.lucide.all.MessageCircleExclamationPointDefinition"))
-public val LucideIcons.All.MessageCircleWarningDefinition: LucideIconDefinition
-    get() = MessageCircleExclamationPointDefinition
-
-@Deprecated("Renamed to MessageCircleExclamationPoint", ReplaceWith("MessageCircleExclamationPoint", "io.github.thelacspace.lucide.all.MessageCircleExclamationPoint"))
-public val LucideIcons.All.MessageCircleWarning: ImageVector
-    @Composable get() = MessageCircleExclamationPoint
-
-
-@Deprecated("Renamed to MessageCircleExclamationPoint", ReplaceWith("MessageCircleExclamationPointDefinition", "io.github.thelacspace.lucide.all.MessageCircleExclamationPointDefinition"))
+@Deprecated("Renamed to MessageCircleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageCircleExclamationPointDefinition", "io.github.thelacspace.lucide.all.MessageCircleExclamationPointDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.MessageCircleAlertDefinition: LucideIconDefinition
     get() = MessageCircleExclamationPointDefinition
 
-@Deprecated("Renamed to MessageCircleExclamationPoint", ReplaceWith("MessageCircleExclamationPoint", "io.github.thelacspace.lucide.all.MessageCircleExclamationPoint"))
+@Deprecated("Renamed to MessageCircleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageCircleExclamationPoint", "io.github.thelacspace.lucide.all.MessageCircleExclamationPoint"), DeprecationLevel.WARNING)
 public val LucideIcons.All.MessageCircleAlert: ImageVector
+    @Composable get() = MessageCircleExclamationPoint
+
+
+@Deprecated("Renamed to MessageCircleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageCircleExclamationPointDefinition", "io.github.thelacspace.lucide.all.MessageCircleExclamationPointDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.MessageCircleWarningDefinition: LucideIconDefinition
+    get() = MessageCircleExclamationPointDefinition
+
+@Deprecated("Renamed to MessageCircleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageCircleExclamationPoint", "io.github.thelacspace.lucide.all.MessageCircleExclamationPoint"), DeprecationLevel.WARNING)
+public val LucideIcons.All.MessageCircleWarning: ImageVector
     @Composable get() = MessageCircleExclamationPoint

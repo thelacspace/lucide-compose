@@ -52,10 +52,10 @@ public val LucideIcons.All.HockeyStick: ImageVector
     @Composable get() = HockeyStickDefinition.asImageVector()
 
 
-@Deprecated("Renamed to HockeyStick", ReplaceWith("HockeyStickDefinition", "io.github.thelacspace.lucide.all.HockeyStickDefinition"))
+@Deprecated("Renamed to HockeyStick. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("HockeyStickDefinition", "io.github.thelacspace.lucide.all.HockeyStickDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.IceHockeyDefinition: LucideIconDefinition
     get() = HockeyStickDefinition
 
-@Deprecated("Renamed to HockeyStick", ReplaceWith("HockeyStick", "io.github.thelacspace.lucide.all.HockeyStick"))
+@Deprecated("Renamed to HockeyStick. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("HockeyStick", "io.github.thelacspace.lucide.all.HockeyStick"), DeprecationLevel.WARNING)
 public val LucideIcons.All.IceHockey: ImageVector
     @Composable get() = HockeyStick

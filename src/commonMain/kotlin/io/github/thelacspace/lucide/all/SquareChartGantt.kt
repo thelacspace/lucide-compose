@@ -41,19 +41,19 @@ public val LucideIcons.All.SquareChartGantt: ImageVector
     @Composable get() = SquareChartGanttDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SquareChartGantt", ReplaceWith("SquareChartGanttDefinition", "io.github.thelacspace.lucide.all.SquareChartGanttDefinition"))
+@Deprecated("Renamed to SquareChartGantt. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareChartGanttDefinition", "io.github.thelacspace.lucide.all.SquareChartGanttDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.GanttChartSquareDefinition: LucideIconDefinition
     get() = SquareChartGanttDefinition
 
-@Deprecated("Renamed to SquareChartGantt", ReplaceWith("SquareChartGantt", "io.github.thelacspace.lucide.all.SquareChartGantt"))
+@Deprecated("Renamed to SquareChartGantt. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareChartGantt", "io.github.thelacspace.lucide.all.SquareChartGantt"), DeprecationLevel.WARNING)
 public val LucideIcons.All.GanttChartSquare: ImageVector
     @Composable get() = SquareChartGantt
 
 
-@Deprecated("Renamed to SquareChartGantt", ReplaceWith("SquareChartGanttDefinition", "io.github.thelacspace.lucide.all.SquareChartGanttDefinition"))
+@Deprecated("Renamed to SquareChartGantt. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareChartGanttDefinition", "io.github.thelacspace.lucide.all.SquareChartGanttDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SquareGanttChartDefinition: LucideIconDefinition
     get() = SquareChartGanttDefinition
 
-@Deprecated("Renamed to SquareChartGantt", ReplaceWith("SquareChartGantt", "io.github.thelacspace.lucide.all.SquareChartGantt"))
+@Deprecated("Renamed to SquareChartGantt. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareChartGantt", "io.github.thelacspace.lucide.all.SquareChartGantt"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SquareGanttChart: ImageVector
     @Composable get() = SquareChartGantt

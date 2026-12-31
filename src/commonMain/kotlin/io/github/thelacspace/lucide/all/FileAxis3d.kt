@@ -45,10 +45,10 @@ public val LucideIcons.All.FileAxis3d: ImageVector
     @Composable get() = FileAxis3dDefinition.asImageVector()
 
 
-@Deprecated("Renamed to FileAxis3d", ReplaceWith("FileAxis3dDefinition", "io.github.thelacspace.lucide.all.FileAxis3dDefinition"))
+@Deprecated("Renamed to FileAxis3d. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileAxis3dDefinition", "io.github.thelacspace.lucide.all.FileAxis3dDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FileAxis3DDefinition: LucideIconDefinition
     get() = FileAxis3dDefinition
 
-@Deprecated("Renamed to FileAxis3d", ReplaceWith("FileAxis3d", "io.github.thelacspace.lucide.all.FileAxis3d"))
+@Deprecated("Renamed to FileAxis3d. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileAxis3d", "io.github.thelacspace.lucide.all.FileAxis3d"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FileAxis3D: ImageVector
     @Composable get() = FileAxis3d

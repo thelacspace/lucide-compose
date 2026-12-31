@@ -42,6 +42,7 @@ tasks.register<JavaExec>("generate") {
         sourceFile?.absolutePath.orEmpty(),
         lucideVersion,
         outputDir.absolutePath,
-        templateDir.absolutePath
+        templateDir.absolutePath,
+        project.file("aliases.json").absolutePath
     )
 }

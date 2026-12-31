@@ -39,10 +39,10 @@ public val LucideIcons.All.BookBookmark: ImageVector
     @Composable get() = BookBookmarkDefinition.asImageVector()
 
 
-@Deprecated("Renamed to BookBookmark", ReplaceWith("BookBookmarkDefinition", "io.github.thelacspace.lucide.all.BookBookmarkDefinition"))
+@Deprecated("Renamed to BookBookmark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BookBookmarkDefinition", "io.github.thelacspace.lucide.all.BookBookmarkDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.BookMarkedDefinition: LucideIconDefinition
     get() = BookBookmarkDefinition
 
-@Deprecated("Renamed to BookBookmark", ReplaceWith("BookBookmark", "io.github.thelacspace.lucide.all.BookBookmark"))
+@Deprecated("Renamed to BookBookmark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BookBookmark", "io.github.thelacspace.lucide.all.BookBookmark"), DeprecationLevel.WARNING)
 public val LucideIcons.All.BookMarked: ImageVector
     @Composable get() = BookBookmark

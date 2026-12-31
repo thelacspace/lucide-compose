@@ -37,10 +37,10 @@ public val LucideIcons.All.PanelsTopLeft: ImageVector
     @Composable get() = PanelsTopLeftDefinition.asImageVector()
 
 
-@Deprecated("Renamed to PanelsTopLeft", ReplaceWith("PanelsTopLeftDefinition", "io.github.thelacspace.lucide.all.PanelsTopLeftDefinition"))
+@Deprecated("Renamed to PanelsTopLeft. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelsTopLeftDefinition", "io.github.thelacspace.lucide.all.PanelsTopLeftDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.LayoutDefinition: LucideIconDefinition
     get() = PanelsTopLeftDefinition
 
-@Deprecated("Renamed to PanelsTopLeft", ReplaceWith("PanelsTopLeft", "io.github.thelacspace.lucide.all.PanelsTopLeft"))
+@Deprecated("Renamed to PanelsTopLeft. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelsTopLeft", "io.github.thelacspace.lucide.all.PanelsTopLeft"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Layout: ImageVector
     @Composable get() = PanelsTopLeft

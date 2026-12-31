@@ -272,24 +272,24 @@ object LucideIconsFoodBeverage {
     val WineOff: ImageVector @Composable get() = LucideIcons.All.WineOff
     
     
-    @Deprecated("Renamed to Utensils", ReplaceWith("UtensilsDefinition"))
+    @Deprecated("Renamed to Utensils. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UtensilsDefinition"), DeprecationLevel.WARNING)
     val ForkKnifeDefinition get() = LucideIcons.All.UtensilsDefinition
-    @Deprecated("Renamed to Utensils", ReplaceWith("Utensils"))
+    @Deprecated("Renamed to Utensils. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Utensils"), DeprecationLevel.WARNING)
     val ForkKnife: ImageVector @Composable get() = LucideIcons.All.Utensils
     
-    @Deprecated("Renamed to UtensilsCrossed", ReplaceWith("UtensilsCrossedDefinition"))
+    @Deprecated("Renamed to UtensilsCrossed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UtensilsCrossedDefinition"), DeprecationLevel.WARNING)
     val ForkKnifeCrossedDefinition get() = LucideIcons.All.UtensilsCrossedDefinition
-    @Deprecated("Renamed to UtensilsCrossed", ReplaceWith("UtensilsCrossed"))
+    @Deprecated("Renamed to UtensilsCrossed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UtensilsCrossed"), DeprecationLevel.WARNING)
     val ForkKnifeCrossed: ImageVector @Composable get() = LucideIcons.All.UtensilsCrossed
     
-    @Deprecated("Renamed to IceCreamCone", ReplaceWith("IceCreamConeDefinition"))
+    @Deprecated("Renamed to IceCreamCone. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("IceCreamConeDefinition"), DeprecationLevel.WARNING)
     val IceCreamDefinition get() = LucideIcons.All.IceCreamConeDefinition
-    @Deprecated("Renamed to IceCreamCone", ReplaceWith("IceCreamCone"))
+    @Deprecated("Renamed to IceCreamCone. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("IceCreamCone"), DeprecationLevel.WARNING)
     val IceCream: ImageVector @Composable get() = LucideIcons.All.IceCreamCone
     
-    @Deprecated("Renamed to IceCreamBowl", ReplaceWith("IceCreamBowlDefinition"))
+    @Deprecated("Renamed to IceCreamBowl. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("IceCreamBowlDefinition"), DeprecationLevel.WARNING)
     val IceCream2Definition get() = LucideIcons.All.IceCreamBowlDefinition
-    @Deprecated("Renamed to IceCreamBowl", ReplaceWith("IceCreamBowl"))
+    @Deprecated("Renamed to IceCreamBowl. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("IceCreamBowl"), DeprecationLevel.WARNING)
     val IceCream2: ImageVector @Composable get() = LucideIcons.All.IceCreamBowl
     
 }

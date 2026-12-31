@@ -83,14 +83,14 @@ object LucideIconsSustainability {
     val WindArrowUp: ImageVector @Composable get() = LucideIcons.All.WindArrowUp
     
     
-    @Deprecated("Renamed to TreePalm", ReplaceWith("TreePalmDefinition"))
+    @Deprecated("Renamed to TreePalm. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TreePalmDefinition"), DeprecationLevel.WARNING)
     val PalmtreeDefinition get() = LucideIcons.All.TreePalmDefinition
-    @Deprecated("Renamed to TreePalm", ReplaceWith("TreePalm"))
+    @Deprecated("Renamed to TreePalm. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TreePalm"), DeprecationLevel.WARNING)
     val Palmtree: ImageVector @Composable get() = LucideIcons.All.TreePalm
     
-    @Deprecated("Renamed to WavesHorizontal", ReplaceWith("WavesHorizontalDefinition"))
+    @Deprecated("Renamed to WavesHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("WavesHorizontalDefinition"), DeprecationLevel.WARNING)
     val WavesDefinition get() = LucideIcons.All.WavesHorizontalDefinition
-    @Deprecated("Renamed to WavesHorizontal", ReplaceWith("WavesHorizontal"))
+    @Deprecated("Renamed to WavesHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("WavesHorizontal"), DeprecationLevel.WARNING)
     val Waves: ImageVector @Composable get() = LucideIcons.All.WavesHorizontal
     
 }

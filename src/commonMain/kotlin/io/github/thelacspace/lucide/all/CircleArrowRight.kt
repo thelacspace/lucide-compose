@@ -31,10 +31,10 @@ public val LucideIcons.All.CircleArrowRight: ImageVector
     @Composable get() = CircleArrowRightDefinition.asImageVector()
 
 
-@Deprecated("Renamed to CircleArrowRight", ReplaceWith("CircleArrowRightDefinition", "io.github.thelacspace.lucide.all.CircleArrowRightDefinition"))
+@Deprecated("Renamed to CircleArrowRight. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleArrowRightDefinition", "io.github.thelacspace.lucide.all.CircleArrowRightDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ArrowRightCircleDefinition: LucideIconDefinition
     get() = CircleArrowRightDefinition
 
-@Deprecated("Renamed to CircleArrowRight", ReplaceWith("CircleArrowRight", "io.github.thelacspace.lucide.all.CircleArrowRight"))
+@Deprecated("Renamed to CircleArrowRight. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleArrowRight", "io.github.thelacspace.lucide.all.CircleArrowRight"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ArrowRightCircle: ImageVector
     @Composable get() = CircleArrowRight

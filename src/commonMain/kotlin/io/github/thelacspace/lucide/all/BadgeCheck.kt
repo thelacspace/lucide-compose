@@ -33,10 +33,10 @@ public val LucideIcons.All.BadgeCheck: ImageVector
     @Composable get() = BadgeCheckDefinition.asImageVector()
 
 
-@Deprecated("Renamed to BadgeCheck", ReplaceWith("BadgeCheckDefinition", "io.github.thelacspace.lucide.all.BadgeCheckDefinition"))
+@Deprecated("Renamed to BadgeCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeCheckDefinition", "io.github.thelacspace.lucide.all.BadgeCheckDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.VerifiedDefinition: LucideIconDefinition
     get() = BadgeCheckDefinition
 
-@Deprecated("Renamed to BadgeCheck", ReplaceWith("BadgeCheck", "io.github.thelacspace.lucide.all.BadgeCheck"))
+@Deprecated("Renamed to BadgeCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeCheck", "io.github.thelacspace.lucide.all.BadgeCheck"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Verified: ImageVector
     @Composable get() = BadgeCheck

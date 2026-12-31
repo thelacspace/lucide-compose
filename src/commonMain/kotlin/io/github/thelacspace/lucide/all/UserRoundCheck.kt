@@ -31,10 +31,10 @@ public val LucideIcons.All.UserRoundCheck: ImageVector
     @Composable get() = UserRoundCheckDefinition.asImageVector()
 
 
-@Deprecated("Renamed to UserRoundCheck", ReplaceWith("UserRoundCheckDefinition", "io.github.thelacspace.lucide.all.UserRoundCheckDefinition"))
+@Deprecated("Renamed to UserRoundCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundCheckDefinition", "io.github.thelacspace.lucide.all.UserRoundCheckDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.UserCheck2Definition: LucideIconDefinition
     get() = UserRoundCheckDefinition
 
-@Deprecated("Renamed to UserRoundCheck", ReplaceWith("UserRoundCheck", "io.github.thelacspace.lucide.all.UserRoundCheck"))
+@Deprecated("Renamed to UserRoundCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundCheck", "io.github.thelacspace.lucide.all.UserRoundCheck"), DeprecationLevel.WARNING)
 public val LucideIcons.All.UserCheck2: ImageVector
     @Composable get() = UserRoundCheck

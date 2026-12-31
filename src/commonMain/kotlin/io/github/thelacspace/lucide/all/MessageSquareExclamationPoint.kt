@@ -38,19 +38,19 @@ public val LucideIcons.All.MessageSquareExclamationPoint: ImageVector
     @Composable get() = MessageSquareExclamationPointDefinition.asImageVector()
 
 
-@Deprecated("Renamed to MessageSquareExclamationPoint", ReplaceWith("MessageSquareExclamationPointDefinition", "io.github.thelacspace.lucide.all.MessageSquareExclamationPointDefinition"))
-public val LucideIcons.All.MessageSquareWarningDefinition: LucideIconDefinition
-    get() = MessageSquareExclamationPointDefinition
-
-@Deprecated("Renamed to MessageSquareExclamationPoint", ReplaceWith("MessageSquareExclamationPoint", "io.github.thelacspace.lucide.all.MessageSquareExclamationPoint"))
-public val LucideIcons.All.MessageSquareWarning: ImageVector
-    @Composable get() = MessageSquareExclamationPoint
-
-
-@Deprecated("Renamed to MessageSquareExclamationPoint", ReplaceWith("MessageSquareExclamationPointDefinition", "io.github.thelacspace.lucide.all.MessageSquareExclamationPointDefinition"))
+@Deprecated("Renamed to MessageSquareExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageSquareExclamationPointDefinition", "io.github.thelacspace.lucide.all.MessageSquareExclamationPointDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.MessageSquareAlertDefinition: LucideIconDefinition
     get() = MessageSquareExclamationPointDefinition
 
-@Deprecated("Renamed to MessageSquareExclamationPoint", ReplaceWith("MessageSquareExclamationPoint", "io.github.thelacspace.lucide.all.MessageSquareExclamationPoint"))
+@Deprecated("Renamed to MessageSquareExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageSquareExclamationPoint", "io.github.thelacspace.lucide.all.MessageSquareExclamationPoint"), DeprecationLevel.WARNING)
 public val LucideIcons.All.MessageSquareAlert: ImageVector
+    @Composable get() = MessageSquareExclamationPoint
+
+
+@Deprecated("Renamed to MessageSquareExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageSquareExclamationPointDefinition", "io.github.thelacspace.lucide.all.MessageSquareExclamationPointDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.MessageSquareWarningDefinition: LucideIconDefinition
+    get() = MessageSquareExclamationPointDefinition
+
+@Deprecated("Renamed to MessageSquareExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageSquareExclamationPoint", "io.github.thelacspace.lucide.all.MessageSquareExclamationPoint"), DeprecationLevel.WARNING)
+public val LucideIcons.All.MessageSquareWarning: ImageVector
     @Composable get() = MessageSquareExclamationPoint

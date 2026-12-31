@@ -599,64 +599,64 @@ object LucideIconsDevices {
     val ZapOff: ImageVector @Composable get() = LucideIcons.All.ZapOff
     
     
-    @Deprecated("Renamed to AlarmClockCheck", ReplaceWith("AlarmClockCheckDefinition"))
+    @Deprecated("Renamed to AlarmClockCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("AlarmClockCheckDefinition"), DeprecationLevel.WARNING)
     val AlarmCheckDefinition get() = LucideIcons.All.AlarmClockCheckDefinition
-    @Deprecated("Renamed to AlarmClockCheck", ReplaceWith("AlarmClockCheck"))
+    @Deprecated("Renamed to AlarmClockCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("AlarmClockCheck"), DeprecationLevel.WARNING)
     val AlarmCheck: ImageVector @Composable get() = LucideIcons.All.AlarmClockCheck
     
-    @Deprecated("Renamed to AlarmClockMinus", ReplaceWith("AlarmClockMinusDefinition"))
+    @Deprecated("Renamed to AlarmClockMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("AlarmClockMinusDefinition"), DeprecationLevel.WARNING)
     val AlarmMinusDefinition get() = LucideIcons.All.AlarmClockMinusDefinition
-    @Deprecated("Renamed to AlarmClockMinus", ReplaceWith("AlarmClockMinus"))
+    @Deprecated("Renamed to AlarmClockMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("AlarmClockMinus"), DeprecationLevel.WARNING)
     val AlarmMinus: ImageVector @Composable get() = LucideIcons.All.AlarmClockMinus
     
-    @Deprecated("Renamed to AlarmClockPlus", ReplaceWith("AlarmClockPlusDefinition"))
+    @Deprecated("Renamed to AlarmClockPlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("AlarmClockPlusDefinition"), DeprecationLevel.WARNING)
     val AlarmPlusDefinition get() = LucideIcons.All.AlarmClockPlusDefinition
-    @Deprecated("Renamed to AlarmClockPlus", ReplaceWith("AlarmClockPlus"))
+    @Deprecated("Renamed to AlarmClockPlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("AlarmClockPlus"), DeprecationLevel.WARNING)
     val AlarmPlus: ImageVector @Composable get() = LucideIcons.All.AlarmClockPlus
     
-    @Deprecated("Renamed to BatteryExclamationPoint", ReplaceWith("BatteryExclamationPointDefinition"))
+    @Deprecated("Renamed to BatteryExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BatteryExclamationPointDefinition"), DeprecationLevel.WARNING)
     val BatteryWarningDefinition get() = LucideIcons.All.BatteryExclamationPointDefinition
-    @Deprecated("Renamed to BatteryExclamationPoint", ReplaceWith("BatteryExclamationPoint"))
+    @Deprecated("Renamed to BatteryExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BatteryExclamationPoint"), DeprecationLevel.WARNING)
     val BatteryWarning: ImageVector @Composable get() = LucideIcons.All.BatteryExclamationPoint
     
-    @Deprecated("Renamed to LaptopMinimal", ReplaceWith("LaptopMinimalDefinition"))
+    @Deprecated("Renamed to LaptopMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LaptopMinimalDefinition"), DeprecationLevel.WARNING)
     val Laptop2Definition get() = LucideIcons.All.LaptopMinimalDefinition
-    @Deprecated("Renamed to LaptopMinimal", ReplaceWith("LaptopMinimal"))
+    @Deprecated("Renamed to LaptopMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LaptopMinimal"), DeprecationLevel.WARNING)
     val Laptop2: ImageVector @Composable get() = LucideIcons.All.LaptopMinimal
     
-    @Deprecated("Renamed to MicVocal", ReplaceWith("MicVocalDefinition"))
+    @Deprecated("Renamed to MicVocal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MicVocalDefinition"), DeprecationLevel.WARNING)
     val Mic2Definition get() = LucideIcons.All.MicVocalDefinition
-    @Deprecated("Renamed to MicVocal", ReplaceWith("MicVocal"))
+    @Deprecated("Renamed to MicVocal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MicVocal"), DeprecationLevel.WARNING)
     val Mic2: ImageVector @Composable get() = LucideIcons.All.MicVocal
     
-    @Deprecated("Renamed to PlugZap", ReplaceWith("PlugZapDefinition"))
+    @Deprecated("Renamed to PlugZap. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PlugZapDefinition"), DeprecationLevel.WARNING)
     val PlugZap2Definition get() = LucideIcons.All.PlugZapDefinition
-    @Deprecated("Renamed to PlugZap", ReplaceWith("PlugZap"))
+    @Deprecated("Renamed to PlugZap. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PlugZap"), DeprecationLevel.WARNING)
     val PlugZap2: ImageVector @Composable get() = LucideIcons.All.PlugZap
     
-    @Deprecated("Renamed to MicSignal", ReplaceWith("MicSignalDefinition"))
+    @Deprecated("Renamed to MicSignal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MicSignalDefinition"), DeprecationLevel.WARNING)
     val PodcastDefinition get() = LucideIcons.All.MicSignalDefinition
-    @Deprecated("Renamed to MicSignal", ReplaceWith("MicSignal"))
+    @Deprecated("Renamed to MicSignal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MicSignal"), DeprecationLevel.WARNING)
     val Podcast: ImageVector @Composable get() = LucideIcons.All.MicSignal
     
-    @Deprecated("Renamed to CirclePower", ReplaceWith("CirclePowerDefinition"))
+    @Deprecated("Renamed to CirclePower. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePowerDefinition"), DeprecationLevel.WARNING)
     val PowerCircleDefinition get() = LucideIcons.All.CirclePowerDefinition
-    @Deprecated("Renamed to CirclePower", ReplaceWith("CirclePower"))
+    @Deprecated("Renamed to CirclePower. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePower"), DeprecationLevel.WARNING)
     val PowerCircle: ImageVector @Composable get() = LucideIcons.All.CirclePower
     
-    @Deprecated("Renamed to SquarePower", ReplaceWith("SquarePowerDefinition"))
+    @Deprecated("Renamed to SquarePower. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePowerDefinition"), DeprecationLevel.WARNING)
     val PowerSquareDefinition get() = LucideIcons.All.SquarePowerDefinition
-    @Deprecated("Renamed to SquarePower", ReplaceWith("SquarePower"))
+    @Deprecated("Renamed to SquarePower. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePower"), DeprecationLevel.WARNING)
     val PowerSquare: ImageVector @Composable get() = LucideIcons.All.SquarePower
     
-    @Deprecated("Renamed to Printer3d", ReplaceWith("Printer3dDefinition"))
+    @Deprecated("Renamed to Printer3d. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Printer3dDefinition"), DeprecationLevel.WARNING)
     val Printer3DDefinition get() = LucideIcons.All.Printer3dDefinition
-    @Deprecated("Renamed to Printer3d", ReplaceWith("Printer3d"))
+    @Deprecated("Renamed to Printer3d. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Printer3d"), DeprecationLevel.WARNING)
     val Printer3D: ImageVector @Composable get() = LucideIcons.All.Printer3d
     
-    @Deprecated("Renamed to TvMinimal", ReplaceWith("TvMinimalDefinition"))
+    @Deprecated("Renamed to TvMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TvMinimalDefinition"), DeprecationLevel.WARNING)
     val Tv2Definition get() = LucideIcons.All.TvMinimalDefinition
-    @Deprecated("Renamed to TvMinimal", ReplaceWith("TvMinimal"))
+    @Deprecated("Renamed to TvMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TvMinimal"), DeprecationLevel.WARNING)
     val Tv2: ImageVector @Composable get() = LucideIcons.All.TvMinimal
     
 }

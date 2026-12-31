@@ -50,10 +50,10 @@ public val LucideIcons.All.TreePalm: ImageVector
     @Composable get() = TreePalmDefinition.asImageVector()
 
 
-@Deprecated("Renamed to TreePalm", ReplaceWith("TreePalmDefinition", "io.github.thelacspace.lucide.all.TreePalmDefinition"))
+@Deprecated("Renamed to TreePalm. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TreePalmDefinition", "io.github.thelacspace.lucide.all.TreePalmDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.PalmtreeDefinition: LucideIconDefinition
     get() = TreePalmDefinition
 
-@Deprecated("Renamed to TreePalm", ReplaceWith("TreePalm", "io.github.thelacspace.lucide.all.TreePalm"))
+@Deprecated("Renamed to TreePalm. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TreePalm", "io.github.thelacspace.lucide.all.TreePalm"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Palmtree: ImageVector
     @Composable get() = TreePalm

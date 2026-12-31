@@ -39,10 +39,10 @@ public val LucideIcons.All.Captions: ImageVector
     @Composable get() = CaptionsDefinition.asImageVector()
 
 
-@Deprecated("Renamed to Captions", ReplaceWith("CaptionsDefinition", "io.github.thelacspace.lucide.all.CaptionsDefinition"))
+@Deprecated("Renamed to Captions. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CaptionsDefinition", "io.github.thelacspace.lucide.all.CaptionsDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SubtitlesDefinition: LucideIconDefinition
     get() = CaptionsDefinition
 
-@Deprecated("Renamed to Captions", ReplaceWith("Captions", "io.github.thelacspace.lucide.all.Captions"))
+@Deprecated("Renamed to Captions. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Captions", "io.github.thelacspace.lucide.all.Captions"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Subtitles: ImageVector
     @Composable get() = Captions

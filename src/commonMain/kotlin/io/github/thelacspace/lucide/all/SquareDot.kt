@@ -34,10 +34,10 @@ public val LucideIcons.All.SquareDot: ImageVector
     @Composable get() = SquareDotDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SquareDot", ReplaceWith("SquareDotDefinition", "io.github.thelacspace.lucide.all.SquareDotDefinition"))
+@Deprecated("Renamed to SquareDot. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareDotDefinition", "io.github.thelacspace.lucide.all.SquareDotDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.DotSquareDefinition: LucideIconDefinition
     get() = SquareDotDefinition
 
-@Deprecated("Renamed to SquareDot", ReplaceWith("SquareDot", "io.github.thelacspace.lucide.all.SquareDot"))
+@Deprecated("Renamed to SquareDot. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareDot", "io.github.thelacspace.lucide.all.SquareDot"), DeprecationLevel.WARNING)
 public val LucideIcons.All.DotSquare: ImageVector
     @Composable get() = SquareDot

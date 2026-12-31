@@ -33,10 +33,10 @@ public val LucideIcons.All.SquareMinus: ImageVector
     @Composable get() = SquareMinusDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SquareMinus", ReplaceWith("SquareMinusDefinition", "io.github.thelacspace.lucide.all.SquareMinusDefinition"))
+@Deprecated("Renamed to SquareMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareMinusDefinition", "io.github.thelacspace.lucide.all.SquareMinusDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.MinusSquareDefinition: LucideIconDefinition
     get() = SquareMinusDefinition
 
-@Deprecated("Renamed to SquareMinus", ReplaceWith("SquareMinus", "io.github.thelacspace.lucide.all.SquareMinus"))
+@Deprecated("Renamed to SquareMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareMinus", "io.github.thelacspace.lucide.all.SquareMinus"), DeprecationLevel.WARNING)
 public val LucideIcons.All.MinusSquare: ImageVector
     @Composable get() = SquareMinus

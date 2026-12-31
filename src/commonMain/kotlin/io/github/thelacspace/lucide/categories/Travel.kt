@@ -278,24 +278,24 @@ object LucideIconsTravel {
     val WashingMachine: ImageVector @Composable get() = LucideIcons.All.WashingMachine
     
     
-    @Deprecated("Renamed to Utensils", ReplaceWith("UtensilsDefinition"))
+    @Deprecated("Renamed to Utensils. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UtensilsDefinition"), DeprecationLevel.WARNING)
     val ForkKnifeDefinition get() = LucideIcons.All.UtensilsDefinition
-    @Deprecated("Renamed to Utensils", ReplaceWith("Utensils"))
+    @Deprecated("Renamed to Utensils. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Utensils"), DeprecationLevel.WARNING)
     val ForkKnife: ImageVector @Composable get() = LucideIcons.All.Utensils
     
-    @Deprecated("Renamed to UtensilsCrossed", ReplaceWith("UtensilsCrossedDefinition"))
+    @Deprecated("Renamed to UtensilsCrossed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UtensilsCrossedDefinition"), DeprecationLevel.WARNING)
     val ForkKnifeCrossedDefinition get() = LucideIcons.All.UtensilsCrossedDefinition
-    @Deprecated("Renamed to UtensilsCrossed", ReplaceWith("UtensilsCrossed"))
+    @Deprecated("Renamed to UtensilsCrossed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UtensilsCrossed"), DeprecationLevel.WARNING)
     val ForkKnifeCrossed: ImageVector @Composable get() = LucideIcons.All.UtensilsCrossed
     
-    @Deprecated("Renamed to MapPinPen", ReplaceWith("MapPinPenDefinition"))
+    @Deprecated("Renamed to MapPinPen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MapPinPenDefinition"), DeprecationLevel.WARNING)
     val LocationEditDefinition get() = LucideIcons.All.MapPinPenDefinition
-    @Deprecated("Renamed to MapPinPen", ReplaceWith("MapPinPen"))
+    @Deprecated("Renamed to MapPinPen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MapPinPen"), DeprecationLevel.WARNING)
     val LocationEdit: ImageVector @Composable get() = LucideIcons.All.MapPinPen
     
-    @Deprecated("Renamed to TreePalm", ReplaceWith("TreePalmDefinition"))
+    @Deprecated("Renamed to TreePalm. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TreePalmDefinition"), DeprecationLevel.WARNING)
     val PalmtreeDefinition get() = LucideIcons.All.TreePalmDefinition
-    @Deprecated("Renamed to TreePalm", ReplaceWith("TreePalm"))
+    @Deprecated("Renamed to TreePalm. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TreePalm"), DeprecationLevel.WARNING)
     val Palmtree: ImageVector @Composable get() = LucideIcons.All.TreePalm
     
 }

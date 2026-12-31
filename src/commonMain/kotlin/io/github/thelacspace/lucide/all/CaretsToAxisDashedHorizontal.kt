@@ -51,19 +51,19 @@ public val LucideIcons.All.CaretsToAxisDashedHorizontal: ImageVector
     @Composable get() = CaretsToAxisDashedHorizontalDefinition.asImageVector()
 
 
-@Deprecated("Renamed to CaretsToAxisDashedHorizontal", ReplaceWith("CaretsToAxisDashedHorizontalDefinition", "io.github.thelacspace.lucide.all.CaretsToAxisDashedHorizontalDefinition"))
+@Deprecated("Renamed to CaretsToAxisDashedHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CaretsToAxisDashedHorizontalDefinition", "io.github.thelacspace.lucide.all.CaretsToAxisDashedHorizontalDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FlipHorizontal2Definition: LucideIconDefinition
     get() = CaretsToAxisDashedHorizontalDefinition
 
-@Deprecated("Renamed to CaretsToAxisDashedHorizontal", ReplaceWith("CaretsToAxisDashedHorizontal", "io.github.thelacspace.lucide.all.CaretsToAxisDashedHorizontal"))
+@Deprecated("Renamed to CaretsToAxisDashedHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CaretsToAxisDashedHorizontal", "io.github.thelacspace.lucide.all.CaretsToAxisDashedHorizontal"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FlipHorizontal2: ImageVector
     @Composable get() = CaretsToAxisDashedHorizontal
 
 
-@Deprecated("Renamed to CaretsToAxisDashedHorizontal", ReplaceWith("CaretsToAxisDashedHorizontalDefinition", "io.github.thelacspace.lucide.all.CaretsToAxisDashedHorizontalDefinition"))
+@Deprecated("Renamed to CaretsToAxisDashedHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CaretsToAxisDashedHorizontalDefinition", "io.github.thelacspace.lucide.all.CaretsToAxisDashedHorizontalDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.TrianglesCenterlineDashedHorizontalDefinition: LucideIconDefinition
     get() = CaretsToAxisDashedHorizontalDefinition
 
-@Deprecated("Renamed to CaretsToAxisDashedHorizontal", ReplaceWith("CaretsToAxisDashedHorizontal", "io.github.thelacspace.lucide.all.CaretsToAxisDashedHorizontal"))
+@Deprecated("Renamed to CaretsToAxisDashedHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CaretsToAxisDashedHorizontal", "io.github.thelacspace.lucide.all.CaretsToAxisDashedHorizontal"), DeprecationLevel.WARNING)
 public val LucideIcons.All.TrianglesCenterlineDashedHorizontal: ImageVector
     @Composable get() = CaretsToAxisDashedHorizontal

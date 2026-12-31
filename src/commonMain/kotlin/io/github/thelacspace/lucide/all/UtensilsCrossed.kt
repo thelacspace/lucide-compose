@@ -43,10 +43,10 @@ public val LucideIcons.All.UtensilsCrossed: ImageVector
     @Composable get() = UtensilsCrossedDefinition.asImageVector()
 
 
-@Deprecated("Renamed to UtensilsCrossed", ReplaceWith("UtensilsCrossedDefinition", "io.github.thelacspace.lucide.all.UtensilsCrossedDefinition"))
+@Deprecated("Renamed to UtensilsCrossed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UtensilsCrossedDefinition", "io.github.thelacspace.lucide.all.UtensilsCrossedDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ForkKnifeCrossedDefinition: LucideIconDefinition
     get() = UtensilsCrossedDefinition
 
-@Deprecated("Renamed to UtensilsCrossed", ReplaceWith("UtensilsCrossed", "io.github.thelacspace.lucide.all.UtensilsCrossed"))
+@Deprecated("Renamed to UtensilsCrossed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UtensilsCrossed", "io.github.thelacspace.lucide.all.UtensilsCrossed"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ForkKnifeCrossed: ImageVector
     @Composable get() = UtensilsCrossed

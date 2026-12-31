@@ -39,19 +39,19 @@ public val LucideIcons.All.SquareLetterM: ImageVector
     @Composable get() = SquareLetterMDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SquareLetterM", ReplaceWith("SquareLetterMDefinition", "io.github.thelacspace.lucide.all.SquareLetterMDefinition"))
+@Deprecated("Renamed to SquareLetterM. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLetterMDefinition", "io.github.thelacspace.lucide.all.SquareLetterMDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.MSquareDefinition: LucideIconDefinition
     get() = SquareLetterMDefinition
 
-@Deprecated("Renamed to SquareLetterM", ReplaceWith("SquareLetterM", "io.github.thelacspace.lucide.all.SquareLetterM"))
+@Deprecated("Renamed to SquareLetterM. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLetterM", "io.github.thelacspace.lucide.all.SquareLetterM"), DeprecationLevel.WARNING)
 public val LucideIcons.All.MSquare: ImageVector
     @Composable get() = SquareLetterM
 
 
-@Deprecated("Renamed to SquareLetterM", ReplaceWith("SquareLetterMDefinition", "io.github.thelacspace.lucide.all.SquareLetterMDefinition"))
+@Deprecated("Renamed to SquareLetterM. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLetterMDefinition", "io.github.thelacspace.lucide.all.SquareLetterMDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SquareMDefinition: LucideIconDefinition
     get() = SquareLetterMDefinition
 
-@Deprecated("Renamed to SquareLetterM", ReplaceWith("SquareLetterM", "io.github.thelacspace.lucide.all.SquareLetterM"))
+@Deprecated("Renamed to SquareLetterM. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLetterM", "io.github.thelacspace.lucide.all.SquareLetterM"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SquareM: ImageVector
     @Composable get() = SquareLetterM

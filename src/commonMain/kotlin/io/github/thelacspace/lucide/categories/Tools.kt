@@ -197,34 +197,34 @@ object LucideIconsTools {
     val WrenchOff: ImageVector @Composable get() = LucideIcons.All.WrenchOff
     
     
-    @Deprecated("Renamed to Pen", ReplaceWith("PenDefinition"))
+    @Deprecated("Renamed to Pen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PenDefinition"), DeprecationLevel.WARNING)
     val Edit2Definition get() = LucideIcons.All.PenDefinition
-    @Deprecated("Renamed to Pen", ReplaceWith("Pen"))
+    @Deprecated("Renamed to Pen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Pen"), DeprecationLevel.WARNING)
     val Edit2: ImageVector @Composable get() = LucideIcons.All.Pen
     
-    @Deprecated("Renamed to PenLine", ReplaceWith("PenLineDefinition"))
+    @Deprecated("Renamed to PenLine. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PenLineDefinition"), DeprecationLevel.WARNING)
     val Edit3Definition get() = LucideIcons.All.PenLineDefinition
-    @Deprecated("Renamed to PenLine", ReplaceWith("PenLine"))
+    @Deprecated("Renamed to PenLine. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PenLine"), DeprecationLevel.WARNING)
     val Edit3: ImageVector @Composable get() = LucideIcons.All.PenLine
     
-    @Deprecated("Renamed to PaintbrushVertical", ReplaceWith("PaintbrushVerticalDefinition"))
+    @Deprecated("Renamed to PaintbrushVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PaintbrushVerticalDefinition"), DeprecationLevel.WARNING)
     val Paintbrush2Definition get() = LucideIcons.All.PaintbrushVerticalDefinition
-    @Deprecated("Renamed to PaintbrushVertical", ReplaceWith("PaintbrushVertical"))
+    @Deprecated("Renamed to PaintbrushVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PaintbrushVertical"), DeprecationLevel.WARNING)
     val Paintbrush2: ImageVector @Composable get() = LucideIcons.All.PaintbrushVertical
     
-    @Deprecated("Renamed to Printer3d", ReplaceWith("Printer3dDefinition"))
+    @Deprecated("Renamed to Printer3d. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Printer3dDefinition"), DeprecationLevel.WARNING)
     val Printer3DDefinition get() = LucideIcons.All.Printer3dDefinition
-    @Deprecated("Renamed to Printer3d", ReplaceWith("Printer3d"))
+    @Deprecated("Renamed to Printer3d. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Printer3d"), DeprecationLevel.WARNING)
     val Printer3D: ImageVector @Composable get() = LucideIcons.All.Printer3d
     
-    @Deprecated("Renamed to SquareScissors", ReplaceWith("SquareScissorsDefinition"))
+    @Deprecated("Renamed to SquareScissors. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareScissorsDefinition"), DeprecationLevel.WARNING)
     val ScissorsSquareDefinition get() = LucideIcons.All.SquareScissorsDefinition
-    @Deprecated("Renamed to SquareScissors", ReplaceWith("SquareScissors"))
+    @Deprecated("Renamed to SquareScissors. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareScissors"), DeprecationLevel.WARNING)
     val ScissorsSquare: ImageVector @Composable get() = LucideIcons.All.SquareScissors
     
-    @Deprecated("Renamed to SquareBottomDashedScissors", ReplaceWith("SquareBottomDashedScissorsDefinition"))
+    @Deprecated("Renamed to SquareBottomDashedScissors. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareBottomDashedScissorsDefinition"), DeprecationLevel.WARNING)
     val ScissorsSquareDashedBottomDefinition get() = LucideIcons.All.SquareBottomDashedScissorsDefinition
-    @Deprecated("Renamed to SquareBottomDashedScissors", ReplaceWith("SquareBottomDashedScissors"))
+    @Deprecated("Renamed to SquareBottomDashedScissors. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareBottomDashedScissors"), DeprecationLevel.WARNING)
     val ScissorsSquareDashedBottom: ImageVector @Composable get() = LucideIcons.All.SquareBottomDashedScissors
     
 }

@@ -48,10 +48,10 @@ public val LucideIcons.All.FileKey: ImageVector
     @Composable get() = FileKeyDefinition.asImageVector()
 
 
-@Deprecated("Renamed to FileKey", ReplaceWith("FileKeyDefinition", "io.github.thelacspace.lucide.all.FileKeyDefinition"))
+@Deprecated("Renamed to FileKey. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileKeyDefinition", "io.github.thelacspace.lucide.all.FileKeyDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FileKey2Definition: LucideIconDefinition
     get() = FileKeyDefinition
 
-@Deprecated("Renamed to FileKey", ReplaceWith("FileKey", "io.github.thelacspace.lucide.all.FileKey"))
+@Deprecated("Renamed to FileKey. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileKey", "io.github.thelacspace.lucide.all.FileKey"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FileKey2: ImageVector
     @Composable get() = FileKey

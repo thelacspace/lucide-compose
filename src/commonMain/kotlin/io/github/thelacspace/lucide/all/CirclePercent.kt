@@ -34,10 +34,10 @@ public val LucideIcons.All.CirclePercent: ImageVector
     @Composable get() = CirclePercentDefinition.asImageVector()
 
 
-@Deprecated("Renamed to CirclePercent", ReplaceWith("CirclePercentDefinition", "io.github.thelacspace.lucide.all.CirclePercentDefinition"))
+@Deprecated("Renamed to CirclePercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePercentDefinition", "io.github.thelacspace.lucide.all.CirclePercentDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.PercentCircleDefinition: LucideIconDefinition
     get() = CirclePercentDefinition
 
-@Deprecated("Renamed to CirclePercent", ReplaceWith("CirclePercent", "io.github.thelacspace.lucide.all.CirclePercent"))
+@Deprecated("Renamed to CirclePercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePercent", "io.github.thelacspace.lucide.all.CirclePercent"), DeprecationLevel.WARNING)
 public val LucideIcons.All.PercentCircle: ImageVector
     @Composable get() = CirclePercent

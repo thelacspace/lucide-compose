@@ -200,19 +200,19 @@ object LucideIconsShopping {
     val Wardrobe: ImageVector @Composable get() = LucideIcons.All.Wardrobe
     
     
-    @Deprecated("Renamed to CirclePercent", ReplaceWith("CirclePercentDefinition"))
+    @Deprecated("Renamed to CirclePercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePercentDefinition"), DeprecationLevel.WARNING)
     val PercentCircleDefinition get() = LucideIcons.All.CirclePercentDefinition
-    @Deprecated("Renamed to CirclePercent", ReplaceWith("CirclePercent"))
+    @Deprecated("Renamed to CirclePercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePercent"), DeprecationLevel.WARNING)
     val PercentCircle: ImageVector @Composable get() = LucideIcons.All.CirclePercent
     
-    @Deprecated("Renamed to DiamondPercent", ReplaceWith("DiamondPercentDefinition"))
+    @Deprecated("Renamed to DiamondPercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("DiamondPercentDefinition"), DeprecationLevel.WARNING)
     val PercentDiamondDefinition get() = LucideIcons.All.DiamondPercentDefinition
-    @Deprecated("Renamed to DiamondPercent", ReplaceWith("DiamondPercent"))
+    @Deprecated("Renamed to DiamondPercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("DiamondPercent"), DeprecationLevel.WARNING)
     val PercentDiamond: ImageVector @Composable get() = LucideIcons.All.DiamondPercent
     
-    @Deprecated("Renamed to SquarePercent", ReplaceWith("SquarePercentDefinition"))
+    @Deprecated("Renamed to SquarePercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePercentDefinition"), DeprecationLevel.WARNING)
     val PercentSquareDefinition get() = LucideIcons.All.SquarePercentDefinition
-    @Deprecated("Renamed to SquarePercent", ReplaceWith("SquarePercent"))
+    @Deprecated("Renamed to SquarePercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePercent"), DeprecationLevel.WARNING)
     val PercentSquare: ImageVector @Composable get() = LucideIcons.All.SquarePercent
     
 }

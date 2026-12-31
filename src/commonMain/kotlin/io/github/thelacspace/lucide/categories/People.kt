@@ -122,24 +122,24 @@ object LucideIconsPeople {
     val VenusAndMars: ImageVector @Composable get() = LucideIcons.All.VenusAndMars
     
     
-    @Deprecated("Renamed to PersonWheelchairMobility", ReplaceWith("PersonWheelchairMobilityDefinition"))
+    @Deprecated("Renamed to PersonWheelchairMobility. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PersonWheelchairMobilityDefinition"), DeprecationLevel.WARNING)
     val AccessibilityDefinition get() = LucideIcons.All.PersonWheelchairMobilityDefinition
-    @Deprecated("Renamed to PersonWheelchairMobility", ReplaceWith("PersonWheelchairMobility"))
+    @Deprecated("Renamed to PersonWheelchairMobility. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PersonWheelchairMobility"), DeprecationLevel.WARNING)
     val Accessibility: ImageVector @Composable get() = LucideIcons.All.PersonWheelchairMobility
     
-    @Deprecated("Renamed to PersonCycling", ReplaceWith("PersonCyclingDefinition"))
+    @Deprecated("Renamed to PersonCycling. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PersonCyclingDefinition"), DeprecationLevel.WARNING)
     val BikeDefinition get() = LucideIcons.All.PersonCyclingDefinition
-    @Deprecated("Renamed to PersonCycling", ReplaceWith("PersonCycling"))
+    @Deprecated("Renamed to PersonCycling. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PersonCycling"), DeprecationLevel.WARNING)
     val Bike: ImageVector @Composable get() = LucideIcons.All.PersonCycling
     
-    @Deprecated("Renamed to PersonArmsSpread", ReplaceWith("PersonArmsSpreadDefinition"))
+    @Deprecated("Renamed to PersonArmsSpread. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PersonArmsSpreadDefinition"), DeprecationLevel.WARNING)
     val PersonStandingDefinition get() = LucideIcons.All.PersonArmsSpreadDefinition
-    @Deprecated("Renamed to PersonArmsSpread", ReplaceWith("PersonArmsSpread"))
+    @Deprecated("Renamed to PersonArmsSpread. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PersonArmsSpread"), DeprecationLevel.WARNING)
     val PersonStanding: ImageVector @Composable get() = LucideIcons.All.PersonArmsSpread
     
-    @Deprecated("Renamed to UsersRound", ReplaceWith("UsersRoundDefinition"))
+    @Deprecated("Renamed to UsersRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UsersRoundDefinition"), DeprecationLevel.WARNING)
     val Users2Definition get() = LucideIcons.All.UsersRoundDefinition
-    @Deprecated("Renamed to UsersRound", ReplaceWith("UsersRound"))
+    @Deprecated("Renamed to UsersRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UsersRound"), DeprecationLevel.WARNING)
     val Users2: ImageVector @Composable get() = LucideIcons.All.UsersRound
     
 }

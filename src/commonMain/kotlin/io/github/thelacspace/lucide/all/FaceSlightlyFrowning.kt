@@ -34,10 +34,10 @@ public val LucideIcons.All.FaceSlightlyFrowning: ImageVector
     @Composable get() = FaceSlightlyFrowningDefinition.asImageVector()
 
 
-@Deprecated("Renamed to FaceSlightlyFrowning", ReplaceWith("FaceSlightlyFrowningDefinition", "io.github.thelacspace.lucide.all.FaceSlightlyFrowningDefinition"))
+@Deprecated("Renamed to FaceSlightlyFrowning. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceSlightlyFrowningDefinition", "io.github.thelacspace.lucide.all.FaceSlightlyFrowningDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FrownDefinition: LucideIconDefinition
     get() = FaceSlightlyFrowningDefinition
 
-@Deprecated("Renamed to FaceSlightlyFrowning", ReplaceWith("FaceSlightlyFrowning", "io.github.thelacspace.lucide.all.FaceSlightlyFrowning"))
+@Deprecated("Renamed to FaceSlightlyFrowning. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceSlightlyFrowning", "io.github.thelacspace.lucide.all.FaceSlightlyFrowning"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Frown: ImageVector
     @Composable get() = FaceSlightlyFrowning

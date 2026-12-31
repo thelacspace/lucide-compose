@@ -30,19 +30,19 @@ public val LucideIcons.All.CircleExclamationPoint: ImageVector
     @Composable get() = CircleExclamationPointDefinition.asImageVector()
 
 
-@Deprecated("Renamed to CircleExclamationPoint", ReplaceWith("CircleExclamationPointDefinition", "io.github.thelacspace.lucide.all.CircleExclamationPointDefinition"))
+@Deprecated("Renamed to CircleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleExclamationPointDefinition", "io.github.thelacspace.lucide.all.CircleExclamationPointDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.AlertCircleDefinition: LucideIconDefinition
     get() = CircleExclamationPointDefinition
 
-@Deprecated("Renamed to CircleExclamationPoint", ReplaceWith("CircleExclamationPoint", "io.github.thelacspace.lucide.all.CircleExclamationPoint"))
+@Deprecated("Renamed to CircleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleExclamationPoint", "io.github.thelacspace.lucide.all.CircleExclamationPoint"), DeprecationLevel.WARNING)
 public val LucideIcons.All.AlertCircle: ImageVector
     @Composable get() = CircleExclamationPoint
 
 
-@Deprecated("Renamed to CircleExclamationPoint", ReplaceWith("CircleExclamationPointDefinition", "io.github.thelacspace.lucide.all.CircleExclamationPointDefinition"))
+@Deprecated("Renamed to CircleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleExclamationPointDefinition", "io.github.thelacspace.lucide.all.CircleExclamationPointDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.CircleAlertDefinition: LucideIconDefinition
     get() = CircleExclamationPointDefinition
 
-@Deprecated("Renamed to CircleExclamationPoint", ReplaceWith("CircleExclamationPoint", "io.github.thelacspace.lucide.all.CircleExclamationPoint"))
+@Deprecated("Renamed to CircleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleExclamationPoint", "io.github.thelacspace.lucide.all.CircleExclamationPoint"), DeprecationLevel.WARNING)
 public val LucideIcons.All.CircleAlert: ImageVector
     @Composable get() = CircleExclamationPoint

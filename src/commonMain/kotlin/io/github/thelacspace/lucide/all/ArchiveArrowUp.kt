@@ -50,10 +50,10 @@ public val LucideIcons.All.ArchiveArrowUp: ImageVector
     @Composable get() = ArchiveArrowUpDefinition.asImageVector()
 
 
-@Deprecated("Renamed to ArchiveArrowUp", ReplaceWith("ArchiveArrowUpDefinition", "io.github.thelacspace.lucide.all.ArchiveArrowUpDefinition"))
+@Deprecated("Renamed to ArchiveArrowUp. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArchiveArrowUpDefinition", "io.github.thelacspace.lucide.all.ArchiveArrowUpDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ArchiveRestoreDefinition: LucideIconDefinition
     get() = ArchiveArrowUpDefinition
 
-@Deprecated("Renamed to ArchiveArrowUp", ReplaceWith("ArchiveArrowUp", "io.github.thelacspace.lucide.all.ArchiveArrowUp"))
+@Deprecated("Renamed to ArchiveArrowUp. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArchiveArrowUp", "io.github.thelacspace.lucide.all.ArchiveArrowUp"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ArchiveRestore: ImageVector
     @Composable get() = ArchiveArrowUp

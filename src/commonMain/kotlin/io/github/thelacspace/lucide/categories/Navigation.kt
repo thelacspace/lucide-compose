@@ -347,104 +347,104 @@ object LucideIconsNavigation {
     val Waypoints: ImageVector @Composable get() = LucideIcons.All.Waypoints
     
     
-    @Deprecated("Renamed to CircleLetterP", ReplaceWith("CircleLetterPDefinition"))
+    @Deprecated("Renamed to CircleLetterP. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleLetterPDefinition"), DeprecationLevel.WARNING)
     val CircleParkingDefinition get() = LucideIcons.All.CircleLetterPDefinition
-    @Deprecated("Renamed to CircleLetterP", ReplaceWith("CircleLetterP"))
+    @Deprecated("Renamed to CircleLetterP. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleLetterP"), DeprecationLevel.WARNING)
     val CircleParking: ImageVector @Composable get() = LucideIcons.All.CircleLetterP
     
-    @Deprecated("Renamed to CircleLetterPOff", ReplaceWith("CircleLetterPOffDefinition"))
+    @Deprecated("Renamed to CircleLetterPOff. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleLetterPOffDefinition"), DeprecationLevel.WARNING)
     val CircleParkingOffDefinition get() = LucideIcons.All.CircleLetterPOffDefinition
-    @Deprecated("Renamed to CircleLetterPOff", ReplaceWith("CircleLetterPOff"))
+    @Deprecated("Renamed to CircleLetterPOff. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleLetterPOff"), DeprecationLevel.WARNING)
     val CircleParkingOff: ImageVector @Composable get() = LucideIcons.All.CircleLetterPOff
     
-    @Deprecated("Renamed to Utensils", ReplaceWith("UtensilsDefinition"))
+    @Deprecated("Renamed to Utensils. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UtensilsDefinition"), DeprecationLevel.WARNING)
     val ForkKnifeDefinition get() = LucideIcons.All.UtensilsDefinition
-    @Deprecated("Renamed to Utensils", ReplaceWith("Utensils"))
+    @Deprecated("Renamed to Utensils. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Utensils"), DeprecationLevel.WARNING)
     val ForkKnife: ImageVector @Composable get() = LucideIcons.All.Utensils
     
-    @Deprecated("Renamed to UtensilsCrossed", ReplaceWith("UtensilsCrossedDefinition"))
+    @Deprecated("Renamed to UtensilsCrossed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UtensilsCrossedDefinition"), DeprecationLevel.WARNING)
     val ForkKnifeCrossedDefinition get() = LucideIcons.All.UtensilsCrossedDefinition
-    @Deprecated("Renamed to UtensilsCrossed", ReplaceWith("UtensilsCrossed"))
+    @Deprecated("Renamed to UtensilsCrossed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UtensilsCrossed"), DeprecationLevel.WARNING)
     val ForkKnifeCrossed: ImageVector @Composable get() = LucideIcons.All.UtensilsCrossed
     
-    @Deprecated("Renamed to GitCommitHorizontal", ReplaceWith("GitCommitHorizontalDefinition"))
+    @Deprecated("Renamed to GitCommitHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("GitCommitHorizontalDefinition"), DeprecationLevel.WARNING)
     val GitCommitDefinition get() = LucideIcons.All.GitCommitHorizontalDefinition
-    @Deprecated("Renamed to GitCommitHorizontal", ReplaceWith("GitCommitHorizontal"))
+    @Deprecated("Renamed to GitCommitHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("GitCommitHorizontal"), DeprecationLevel.WARNING)
     val GitCommit: ImageVector @Composable get() = LucideIcons.All.GitCommitHorizontal
     
-    @Deprecated("Renamed to Earth", ReplaceWith("EarthDefinition"))
+    @Deprecated("Renamed to Earth. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("EarthDefinition"), DeprecationLevel.WARNING)
     val Globe2Definition get() = LucideIcons.All.EarthDefinition
-    @Deprecated("Renamed to Earth", ReplaceWith("Earth"))
+    @Deprecated("Renamed to Earth. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Earth"), DeprecationLevel.WARNING)
     val Globe2: ImageVector @Composable get() = LucideIcons.All.Earth
     
-    @Deprecated("Renamed to House", ReplaceWith("HouseDefinition"))
+    @Deprecated("Renamed to House. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("HouseDefinition"), DeprecationLevel.WARNING)
     val HomeDefinition get() = LucideIcons.All.HouseDefinition
-    @Deprecated("Renamed to House", ReplaceWith("House"))
+    @Deprecated("Renamed to House. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("House"), DeprecationLevel.WARNING)
     val Home: ImageVector @Composable get() = LucideIcons.All.House
     
-    @Deprecated("Renamed to MapPinPen", ReplaceWith("MapPinPenDefinition"))
+    @Deprecated("Renamed to MapPinPen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MapPinPenDefinition"), DeprecationLevel.WARNING)
     val LocationEditDefinition get() = LucideIcons.All.MapPinPenDefinition
-    @Deprecated("Renamed to MapPinPen", ReplaceWith("MapPinPen"))
+    @Deprecated("Renamed to MapPinPen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MapPinPen"), DeprecationLevel.WARNING)
     val LocationEdit: ImageVector @Composable get() = LucideIcons.All.MapPinPen
     
-    @Deprecated("Renamed to SquareLetterM", ReplaceWith("SquareLetterMDefinition"))
+    @Deprecated("Renamed to SquareLetterM. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLetterMDefinition"), DeprecationLevel.WARNING)
     val MSquareDefinition get() = LucideIcons.All.SquareLetterMDefinition
-    @Deprecated("Renamed to SquareLetterM", ReplaceWith("SquareLetterM"))
+    @Deprecated("Renamed to SquareLetterM. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLetterM"), DeprecationLevel.WARNING)
     val MSquare: ImageVector @Composable get() = LucideIcons.All.SquareLetterM
     
-    @Deprecated("Renamed to NavigationVertical", ReplaceWith("NavigationVerticalDefinition"))
+    @Deprecated("Renamed to NavigationVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("NavigationVerticalDefinition"), DeprecationLevel.WARNING)
     val Navigation2Definition get() = LucideIcons.All.NavigationVerticalDefinition
-    @Deprecated("Renamed to NavigationVertical", ReplaceWith("NavigationVertical"))
+    @Deprecated("Renamed to NavigationVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("NavigationVertical"), DeprecationLevel.WARNING)
     val Navigation2: ImageVector @Composable get() = LucideIcons.All.NavigationVertical
     
-    @Deprecated("Renamed to NavigationVerticalOff", ReplaceWith("NavigationVerticalOffDefinition"))
+    @Deprecated("Renamed to NavigationVerticalOff. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("NavigationVerticalOffDefinition"), DeprecationLevel.WARNING)
     val Navigation2OffDefinition get() = LucideIcons.All.NavigationVerticalOffDefinition
-    @Deprecated("Renamed to NavigationVerticalOff", ReplaceWith("NavigationVerticalOff"))
+    @Deprecated("Renamed to NavigationVerticalOff. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("NavigationVerticalOff"), DeprecationLevel.WARNING)
     val Navigation2Off: ImageVector @Composable get() = LucideIcons.All.NavigationVerticalOff
     
-    @Deprecated("Renamed to CircleLetterP", ReplaceWith("CircleLetterPDefinition"))
+    @Deprecated("Renamed to CircleLetterP. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleLetterPDefinition"), DeprecationLevel.WARNING)
     val ParkingCircleDefinition get() = LucideIcons.All.CircleLetterPDefinition
-    @Deprecated("Renamed to CircleLetterP", ReplaceWith("CircleLetterP"))
+    @Deprecated("Renamed to CircleLetterP. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleLetterP"), DeprecationLevel.WARNING)
     val ParkingCircle: ImageVector @Composable get() = LucideIcons.All.CircleLetterP
     
-    @Deprecated("Renamed to CircleLetterPOff", ReplaceWith("CircleLetterPOffDefinition"))
+    @Deprecated("Renamed to CircleLetterPOff. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleLetterPOffDefinition"), DeprecationLevel.WARNING)
     val ParkingCircleOffDefinition get() = LucideIcons.All.CircleLetterPOffDefinition
-    @Deprecated("Renamed to CircleLetterPOff", ReplaceWith("CircleLetterPOff"))
+    @Deprecated("Renamed to CircleLetterPOff. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleLetterPOff"), DeprecationLevel.WARNING)
     val ParkingCircleOff: ImageVector @Composable get() = LucideIcons.All.CircleLetterPOff
     
-    @Deprecated("Renamed to SquareLetterP", ReplaceWith("SquareLetterPDefinition"))
+    @Deprecated("Renamed to SquareLetterP. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLetterPDefinition"), DeprecationLevel.WARNING)
     val ParkingSquareDefinition get() = LucideIcons.All.SquareLetterPDefinition
-    @Deprecated("Renamed to SquareLetterP", ReplaceWith("SquareLetterP"))
+    @Deprecated("Renamed to SquareLetterP. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLetterP"), DeprecationLevel.WARNING)
     val ParkingSquare: ImageVector @Composable get() = LucideIcons.All.SquareLetterP
     
-    @Deprecated("Renamed to SquareLetterPOff", ReplaceWith("SquareLetterPOffDefinition"))
+    @Deprecated("Renamed to SquareLetterPOff. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLetterPOffDefinition"), DeprecationLevel.WARNING)
     val ParkingSquareOffDefinition get() = LucideIcons.All.SquareLetterPOffDefinition
-    @Deprecated("Renamed to SquareLetterPOff", ReplaceWith("SquareLetterPOff"))
+    @Deprecated("Renamed to SquareLetterPOff. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLetterPOff"), DeprecationLevel.WARNING)
     val ParkingSquareOff: ImageVector @Composable get() = LucideIcons.All.SquareLetterPOff
     
-    @Deprecated("Renamed to University", ReplaceWith("UniversityDefinition"))
+    @Deprecated("Renamed to University. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UniversityDefinition"), DeprecationLevel.WARNING)
     val School2Definition get() = LucideIcons.All.UniversityDefinition
-    @Deprecated("Renamed to University", ReplaceWith("University"))
+    @Deprecated("Renamed to University. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("University"), DeprecationLevel.WARNING)
     val School2: ImageVector @Composable get() = LucideIcons.All.University
     
-    @Deprecated("Renamed to SquareLetterM", ReplaceWith("SquareLetterMDefinition"))
+    @Deprecated("Renamed to SquareLetterM. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLetterMDefinition"), DeprecationLevel.WARNING)
     val SquareMDefinition get() = LucideIcons.All.SquareLetterMDefinition
-    @Deprecated("Renamed to SquareLetterM", ReplaceWith("SquareLetterM"))
+    @Deprecated("Renamed to SquareLetterM. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLetterM"), DeprecationLevel.WARNING)
     val SquareM: ImageVector @Composable get() = LucideIcons.All.SquareLetterM
     
-    @Deprecated("Renamed to SquareLetterP", ReplaceWith("SquareLetterPDefinition"))
+    @Deprecated("Renamed to SquareLetterP. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLetterPDefinition"), DeprecationLevel.WARNING)
     val SquareParkingDefinition get() = LucideIcons.All.SquareLetterPDefinition
-    @Deprecated("Renamed to SquareLetterP", ReplaceWith("SquareLetterP"))
+    @Deprecated("Renamed to SquareLetterP. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLetterP"), DeprecationLevel.WARNING)
     val SquareParking: ImageVector @Composable get() = LucideIcons.All.SquareLetterP
     
-    @Deprecated("Renamed to SquareLetterPOff", ReplaceWith("SquareLetterPOffDefinition"))
+    @Deprecated("Renamed to SquareLetterPOff. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLetterPOffDefinition"), DeprecationLevel.WARNING)
     val SquareParkingOffDefinition get() = LucideIcons.All.SquareLetterPOffDefinition
-    @Deprecated("Renamed to SquareLetterPOff", ReplaceWith("SquareLetterPOff"))
+    @Deprecated("Renamed to SquareLetterPOff. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLetterPOff"), DeprecationLevel.WARNING)
     val SquareParkingOff: ImageVector @Composable get() = LucideIcons.All.SquareLetterPOff
     
-    @Deprecated("Renamed to WavesHorizontal", ReplaceWith("WavesHorizontalDefinition"))
+    @Deprecated("Renamed to WavesHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("WavesHorizontalDefinition"), DeprecationLevel.WARNING)
     val WavesDefinition get() = LucideIcons.All.WavesHorizontalDefinition
-    @Deprecated("Renamed to WavesHorizontal", ReplaceWith("WavesHorizontal"))
+    @Deprecated("Renamed to WavesHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("WavesHorizontal"), DeprecationLevel.WARNING)
     val Waves: ImageVector @Composable get() = LucideIcons.All.WavesHorizontal
     
 }

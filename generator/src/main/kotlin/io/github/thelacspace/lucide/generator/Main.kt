@@ -13,5 +13,7 @@ fun main(args: Array<String>) {
     val outputDir = if (args.size > 2) File(args[2]) else File("src/commonMain/kotlin/io/github/thelacspace/lucide")
     val templateDir = if (args.size > 3) File(args[3]) else File("generator/templates")
 
-    LucideGenerator(sourceDir, outputDir, templateDir, version).generate()
+    val aliasFile = if (args.size > 4) File(args[4]) else File("generator/aliases.json")
+
+    LucideGenerator(sourceDir, outputDir, templateDir, version, aliasFile).generate()
 }

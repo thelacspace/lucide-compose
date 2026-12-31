@@ -18,11 +18,11 @@ public val LucideIcons.All.{{name}}: ImageVector
     @Composable get() = {{name}}Definition.asImageVector()
 {{#each aliases}}
 
-@Deprecated("Renamed to {{../name}}", ReplaceWith("{{../name}}Definition", "io.github.thelacspace.lucide.all.{{../name}}Definition"))
-public val LucideIcons.All.{{this}}Definition: LucideIconDefinition
-    get() = {{../name}}Definition
+@Deprecated("{{{message}}}", ReplaceWith("{{newName}}Definition", "io.github.thelacspace.lucide.all.{{newName}}Definition"), DeprecationLevel.{{level}})
+public val LucideIcons.All.{{oldName}}Definition: LucideIconDefinition
+    get() = {{newName}}Definition
 
-@Deprecated("Renamed to {{../name}}", ReplaceWith("{{../name}}", "io.github.thelacspace.lucide.all.{{../name}}"))
-public val LucideIcons.All.{{this}}: ImageVector
-    @Composable get() = {{../name}}
+@Deprecated("{{{message}}}", ReplaceWith("{{newName}}", "io.github.thelacspace.lucide.all.{{newName}}"), DeprecationLevel.{{level}})
+public val LucideIcons.All.{{oldName}}: ImageVector
+    @Composable get() = {{newName}}
 {{/each}}

@@ -61,10 +61,10 @@ public val LucideIcons.All.Grid3x3Off: ImageVector
     @Composable get() = Grid3x3OffDefinition.asImageVector()
 
 
-@Deprecated("Renamed to Grid3x3Off", ReplaceWith("Grid3x3OffDefinition", "io.github.thelacspace.lucide.all.Grid3x3OffDefinition"))
+@Deprecated("Renamed to Grid3x3Off. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid3x3OffDefinition", "io.github.thelacspace.lucide.all.Grid3x3OffDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Grid3X3OffDefinition: LucideIconDefinition
     get() = Grid3x3OffDefinition
 
-@Deprecated("Renamed to Grid3x3Off", ReplaceWith("Grid3x3Off", "io.github.thelacspace.lucide.all.Grid3x3Off"))
+@Deprecated("Renamed to Grid3x3Off. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid3x3Off", "io.github.thelacspace.lucide.all.Grid3x3Off"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Grid3X3Off: ImageVector
     @Composable get() = Grid3x3Off

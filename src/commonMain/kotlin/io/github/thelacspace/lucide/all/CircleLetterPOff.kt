@@ -42,19 +42,19 @@ public val LucideIcons.All.CircleLetterPOff: ImageVector
     @Composable get() = CircleLetterPOffDefinition.asImageVector()
 
 
-@Deprecated("Renamed to CircleLetterPOff", ReplaceWith("CircleLetterPOffDefinition", "io.github.thelacspace.lucide.all.CircleLetterPOffDefinition"))
-public val LucideIcons.All.ParkingCircleOffDefinition: LucideIconDefinition
-    get() = CircleLetterPOffDefinition
-
-@Deprecated("Renamed to CircleLetterPOff", ReplaceWith("CircleLetterPOff", "io.github.thelacspace.lucide.all.CircleLetterPOff"))
-public val LucideIcons.All.ParkingCircleOff: ImageVector
-    @Composable get() = CircleLetterPOff
-
-
-@Deprecated("Renamed to CircleLetterPOff", ReplaceWith("CircleLetterPOffDefinition", "io.github.thelacspace.lucide.all.CircleLetterPOffDefinition"))
+@Deprecated("Renamed to CircleLetterPOff. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleLetterPOffDefinition", "io.github.thelacspace.lucide.all.CircleLetterPOffDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.CircleParkingOffDefinition: LucideIconDefinition
     get() = CircleLetterPOffDefinition
 
-@Deprecated("Renamed to CircleLetterPOff", ReplaceWith("CircleLetterPOff", "io.github.thelacspace.lucide.all.CircleLetterPOff"))
+@Deprecated("Renamed to CircleLetterPOff. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleLetterPOff", "io.github.thelacspace.lucide.all.CircleLetterPOff"), DeprecationLevel.WARNING)
 public val LucideIcons.All.CircleParkingOff: ImageVector
+    @Composable get() = CircleLetterPOff
+
+
+@Deprecated("Renamed to CircleLetterPOff. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleLetterPOffDefinition", "io.github.thelacspace.lucide.all.CircleLetterPOffDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ParkingCircleOffDefinition: LucideIconDefinition
+    get() = CircleLetterPOffDefinition
+
+@Deprecated("Renamed to CircleLetterPOff. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleLetterPOff", "io.github.thelacspace.lucide.all.CircleLetterPOff"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ParkingCircleOff: ImageVector
     @Composable get() = CircleLetterPOff

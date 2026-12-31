@@ -104,9 +104,9 @@ object LucideIconsNature {
     val Volcano: ImageVector @Composable get() = LucideIcons.All.Volcano
     
     
-    @Deprecated("Renamed to TreePalm", ReplaceWith("TreePalmDefinition"))
+    @Deprecated("Renamed to TreePalm. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TreePalmDefinition"), DeprecationLevel.WARNING)
     val PalmtreeDefinition get() = LucideIcons.All.TreePalmDefinition
-    @Deprecated("Renamed to TreePalm", ReplaceWith("TreePalm"))
+    @Deprecated("Renamed to TreePalm. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TreePalm"), DeprecationLevel.WARNING)
     val Palmtree: ImageVector @Composable get() = LucideIcons.All.TreePalm
     
 }

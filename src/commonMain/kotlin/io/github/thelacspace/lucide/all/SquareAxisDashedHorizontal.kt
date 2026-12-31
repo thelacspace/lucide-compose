@@ -49,19 +49,19 @@ public val LucideIcons.All.SquareAxisDashedHorizontal: ImageVector
     @Composable get() = SquareAxisDashedHorizontalDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SquareAxisDashedHorizontal", ReplaceWith("SquareAxisDashedHorizontalDefinition", "io.github.thelacspace.lucide.all.SquareAxisDashedHorizontalDefinition"))
+@Deprecated("Renamed to SquareAxisDashedHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAxisDashedHorizontalDefinition", "io.github.thelacspace.lucide.all.SquareAxisDashedHorizontalDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FlipVerticalDefinition: LucideIconDefinition
     get() = SquareAxisDashedHorizontalDefinition
 
-@Deprecated("Renamed to SquareAxisDashedHorizontal", ReplaceWith("SquareAxisDashedHorizontal", "io.github.thelacspace.lucide.all.SquareAxisDashedHorizontal"))
+@Deprecated("Renamed to SquareAxisDashedHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAxisDashedHorizontal", "io.github.thelacspace.lucide.all.SquareAxisDashedHorizontal"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FlipVertical: ImageVector
     @Composable get() = SquareAxisDashedHorizontal
 
 
-@Deprecated("Renamed to SquareAxisDashedHorizontal", ReplaceWith("SquareAxisDashedHorizontalDefinition", "io.github.thelacspace.lucide.all.SquareAxisDashedHorizontalDefinition"))
+@Deprecated("Renamed to SquareAxisDashedHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAxisDashedHorizontalDefinition", "io.github.thelacspace.lucide.all.SquareAxisDashedHorizontalDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SquareCenterlineDashedVerticalDefinition: LucideIconDefinition
     get() = SquareAxisDashedHorizontalDefinition
 
-@Deprecated("Renamed to SquareAxisDashedHorizontal", ReplaceWith("SquareAxisDashedHorizontal", "io.github.thelacspace.lucide.all.SquareAxisDashedHorizontal"))
+@Deprecated("Renamed to SquareAxisDashedHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAxisDashedHorizontal", "io.github.thelacspace.lucide.all.SquareAxisDashedHorizontal"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SquareCenterlineDashedVertical: ImageVector
     @Composable get() = SquareAxisDashedHorizontal

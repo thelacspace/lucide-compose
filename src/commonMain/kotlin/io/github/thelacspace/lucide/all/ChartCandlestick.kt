@@ -63,10 +63,10 @@ public val LucideIcons.All.ChartCandlestick: ImageVector
     @Composable get() = ChartCandlestickDefinition.asImageVector()
 
 
-@Deprecated("Renamed to ChartCandlestick", ReplaceWith("ChartCandlestickDefinition", "io.github.thelacspace.lucide.all.ChartCandlestickDefinition"))
+@Deprecated("Renamed to ChartCandlestick. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartCandlestickDefinition", "io.github.thelacspace.lucide.all.ChartCandlestickDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.CandlestickChartDefinition: LucideIconDefinition
     get() = ChartCandlestickDefinition
 
-@Deprecated("Renamed to ChartCandlestick", ReplaceWith("ChartCandlestick", "io.github.thelacspace.lucide.all.ChartCandlestick"))
+@Deprecated("Renamed to ChartCandlestick. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartCandlestick", "io.github.thelacspace.lucide.all.ChartCandlestick"), DeprecationLevel.WARNING)
 public val LucideIcons.All.CandlestickChart: ImageVector
     @Composable get() = ChartCandlestick

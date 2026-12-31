@@ -51,10 +51,10 @@ public val LucideIcons.All.FileTypeCorner: ImageVector
     @Composable get() = FileTypeCornerDefinition.asImageVector()
 
 
-@Deprecated("Renamed to FileTypeCorner", ReplaceWith("FileTypeCornerDefinition", "io.github.thelacspace.lucide.all.FileTypeCornerDefinition"))
+@Deprecated("Renamed to FileTypeCorner. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileTypeCornerDefinition", "io.github.thelacspace.lucide.all.FileTypeCornerDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FileType2Definition: LucideIconDefinition
     get() = FileTypeCornerDefinition
 
-@Deprecated("Renamed to FileTypeCorner", ReplaceWith("FileTypeCorner", "io.github.thelacspace.lucide.all.FileTypeCorner"))
+@Deprecated("Renamed to FileTypeCorner. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileTypeCorner", "io.github.thelacspace.lucide.all.FileTypeCorner"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FileType2: ImageVector
     @Composable get() = FileTypeCorner

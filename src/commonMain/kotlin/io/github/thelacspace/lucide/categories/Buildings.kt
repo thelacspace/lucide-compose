@@ -149,19 +149,19 @@ object LucideIconsBuildings {
     val WarehouseWaves: ImageVector @Composable get() = LucideIcons.All.WarehouseWaves
     
     
-    @Deprecated("Renamed to BuildingComplex", ReplaceWith("BuildingComplexDefinition"))
+    @Deprecated("Renamed to BuildingComplex. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BuildingComplexDefinition"), DeprecationLevel.WARNING)
     val Building2Definition get() = LucideIcons.All.BuildingComplexDefinition
-    @Deprecated("Renamed to BuildingComplex", ReplaceWith("BuildingComplex"))
+    @Deprecated("Renamed to BuildingComplex. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BuildingComplex"), DeprecationLevel.WARNING)
     val Building2: ImageVector @Composable get() = LucideIcons.All.BuildingComplex
     
-    @Deprecated("Renamed to House", ReplaceWith("HouseDefinition"))
+    @Deprecated("Renamed to House. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("HouseDefinition"), DeprecationLevel.WARNING)
     val HomeDefinition get() = LucideIcons.All.HouseDefinition
-    @Deprecated("Renamed to House", ReplaceWith("House"))
+    @Deprecated("Renamed to House. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("House"), DeprecationLevel.WARNING)
     val Home: ImageVector @Composable get() = LucideIcons.All.House
     
-    @Deprecated("Renamed to University", ReplaceWith("UniversityDefinition"))
+    @Deprecated("Renamed to University. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UniversityDefinition"), DeprecationLevel.WARNING)
     val School2Definition get() = LucideIcons.All.UniversityDefinition
-    @Deprecated("Renamed to University", ReplaceWith("University"))
+    @Deprecated("Renamed to University. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("University"), DeprecationLevel.WARNING)
     val School2: ImageVector @Composable get() = LucideIcons.All.University
     
 }

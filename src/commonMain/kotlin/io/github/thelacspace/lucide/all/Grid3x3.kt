@@ -45,19 +45,19 @@ public val LucideIcons.All.Grid3x3: ImageVector
     @Composable get() = Grid3x3Definition.asImageVector()
 
 
-@Deprecated("Renamed to Grid3x3", ReplaceWith("Grid3x3Definition", "io.github.thelacspace.lucide.all.Grid3x3Definition"))
+@Deprecated("Renamed to Grid3x3. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid3x3Definition", "io.github.thelacspace.lucide.all.Grid3x3Definition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.GridDefinition: LucideIconDefinition
     get() = Grid3x3Definition
 
-@Deprecated("Renamed to Grid3x3", ReplaceWith("Grid3x3", "io.github.thelacspace.lucide.all.Grid3x3"))
+@Deprecated("Renamed to Grid3x3. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid3x3", "io.github.thelacspace.lucide.all.Grid3x3"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Grid: ImageVector
     @Composable get() = Grid3x3
 
 
-@Deprecated("Renamed to Grid3x3", ReplaceWith("Grid3x3Definition", "io.github.thelacspace.lucide.all.Grid3x3Definition"))
+@Deprecated("Renamed to Grid3x3. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid3x3Definition", "io.github.thelacspace.lucide.all.Grid3x3Definition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Grid3X3Definition: LucideIconDefinition
     get() = Grid3x3Definition
 
-@Deprecated("Renamed to Grid3x3", ReplaceWith("Grid3x3", "io.github.thelacspace.lucide.all.Grid3x3"))
+@Deprecated("Renamed to Grid3x3. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid3x3", "io.github.thelacspace.lucide.all.Grid3x3"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Grid3X3: ImageVector
     @Composable get() = Grid3x3

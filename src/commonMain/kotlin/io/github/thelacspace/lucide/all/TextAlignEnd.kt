@@ -29,10 +29,10 @@ public val LucideIcons.All.TextAlignEnd: ImageVector
     @Composable get() = TextAlignEndDefinition.asImageVector()
 
 
-@Deprecated("Renamed to TextAlignEnd", ReplaceWith("TextAlignEndDefinition", "io.github.thelacspace.lucide.all.TextAlignEndDefinition"))
+@Deprecated("Renamed to TextAlignEnd. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TextAlignEndDefinition", "io.github.thelacspace.lucide.all.TextAlignEndDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.AlignRightDefinition: LucideIconDefinition
     get() = TextAlignEndDefinition
 
-@Deprecated("Renamed to TextAlignEnd", ReplaceWith("TextAlignEnd", "io.github.thelacspace.lucide.all.TextAlignEnd"))
+@Deprecated("Renamed to TextAlignEnd. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TextAlignEnd", "io.github.thelacspace.lucide.all.TextAlignEnd"), DeprecationLevel.WARNING)
 public val LucideIcons.All.AlignRight: ImageVector
     @Composable get() = TextAlignEnd

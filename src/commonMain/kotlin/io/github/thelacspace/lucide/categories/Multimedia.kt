@@ -491,124 +491,124 @@ object LucideIconsMultimedia {
     val WavesHorizontal: ImageVector @Composable get() = LucideIcons.All.WavesHorizontal
     
     
-    @Deprecated("Renamed to SquareActivity", ReplaceWith("SquareActivityDefinition"))
+    @Deprecated("Renamed to SquareActivity. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareActivityDefinition"), DeprecationLevel.WARNING)
     val ActivitySquareDefinition get() = LucideIcons.All.SquareActivityDefinition
-    @Deprecated("Renamed to SquareActivity", ReplaceWith("SquareActivity"))
+    @Deprecated("Renamed to SquareActivity. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareActivity"), DeprecationLevel.WARNING)
     val ActivitySquare: ImageVector @Composable get() = LucideIcons.All.SquareActivity
     
-    @Deprecated("Renamed to SquareBookmark", ReplaceWith("SquareBookmarkDefinition"))
+    @Deprecated("Renamed to SquareBookmark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareBookmarkDefinition"), DeprecationLevel.WARNING)
     val AlbumDefinition get() = LucideIcons.All.SquareBookmarkDefinition
-    @Deprecated("Renamed to SquareBookmark", ReplaceWith("SquareBookmark"))
+    @Deprecated("Renamed to SquareBookmark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareBookmark"), DeprecationLevel.WARNING)
     val Album: ImageVector @Composable get() = LucideIcons.All.SquareBookmark
     
-    @Deprecated("Renamed to FileHeadphone", ReplaceWith("FileHeadphoneDefinition"))
+    @Deprecated("Renamed to FileHeadphone. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileHeadphoneDefinition"), DeprecationLevel.WARNING)
     val FileAudioDefinition get() = LucideIcons.All.FileHeadphoneDefinition
-    @Deprecated("Renamed to FileHeadphone", ReplaceWith("FileHeadphone"))
+    @Deprecated("Renamed to FileHeadphone. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileHeadphone"), DeprecationLevel.WARNING)
     val FileAudio: ImageVector @Composable get() = LucideIcons.All.FileHeadphone
     
-    @Deprecated("Renamed to FileHeadphone", ReplaceWith("FileHeadphoneDefinition"))
+    @Deprecated("Renamed to FileHeadphone. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileHeadphoneDefinition"), DeprecationLevel.WARNING)
     val FileAudio2Definition get() = LucideIcons.All.FileHeadphoneDefinition
-    @Deprecated("Renamed to FileHeadphone", ReplaceWith("FileHeadphone"))
+    @Deprecated("Renamed to FileHeadphone. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileHeadphone"), DeprecationLevel.WARNING)
     val FileAudio2: ImageVector @Composable get() = LucideIcons.All.FileHeadphone
     
-    @Deprecated("Renamed to FilePlay", ReplaceWith("FilePlayDefinition"))
+    @Deprecated("Renamed to FilePlay. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FilePlayDefinition"), DeprecationLevel.WARNING)
     val FileVideoDefinition get() = LucideIcons.All.FilePlayDefinition
-    @Deprecated("Renamed to FilePlay", ReplaceWith("FilePlay"))
+    @Deprecated("Renamed to FilePlay. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FilePlay"), DeprecationLevel.WARNING)
     val FileVideo: ImageVector @Composable get() = LucideIcons.All.FilePlay
     
-    @Deprecated("Renamed to FileVideoCamera", ReplaceWith("FileVideoCameraDefinition"))
+    @Deprecated("Renamed to FileVideoCamera. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileVideoCameraDefinition"), DeprecationLevel.WARNING)
     val FileVideo2Definition get() = LucideIcons.All.FileVideoCameraDefinition
-    @Deprecated("Renamed to FileVideoCamera", ReplaceWith("FileVideoCamera"))
+    @Deprecated("Renamed to FileVideoCamera. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileVideoCamera"), DeprecationLevel.WARNING)
     val FileVideo2: ImageVector @Composable get() = LucideIcons.All.FileVideoCamera
     
-    @Deprecated("Renamed to FileSignal", ReplaceWith("FileSignalDefinition"))
+    @Deprecated("Renamed to FileSignal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileSignalDefinition"), DeprecationLevel.WARNING)
     val FileVolume2Definition get() = LucideIcons.All.FileSignalDefinition
-    @Deprecated("Renamed to FileSignal", ReplaceWith("FileSignal"))
+    @Deprecated("Renamed to FileSignal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileSignal"), DeprecationLevel.WARNING)
     val FileVolume2: ImageVector @Composable get() = LucideIcons.All.FileSignal
     
-    @Deprecated("Renamed to SquareLibrary", ReplaceWith("SquareLibraryDefinition"))
+    @Deprecated("Renamed to SquareLibrary. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLibraryDefinition"), DeprecationLevel.WARNING)
     val LibrarySquareDefinition get() = LucideIcons.All.SquareLibraryDefinition
-    @Deprecated("Renamed to SquareLibrary", ReplaceWith("SquareLibrary"))
+    @Deprecated("Renamed to SquareLibrary. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareLibrary"), DeprecationLevel.WARNING)
     val LibrarySquare: ImageVector @Composable get() = LucideIcons.All.SquareLibrary
     
-    @Deprecated("Renamed to MicVocal", ReplaceWith("MicVocalDefinition"))
+    @Deprecated("Renamed to MicVocal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MicVocalDefinition"), DeprecationLevel.WARNING)
     val Mic2Definition get() = LucideIcons.All.MicVocalDefinition
-    @Deprecated("Renamed to MicVocal", ReplaceWith("MicVocal"))
+    @Deprecated("Renamed to MicVocal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MicVocal"), DeprecationLevel.WARNING)
     val Mic2: ImageVector @Composable get() = LucideIcons.All.MicVocal
     
-    @Deprecated("Renamed to EighthNotes", ReplaceWith("EighthNotesDefinition"))
+    @Deprecated("Renamed to EighthNotes. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("EighthNotesDefinition"), DeprecationLevel.WARNING)
     val MusicDefinition get() = LucideIcons.All.EighthNotesDefinition
-    @Deprecated("Renamed to EighthNotes", ReplaceWith("EighthNotes"))
+    @Deprecated("Renamed to EighthNotes. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("EighthNotes"), DeprecationLevel.WARNING)
     val Music: ImageVector @Composable get() = LucideIcons.All.EighthNotes
     
-    @Deprecated("Renamed to EighthNote", ReplaceWith("EighthNoteDefinition"))
+    @Deprecated("Renamed to EighthNote. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("EighthNoteDefinition"), DeprecationLevel.WARNING)
     val Music2Definition get() = LucideIcons.All.EighthNoteDefinition
-    @Deprecated("Renamed to EighthNote", ReplaceWith("EighthNote"))
+    @Deprecated("Renamed to EighthNote. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("EighthNote"), DeprecationLevel.WARNING)
     val Music2: ImageVector @Composable get() = LucideIcons.All.EighthNote
     
-    @Deprecated("Renamed to HalfNote", ReplaceWith("HalfNoteDefinition"))
+    @Deprecated("Renamed to HalfNote. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("HalfNoteDefinition"), DeprecationLevel.WARNING)
     val Music3Definition get() = LucideIcons.All.HalfNoteDefinition
-    @Deprecated("Renamed to HalfNote", ReplaceWith("HalfNote"))
+    @Deprecated("Renamed to HalfNote. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("HalfNote"), DeprecationLevel.WARNING)
     val Music3: ImageVector @Composable get() = LucideIcons.All.HalfNote
     
-    @Deprecated("Renamed to SixteenthNotes", ReplaceWith("SixteenthNotesDefinition"))
+    @Deprecated("Renamed to SixteenthNotes. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SixteenthNotesDefinition"), DeprecationLevel.WARNING)
     val Music4Definition get() = LucideIcons.All.SixteenthNotesDefinition
-    @Deprecated("Renamed to SixteenthNotes", ReplaceWith("SixteenthNotes"))
+    @Deprecated("Renamed to SixteenthNotes. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SixteenthNotes"), DeprecationLevel.WARNING)
     val Music4: ImageVector @Composable get() = LucideIcons.All.SixteenthNotes
     
-    @Deprecated("Renamed to CirclePause", ReplaceWith("CirclePauseDefinition"))
+    @Deprecated("Renamed to CirclePause. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePauseDefinition"), DeprecationLevel.WARNING)
     val PauseCircleDefinition get() = LucideIcons.All.CirclePauseDefinition
-    @Deprecated("Renamed to CirclePause", ReplaceWith("CirclePause"))
+    @Deprecated("Renamed to CirclePause. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePause"), DeprecationLevel.WARNING)
     val PauseCircle: ImageVector @Composable get() = LucideIcons.All.CirclePause
     
-    @Deprecated("Renamed to OctagonPause", ReplaceWith("OctagonPauseDefinition"))
+    @Deprecated("Renamed to OctagonPause. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("OctagonPauseDefinition"), DeprecationLevel.WARNING)
     val PauseOctagonDefinition get() = LucideIcons.All.OctagonPauseDefinition
-    @Deprecated("Renamed to OctagonPause", ReplaceWith("OctagonPause"))
+    @Deprecated("Renamed to OctagonPause. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("OctagonPause"), DeprecationLevel.WARNING)
     val PauseOctagon: ImageVector @Composable get() = LucideIcons.All.OctagonPause
     
-    @Deprecated("Renamed to CirclePlay", ReplaceWith("CirclePlayDefinition"))
+    @Deprecated("Renamed to CirclePlay. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePlayDefinition"), DeprecationLevel.WARNING)
     val PlayCircleDefinition get() = LucideIcons.All.CirclePlayDefinition
-    @Deprecated("Renamed to CirclePlay", ReplaceWith("CirclePlay"))
+    @Deprecated("Renamed to CirclePlay. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePlay"), DeprecationLevel.WARNING)
     val PlayCircle: ImageVector @Composable get() = LucideIcons.All.CirclePlay
     
-    @Deprecated("Renamed to SquarePlay", ReplaceWith("SquarePlayDefinition"))
+    @Deprecated("Renamed to SquarePlay. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePlayDefinition"), DeprecationLevel.WARNING)
     val PlaySquareDefinition get() = LucideIcons.All.SquarePlayDefinition
-    @Deprecated("Renamed to SquarePlay", ReplaceWith("SquarePlay"))
+    @Deprecated("Renamed to SquarePlay. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePlay"), DeprecationLevel.WARNING)
     val PlaySquare: ImageVector @Composable get() = LucideIcons.All.SquarePlay
     
-    @Deprecated("Renamed to MicSignal", ReplaceWith("MicSignalDefinition"))
+    @Deprecated("Renamed to MicSignal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MicSignalDefinition"), DeprecationLevel.WARNING)
     val PodcastDefinition get() = LucideIcons.All.MicSignalDefinition
-    @Deprecated("Renamed to MicSignal", ReplaceWith("MicSignal"))
+    @Deprecated("Renamed to MicSignal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MicSignal"), DeprecationLevel.WARNING)
     val Podcast: ImageVector @Composable get() = LucideIcons.All.MicSignal
     
-    @Deprecated("Renamed to RectangleHorizontalPlay", ReplaceWith("RectangleHorizontalPlayDefinition"))
+    @Deprecated("Renamed to RectangleHorizontalPlay. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("RectangleHorizontalPlayDefinition"), DeprecationLevel.WARNING)
     val RectangleLandscapePlayDefinition get() = LucideIcons.All.RectangleHorizontalPlayDefinition
-    @Deprecated("Renamed to RectangleHorizontalPlay", ReplaceWith("RectangleHorizontalPlay"))
+    @Deprecated("Renamed to RectangleHorizontalPlay. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("RectangleHorizontalPlay"), DeprecationLevel.WARNING)
     val RectangleLandscapePlay: ImageVector @Composable get() = LucideIcons.All.RectangleHorizontalPlay
     
-    @Deprecated("Renamed to Sparkles", ReplaceWith("SparklesDefinition"))
+    @Deprecated("Renamed to Sparkles. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SparklesDefinition"), DeprecationLevel.WARNING)
     val StarsDefinition get() = LucideIcons.All.SparklesDefinition
-    @Deprecated("Renamed to Sparkles", ReplaceWith("Sparkles"))
+    @Deprecated("Renamed to Sparkles. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Sparkles"), DeprecationLevel.WARNING)
     val Stars: ImageVector @Composable get() = LucideIcons.All.Sparkles
     
-    @Deprecated("Renamed to CircleStop", ReplaceWith("CircleStopDefinition"))
+    @Deprecated("Renamed to CircleStop. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleStopDefinition"), DeprecationLevel.WARNING)
     val StopCircleDefinition get() = LucideIcons.All.CircleStopDefinition
-    @Deprecated("Renamed to CircleStop", ReplaceWith("CircleStop"))
+    @Deprecated("Renamed to CircleStop. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleStop"), DeprecationLevel.WARNING)
     val StopCircle: ImageVector @Composable get() = LucideIcons.All.CircleStop
     
-    @Deprecated("Renamed to Captions", ReplaceWith("CaptionsDefinition"))
+    @Deprecated("Renamed to Captions. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CaptionsDefinition"), DeprecationLevel.WARNING)
     val SubtitlesDefinition get() = LucideIcons.All.CaptionsDefinition
-    @Deprecated("Renamed to Captions", ReplaceWith("Captions"))
+    @Deprecated("Renamed to Captions. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Captions"), DeprecationLevel.WARNING)
     val Subtitles: ImageVector @Composable get() = LucideIcons.All.Captions
     
-    @Deprecated("Renamed to TvMinimal", ReplaceWith("TvMinimalDefinition"))
+    @Deprecated("Renamed to TvMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TvMinimalDefinition"), DeprecationLevel.WARNING)
     val Tv2Definition get() = LucideIcons.All.TvMinimalDefinition
-    @Deprecated("Renamed to TvMinimal", ReplaceWith("TvMinimal"))
+    @Deprecated("Renamed to TvMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TvMinimal"), DeprecationLevel.WARNING)
     val Tv2: ImageVector @Composable get() = LucideIcons.All.TvMinimal
     
-    @Deprecated("Renamed to WavesHorizontal", ReplaceWith("WavesHorizontalDefinition"))
+    @Deprecated("Renamed to WavesHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("WavesHorizontalDefinition"), DeprecationLevel.WARNING)
     val WavesDefinition get() = LucideIcons.All.WavesHorizontalDefinition
-    @Deprecated("Renamed to WavesHorizontal", ReplaceWith("WavesHorizontal"))
+    @Deprecated("Renamed to WavesHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("WavesHorizontal"), DeprecationLevel.WARNING)
     val Waves: ImageVector @Composable get() = LucideIcons.All.WavesHorizontal
     
 }

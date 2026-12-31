@@ -57,10 +57,10 @@ public val LucideIcons.All.SquareBottomDashedScissors: ImageVector
     @Composable get() = SquareBottomDashedScissorsDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SquareBottomDashedScissors", ReplaceWith("SquareBottomDashedScissorsDefinition", "io.github.thelacspace.lucide.all.SquareBottomDashedScissorsDefinition"))
+@Deprecated("Renamed to SquareBottomDashedScissors. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareBottomDashedScissorsDefinition", "io.github.thelacspace.lucide.all.SquareBottomDashedScissorsDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ScissorsSquareDashedBottomDefinition: LucideIconDefinition
     get() = SquareBottomDashedScissorsDefinition
 
-@Deprecated("Renamed to SquareBottomDashedScissors", ReplaceWith("SquareBottomDashedScissors", "io.github.thelacspace.lucide.all.SquareBottomDashedScissors"))
+@Deprecated("Renamed to SquareBottomDashedScissors. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareBottomDashedScissors", "io.github.thelacspace.lucide.all.SquareBottomDashedScissors"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ScissorsSquareDashedBottom: ImageVector
     @Composable get() = SquareBottomDashedScissors

@@ -38,10 +38,10 @@ public val LucideIcons.All.PersonArmsSpread: ImageVector
     @Composable get() = PersonArmsSpreadDefinition.asImageVector()
 
 
-@Deprecated("Renamed to PersonArmsSpread", ReplaceWith("PersonArmsSpreadDefinition", "io.github.thelacspace.lucide.all.PersonArmsSpreadDefinition"))
+@Deprecated("Renamed to PersonArmsSpread. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PersonArmsSpreadDefinition", "io.github.thelacspace.lucide.all.PersonArmsSpreadDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.PersonStandingDefinition: LucideIconDefinition
     get() = PersonArmsSpreadDefinition
 
-@Deprecated("Renamed to PersonArmsSpread", ReplaceWith("PersonArmsSpread", "io.github.thelacspace.lucide.all.PersonArmsSpread"))
+@Deprecated("Renamed to PersonArmsSpread. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PersonArmsSpread", "io.github.thelacspace.lucide.all.PersonArmsSpread"), DeprecationLevel.WARNING)
 public val LucideIcons.All.PersonStanding: ImageVector
     @Composable get() = PersonArmsSpread

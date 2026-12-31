@@ -227,49 +227,49 @@ object LucideIconsSecurity {
     val Worm: ImageVector @Composable get() = LucideIcons.All.Worm
     
     
-    @Deprecated("Renamed to SquareAsterisk", ReplaceWith("SquareAsteriskDefinition"))
+    @Deprecated("Renamed to SquareAsterisk. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAsteriskDefinition"), DeprecationLevel.WARNING)
     val AsteriskSquareDefinition get() = LucideIcons.All.SquareAsteriskDefinition
-    @Deprecated("Renamed to SquareAsterisk", ReplaceWith("SquareAsterisk"))
+    @Deprecated("Renamed to SquareAsterisk. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAsterisk"), DeprecationLevel.WARNING)
     val AsteriskSquare: ImageVector @Composable get() = LucideIcons.All.SquareAsterisk
     
-    @Deprecated("Renamed to FileKey", ReplaceWith("FileKeyDefinition"))
+    @Deprecated("Renamed to FileKey. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileKeyDefinition"), DeprecationLevel.WARNING)
     val FileKey2Definition get() = LucideIcons.All.FileKeyDefinition
-    @Deprecated("Renamed to FileKey", ReplaceWith("FileKey"))
+    @Deprecated("Renamed to FileKey. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileKey"), DeprecationLevel.WARNING)
     val FileKey2: ImageVector @Composable get() = LucideIcons.All.FileKey
     
-    @Deprecated("Renamed to FileLock", ReplaceWith("FileLockDefinition"))
+    @Deprecated("Renamed to FileLock. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileLockDefinition"), DeprecationLevel.WARNING)
     val FileLock2Definition get() = LucideIcons.All.FileLockDefinition
-    @Deprecated("Renamed to FileLock", ReplaceWith("FileLock"))
+    @Deprecated("Renamed to FileLock. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileLock"), DeprecationLevel.WARNING)
     val FileLock2: ImageVector @Composable get() = LucideIcons.All.FileLock
     
-    @Deprecated("Renamed to FingerprintPattern", ReplaceWith("FingerprintPatternDefinition"))
+    @Deprecated("Renamed to FingerprintPattern. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FingerprintPatternDefinition"), DeprecationLevel.WARNING)
     val FingerprintDefinition get() = LucideIcons.All.FingerprintPatternDefinition
-    @Deprecated("Renamed to FingerprintPattern", ReplaceWith("FingerprintPattern"))
+    @Deprecated("Renamed to FingerprintPattern. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FingerprintPattern"), DeprecationLevel.WARNING)
     val Fingerprint: ImageVector @Composable get() = LucideIcons.All.FingerprintPattern
     
-    @Deprecated("Renamed to ShieldExclamationPoint", ReplaceWith("ShieldExclamationPointDefinition"))
+    @Deprecated("Renamed to ShieldExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldExclamationPointDefinition"), DeprecationLevel.WARNING)
     val ShieldAlertDefinition get() = LucideIcons.All.ShieldExclamationPointDefinition
-    @Deprecated("Renamed to ShieldExclamationPoint", ReplaceWith("ShieldExclamationPoint"))
+    @Deprecated("Renamed to ShieldExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldExclamationPoint"), DeprecationLevel.WARNING)
     val ShieldAlert: ImageVector @Composable get() = LucideIcons.All.ShieldExclamationPoint
     
-    @Deprecated("Renamed to ShieldX", ReplaceWith("ShieldXDefinition"))
+    @Deprecated("Renamed to ShieldX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldXDefinition"), DeprecationLevel.WARNING)
     val ShieldCloseDefinition get() = LucideIcons.All.ShieldXDefinition
-    @Deprecated("Renamed to ShieldX", ReplaceWith("ShieldX"))
+    @Deprecated("Renamed to ShieldX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldX"), DeprecationLevel.WARNING)
     val ShieldClose: ImageVector @Composable get() = LucideIcons.All.ShieldX
     
-    @Deprecated("Renamed to ShieldQuestionMark", ReplaceWith("ShieldQuestionMarkDefinition"))
+    @Deprecated("Renamed to ShieldQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldQuestionMarkDefinition"), DeprecationLevel.WARNING)
     val ShieldQuestionDefinition get() = LucideIcons.All.ShieldQuestionMarkDefinition
-    @Deprecated("Renamed to ShieldQuestionMark", ReplaceWith("ShieldQuestionMark"))
+    @Deprecated("Renamed to ShieldQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldQuestionMark"), DeprecationLevel.WARNING)
     val ShieldQuestion: ImageVector @Composable get() = LucideIcons.All.ShieldQuestionMark
     
-    @Deprecated("Renamed to LockOpen", ReplaceWith("LockOpenDefinition"))
+    @Deprecated("Renamed to LockOpen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LockOpenDefinition"), DeprecationLevel.WARNING)
     val UnlockDefinition get() = LucideIcons.All.LockOpenDefinition
-    @Deprecated("Renamed to LockOpen", ReplaceWith("LockOpen"))
+    @Deprecated("Renamed to LockOpen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LockOpen"), DeprecationLevel.WARNING)
     val Unlock: ImageVector @Composable get() = LucideIcons.All.LockOpen
     
-    @Deprecated("Renamed to LockKeyholeOpen", ReplaceWith("LockKeyholeOpenDefinition"))
+    @Deprecated("Renamed to LockKeyholeOpen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LockKeyholeOpenDefinition"), DeprecationLevel.WARNING)
     val UnlockKeyholeDefinition get() = LucideIcons.All.LockKeyholeOpenDefinition
-    @Deprecated("Renamed to LockKeyholeOpen", ReplaceWith("LockKeyholeOpen"))
+    @Deprecated("Renamed to LockKeyholeOpen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LockKeyholeOpen"), DeprecationLevel.WARNING)
     val UnlockKeyhole: ImageVector @Composable get() = LucideIcons.All.LockKeyholeOpen
     
 }

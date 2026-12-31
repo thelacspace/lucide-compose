@@ -125,44 +125,44 @@ object LucideIconsEmoji {
     val ZodiacVirgo: ImageVector @Composable get() = LucideIcons.All.ZodiacVirgo
     
     
-    @Deprecated("Renamed to FaceAngry", ReplaceWith("FaceAngryDefinition"))
+    @Deprecated("Renamed to FaceAngry. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceAngryDefinition"), DeprecationLevel.WARNING)
     val AngryDefinition get() = LucideIcons.All.FaceAngryDefinition
-    @Deprecated("Renamed to FaceAngry", ReplaceWith("FaceAngry"))
+    @Deprecated("Renamed to FaceAngry. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceAngry"), DeprecationLevel.WARNING)
     val Angry: ImageVector @Composable get() = LucideIcons.All.FaceAngry
     
-    @Deprecated("Renamed to FaceExpressionless", ReplaceWith("FaceExpressionlessDefinition"))
+    @Deprecated("Renamed to FaceExpressionless. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceExpressionlessDefinition"), DeprecationLevel.WARNING)
     val AnnoyedDefinition get() = LucideIcons.All.FaceExpressionlessDefinition
-    @Deprecated("Renamed to FaceExpressionless", ReplaceWith("FaceExpressionless"))
+    @Deprecated("Renamed to FaceExpressionless. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceExpressionless"), DeprecationLevel.WARNING)
     val Annoyed: ImageVector @Composable get() = LucideIcons.All.FaceExpressionless
     
-    @Deprecated("Renamed to FaceSlightlyFrowning", ReplaceWith("FaceSlightlyFrowningDefinition"))
+    @Deprecated("Renamed to FaceSlightlyFrowning. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceSlightlyFrowningDefinition"), DeprecationLevel.WARNING)
     val FrownDefinition get() = LucideIcons.All.FaceSlightlyFrowningDefinition
-    @Deprecated("Renamed to FaceSlightlyFrowning", ReplaceWith("FaceSlightlyFrowning"))
+    @Deprecated("Renamed to FaceSlightlyFrowning. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceSlightlyFrowning"), DeprecationLevel.WARNING)
     val Frown: ImageVector @Composable get() = LucideIcons.All.FaceSlightlyFrowning
     
-    @Deprecated("Renamed to HandHelping", ReplaceWith("HandHelpingDefinition"))
+    @Deprecated("Renamed to HandHelping. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("HandHelpingDefinition"), DeprecationLevel.WARNING)
     val HelpingHandDefinition get() = LucideIcons.All.HandHelpingDefinition
-    @Deprecated("Renamed to HandHelping", ReplaceWith("HandHelping"))
+    @Deprecated("Renamed to HandHelping. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("HandHelping"), DeprecationLevel.WARNING)
     val HelpingHand: ImageVector @Composable get() = LucideIcons.All.HandHelping
     
-    @Deprecated("Renamed to FaceGrinning", ReplaceWith("FaceGrinningDefinition"))
+    @Deprecated("Renamed to FaceGrinning. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceGrinningDefinition"), DeprecationLevel.WARNING)
     val LaughDefinition get() = LucideIcons.All.FaceGrinningDefinition
-    @Deprecated("Renamed to FaceGrinning", ReplaceWith("FaceGrinning"))
+    @Deprecated("Renamed to FaceGrinning. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceGrinning"), DeprecationLevel.WARNING)
     val Laugh: ImageVector @Composable get() = LucideIcons.All.FaceGrinning
     
-    @Deprecated("Renamed to FaceNeutral", ReplaceWith("FaceNeutralDefinition"))
+    @Deprecated("Renamed to FaceNeutral. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceNeutralDefinition"), DeprecationLevel.WARNING)
     val MehDefinition get() = LucideIcons.All.FaceNeutralDefinition
-    @Deprecated("Renamed to FaceNeutral", ReplaceWith("FaceNeutral"))
+    @Deprecated("Renamed to FaceNeutral. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceNeutral"), DeprecationLevel.WARNING)
     val Meh: ImageVector @Composable get() = LucideIcons.All.FaceNeutral
     
-    @Deprecated("Renamed to FaceSlightlySmiling", ReplaceWith("FaceSlightlySmilingDefinition"))
+    @Deprecated("Renamed to FaceSlightlySmiling. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceSlightlySmilingDefinition"), DeprecationLevel.WARNING)
     val SmileDefinition get() = LucideIcons.All.FaceSlightlySmilingDefinition
-    @Deprecated("Renamed to FaceSlightlySmiling", ReplaceWith("FaceSlightlySmiling"))
+    @Deprecated("Renamed to FaceSlightlySmiling. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceSlightlySmiling"), DeprecationLevel.WARNING)
     val Smile: ImageVector @Composable get() = LucideIcons.All.FaceSlightlySmiling
     
-    @Deprecated("Renamed to FaceSlightlySmilingPlus", ReplaceWith("FaceSlightlySmilingPlusDefinition"))
+    @Deprecated("Renamed to FaceSlightlySmilingPlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceSlightlySmilingPlusDefinition"), DeprecationLevel.WARNING)
     val SmilePlusDefinition get() = LucideIcons.All.FaceSlightlySmilingPlusDefinition
-    @Deprecated("Renamed to FaceSlightlySmilingPlus", ReplaceWith("FaceSlightlySmilingPlus"))
+    @Deprecated("Renamed to FaceSlightlySmilingPlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceSlightlySmilingPlus"), DeprecationLevel.WARNING)
     val SmilePlus: ImageVector @Composable get() = LucideIcons.All.FaceSlightlySmilingPlus
     
 }

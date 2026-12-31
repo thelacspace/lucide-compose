@@ -34,19 +34,19 @@ public val LucideIcons.All.TriangleExclamationPoint: ImageVector
     @Composable get() = TriangleExclamationPointDefinition.asImageVector()
 
 
-@Deprecated("Renamed to TriangleExclamationPoint", ReplaceWith("TriangleExclamationPointDefinition", "io.github.thelacspace.lucide.all.TriangleExclamationPointDefinition"))
+@Deprecated("Renamed to TriangleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TriangleExclamationPointDefinition", "io.github.thelacspace.lucide.all.TriangleExclamationPointDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.AlertTriangleDefinition: LucideIconDefinition
     get() = TriangleExclamationPointDefinition
 
-@Deprecated("Renamed to TriangleExclamationPoint", ReplaceWith("TriangleExclamationPoint", "io.github.thelacspace.lucide.all.TriangleExclamationPoint"))
+@Deprecated("Renamed to TriangleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TriangleExclamationPoint", "io.github.thelacspace.lucide.all.TriangleExclamationPoint"), DeprecationLevel.WARNING)
 public val LucideIcons.All.AlertTriangle: ImageVector
     @Composable get() = TriangleExclamationPoint
 
 
-@Deprecated("Renamed to TriangleExclamationPoint", ReplaceWith("TriangleExclamationPointDefinition", "io.github.thelacspace.lucide.all.TriangleExclamationPointDefinition"))
+@Deprecated("Renamed to TriangleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TriangleExclamationPointDefinition", "io.github.thelacspace.lucide.all.TriangleExclamationPointDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.TriangleAlertDefinition: LucideIconDefinition
     get() = TriangleExclamationPointDefinition
 
-@Deprecated("Renamed to TriangleExclamationPoint", ReplaceWith("TriangleExclamationPoint", "io.github.thelacspace.lucide.all.TriangleExclamationPoint"))
+@Deprecated("Renamed to TriangleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TriangleExclamationPoint", "io.github.thelacspace.lucide.all.TriangleExclamationPoint"), DeprecationLevel.WARNING)
 public val LucideIcons.All.TriangleAlert: ImageVector
     @Composable get() = TriangleExclamationPoint

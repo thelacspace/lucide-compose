@@ -29,10 +29,10 @@ public val LucideIcons.All.TextAlignCenter: ImageVector
     @Composable get() = TextAlignCenterDefinition.asImageVector()
 
 
-@Deprecated("Renamed to TextAlignCenter", ReplaceWith("TextAlignCenterDefinition", "io.github.thelacspace.lucide.all.TextAlignCenterDefinition"))
+@Deprecated("Renamed to TextAlignCenter. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TextAlignCenterDefinition", "io.github.thelacspace.lucide.all.TextAlignCenterDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.AlignCenterDefinition: LucideIconDefinition
     get() = TextAlignCenterDefinition
 
-@Deprecated("Renamed to TextAlignCenter", ReplaceWith("TextAlignCenter", "io.github.thelacspace.lucide.all.TextAlignCenter"))
+@Deprecated("Renamed to TextAlignCenter. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TextAlignCenter", "io.github.thelacspace.lucide.all.TextAlignCenter"), DeprecationLevel.WARNING)
 public val LucideIcons.All.AlignCenter: ImageVector
     @Composable get() = TextAlignCenter

@@ -48,10 +48,10 @@ public val LucideIcons.All.FileSignal: ImageVector
     @Composable get() = FileSignalDefinition.asImageVector()
 
 
-@Deprecated("Renamed to FileSignal", ReplaceWith("FileSignalDefinition", "io.github.thelacspace.lucide.all.FileSignalDefinition"))
+@Deprecated("Renamed to FileSignal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileSignalDefinition", "io.github.thelacspace.lucide.all.FileSignalDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FileVolume2Definition: LucideIconDefinition
     get() = FileSignalDefinition
 
-@Deprecated("Renamed to FileSignal", ReplaceWith("FileSignal", "io.github.thelacspace.lucide.all.FileSignal"))
+@Deprecated("Renamed to FileSignal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileSignal", "io.github.thelacspace.lucide.all.FileSignal"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FileVolume2: ImageVector
     @Composable get() = FileSignal

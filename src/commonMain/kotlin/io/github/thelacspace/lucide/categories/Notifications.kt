@@ -179,139 +179,139 @@ object LucideIconsNotifications {
     val XLineTop: ImageVector @Composable get() = LucideIcons.All.XLineTop
     
     
-    @Deprecated("Renamed to AlarmClockCheck", ReplaceWith("AlarmClockCheckDefinition"))
+    @Deprecated("Renamed to AlarmClockCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("AlarmClockCheckDefinition"), DeprecationLevel.WARNING)
     val AlarmCheckDefinition get() = LucideIcons.All.AlarmClockCheckDefinition
-    @Deprecated("Renamed to AlarmClockCheck", ReplaceWith("AlarmClockCheck"))
+    @Deprecated("Renamed to AlarmClockCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("AlarmClockCheck"), DeprecationLevel.WARNING)
     val AlarmCheck: ImageVector @Composable get() = LucideIcons.All.AlarmClockCheck
     
-    @Deprecated("Renamed to AlarmClockMinus", ReplaceWith("AlarmClockMinusDefinition"))
+    @Deprecated("Renamed to AlarmClockMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("AlarmClockMinusDefinition"), DeprecationLevel.WARNING)
     val AlarmMinusDefinition get() = LucideIcons.All.AlarmClockMinusDefinition
-    @Deprecated("Renamed to AlarmClockMinus", ReplaceWith("AlarmClockMinus"))
+    @Deprecated("Renamed to AlarmClockMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("AlarmClockMinus"), DeprecationLevel.WARNING)
     val AlarmMinus: ImageVector @Composable get() = LucideIcons.All.AlarmClockMinus
     
-    @Deprecated("Renamed to AlarmClockPlus", ReplaceWith("AlarmClockPlusDefinition"))
+    @Deprecated("Renamed to AlarmClockPlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("AlarmClockPlusDefinition"), DeprecationLevel.WARNING)
     val AlarmPlusDefinition get() = LucideIcons.All.AlarmClockPlusDefinition
-    @Deprecated("Renamed to AlarmClockPlus", ReplaceWith("AlarmClockPlus"))
+    @Deprecated("Renamed to AlarmClockPlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("AlarmClockPlus"), DeprecationLevel.WARNING)
     val AlarmPlus: ImageVector @Composable get() = LucideIcons.All.AlarmClockPlus
     
-    @Deprecated("Renamed to CircleExclamationPoint", ReplaceWith("CircleExclamationPointDefinition"))
+    @Deprecated("Renamed to CircleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleExclamationPointDefinition"), DeprecationLevel.WARNING)
     val AlertCircleDefinition get() = LucideIcons.All.CircleExclamationPointDefinition
-    @Deprecated("Renamed to CircleExclamationPoint", ReplaceWith("CircleExclamationPoint"))
+    @Deprecated("Renamed to CircleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleExclamationPoint"), DeprecationLevel.WARNING)
     val AlertCircle: ImageVector @Composable get() = LucideIcons.All.CircleExclamationPoint
     
-    @Deprecated("Renamed to OctagonExclamationPoint", ReplaceWith("OctagonExclamationPointDefinition"))
+    @Deprecated("Renamed to OctagonExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("OctagonExclamationPointDefinition"), DeprecationLevel.WARNING)
     val AlertOctagonDefinition get() = LucideIcons.All.OctagonExclamationPointDefinition
-    @Deprecated("Renamed to OctagonExclamationPoint", ReplaceWith("OctagonExclamationPoint"))
+    @Deprecated("Renamed to OctagonExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("OctagonExclamationPoint"), DeprecationLevel.WARNING)
     val AlertOctagon: ImageVector @Composable get() = LucideIcons.All.OctagonExclamationPoint
     
-    @Deprecated("Renamed to TriangleExclamationPoint", ReplaceWith("TriangleExclamationPointDefinition"))
+    @Deprecated("Renamed to TriangleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TriangleExclamationPointDefinition"), DeprecationLevel.WARNING)
     val AlertTriangleDefinition get() = LucideIcons.All.TriangleExclamationPointDefinition
-    @Deprecated("Renamed to TriangleExclamationPoint", ReplaceWith("TriangleExclamationPoint"))
+    @Deprecated("Renamed to TriangleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TriangleExclamationPoint"), DeprecationLevel.WARNING)
     val AlertTriangle: ImageVector @Composable get() = LucideIcons.All.TriangleExclamationPoint
     
-    @Deprecated("Renamed to CircleCheckBig", ReplaceWith("CircleCheckBigDefinition"))
+    @Deprecated("Renamed to CircleCheckBig. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleCheckBigDefinition"), DeprecationLevel.WARNING)
     val CheckCircleDefinition get() = LucideIcons.All.CircleCheckBigDefinition
-    @Deprecated("Renamed to CircleCheckBig", ReplaceWith("CircleCheckBig"))
+    @Deprecated("Renamed to CircleCheckBig. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleCheckBig"), DeprecationLevel.WARNING)
     val CheckCircle: ImageVector @Composable get() = LucideIcons.All.CircleCheckBig
     
-    @Deprecated("Renamed to CircleCheck", ReplaceWith("CircleCheckDefinition"))
+    @Deprecated("Renamed to CircleCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleCheckDefinition"), DeprecationLevel.WARNING)
     val CheckCircle2Definition get() = LucideIcons.All.CircleCheckDefinition
-    @Deprecated("Renamed to CircleCheck", ReplaceWith("CircleCheck"))
+    @Deprecated("Renamed to CircleCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleCheck"), DeprecationLevel.WARNING)
     val CheckCircle2: ImageVector @Composable get() = LucideIcons.All.CircleCheck
     
-    @Deprecated("Renamed to SquareCheckBig", ReplaceWith("SquareCheckBigDefinition"))
+    @Deprecated("Renamed to SquareCheckBig. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareCheckBigDefinition"), DeprecationLevel.WARNING)
     val CheckSquareDefinition get() = LucideIcons.All.SquareCheckBigDefinition
-    @Deprecated("Renamed to SquareCheckBig", ReplaceWith("SquareCheckBig"))
+    @Deprecated("Renamed to SquareCheckBig. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareCheckBig"), DeprecationLevel.WARNING)
     val CheckSquare: ImageVector @Composable get() = LucideIcons.All.SquareCheckBig
     
-    @Deprecated("Renamed to SquareCheck", ReplaceWith("SquareCheckDefinition"))
+    @Deprecated("Renamed to SquareCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareCheckDefinition"), DeprecationLevel.WARNING)
     val CheckSquare2Definition get() = LucideIcons.All.SquareCheckDefinition
-    @Deprecated("Renamed to SquareCheck", ReplaceWith("SquareCheck"))
+    @Deprecated("Renamed to SquareCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareCheck"), DeprecationLevel.WARNING)
     val CheckSquare2: ImageVector @Composable get() = LucideIcons.All.SquareCheck
     
-    @Deprecated("Renamed to CircleExclamationPoint", ReplaceWith("CircleExclamationPointDefinition"))
+    @Deprecated("Renamed to CircleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleExclamationPointDefinition"), DeprecationLevel.WARNING)
     val CircleAlertDefinition get() = LucideIcons.All.CircleExclamationPointDefinition
-    @Deprecated("Renamed to CircleExclamationPoint", ReplaceWith("CircleExclamationPoint"))
+    @Deprecated("Renamed to CircleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleExclamationPoint"), DeprecationLevel.WARNING)
     val CircleAlert: ImageVector @Composable get() = LucideIcons.All.CircleExclamationPoint
     
-    @Deprecated("Renamed to CircleQuestionMark", ReplaceWith("CircleQuestionMarkDefinition"))
+    @Deprecated("Renamed to CircleQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleQuestionMarkDefinition"), DeprecationLevel.WARNING)
     val CircleHelpDefinition get() = LucideIcons.All.CircleQuestionMarkDefinition
-    @Deprecated("Renamed to CircleQuestionMark", ReplaceWith("CircleQuestionMark"))
+    @Deprecated("Renamed to CircleQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleQuestionMark"), DeprecationLevel.WARNING)
     val CircleHelp: ImageVector @Composable get() = LucideIcons.All.CircleQuestionMark
     
-    @Deprecated("Renamed to CloudExclamationPoint", ReplaceWith("CloudExclamationPointDefinition"))
+    @Deprecated("Renamed to CloudExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CloudExclamationPointDefinition"), DeprecationLevel.WARNING)
     val CloudAlertDefinition get() = LucideIcons.All.CloudExclamationPointDefinition
-    @Deprecated("Renamed to CloudExclamationPoint", ReplaceWith("CloudExclamationPoint"))
+    @Deprecated("Renamed to CloudExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CloudExclamationPoint"), DeprecationLevel.WARNING)
     val CloudAlert: ImageVector @Composable get() = LucideIcons.All.CloudExclamationPoint
     
-    @Deprecated("Renamed to FileExclamationPoint", ReplaceWith("FileExclamationPointDefinition"))
+    @Deprecated("Renamed to FileExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileExclamationPointDefinition"), DeprecationLevel.WARNING)
     val FileWarningDefinition get() = LucideIcons.All.FileExclamationPointDefinition
-    @Deprecated("Renamed to FileExclamationPoint", ReplaceWith("FileExclamationPoint"))
+    @Deprecated("Renamed to FileExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileExclamationPoint"), DeprecationLevel.WARNING)
     val FileWarning: ImageVector @Composable get() = LucideIcons.All.FileExclamationPoint
     
-    @Deprecated("Renamed to CircleQuestionMark", ReplaceWith("CircleQuestionMarkDefinition"))
+    @Deprecated("Renamed to CircleQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleQuestionMarkDefinition"), DeprecationLevel.WARNING)
     val HelpCircleDefinition get() = LucideIcons.All.CircleQuestionMarkDefinition
-    @Deprecated("Renamed to CircleQuestionMark", ReplaceWith("CircleQuestionMark"))
+    @Deprecated("Renamed to CircleQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleQuestionMark"), DeprecationLevel.WARNING)
     val HelpCircle: ImageVector @Composable get() = LucideIcons.All.CircleQuestionMark
     
-    @Deprecated("Renamed to MailExclamationPoint", ReplaceWith("MailExclamationPointDefinition"))
+    @Deprecated("Renamed to MailExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MailExclamationPointDefinition"), DeprecationLevel.WARNING)
     val MailAlertDefinition get() = LucideIcons.All.MailExclamationPointDefinition
-    @Deprecated("Renamed to MailExclamationPoint", ReplaceWith("MailExclamationPoint"))
+    @Deprecated("Renamed to MailExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MailExclamationPoint"), DeprecationLevel.WARNING)
     val MailAlert: ImageVector @Composable get() = LucideIcons.All.MailExclamationPoint
     
-    @Deprecated("Renamed to MailExclamationPoint", ReplaceWith("MailExclamationPointDefinition"))
+    @Deprecated("Renamed to MailExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MailExclamationPointDefinition"), DeprecationLevel.WARNING)
     val MailWarningDefinition get() = LucideIcons.All.MailExclamationPointDefinition
-    @Deprecated("Renamed to MailExclamationPoint", ReplaceWith("MailExclamationPoint"))
+    @Deprecated("Renamed to MailExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MailExclamationPoint"), DeprecationLevel.WARNING)
     val MailWarning: ImageVector @Composable get() = LucideIcons.All.MailExclamationPoint
     
-    @Deprecated("Renamed to MessageCircleExclamationPoint", ReplaceWith("MessageCircleExclamationPointDefinition"))
+    @Deprecated("Renamed to MessageCircleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageCircleExclamationPointDefinition"), DeprecationLevel.WARNING)
     val MessageCircleAlertDefinition get() = LucideIcons.All.MessageCircleExclamationPointDefinition
-    @Deprecated("Renamed to MessageCircleExclamationPoint", ReplaceWith("MessageCircleExclamationPoint"))
+    @Deprecated("Renamed to MessageCircleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageCircleExclamationPoint"), DeprecationLevel.WARNING)
     val MessageCircleAlert: ImageVector @Composable get() = LucideIcons.All.MessageCircleExclamationPoint
     
-    @Deprecated("Renamed to MessageCircleExclamationPoint", ReplaceWith("MessageCircleExclamationPointDefinition"))
+    @Deprecated("Renamed to MessageCircleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageCircleExclamationPointDefinition"), DeprecationLevel.WARNING)
     val MessageCircleWarningDefinition get() = LucideIcons.All.MessageCircleExclamationPointDefinition
-    @Deprecated("Renamed to MessageCircleExclamationPoint", ReplaceWith("MessageCircleExclamationPoint"))
+    @Deprecated("Renamed to MessageCircleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageCircleExclamationPoint"), DeprecationLevel.WARNING)
     val MessageCircleWarning: ImageVector @Composable get() = LucideIcons.All.MessageCircleExclamationPoint
     
-    @Deprecated("Renamed to MessageSquareExclamationPoint", ReplaceWith("MessageSquareExclamationPointDefinition"))
+    @Deprecated("Renamed to MessageSquareExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageSquareExclamationPointDefinition"), DeprecationLevel.WARNING)
     val MessageSquareAlertDefinition get() = LucideIcons.All.MessageSquareExclamationPointDefinition
-    @Deprecated("Renamed to MessageSquareExclamationPoint", ReplaceWith("MessageSquareExclamationPoint"))
+    @Deprecated("Renamed to MessageSquareExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageSquareExclamationPoint"), DeprecationLevel.WARNING)
     val MessageSquareAlert: ImageVector @Composable get() = LucideIcons.All.MessageSquareExclamationPoint
     
-    @Deprecated("Renamed to MessageSquareExclamationPoint", ReplaceWith("MessageSquareExclamationPointDefinition"))
+    @Deprecated("Renamed to MessageSquareExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageSquareExclamationPointDefinition"), DeprecationLevel.WARNING)
     val MessageSquareWarningDefinition get() = LucideIcons.All.MessageSquareExclamationPointDefinition
-    @Deprecated("Renamed to MessageSquareExclamationPoint", ReplaceWith("MessageSquareExclamationPoint"))
+    @Deprecated("Renamed to MessageSquareExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MessageSquareExclamationPoint"), DeprecationLevel.WARNING)
     val MessageSquareWarning: ImageVector @Composable get() = LucideIcons.All.MessageSquareExclamationPoint
     
-    @Deprecated("Renamed to OctagonExclamationPoint", ReplaceWith("OctagonExclamationPointDefinition"))
+    @Deprecated("Renamed to OctagonExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("OctagonExclamationPointDefinition"), DeprecationLevel.WARNING)
     val OctagonAlertDefinition get() = LucideIcons.All.OctagonExclamationPointDefinition
-    @Deprecated("Renamed to OctagonExclamationPoint", ReplaceWith("OctagonExclamationPoint"))
+    @Deprecated("Renamed to OctagonExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("OctagonExclamationPoint"), DeprecationLevel.WARNING)
     val OctagonAlert: ImageVector @Composable get() = LucideIcons.All.OctagonExclamationPoint
     
-    @Deprecated("Renamed to ShieldExclamationPoint", ReplaceWith("ShieldExclamationPointDefinition"))
+    @Deprecated("Renamed to ShieldExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldExclamationPointDefinition"), DeprecationLevel.WARNING)
     val ShieldAlertDefinition get() = LucideIcons.All.ShieldExclamationPointDefinition
-    @Deprecated("Renamed to ShieldExclamationPoint", ReplaceWith("ShieldExclamationPoint"))
+    @Deprecated("Renamed to ShieldExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldExclamationPoint"), DeprecationLevel.WARNING)
     val ShieldAlert: ImageVector @Composable get() = LucideIcons.All.ShieldExclamationPoint
     
-    @Deprecated("Renamed to TriangleExclamationPoint", ReplaceWith("TriangleExclamationPointDefinition"))
+    @Deprecated("Renamed to TriangleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TriangleExclamationPointDefinition"), DeprecationLevel.WARNING)
     val TriangleAlertDefinition get() = LucideIcons.All.TriangleExclamationPointDefinition
-    @Deprecated("Renamed to TriangleExclamationPoint", ReplaceWith("TriangleExclamationPoint"))
+    @Deprecated("Renamed to TriangleExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TriangleExclamationPoint"), DeprecationLevel.WARNING)
     val TriangleAlert: ImageVector @Composable get() = LucideIcons.All.TriangleExclamationPoint
     
-    @Deprecated("Renamed to CircleX", ReplaceWith("CircleXDefinition"))
+    @Deprecated("Renamed to CircleX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleXDefinition"), DeprecationLevel.WARNING)
     val XCircleDefinition get() = LucideIcons.All.CircleXDefinition
-    @Deprecated("Renamed to CircleX", ReplaceWith("CircleX"))
+    @Deprecated("Renamed to CircleX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleX"), DeprecationLevel.WARNING)
     val XCircle: ImageVector @Composable get() = LucideIcons.All.CircleX
     
-    @Deprecated("Renamed to OctagonX", ReplaceWith("OctagonXDefinition"))
+    @Deprecated("Renamed to OctagonX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("OctagonXDefinition"), DeprecationLevel.WARNING)
     val XOctagonDefinition get() = LucideIcons.All.OctagonXDefinition
-    @Deprecated("Renamed to OctagonX", ReplaceWith("OctagonX"))
+    @Deprecated("Renamed to OctagonX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("OctagonX"), DeprecationLevel.WARNING)
     val XOctagon: ImageVector @Composable get() = LucideIcons.All.OctagonX
     
-    @Deprecated("Renamed to SquareX", ReplaceWith("SquareXDefinition"))
+    @Deprecated("Renamed to SquareX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareXDefinition"), DeprecationLevel.WARNING)
     val XSquareDefinition get() = LucideIcons.All.SquareXDefinition
-    @Deprecated("Renamed to SquareX", ReplaceWith("SquareX"))
+    @Deprecated("Renamed to SquareX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareX"), DeprecationLevel.WARNING)
     val XSquare: ImageVector @Composable get() = LucideIcons.All.SquareX
     
 }

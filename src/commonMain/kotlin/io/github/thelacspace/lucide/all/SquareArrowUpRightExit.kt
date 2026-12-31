@@ -36,19 +36,19 @@ public val LucideIcons.All.SquareArrowUpRightExit: ImageVector
     @Composable get() = SquareArrowUpRightExitDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SquareArrowUpRightExit", ReplaceWith("SquareArrowUpRightExitDefinition", "io.github.thelacspace.lucide.all.SquareArrowUpRightExitDefinition"))
+@Deprecated("Renamed to SquareArrowUpRightExit. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareArrowUpRightExitDefinition", "io.github.thelacspace.lucide.all.SquareArrowUpRightExitDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ArrowUpRightFromSquareDefinition: LucideIconDefinition
     get() = SquareArrowUpRightExitDefinition
 
-@Deprecated("Renamed to SquareArrowUpRightExit", ReplaceWith("SquareArrowUpRightExit", "io.github.thelacspace.lucide.all.SquareArrowUpRightExit"))
+@Deprecated("Renamed to SquareArrowUpRightExit. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareArrowUpRightExit", "io.github.thelacspace.lucide.all.SquareArrowUpRightExit"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ArrowUpRightFromSquare: ImageVector
     @Composable get() = SquareArrowUpRightExit
 
 
-@Deprecated("Renamed to SquareArrowUpRightExit", ReplaceWith("SquareArrowUpRightExitDefinition", "io.github.thelacspace.lucide.all.SquareArrowUpRightExitDefinition"))
+@Deprecated("Renamed to SquareArrowUpRightExit. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareArrowUpRightExitDefinition", "io.github.thelacspace.lucide.all.SquareArrowUpRightExitDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SquareArrowOutUpRightDefinition: LucideIconDefinition
     get() = SquareArrowUpRightExitDefinition
 
-@Deprecated("Renamed to SquareArrowUpRightExit", ReplaceWith("SquareArrowUpRightExit", "io.github.thelacspace.lucide.all.SquareArrowUpRightExit"))
+@Deprecated("Renamed to SquareArrowUpRightExit. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareArrowUpRightExit", "io.github.thelacspace.lucide.all.SquareArrowUpRightExit"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SquareArrowOutUpRight: ImageVector
     @Composable get() = SquareArrowUpRightExit

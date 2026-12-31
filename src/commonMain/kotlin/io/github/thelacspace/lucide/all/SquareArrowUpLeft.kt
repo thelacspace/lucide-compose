@@ -38,10 +38,10 @@ public val LucideIcons.All.SquareArrowUpLeft: ImageVector
     @Composable get() = SquareArrowUpLeftDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SquareArrowUpLeft", ReplaceWith("SquareArrowUpLeftDefinition", "io.github.thelacspace.lucide.all.SquareArrowUpLeftDefinition"))
+@Deprecated("Renamed to SquareArrowUpLeft. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareArrowUpLeftDefinition", "io.github.thelacspace.lucide.all.SquareArrowUpLeftDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ArrowUpLeftSquareDefinition: LucideIconDefinition
     get() = SquareArrowUpLeftDefinition
 
-@Deprecated("Renamed to SquareArrowUpLeft", ReplaceWith("SquareArrowUpLeft", "io.github.thelacspace.lucide.all.SquareArrowUpLeft"))
+@Deprecated("Renamed to SquareArrowUpLeft. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareArrowUpLeft", "io.github.thelacspace.lucide.all.SquareArrowUpLeft"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ArrowUpLeftSquare: ImageVector
     @Composable get() = SquareArrowUpLeft

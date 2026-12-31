@@ -38,10 +38,10 @@ public val LucideIcons.All.WavesHorizontal: ImageVector
     @Composable get() = WavesHorizontalDefinition.asImageVector()
 
 
-@Deprecated("Renamed to WavesHorizontal", ReplaceWith("WavesHorizontalDefinition", "io.github.thelacspace.lucide.all.WavesHorizontalDefinition"))
+@Deprecated("Renamed to WavesHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("WavesHorizontalDefinition", "io.github.thelacspace.lucide.all.WavesHorizontalDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.WavesDefinition: LucideIconDefinition
     get() = WavesHorizontalDefinition
 
-@Deprecated("Renamed to WavesHorizontal", ReplaceWith("WavesHorizontal", "io.github.thelacspace.lucide.all.WavesHorizontal"))
+@Deprecated("Renamed to WavesHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("WavesHorizontal", "io.github.thelacspace.lucide.all.WavesHorizontal"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Waves: ImageVector
     @Composable get() = WavesHorizontal

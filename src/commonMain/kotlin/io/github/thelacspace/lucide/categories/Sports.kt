@@ -137,19 +137,19 @@ object LucideIconsSports {
     val Whistle: ImageVector @Composable get() = LucideIcons.All.Whistle
     
     
-    @Deprecated("Renamed to PersonCycling", ReplaceWith("PersonCyclingDefinition"))
+    @Deprecated("Renamed to PersonCycling. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PersonCyclingDefinition"), DeprecationLevel.WARNING)
     val BikeDefinition get() = LucideIcons.All.PersonCyclingDefinition
-    @Deprecated("Renamed to PersonCycling", ReplaceWith("PersonCycling"))
+    @Deprecated("Renamed to PersonCycling. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PersonCycling"), DeprecationLevel.WARNING)
     val Bike: ImageVector @Composable get() = LucideIcons.All.PersonCycling
     
-    @Deprecated("Renamed to CircleGauge", ReplaceWith("CircleGaugeDefinition"))
+    @Deprecated("Renamed to CircleGauge. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleGaugeDefinition"), DeprecationLevel.WARNING)
     val GaugeCircleDefinition get() = LucideIcons.All.CircleGaugeDefinition
-    @Deprecated("Renamed to CircleGauge", ReplaceWith("CircleGauge"))
+    @Deprecated("Renamed to CircleGauge. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleGauge"), DeprecationLevel.WARNING)
     val GaugeCircle: ImageVector @Composable get() = LucideIcons.All.CircleGauge
     
-    @Deprecated("Renamed to HockeyStick", ReplaceWith("HockeyStickDefinition"))
+    @Deprecated("Renamed to HockeyStick. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("HockeyStickDefinition"), DeprecationLevel.WARNING)
     val IceHockeyDefinition get() = LucideIcons.All.HockeyStickDefinition
-    @Deprecated("Renamed to HockeyStick", ReplaceWith("HockeyStick"))
+    @Deprecated("Renamed to HockeyStick. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("HockeyStick"), DeprecationLevel.WARNING)
     val IceHockey: ImageVector @Composable get() = LucideIcons.All.HockeyStick
     
 }

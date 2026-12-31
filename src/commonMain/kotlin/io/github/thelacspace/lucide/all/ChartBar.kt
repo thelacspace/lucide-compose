@@ -35,10 +35,10 @@ public val LucideIcons.All.ChartBar: ImageVector
     @Composable get() = ChartBarDefinition.asImageVector()
 
 
-@Deprecated("Renamed to ChartBar", ReplaceWith("ChartBarDefinition", "io.github.thelacspace.lucide.all.ChartBarDefinition"))
+@Deprecated("Renamed to ChartBar. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartBarDefinition", "io.github.thelacspace.lucide.all.ChartBarDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.BarChartHorizontalDefinition: LucideIconDefinition
     get() = ChartBarDefinition
 
-@Deprecated("Renamed to ChartBar", ReplaceWith("ChartBar", "io.github.thelacspace.lucide.all.ChartBar"))
+@Deprecated("Renamed to ChartBar. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartBar", "io.github.thelacspace.lucide.all.ChartBar"), DeprecationLevel.WARNING)
 public val LucideIcons.All.BarChartHorizontal: ImageVector
     @Composable get() = ChartBar

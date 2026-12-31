@@ -37,10 +37,10 @@ public val LucideIcons.All.Scale3d: ImageVector
     @Composable get() = Scale3dDefinition.asImageVector()
 
 
-@Deprecated("Renamed to Scale3d", ReplaceWith("Scale3dDefinition", "io.github.thelacspace.lucide.all.Scale3dDefinition"))
+@Deprecated("Renamed to Scale3d. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Scale3dDefinition", "io.github.thelacspace.lucide.all.Scale3dDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Scale3DDefinition: LucideIconDefinition
     get() = Scale3dDefinition
 
-@Deprecated("Renamed to Scale3d", ReplaceWith("Scale3d", "io.github.thelacspace.lucide.all.Scale3d"))
+@Deprecated("Renamed to Scale3d. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Scale3d", "io.github.thelacspace.lucide.all.Scale3d"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Scale3D: ImageVector
     @Composable get() = Scale3d

@@ -42,10 +42,10 @@ public val LucideIcons.All.FaceAngry: ImageVector
     @Composable get() = FaceAngryDefinition.asImageVector()
 
 
-@Deprecated("Renamed to FaceAngry", ReplaceWith("FaceAngryDefinition", "io.github.thelacspace.lucide.all.FaceAngryDefinition"))
+@Deprecated("Renamed to FaceAngry. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceAngryDefinition", "io.github.thelacspace.lucide.all.FaceAngryDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.AngryDefinition: LucideIconDefinition
     get() = FaceAngryDefinition
 
-@Deprecated("Renamed to FaceAngry", ReplaceWith("FaceAngry", "io.github.thelacspace.lucide.all.FaceAngry"))
+@Deprecated("Renamed to FaceAngry. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceAngry", "io.github.thelacspace.lucide.all.FaceAngry"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Angry: ImageVector
     @Composable get() = FaceAngry

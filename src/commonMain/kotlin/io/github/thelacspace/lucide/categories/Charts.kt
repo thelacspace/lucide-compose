@@ -146,109 +146,109 @@ object LucideIconsCharts {
     val TrendingUpDown: ImageVector @Composable get() = LucideIcons.All.TrendingUpDown
     
     
-    @Deprecated("Renamed to ChartArea", ReplaceWith("ChartAreaDefinition"))
+    @Deprecated("Renamed to ChartArea. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartAreaDefinition"), DeprecationLevel.WARNING)
     val AreaChartDefinition get() = LucideIcons.All.ChartAreaDefinition
-    @Deprecated("Renamed to ChartArea", ReplaceWith("ChartArea"))
+    @Deprecated("Renamed to ChartArea. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartArea"), DeprecationLevel.WARNING)
     val AreaChart: ImageVector @Composable get() = LucideIcons.All.ChartArea
     
-    @Deprecated("Renamed to ChartNoAxesColumnIncreasing", ReplaceWith("ChartNoAxesColumnIncreasingDefinition"))
+    @Deprecated("Renamed to ChartNoAxesColumnIncreasing. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartNoAxesColumnIncreasingDefinition"), DeprecationLevel.WARNING)
     val BarChartDefinition get() = LucideIcons.All.ChartNoAxesColumnIncreasingDefinition
-    @Deprecated("Renamed to ChartNoAxesColumnIncreasing", ReplaceWith("ChartNoAxesColumnIncreasing"))
+    @Deprecated("Renamed to ChartNoAxesColumnIncreasing. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartNoAxesColumnIncreasing"), DeprecationLevel.WARNING)
     val BarChart: ImageVector @Composable get() = LucideIcons.All.ChartNoAxesColumnIncreasing
     
-    @Deprecated("Renamed to ChartNoAxesColumn", ReplaceWith("ChartNoAxesColumnDefinition"))
+    @Deprecated("Renamed to ChartNoAxesColumn. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartNoAxesColumnDefinition"), DeprecationLevel.WARNING)
     val BarChart2Definition get() = LucideIcons.All.ChartNoAxesColumnDefinition
-    @Deprecated("Renamed to ChartNoAxesColumn", ReplaceWith("ChartNoAxesColumn"))
+    @Deprecated("Renamed to ChartNoAxesColumn. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartNoAxesColumn"), DeprecationLevel.WARNING)
     val BarChart2: ImageVector @Composable get() = LucideIcons.All.ChartNoAxesColumn
     
-    @Deprecated("Renamed to ChartColumn", ReplaceWith("ChartColumnDefinition"))
+    @Deprecated("Renamed to ChartColumn. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartColumnDefinition"), DeprecationLevel.WARNING)
     val BarChart3Definition get() = LucideIcons.All.ChartColumnDefinition
-    @Deprecated("Renamed to ChartColumn", ReplaceWith("ChartColumn"))
+    @Deprecated("Renamed to ChartColumn. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartColumn"), DeprecationLevel.WARNING)
     val BarChart3: ImageVector @Composable get() = LucideIcons.All.ChartColumn
     
-    @Deprecated("Renamed to ChartColumnIncreasing", ReplaceWith("ChartColumnIncreasingDefinition"))
+    @Deprecated("Renamed to ChartColumnIncreasing. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartColumnIncreasingDefinition"), DeprecationLevel.WARNING)
     val BarChart4Definition get() = LucideIcons.All.ChartColumnIncreasingDefinition
-    @Deprecated("Renamed to ChartColumnIncreasing", ReplaceWith("ChartColumnIncreasing"))
+    @Deprecated("Renamed to ChartColumnIncreasing. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartColumnIncreasing"), DeprecationLevel.WARNING)
     val BarChart4: ImageVector @Composable get() = LucideIcons.All.ChartColumnIncreasing
     
-    @Deprecated("Renamed to ChartColumnBig", ReplaceWith("ChartColumnBigDefinition"))
+    @Deprecated("Renamed to ChartColumnBig. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartColumnBigDefinition"), DeprecationLevel.WARNING)
     val BarChartBigDefinition get() = LucideIcons.All.ChartColumnBigDefinition
-    @Deprecated("Renamed to ChartColumnBig", ReplaceWith("ChartColumnBig"))
+    @Deprecated("Renamed to ChartColumnBig. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartColumnBig"), DeprecationLevel.WARNING)
     val BarChartBig: ImageVector @Composable get() = LucideIcons.All.ChartColumnBig
     
-    @Deprecated("Renamed to ChartBar", ReplaceWith("ChartBarDefinition"))
+    @Deprecated("Renamed to ChartBar. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartBarDefinition"), DeprecationLevel.WARNING)
     val BarChartHorizontalDefinition get() = LucideIcons.All.ChartBarDefinition
-    @Deprecated("Renamed to ChartBar", ReplaceWith("ChartBar"))
+    @Deprecated("Renamed to ChartBar. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartBar"), DeprecationLevel.WARNING)
     val BarChartHorizontal: ImageVector @Composable get() = LucideIcons.All.ChartBar
     
-    @Deprecated("Renamed to ChartBarBig", ReplaceWith("ChartBarBigDefinition"))
+    @Deprecated("Renamed to ChartBarBig. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartBarBigDefinition"), DeprecationLevel.WARNING)
     val BarChartHorizontalBigDefinition get() = LucideIcons.All.ChartBarBigDefinition
-    @Deprecated("Renamed to ChartBarBig", ReplaceWith("ChartBarBig"))
+    @Deprecated("Renamed to ChartBarBig. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartBarBig"), DeprecationLevel.WARNING)
     val BarChartHorizontalBig: ImageVector @Composable get() = LucideIcons.All.ChartBarBig
     
-    @Deprecated("Renamed to ChartCandlestick", ReplaceWith("ChartCandlestickDefinition"))
+    @Deprecated("Renamed to ChartCandlestick. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartCandlestickDefinition"), DeprecationLevel.WARNING)
     val CandlestickChartDefinition get() = LucideIcons.All.ChartCandlestickDefinition
-    @Deprecated("Renamed to ChartCandlestick", ReplaceWith("ChartCandlestick"))
+    @Deprecated("Renamed to ChartCandlestick. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartCandlestick"), DeprecationLevel.WARNING)
     val CandlestickChart: ImageVector @Composable get() = LucideIcons.All.ChartCandlestick
     
-    @Deprecated("Renamed to FileChartColumnIncreasing", ReplaceWith("FileChartColumnIncreasingDefinition"))
+    @Deprecated("Renamed to FileChartColumnIncreasing. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartColumnIncreasingDefinition"), DeprecationLevel.WARNING)
     val FileBarChartDefinition get() = LucideIcons.All.FileChartColumnIncreasingDefinition
-    @Deprecated("Renamed to FileChartColumnIncreasing", ReplaceWith("FileChartColumnIncreasing"))
+    @Deprecated("Renamed to FileChartColumnIncreasing. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartColumnIncreasing"), DeprecationLevel.WARNING)
     val FileBarChart: ImageVector @Composable get() = LucideIcons.All.FileChartColumnIncreasing
     
-    @Deprecated("Renamed to FileChartColumn", ReplaceWith("FileChartColumnDefinition"))
+    @Deprecated("Renamed to FileChartColumn. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartColumnDefinition"), DeprecationLevel.WARNING)
     val FileBarChart2Definition get() = LucideIcons.All.FileChartColumnDefinition
-    @Deprecated("Renamed to FileChartColumn", ReplaceWith("FileChartColumn"))
+    @Deprecated("Renamed to FileChartColumn. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartColumn"), DeprecationLevel.WARNING)
     val FileBarChart2: ImageVector @Composable get() = LucideIcons.All.FileChartColumn
     
-    @Deprecated("Renamed to FileChartLine", ReplaceWith("FileChartLineDefinition"))
+    @Deprecated("Renamed to FileChartLine. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartLineDefinition"), DeprecationLevel.WARNING)
     val FileLineChartDefinition get() = LucideIcons.All.FileChartLineDefinition
-    @Deprecated("Renamed to FileChartLine", ReplaceWith("FileChartLine"))
+    @Deprecated("Renamed to FileChartLine. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartLine"), DeprecationLevel.WARNING)
     val FileLineChart: ImageVector @Composable get() = LucideIcons.All.FileChartLine
     
-    @Deprecated("Renamed to FileChartPie", ReplaceWith("FileChartPieDefinition"))
+    @Deprecated("Renamed to FileChartPie. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartPieDefinition"), DeprecationLevel.WARNING)
     val FilePieChartDefinition get() = LucideIcons.All.FileChartPieDefinition
-    @Deprecated("Renamed to FileChartPie", ReplaceWith("FileChartPie"))
+    @Deprecated("Renamed to FileChartPie. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartPie"), DeprecationLevel.WARNING)
     val FilePieChart: ImageVector @Composable get() = LucideIcons.All.FileChartPie
     
-    @Deprecated("Renamed to ChartNoAxesGantt", ReplaceWith("ChartNoAxesGanttDefinition"))
+    @Deprecated("Renamed to ChartNoAxesGantt. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartNoAxesGanttDefinition"), DeprecationLevel.WARNING)
     val GanttChartDefinition get() = LucideIcons.All.ChartNoAxesGanttDefinition
-    @Deprecated("Renamed to ChartNoAxesGantt", ReplaceWith("ChartNoAxesGantt"))
+    @Deprecated("Renamed to ChartNoAxesGantt. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartNoAxesGantt"), DeprecationLevel.WARNING)
     val GanttChart: ImageVector @Composable get() = LucideIcons.All.ChartNoAxesGantt
     
-    @Deprecated("Renamed to SquareChartGantt", ReplaceWith("SquareChartGanttDefinition"))
+    @Deprecated("Renamed to SquareChartGantt. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareChartGanttDefinition"), DeprecationLevel.WARNING)
     val GanttChartSquareDefinition get() = LucideIcons.All.SquareChartGanttDefinition
-    @Deprecated("Renamed to SquareChartGantt", ReplaceWith("SquareChartGantt"))
+    @Deprecated("Renamed to SquareChartGantt. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareChartGantt"), DeprecationLevel.WARNING)
     val GanttChartSquare: ImageVector @Composable get() = LucideIcons.All.SquareChartGantt
     
-    @Deprecated("Renamed to SquareKanban", ReplaceWith("SquareKanbanDefinition"))
+    @Deprecated("Renamed to SquareKanban. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareKanbanDefinition"), DeprecationLevel.WARNING)
     val KanbanSquareDefinition get() = LucideIcons.All.SquareKanbanDefinition
-    @Deprecated("Renamed to SquareKanban", ReplaceWith("SquareKanban"))
+    @Deprecated("Renamed to SquareKanban. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareKanban"), DeprecationLevel.WARNING)
     val KanbanSquare: ImageVector @Composable get() = LucideIcons.All.SquareKanban
     
-    @Deprecated("Renamed to SquareDashedKanban", ReplaceWith("SquareDashedKanbanDefinition"))
+    @Deprecated("Renamed to SquareDashedKanban. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareDashedKanbanDefinition"), DeprecationLevel.WARNING)
     val KanbanSquareDashedDefinition get() = LucideIcons.All.SquareDashedKanbanDefinition
-    @Deprecated("Renamed to SquareDashedKanban", ReplaceWith("SquareDashedKanban"))
+    @Deprecated("Renamed to SquareDashedKanban. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareDashedKanban"), DeprecationLevel.WARNING)
     val KanbanSquareDashed: ImageVector @Composable get() = LucideIcons.All.SquareDashedKanban
     
-    @Deprecated("Renamed to ChartLine", ReplaceWith("ChartLineDefinition"))
+    @Deprecated("Renamed to ChartLine. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartLineDefinition"), DeprecationLevel.WARNING)
     val LineChartDefinition get() = LucideIcons.All.ChartLineDefinition
-    @Deprecated("Renamed to ChartLine", ReplaceWith("ChartLine"))
+    @Deprecated("Renamed to ChartLine. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartLine"), DeprecationLevel.WARNING)
     val LineChart: ImageVector @Composable get() = LucideIcons.All.ChartLine
     
-    @Deprecated("Renamed to ChartPie", ReplaceWith("ChartPieDefinition"))
+    @Deprecated("Renamed to ChartPie. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartPieDefinition"), DeprecationLevel.WARNING)
     val PieChartDefinition get() = LucideIcons.All.ChartPieDefinition
-    @Deprecated("Renamed to ChartPie", ReplaceWith("ChartPie"))
+    @Deprecated("Renamed to ChartPie. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartPie"), DeprecationLevel.WARNING)
     val PieChart: ImageVector @Composable get() = LucideIcons.All.ChartPie
     
-    @Deprecated("Renamed to ChartScatter", ReplaceWith("ChartScatterDefinition"))
+    @Deprecated("Renamed to ChartScatter. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartScatterDefinition"), DeprecationLevel.WARNING)
     val ScatterChartDefinition get() = LucideIcons.All.ChartScatterDefinition
-    @Deprecated("Renamed to ChartScatter", ReplaceWith("ChartScatter"))
+    @Deprecated("Renamed to ChartScatter. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartScatter"), DeprecationLevel.WARNING)
     val ScatterChart: ImageVector @Composable get() = LucideIcons.All.ChartScatter
     
-    @Deprecated("Renamed to SquareChartGantt", ReplaceWith("SquareChartGanttDefinition"))
+    @Deprecated("Renamed to SquareChartGantt. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareChartGanttDefinition"), DeprecationLevel.WARNING)
     val SquareGanttChartDefinition get() = LucideIcons.All.SquareChartGanttDefinition
-    @Deprecated("Renamed to SquareChartGantt", ReplaceWith("SquareChartGantt"))
+    @Deprecated("Renamed to SquareChartGantt. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareChartGantt"), DeprecationLevel.WARNING)
     val SquareGanttChart: ImageVector @Composable get() = LucideIcons.All.SquareChartGantt
     
 }

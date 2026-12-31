@@ -33,10 +33,10 @@ public val LucideIcons.All.Columns2: ImageVector
     @Composable get() = Columns2Definition.asImageVector()
 
 
-@Deprecated("Renamed to Columns2", ReplaceWith("Columns2Definition", "io.github.thelacspace.lucide.all.Columns2Definition"))
+@Deprecated("Renamed to Columns2. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Columns2Definition", "io.github.thelacspace.lucide.all.Columns2Definition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ColumnsDefinition: LucideIconDefinition
     get() = Columns2Definition
 
-@Deprecated("Renamed to Columns2", ReplaceWith("Columns2", "io.github.thelacspace.lucide.all.Columns2"))
+@Deprecated("Renamed to Columns2. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Columns2", "io.github.thelacspace.lucide.all.Columns2"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Columns: ImageVector
     @Composable get() = Columns2

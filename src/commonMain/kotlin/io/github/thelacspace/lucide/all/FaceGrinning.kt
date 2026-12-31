@@ -37,10 +37,10 @@ public val LucideIcons.All.FaceGrinning: ImageVector
     @Composable get() = FaceGrinningDefinition.asImageVector()
 
 
-@Deprecated("Renamed to FaceGrinning", ReplaceWith("FaceGrinningDefinition", "io.github.thelacspace.lucide.all.FaceGrinningDefinition"))
+@Deprecated("Renamed to FaceGrinning. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceGrinningDefinition", "io.github.thelacspace.lucide.all.FaceGrinningDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.LaughDefinition: LucideIconDefinition
     get() = FaceGrinningDefinition
 
-@Deprecated("Renamed to FaceGrinning", ReplaceWith("FaceGrinning", "io.github.thelacspace.lucide.all.FaceGrinning"))
+@Deprecated("Renamed to FaceGrinning. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FaceGrinning", "io.github.thelacspace.lucide.all.FaceGrinning"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Laugh: ImageVector
     @Composable get() = FaceGrinning

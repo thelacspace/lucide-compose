@@ -39,10 +39,10 @@ public val LucideIcons.All.Utensils: ImageVector
     @Composable get() = UtensilsDefinition.asImageVector()
 
 
-@Deprecated("Renamed to Utensils", ReplaceWith("UtensilsDefinition", "io.github.thelacspace.lucide.all.UtensilsDefinition"))
+@Deprecated("Renamed to Utensils. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UtensilsDefinition", "io.github.thelacspace.lucide.all.UtensilsDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ForkKnifeDefinition: LucideIconDefinition
     get() = UtensilsDefinition
 
-@Deprecated("Renamed to Utensils", ReplaceWith("Utensils", "io.github.thelacspace.lucide.all.Utensils"))
+@Deprecated("Renamed to Utensils. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Utensils", "io.github.thelacspace.lucide.all.Utensils"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ForkKnife: ImageVector
     @Composable get() = Utensils

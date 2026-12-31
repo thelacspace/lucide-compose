@@ -37,10 +37,10 @@ public val LucideIcons.All.IceCreamBowl: ImageVector
     @Composable get() = IceCreamBowlDefinition.asImageVector()
 
 
-@Deprecated("Renamed to IceCreamBowl", ReplaceWith("IceCreamBowlDefinition", "io.github.thelacspace.lucide.all.IceCreamBowlDefinition"))
+@Deprecated("Renamed to IceCreamBowl. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("IceCreamBowlDefinition", "io.github.thelacspace.lucide.all.IceCreamBowlDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.IceCream2Definition: LucideIconDefinition
     get() = IceCreamBowlDefinition
 
-@Deprecated("Renamed to IceCreamBowl", ReplaceWith("IceCreamBowl", "io.github.thelacspace.lucide.all.IceCreamBowl"))
+@Deprecated("Renamed to IceCreamBowl. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("IceCreamBowl", "io.github.thelacspace.lucide.all.IceCreamBowl"), DeprecationLevel.WARNING)
 public val LucideIcons.All.IceCream2: ImageVector
     @Composable get() = IceCreamBowl

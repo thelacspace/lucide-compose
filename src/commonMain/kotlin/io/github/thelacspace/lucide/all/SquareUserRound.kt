@@ -38,10 +38,10 @@ public val LucideIcons.All.SquareUserRound: ImageVector
     @Composable get() = SquareUserRoundDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SquareUserRound", ReplaceWith("SquareUserRoundDefinition", "io.github.thelacspace.lucide.all.SquareUserRoundDefinition"))
+@Deprecated("Renamed to SquareUserRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareUserRoundDefinition", "io.github.thelacspace.lucide.all.SquareUserRoundDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.UserSquare2Definition: LucideIconDefinition
     get() = SquareUserRoundDefinition
 
-@Deprecated("Renamed to SquareUserRound", ReplaceWith("SquareUserRound", "io.github.thelacspace.lucide.all.SquareUserRound"))
+@Deprecated("Renamed to SquareUserRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareUserRound", "io.github.thelacspace.lucide.all.SquareUserRound"), DeprecationLevel.WARNING)
 public val LucideIcons.All.UserSquare2: ImageVector
     @Composable get() = SquareUserRound

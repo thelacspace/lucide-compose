@@ -30,10 +30,10 @@ public val LucideIcons.All.CirclePause: ImageVector
     @Composable get() = CirclePauseDefinition.asImageVector()
 
 
-@Deprecated("Renamed to CirclePause", ReplaceWith("CirclePauseDefinition", "io.github.thelacspace.lucide.all.CirclePauseDefinition"))
+@Deprecated("Renamed to CirclePause. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePauseDefinition", "io.github.thelacspace.lucide.all.CirclePauseDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.PauseCircleDefinition: LucideIconDefinition
     get() = CirclePauseDefinition
 
-@Deprecated("Renamed to CirclePause", ReplaceWith("CirclePause", "io.github.thelacspace.lucide.all.CirclePause"))
+@Deprecated("Renamed to CirclePause. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePause", "io.github.thelacspace.lucide.all.CirclePause"), DeprecationLevel.WARNING)
 public val LucideIcons.All.PauseCircle: ImageVector
     @Composable get() = CirclePause

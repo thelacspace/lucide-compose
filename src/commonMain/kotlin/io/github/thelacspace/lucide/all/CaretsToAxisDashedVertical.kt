@@ -51,19 +51,19 @@ public val LucideIcons.All.CaretsToAxisDashedVertical: ImageVector
     @Composable get() = CaretsToAxisDashedVerticalDefinition.asImageVector()
 
 
-@Deprecated("Renamed to CaretsToAxisDashedVertical", ReplaceWith("CaretsToAxisDashedVerticalDefinition", "io.github.thelacspace.lucide.all.CaretsToAxisDashedVerticalDefinition"))
+@Deprecated("Renamed to CaretsToAxisDashedVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CaretsToAxisDashedVerticalDefinition", "io.github.thelacspace.lucide.all.CaretsToAxisDashedVerticalDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FlipVertical2Definition: LucideIconDefinition
     get() = CaretsToAxisDashedVerticalDefinition
 
-@Deprecated("Renamed to CaretsToAxisDashedVertical", ReplaceWith("CaretsToAxisDashedVertical", "io.github.thelacspace.lucide.all.CaretsToAxisDashedVertical"))
+@Deprecated("Renamed to CaretsToAxisDashedVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CaretsToAxisDashedVertical", "io.github.thelacspace.lucide.all.CaretsToAxisDashedVertical"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FlipVertical2: ImageVector
     @Composable get() = CaretsToAxisDashedVertical
 
 
-@Deprecated("Renamed to CaretsToAxisDashedVertical", ReplaceWith("CaretsToAxisDashedVerticalDefinition", "io.github.thelacspace.lucide.all.CaretsToAxisDashedVerticalDefinition"))
+@Deprecated("Renamed to CaretsToAxisDashedVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CaretsToAxisDashedVerticalDefinition", "io.github.thelacspace.lucide.all.CaretsToAxisDashedVerticalDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.TrianglesCenterlineDashedVerticalDefinition: LucideIconDefinition
     get() = CaretsToAxisDashedVerticalDefinition
 
-@Deprecated("Renamed to CaretsToAxisDashedVertical", ReplaceWith("CaretsToAxisDashedVertical", "io.github.thelacspace.lucide.all.CaretsToAxisDashedVertical"))
+@Deprecated("Renamed to CaretsToAxisDashedVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CaretsToAxisDashedVertical", "io.github.thelacspace.lucide.all.CaretsToAxisDashedVertical"), DeprecationLevel.WARNING)
 public val LucideIcons.All.TrianglesCenterlineDashedVertical: ImageVector
     @Composable get() = CaretsToAxisDashedVertical

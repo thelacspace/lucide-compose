@@ -33,10 +33,10 @@ public val LucideIcons.All.RotateCcwClock: ImageVector
     @Composable get() = RotateCcwClockDefinition.asImageVector()
 
 
-@Deprecated("Renamed to RotateCcwClock", ReplaceWith("RotateCcwClockDefinition", "io.github.thelacspace.lucide.all.RotateCcwClockDefinition"))
+@Deprecated("Renamed to RotateCcwClock. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("RotateCcwClockDefinition", "io.github.thelacspace.lucide.all.RotateCcwClockDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.HistoryDefinition: LucideIconDefinition
     get() = RotateCcwClockDefinition
 
-@Deprecated("Renamed to RotateCcwClock", ReplaceWith("RotateCcwClock", "io.github.thelacspace.lucide.all.RotateCcwClock"))
+@Deprecated("Renamed to RotateCcwClock. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("RotateCcwClock", "io.github.thelacspace.lucide.all.RotateCcwClock"), DeprecationLevel.WARNING)
 public val LucideIcons.All.History: ImageVector
     @Composable get() = RotateCcwClock

@@ -164,19 +164,19 @@ object LucideIconsScience {
     val VirusOff: ImageVector @Composable get() = LucideIcons.All.VirusOff
     
     
-    @Deprecated("Renamed to SquareActivity", ReplaceWith("SquareActivityDefinition"))
+    @Deprecated("Renamed to SquareActivity. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareActivityDefinition"), DeprecationLevel.WARNING)
     val ActivitySquareDefinition get() = LucideIcons.All.SquareActivityDefinition
-    @Deprecated("Renamed to SquareActivity", ReplaceWith("SquareActivity"))
+    @Deprecated("Renamed to SquareActivity. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareActivity"), DeprecationLevel.WARNING)
     val ActivitySquare: ImageVector @Composable get() = LucideIcons.All.SquareActivity
     
-    @Deprecated("Renamed to CircleGauge", ReplaceWith("CircleGaugeDefinition"))
+    @Deprecated("Renamed to CircleGauge. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleGaugeDefinition"), DeprecationLevel.WARNING)
     val GaugeCircleDefinition get() = LucideIcons.All.CircleGaugeDefinition
-    @Deprecated("Renamed to CircleGauge", ReplaceWith("CircleGauge"))
+    @Deprecated("Renamed to CircleGauge. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleGauge"), DeprecationLevel.WARNING)
     val GaugeCircle: ImageVector @Composable get() = LucideIcons.All.CircleGauge
     
-    @Deprecated("Renamed to TestTubeDiagonal", ReplaceWith("TestTubeDiagonalDefinition"))
+    @Deprecated("Renamed to TestTubeDiagonal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TestTubeDiagonalDefinition"), DeprecationLevel.WARNING)
     val TestTube2Definition get() = LucideIcons.All.TestTubeDiagonalDefinition
-    @Deprecated("Renamed to TestTubeDiagonal", ReplaceWith("TestTubeDiagonal"))
+    @Deprecated("Renamed to TestTubeDiagonal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TestTubeDiagonal"), DeprecationLevel.WARNING)
     val TestTube2: ImageVector @Composable get() = LucideIcons.All.TestTubeDiagonal
     
 }

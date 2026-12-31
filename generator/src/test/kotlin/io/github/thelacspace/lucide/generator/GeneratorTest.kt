@@ -2,6 +2,7 @@ package io.github.thelacspace.lucide.generator
 
 import java.io.File
 import java.nio.file.Files
+import java.time.LocalDate
 import kotlin.test.AfterTest
 import kotlin.test.BeforeTest
 import kotlin.test.Test
@@ -152,6 +153,35 @@ class GeneratorTest {
         assertTrue(icon.contains("LucideIcons.All.Dwelling: ImageVector"), "Unflagged aliases count too")
         assertTrue("LucideIcons.All.Hut" !in icon, "A current icon wins over an alias")
         assertTrue(File(tempOutputDir, "categories/Home.kt").readText().contains("val Home: ImageVector"))
+    }
+
+    @Test
+    fun testOldNameWarnsThenFailsThenIsRemoved() {
+        val source = File(tempOutputDir, "renamed").apply { mkdirs() }
+        File(source, "house.svg").writeText("""<svg><path d="M 1 1 L 2 2" /></svg>""")
+        val metadata = File(source, "house.json")
+        val aliasFile = File(tempOutputDir, "aliases.json")
+
+        fun generateOn(date: String): String {
+            LucideGenerator(source, tempOutputDir, templateDir, "1.0.0", aliasFile, LocalDate.parse(date))
+                .generate()
+            return File(tempOutputDir, "all/House.kt").readText()
+        }
+
+        metadata.writeText("""{"aliases": [{"name": "home"}]}""")
+        val first = generateOn("2026-01-01")
+        assertTrue(first.contains("DeprecationLevel.WARNING"), first)
+        assertTrue(first.contains("Compile error from 2026-07-01, removed from 2026-10-01."), first)
+
+        // Lucide dropping the alias does not shorten the schedule.
+        metadata.writeText("{}")
+        val later = generateOn("2026-07-01")
+        assertTrue(later.contains("DeprecationLevel.ERROR"), later)
+        assertTrue(later.contains("LucideIcons.All.Home:"), later)
+
+        metadata.writeText("""{"aliases": [{"name": "home"}]}""")
+        val expired = generateOn("2026-10-01")
+        assertTrue("LucideIcons.All.Home" !in expired, expired)
     }
 
     private fun svg(body: String) =

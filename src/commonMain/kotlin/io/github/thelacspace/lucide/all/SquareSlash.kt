@@ -33,10 +33,10 @@ public val LucideIcons.All.SquareSlash: ImageVector
     @Composable get() = SquareSlashDefinition.asImageVector()
 
 
-@Deprecated("Renamed to SquareSlash", ReplaceWith("SquareSlashDefinition", "io.github.thelacspace.lucide.all.SquareSlashDefinition"))
+@Deprecated("Renamed to SquareSlash. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareSlashDefinition", "io.github.thelacspace.lucide.all.SquareSlashDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SlashSquareDefinition: LucideIconDefinition
     get() = SquareSlashDefinition
 
-@Deprecated("Renamed to SquareSlash", ReplaceWith("SquareSlash", "io.github.thelacspace.lucide.all.SquareSlash"))
+@Deprecated("Renamed to SquareSlash. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareSlash", "io.github.thelacspace.lucide.all.SquareSlash"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SlashSquare: ImageVector
     @Composable get() = SquareSlash

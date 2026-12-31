@@ -33,10 +33,10 @@ public val LucideIcons.All.PanelLeft: ImageVector
     @Composable get() = PanelLeftDefinition.asImageVector()
 
 
-@Deprecated("Renamed to PanelLeft", ReplaceWith("PanelLeftDefinition", "io.github.thelacspace.lucide.all.PanelLeftDefinition"))
+@Deprecated("Renamed to PanelLeft. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelLeftDefinition", "io.github.thelacspace.lucide.all.PanelLeftDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.SidebarDefinition: LucideIconDefinition
     get() = PanelLeftDefinition
 
-@Deprecated("Renamed to PanelLeft", ReplaceWith("PanelLeft", "io.github.thelacspace.lucide.all.PanelLeft"))
+@Deprecated("Renamed to PanelLeft. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelLeft", "io.github.thelacspace.lucide.all.PanelLeft"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Sidebar: ImageVector
     @Composable get() = PanelLeft

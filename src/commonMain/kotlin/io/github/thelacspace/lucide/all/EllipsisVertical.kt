@@ -32,10 +32,10 @@ public val LucideIcons.All.EllipsisVertical: ImageVector
     @Composable get() = EllipsisVerticalDefinition.asImageVector()
 
 
-@Deprecated("Renamed to EllipsisVertical", ReplaceWith("EllipsisVerticalDefinition", "io.github.thelacspace.lucide.all.EllipsisVerticalDefinition"))
+@Deprecated("Renamed to EllipsisVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("EllipsisVerticalDefinition", "io.github.thelacspace.lucide.all.EllipsisVerticalDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.MoreVerticalDefinition: LucideIconDefinition
     get() = EllipsisVerticalDefinition
 
-@Deprecated("Renamed to EllipsisVertical", ReplaceWith("EllipsisVertical", "io.github.thelacspace.lucide.all.EllipsisVertical"))
+@Deprecated("Renamed to EllipsisVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("EllipsisVertical", "io.github.thelacspace.lucide.all.EllipsisVertical"), DeprecationLevel.WARNING)
 public val LucideIcons.All.MoreVertical: ImageVector
     @Composable get() = EllipsisVertical

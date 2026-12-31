@@ -30,10 +30,10 @@ public val LucideIcons.All.CirclePlus: ImageVector
     @Composable get() = CirclePlusDefinition.asImageVector()
 
 
-@Deprecated("Renamed to CirclePlus", ReplaceWith("CirclePlusDefinition", "io.github.thelacspace.lucide.all.CirclePlusDefinition"))
+@Deprecated("Renamed to CirclePlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePlusDefinition", "io.github.thelacspace.lucide.all.CirclePlusDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.PlusCircleDefinition: LucideIconDefinition
     get() = CirclePlusDefinition
 
-@Deprecated("Renamed to CirclePlus", ReplaceWith("CirclePlus", "io.github.thelacspace.lucide.all.CirclePlus"))
+@Deprecated("Renamed to CirclePlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePlus", "io.github.thelacspace.lucide.all.CirclePlus"), DeprecationLevel.WARNING)
 public val LucideIcons.All.PlusCircle: ImageVector
     @Composable get() = CirclePlus

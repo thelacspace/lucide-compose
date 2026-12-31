@@ -28,10 +28,10 @@ public val LucideIcons.All.NavigationVertical: ImageVector
     @Composable get() = NavigationVerticalDefinition.asImageVector()
 
 
-@Deprecated("Renamed to NavigationVertical", ReplaceWith("NavigationVerticalDefinition", "io.github.thelacspace.lucide.all.NavigationVerticalDefinition"))
+@Deprecated("Renamed to NavigationVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("NavigationVerticalDefinition", "io.github.thelacspace.lucide.all.NavigationVerticalDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Navigation2Definition: LucideIconDefinition
     get() = NavigationVerticalDefinition
 
-@Deprecated("Renamed to NavigationVertical", ReplaceWith("NavigationVertical", "io.github.thelacspace.lucide.all.NavigationVertical"))
+@Deprecated("Renamed to NavigationVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("NavigationVertical", "io.github.thelacspace.lucide.all.NavigationVertical"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Navigation2: ImageVector
     @Composable get() = NavigationVertical

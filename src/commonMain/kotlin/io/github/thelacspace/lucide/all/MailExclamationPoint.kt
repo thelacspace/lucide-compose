@@ -41,19 +41,19 @@ public val LucideIcons.All.MailExclamationPoint: ImageVector
     @Composable get() = MailExclamationPointDefinition.asImageVector()
 
 
-@Deprecated("Renamed to MailExclamationPoint", ReplaceWith("MailExclamationPointDefinition", "io.github.thelacspace.lucide.all.MailExclamationPointDefinition"))
-public val LucideIcons.All.MailWarningDefinition: LucideIconDefinition
-    get() = MailExclamationPointDefinition
-
-@Deprecated("Renamed to MailExclamationPoint", ReplaceWith("MailExclamationPoint", "io.github.thelacspace.lucide.all.MailExclamationPoint"))
-public val LucideIcons.All.MailWarning: ImageVector
-    @Composable get() = MailExclamationPoint
-
-
-@Deprecated("Renamed to MailExclamationPoint", ReplaceWith("MailExclamationPointDefinition", "io.github.thelacspace.lucide.all.MailExclamationPointDefinition"))
+@Deprecated("Renamed to MailExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MailExclamationPointDefinition", "io.github.thelacspace.lucide.all.MailExclamationPointDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.MailAlertDefinition: LucideIconDefinition
     get() = MailExclamationPointDefinition
 
-@Deprecated("Renamed to MailExclamationPoint", ReplaceWith("MailExclamationPoint", "io.github.thelacspace.lucide.all.MailExclamationPoint"))
+@Deprecated("Renamed to MailExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MailExclamationPoint", "io.github.thelacspace.lucide.all.MailExclamationPoint"), DeprecationLevel.WARNING)
 public val LucideIcons.All.MailAlert: ImageVector
+    @Composable get() = MailExclamationPoint
+
+
+@Deprecated("Renamed to MailExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MailExclamationPointDefinition", "io.github.thelacspace.lucide.all.MailExclamationPointDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.MailWarningDefinition: LucideIconDefinition
+    get() = MailExclamationPointDefinition
+
+@Deprecated("Renamed to MailExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MailExclamationPoint", "io.github.thelacspace.lucide.all.MailExclamationPoint"), DeprecationLevel.WARNING)
+public val LucideIcons.All.MailWarning: ImageVector
     @Composable get() = MailExclamationPoint

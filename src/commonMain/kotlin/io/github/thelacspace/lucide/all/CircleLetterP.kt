@@ -30,19 +30,19 @@ public val LucideIcons.All.CircleLetterP: ImageVector
     @Composable get() = CircleLetterPDefinition.asImageVector()
 
 
-@Deprecated("Renamed to CircleLetterP", ReplaceWith("CircleLetterPDefinition", "io.github.thelacspace.lucide.all.CircleLetterPDefinition"))
-public val LucideIcons.All.ParkingCircleDefinition: LucideIconDefinition
-    get() = CircleLetterPDefinition
-
-@Deprecated("Renamed to CircleLetterP", ReplaceWith("CircleLetterP", "io.github.thelacspace.lucide.all.CircleLetterP"))
-public val LucideIcons.All.ParkingCircle: ImageVector
-    @Composable get() = CircleLetterP
-
-
-@Deprecated("Renamed to CircleLetterP", ReplaceWith("CircleLetterPDefinition", "io.github.thelacspace.lucide.all.CircleLetterPDefinition"))
+@Deprecated("Renamed to CircleLetterP. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleLetterPDefinition", "io.github.thelacspace.lucide.all.CircleLetterPDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.CircleParkingDefinition: LucideIconDefinition
     get() = CircleLetterPDefinition
 
-@Deprecated("Renamed to CircleLetterP", ReplaceWith("CircleLetterP", "io.github.thelacspace.lucide.all.CircleLetterP"))
+@Deprecated("Renamed to CircleLetterP. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleLetterP", "io.github.thelacspace.lucide.all.CircleLetterP"), DeprecationLevel.WARNING)
 public val LucideIcons.All.CircleParking: ImageVector
+    @Composable get() = CircleLetterP
+
+
+@Deprecated("Renamed to CircleLetterP. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleLetterPDefinition", "io.github.thelacspace.lucide.all.CircleLetterPDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ParkingCircleDefinition: LucideIconDefinition
+    get() = CircleLetterPDefinition
+
+@Deprecated("Renamed to CircleLetterP. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleLetterP", "io.github.thelacspace.lucide.all.CircleLetterP"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ParkingCircle: ImageVector
     @Composable get() = CircleLetterP

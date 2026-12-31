@@ -35,10 +35,10 @@ public val LucideIcons.All.ChartColumnIncreasing: ImageVector
     @Composable get() = ChartColumnIncreasingDefinition.asImageVector()
 
 
-@Deprecated("Renamed to ChartColumnIncreasing", ReplaceWith("ChartColumnIncreasingDefinition", "io.github.thelacspace.lucide.all.ChartColumnIncreasingDefinition"))
+@Deprecated("Renamed to ChartColumnIncreasing. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartColumnIncreasingDefinition", "io.github.thelacspace.lucide.all.ChartColumnIncreasingDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.BarChart4Definition: LucideIconDefinition
     get() = ChartColumnIncreasingDefinition
 
-@Deprecated("Renamed to ChartColumnIncreasing", ReplaceWith("ChartColumnIncreasing", "io.github.thelacspace.lucide.all.ChartColumnIncreasing"))
+@Deprecated("Renamed to ChartColumnIncreasing. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartColumnIncreasing", "io.github.thelacspace.lucide.all.ChartColumnIncreasing"), DeprecationLevel.WARNING)
 public val LucideIcons.All.BarChart4: ImageVector
     @Composable get() = ChartColumnIncreasing

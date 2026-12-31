@@ -45,10 +45,10 @@ public val LucideIcons.All.Trash: ImageVector
     @Composable get() = TrashDefinition.asImageVector()
 
 
-@Deprecated("Renamed to Trash", ReplaceWith("TrashDefinition", "io.github.thelacspace.lucide.all.TrashDefinition"))
+@Deprecated("Renamed to Trash. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TrashDefinition", "io.github.thelacspace.lucide.all.TrashDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Trash2Definition: LucideIconDefinition
     get() = TrashDefinition
 
-@Deprecated("Renamed to Trash", ReplaceWith("Trash", "io.github.thelacspace.lucide.all.Trash"))
+@Deprecated("Renamed to Trash. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Trash", "io.github.thelacspace.lucide.all.Trash"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Trash2: ImageVector
     @Composable get() = Trash

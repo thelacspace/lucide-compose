@@ -34,19 +34,19 @@ public val LucideIcons.All.ListIndentIncrease: ImageVector
     @Composable get() = ListIndentIncreaseDefinition.asImageVector()
 
 
-@Deprecated("Renamed to ListIndentIncrease", ReplaceWith("ListIndentIncreaseDefinition", "io.github.thelacspace.lucide.all.ListIndentIncreaseDefinition"))
+@Deprecated("Renamed to ListIndentIncrease. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ListIndentIncreaseDefinition", "io.github.thelacspace.lucide.all.ListIndentIncreaseDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.IndentDefinition: LucideIconDefinition
     get() = ListIndentIncreaseDefinition
 
-@Deprecated("Renamed to ListIndentIncrease", ReplaceWith("ListIndentIncrease", "io.github.thelacspace.lucide.all.ListIndentIncrease"))
+@Deprecated("Renamed to ListIndentIncrease. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ListIndentIncrease", "io.github.thelacspace.lucide.all.ListIndentIncrease"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Indent: ImageVector
     @Composable get() = ListIndentIncrease
 
 
-@Deprecated("Renamed to ListIndentIncrease", ReplaceWith("ListIndentIncreaseDefinition", "io.github.thelacspace.lucide.all.ListIndentIncreaseDefinition"))
+@Deprecated("Renamed to ListIndentIncrease. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ListIndentIncreaseDefinition", "io.github.thelacspace.lucide.all.ListIndentIncreaseDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.IndentIncreaseDefinition: LucideIconDefinition
     get() = ListIndentIncreaseDefinition
 
-@Deprecated("Renamed to ListIndentIncrease", ReplaceWith("ListIndentIncrease", "io.github.thelacspace.lucide.all.ListIndentIncrease"))
+@Deprecated("Renamed to ListIndentIncrease. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ListIndentIncrease", "io.github.thelacspace.lucide.all.ListIndentIncrease"), DeprecationLevel.WARNING)
 public val LucideIcons.All.IndentIncrease: ImageVector
     @Composable get() = ListIndentIncrease

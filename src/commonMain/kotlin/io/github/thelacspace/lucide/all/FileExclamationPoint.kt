@@ -38,10 +38,10 @@ public val LucideIcons.All.FileExclamationPoint: ImageVector
     @Composable get() = FileExclamationPointDefinition.asImageVector()
 
 
-@Deprecated("Renamed to FileExclamationPoint", ReplaceWith("FileExclamationPointDefinition", "io.github.thelacspace.lucide.all.FileExclamationPointDefinition"))
+@Deprecated("Renamed to FileExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileExclamationPointDefinition", "io.github.thelacspace.lucide.all.FileExclamationPointDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FileWarningDefinition: LucideIconDefinition
     get() = FileExclamationPointDefinition
 
-@Deprecated("Renamed to FileExclamationPoint", ReplaceWith("FileExclamationPoint", "io.github.thelacspace.lucide.all.FileExclamationPoint"))
+@Deprecated("Renamed to FileExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileExclamationPoint", "io.github.thelacspace.lucide.all.FileExclamationPoint"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FileWarning: ImageVector
     @Composable get() = FileExclamationPoint

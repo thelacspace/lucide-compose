@@ -42,10 +42,10 @@ public val LucideIcons.All.FileChartLine: ImageVector
     @Composable get() = FileChartLineDefinition.asImageVector()
 
 
-@Deprecated("Renamed to FileChartLine", ReplaceWith("FileChartLineDefinition", "io.github.thelacspace.lucide.all.FileChartLineDefinition"))
+@Deprecated("Renamed to FileChartLine. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartLineDefinition", "io.github.thelacspace.lucide.all.FileChartLineDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FileLineChartDefinition: LucideIconDefinition
     get() = FileChartLineDefinition
 
-@Deprecated("Renamed to FileChartLine", ReplaceWith("FileChartLine", "io.github.thelacspace.lucide.all.FileChartLine"))
+@Deprecated("Renamed to FileChartLine. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartLine", "io.github.thelacspace.lucide.all.FileChartLine"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FileLineChart: ImageVector
     @Composable get() = FileChartLine

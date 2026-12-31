@@ -51,10 +51,10 @@ public val LucideIcons.All.BuildingComplex: ImageVector
     @Composable get() = BuildingComplexDefinition.asImageVector()
 
 
-@Deprecated("Renamed to BuildingComplex", ReplaceWith("BuildingComplexDefinition", "io.github.thelacspace.lucide.all.BuildingComplexDefinition"))
+@Deprecated("Renamed to BuildingComplex. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BuildingComplexDefinition", "io.github.thelacspace.lucide.all.BuildingComplexDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Building2Definition: LucideIconDefinition
     get() = BuildingComplexDefinition
 
-@Deprecated("Renamed to BuildingComplex", ReplaceWith("BuildingComplex", "io.github.thelacspace.lucide.all.BuildingComplex"))
+@Deprecated("Renamed to BuildingComplex. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BuildingComplex", "io.github.thelacspace.lucide.all.BuildingComplex"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Building2: ImageVector
     @Composable get() = BuildingComplex

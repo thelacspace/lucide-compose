@@ -34,10 +34,10 @@ public val LucideIcons.All.CircleStop: ImageVector
     @Composable get() = CircleStopDefinition.asImageVector()
 
 
-@Deprecated("Renamed to CircleStop", ReplaceWith("CircleStopDefinition", "io.github.thelacspace.lucide.all.CircleStopDefinition"))
+@Deprecated("Renamed to CircleStop. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleStopDefinition", "io.github.thelacspace.lucide.all.CircleStopDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.StopCircleDefinition: LucideIconDefinition
     get() = CircleStopDefinition
 
-@Deprecated("Renamed to CircleStop", ReplaceWith("CircleStop", "io.github.thelacspace.lucide.all.CircleStop"))
+@Deprecated("Renamed to CircleStop. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleStop", "io.github.thelacspace.lucide.all.CircleStop"), DeprecationLevel.WARNING)
 public val LucideIcons.All.StopCircle: ImageVector
     @Composable get() = CircleStop

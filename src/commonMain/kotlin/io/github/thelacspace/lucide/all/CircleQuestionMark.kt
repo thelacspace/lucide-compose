@@ -31,19 +31,19 @@ public val LucideIcons.All.CircleQuestionMark: ImageVector
     @Composable get() = CircleQuestionMarkDefinition.asImageVector()
 
 
-@Deprecated("Renamed to CircleQuestionMark", ReplaceWith("CircleQuestionMarkDefinition", "io.github.thelacspace.lucide.all.CircleQuestionMarkDefinition"))
-public val LucideIcons.All.HelpCircleDefinition: LucideIconDefinition
-    get() = CircleQuestionMarkDefinition
-
-@Deprecated("Renamed to CircleQuestionMark", ReplaceWith("CircleQuestionMark", "io.github.thelacspace.lucide.all.CircleQuestionMark"))
-public val LucideIcons.All.HelpCircle: ImageVector
-    @Composable get() = CircleQuestionMark
-
-
-@Deprecated("Renamed to CircleQuestionMark", ReplaceWith("CircleQuestionMarkDefinition", "io.github.thelacspace.lucide.all.CircleQuestionMarkDefinition"))
+@Deprecated("Renamed to CircleQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleQuestionMarkDefinition", "io.github.thelacspace.lucide.all.CircleQuestionMarkDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.CircleHelpDefinition: LucideIconDefinition
     get() = CircleQuestionMarkDefinition
 
-@Deprecated("Renamed to CircleQuestionMark", ReplaceWith("CircleQuestionMark", "io.github.thelacspace.lucide.all.CircleQuestionMark"))
+@Deprecated("Renamed to CircleQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleQuestionMark", "io.github.thelacspace.lucide.all.CircleQuestionMark"), DeprecationLevel.WARNING)
 public val LucideIcons.All.CircleHelp: ImageVector
+    @Composable get() = CircleQuestionMark
+
+
+@Deprecated("Renamed to CircleQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleQuestionMarkDefinition", "io.github.thelacspace.lucide.all.CircleQuestionMarkDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.HelpCircleDefinition: LucideIconDefinition
+    get() = CircleQuestionMarkDefinition
+
+@Deprecated("Renamed to CircleQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleQuestionMark", "io.github.thelacspace.lucide.all.CircleQuestionMark"), DeprecationLevel.WARNING)
+public val LucideIcons.All.HelpCircle: ImageVector
     @Composable get() = CircleQuestionMark

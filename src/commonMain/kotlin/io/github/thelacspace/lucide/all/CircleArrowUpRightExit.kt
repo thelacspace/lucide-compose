@@ -30,19 +30,19 @@ public val LucideIcons.All.CircleArrowUpRightExit: ImageVector
     @Composable get() = CircleArrowUpRightExitDefinition.asImageVector()
 
 
-@Deprecated("Renamed to CircleArrowUpRightExit", ReplaceWith("CircleArrowUpRightExitDefinition", "io.github.thelacspace.lucide.all.CircleArrowUpRightExitDefinition"))
+@Deprecated("Renamed to CircleArrowUpRightExit. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleArrowUpRightExitDefinition", "io.github.thelacspace.lucide.all.CircleArrowUpRightExitDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ArrowUpRightFromCircleDefinition: LucideIconDefinition
     get() = CircleArrowUpRightExitDefinition
 
-@Deprecated("Renamed to CircleArrowUpRightExit", ReplaceWith("CircleArrowUpRightExit", "io.github.thelacspace.lucide.all.CircleArrowUpRightExit"))
+@Deprecated("Renamed to CircleArrowUpRightExit. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleArrowUpRightExit", "io.github.thelacspace.lucide.all.CircleArrowUpRightExit"), DeprecationLevel.WARNING)
 public val LucideIcons.All.ArrowUpRightFromCircle: ImageVector
     @Composable get() = CircleArrowUpRightExit
 
 
-@Deprecated("Renamed to CircleArrowUpRightExit", ReplaceWith("CircleArrowUpRightExitDefinition", "io.github.thelacspace.lucide.all.CircleArrowUpRightExitDefinition"))
+@Deprecated("Renamed to CircleArrowUpRightExit. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleArrowUpRightExitDefinition", "io.github.thelacspace.lucide.all.CircleArrowUpRightExitDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.CircleArrowOutUpRightDefinition: LucideIconDefinition
     get() = CircleArrowUpRightExitDefinition
 
-@Deprecated("Renamed to CircleArrowUpRightExit", ReplaceWith("CircleArrowUpRightExit", "io.github.thelacspace.lucide.all.CircleArrowUpRightExit"))
+@Deprecated("Renamed to CircleArrowUpRightExit. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleArrowUpRightExit", "io.github.thelacspace.lucide.all.CircleArrowUpRightExit"), DeprecationLevel.WARNING)
 public val LucideIcons.All.CircleArrowOutUpRight: ImageVector
     @Composable get() = CircleArrowUpRightExit

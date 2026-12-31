@@ -239,9 +239,9 @@ object LucideIconsConnectivity {
     val WifiZero: ImageVector @Composable get() = LucideIcons.All.WifiZero
     
     
-    @Deprecated("Renamed to MicSignal", ReplaceWith("MicSignalDefinition"))
+    @Deprecated("Renamed to MicSignal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MicSignalDefinition"), DeprecationLevel.WARNING)
     val PodcastDefinition get() = LucideIcons.All.MicSignalDefinition
-    @Deprecated("Renamed to MicSignal", ReplaceWith("MicSignal"))
+    @Deprecated("Renamed to MicSignal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MicSignal"), DeprecationLevel.WARNING)
     val Podcast: ImageVector @Composable get() = LucideIcons.All.MicSignal
     
 }

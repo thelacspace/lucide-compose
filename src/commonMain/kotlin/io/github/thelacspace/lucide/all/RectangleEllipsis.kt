@@ -41,10 +41,10 @@ public val LucideIcons.All.RectangleEllipsis: ImageVector
     @Composable get() = RectangleEllipsisDefinition.asImageVector()
 
 
-@Deprecated("Renamed to RectangleEllipsis", ReplaceWith("RectangleEllipsisDefinition", "io.github.thelacspace.lucide.all.RectangleEllipsisDefinition"))
+@Deprecated("Renamed to RectangleEllipsis. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("RectangleEllipsisDefinition", "io.github.thelacspace.lucide.all.RectangleEllipsisDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FormInputDefinition: LucideIconDefinition
     get() = RectangleEllipsisDefinition
 
-@Deprecated("Renamed to RectangleEllipsis", ReplaceWith("RectangleEllipsis", "io.github.thelacspace.lucide.all.RectangleEllipsis"))
+@Deprecated("Renamed to RectangleEllipsis. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("RectangleEllipsis", "io.github.thelacspace.lucide.all.RectangleEllipsis"), DeprecationLevel.WARNING)
 public val LucideIcons.All.FormInput: ImageVector
     @Composable get() = RectangleEllipsis

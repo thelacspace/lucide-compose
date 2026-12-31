@@ -36,10 +36,10 @@ public val LucideIcons.All.Grid2x2Check: ImageVector
     @Composable get() = Grid2x2CheckDefinition.asImageVector()
 
 
-@Deprecated("Renamed to Grid2x2Check", ReplaceWith("Grid2x2CheckDefinition", "io.github.thelacspace.lucide.all.Grid2x2CheckDefinition"))
+@Deprecated("Renamed to Grid2x2Check. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid2x2CheckDefinition", "io.github.thelacspace.lucide.all.Grid2x2CheckDefinition"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Grid2X2CheckDefinition: LucideIconDefinition
     get() = Grid2x2CheckDefinition
 
-@Deprecated("Renamed to Grid2x2Check", ReplaceWith("Grid2x2Check", "io.github.thelacspace.lucide.all.Grid2x2Check"))
+@Deprecated("Renamed to Grid2x2Check. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid2x2Check", "io.github.thelacspace.lucide.all.Grid2x2Check"), DeprecationLevel.WARNING)
 public val LucideIcons.All.Grid2X2Check: ImageVector
     @Composable get() = Grid2x2Check

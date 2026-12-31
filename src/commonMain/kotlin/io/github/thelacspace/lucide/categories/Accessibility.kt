@@ -128,34 +128,34 @@ object LucideIconsAccessibility {
     val ZoomOut: ImageVector @Composable get() = LucideIcons.All.ZoomOut
     
     
-    @Deprecated("Renamed to PersonWheelchairMobility", ReplaceWith("PersonWheelchairMobilityDefinition"))
+    @Deprecated("Renamed to PersonWheelchairMobility. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PersonWheelchairMobilityDefinition"), DeprecationLevel.WARNING)
     val AccessibilityDefinition get() = LucideIcons.All.PersonWheelchairMobilityDefinition
-    @Deprecated("Renamed to PersonWheelchairMobility", ReplaceWith("PersonWheelchairMobility"))
+    @Deprecated("Renamed to PersonWheelchairMobility. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PersonWheelchairMobility"), DeprecationLevel.WARNING)
     val Accessibility: ImageVector @Composable get() = LucideIcons.All.PersonWheelchairMobility
     
-    @Deprecated("Renamed to BadgeQuestionMark", ReplaceWith("BadgeQuestionMarkDefinition"))
+    @Deprecated("Renamed to BadgeQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeQuestionMarkDefinition"), DeprecationLevel.WARNING)
     val BadgeHelpDefinition get() = LucideIcons.All.BadgeQuestionMarkDefinition
-    @Deprecated("Renamed to BadgeQuestionMark", ReplaceWith("BadgeQuestionMark"))
+    @Deprecated("Renamed to BadgeQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeQuestionMark"), DeprecationLevel.WARNING)
     val BadgeHelp: ImageVector @Composable get() = LucideIcons.All.BadgeQuestionMark
     
-    @Deprecated("Renamed to CircleQuestionMark", ReplaceWith("CircleQuestionMarkDefinition"))
+    @Deprecated("Renamed to CircleQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleQuestionMarkDefinition"), DeprecationLevel.WARNING)
     val CircleHelpDefinition get() = LucideIcons.All.CircleQuestionMarkDefinition
-    @Deprecated("Renamed to CircleQuestionMark", ReplaceWith("CircleQuestionMark"))
+    @Deprecated("Renamed to CircleQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleQuestionMark"), DeprecationLevel.WARNING)
     val CircleHelp: ImageVector @Composable get() = LucideIcons.All.CircleQuestionMark
     
-    @Deprecated("Renamed to CircleQuestionMark", ReplaceWith("CircleQuestionMarkDefinition"))
+    @Deprecated("Renamed to CircleQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleQuestionMarkDefinition"), DeprecationLevel.WARNING)
     val HelpCircleDefinition get() = LucideIcons.All.CircleQuestionMarkDefinition
-    @Deprecated("Renamed to CircleQuestionMark", ReplaceWith("CircleQuestionMark"))
+    @Deprecated("Renamed to CircleQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleQuestionMark"), DeprecationLevel.WARNING)
     val HelpCircle: ImageVector @Composable get() = LucideIcons.All.CircleQuestionMark
     
-    @Deprecated("Renamed to PersonArmsSpread", ReplaceWith("PersonArmsSpreadDefinition"))
+    @Deprecated("Renamed to PersonArmsSpread. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PersonArmsSpreadDefinition"), DeprecationLevel.WARNING)
     val PersonStandingDefinition get() = LucideIcons.All.PersonArmsSpreadDefinition
-    @Deprecated("Renamed to PersonArmsSpread", ReplaceWith("PersonArmsSpread"))
+    @Deprecated("Renamed to PersonArmsSpread. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PersonArmsSpread"), DeprecationLevel.WARNING)
     val PersonStanding: ImageVector @Composable get() = LucideIcons.All.PersonArmsSpread
     
-    @Deprecated("Renamed to Captions", ReplaceWith("CaptionsDefinition"))
+    @Deprecated("Renamed to Captions. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CaptionsDefinition"), DeprecationLevel.WARNING)
     val SubtitlesDefinition get() = LucideIcons.All.CaptionsDefinition
-    @Deprecated("Renamed to Captions", ReplaceWith("Captions"))
+    @Deprecated("Renamed to Captions. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Captions"), DeprecationLevel.WARNING)
     val Subtitles: ImageVector @Composable get() = LucideIcons.All.Captions
     
 }
