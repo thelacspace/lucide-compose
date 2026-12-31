@@ -9,33 +9,31 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("Salad") { strokeWidth ->
     lucidePath(strokeWidth) {
+                moveTo(19.496f, 12f)
+                arcToRelative(2.5f, 2.5f, 0f, false, false, .399f, -2.214f)
+                arcTo(2f, 2f, 0f, false, false, 20.32f, 6.5f)
+                arcTo(2f, 2f, 0f, false, false, 19f, 3f)
+                arcToRelative(2f, 2f, 0f, false, false, -1.5f, .68f)
+                arcToRelative(2f, 2f, 0f, false, false, -3.287f, .424f)
+                arcToRelative(2.5f, 2.5f, 0f, false, false, -3.189f, 2.06f)
+                arcTo(3f, 3f, 0f, false, false, 12f, 12f)
+                lineToRelative(4f, -4f)
+            }
+            lucidePath(strokeWidth) {
+                moveTo(4f, 12f)
+                arcToRelative(1f, 1f, 0f, false, false, -.99f, 1.133f)
+                arcTo(9f, 9f, 0f, false, false, 12f, 21f)
+                arcToRelative(9f, 9f, 0f, false, false, 8.99f, -7.867f)
+                arcTo(1f, 1f, 0f, false, false, 20f, 12f)
+                close()
+            }
+            lucidePath(strokeWidth) {
                 moveTo(7f, 21f)
                 horizontalLineToRelative(10f)
             }
             lucidePath(strokeWidth) {
-                moveTo(12f, 21f)
-                arcToRelative(9f, 9f, 0f, false, false, 9f, -9f)
-                horizontalLineTo(3f)
-                arcToRelative(9f, 9f, 0f, false, false, 9f, 9f)
-                close()
-            }
-            lucidePath(strokeWidth) {
-                moveTo(11.38f, 12f)
-                arcToRelative(2.4f, 2.4f, 0f, false, true, -.4f, -4.77f)
-                arcToRelative(2.4f, 2.4f, 0f, false, true, 3.2f, -2.77f)
-                arcToRelative(2.4f, 2.4f, 0f, false, true, 3.47f, -.63f)
-                arcToRelative(2.4f, 2.4f, 0f, false, true, 3.37f, 3.37f)
-                arcToRelative(2.4f, 2.4f, 0f, false, true, -1.1f, 3.7f)
-                arcToRelative(2.51f, 2.51f, 0f, false, true, .03f, 1.1f)
-            }
-            lucidePath(strokeWidth) {
-                moveToRelative(13f, 12f)
-                lineToRelative(4f, -4f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(10.9f, 7.25f)
-                arcTo(3.99f, 3.99f, 0f, false, false, 4f, 10f)
-                curveToRelative(0f, .73f, .2f, 1.41f, .54f, 2f)
+                moveTo(9.85f, 6.907f)
+                arcTo(3.5f, 3.5f, 0f, false, false, 5.05f, 12f)
             }
 }
 

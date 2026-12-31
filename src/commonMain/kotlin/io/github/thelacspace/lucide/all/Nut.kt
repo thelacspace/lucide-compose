@@ -9,35 +9,32 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("Nut") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(12f, 4f)
-                verticalLineTo(2f)
+                moveTo(16.847f, 5.847f)
+                lineTo(20f, 9f)
+                arcToRelative(7.23f, 7.23f, 0f, false, true, 1.551f, 7.516f)
+                curveTo(21.241f, 17.352f, 21f, 17.932f, 21f, 19f)
+                verticalLineToRelative(1f)
+                arcToRelative(1f, 1f, 0f, false, true, -1f, 1f)
+                horizontalLineToRelative(-1f)
+                curveToRelative(-1.069f, 0f, -1.648f, .242f, -2.485f, .552f)
+                arcTo(7.2f, 7.2f, 0f, false, true, 9.002f, 20f)
+                lineToRelative(-3.155f, -3.153f)
             }
             lucidePath(strokeWidth) {
-                moveTo(5f, 10f)
-                verticalLineToRelative(4f)
-                arcToRelative(7.004f, 7.004f, 0f, false, false, 5.277f, 6.787f)
-                curveToRelative(.412f, .104f, .802f, .292f, 1.102f, .592f)
-                lineTo(12f, 22f)
-                lineToRelative(.621f, -.621f)
-                curveToRelative(.3f, -.3f, .69f, -.488f, 1.102f, -.592f)
-                arcTo(7.003f, 7.003f, 0f, false, false, 19f, 14f)
-                verticalLineToRelative(-4f)
+                moveTo(18.21f, 5.43f)
+                curveToRelative(-1.71f, .69f, -5.07f, 1.07f, -6.71f, 1.07f)
+                curveToRelative(.46f, 1.38f, .91f, 2.74f, .61f, 4.88f)
+                arcToRelative(.88f, .88f, 0f, false, true, -.73f, .74f)
+                curveToRelative(-1.78f, .28f, -3.54f, -.17f, -4.88f, -.62f)
+                curveToRelative(0f, 1.64f, -.38f, 5f, -1.07f, 6.71f)
+                curveToRelative(-.21f, .52f, -.82f, .55f, -1.17f, .12f)
+                arcTo(10f, 10f, 0f, false, true, 18.33f, 4.26f)
+                curveToRelative(.43f, .35f, .4f, .97f, -.12f, 1.17f)
             }
             lucidePath(strokeWidth) {
-                moveTo(12f, 4f)
-                curveTo(8f, 4f, 4.5f, 6f, 4f, 8f)
-                curveToRelative(-.243f, .97f, -.919f, 1.952f, -2f, 3f)
-                curveToRelative(1.31f, -.082f, 1.972f, -.29f, 3f, -1f)
-                curveToRelative(.54f, .92f, .982f, 1.356f, 2f, 2f)
-                curveToRelative(1.452f, -.647f, 1.954f, -1.098f, 2.5f, -2f)
-                curveToRelative(.595f, .995f, 1.151f, 1.427f, 2.5f, 2f)
-                curveToRelative(1.31f, -.621f, 1.862f, -1.058f, 2.5f, -2f)
-                curveToRelative(.629f, .977f, 1.162f, 1.423f, 2.5f, 2f)
-                curveToRelative(1.209f, -.548f, 1.68f, -.967f, 2f, -2f)
-                curveToRelative(1.032f, .916f, 1.683f, 1.157f, 3f, 1f)
-                curveToRelative(-1.297f, -1.036f, -1.758f, -2.03f, -2f, -3f)
-                curveToRelative(-.5f, -2f, -4f, -4f, -8f, -4f)
-                close()
+                moveTo(4.93f, 4.93f)
+                lineTo(3f, 3f)
+                arcToRelative(.7f, .7f, 0f, false, true, 0f, -1f)
             }
 }
 

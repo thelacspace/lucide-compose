@@ -7,9 +7,6 @@ import io.github.thelacspace.lucide.all.*
 
 object LucideIconsGaming {
     
-    val AmphoraDefinition get() = LucideIcons.All.AmphoraDefinition
-    val Amphora: ImageVector @Composable get() = LucideIcons.All.Amphora
-    
     val AnvilDefinition get() = LucideIcons.All.AnvilDefinition
     val Anvil: ImageVector @Composable get() = LucideIcons.All.Anvil
     
@@ -46,8 +43,20 @@ object LucideIconsGaming {
     val BackpackDefinition get() = LucideIcons.All.BackpackDefinition
     val Backpack: ImageVector @Composable get() = LucideIcons.All.Backpack
     
+    val BaseballDefinition get() = LucideIcons.All.BaseballDefinition
+    val Baseball: ImageVector @Composable get() = LucideIcons.All.Baseball
+    
+    val BasketballDefinition get() = LucideIcons.All.BasketballDefinition
+    val Basketball: ImageVector @Composable get() = LucideIcons.All.Basketball
+    
+    val BeachBallDefinition get() = LucideIcons.All.BeachBallDefinition
+    val BeachBall: ImageVector @Composable get() = LucideIcons.All.BeachBall
+    
     val BeakerDefinition get() = LucideIcons.All.BeakerDefinition
     val Beaker: ImageVector @Composable get() = LucideIcons.All.Beaker
+    
+    val BombDefinition get() = LucideIcons.All.BombDefinition
+    val Bomb: ImageVector @Composable get() = LucideIcons.All.Bomb
     
     val BoneDefinition get() = LucideIcons.All.BoneDefinition
     val Bone: ImageVector @Composable get() = LucideIcons.All.Bone
@@ -58,14 +67,17 @@ object LucideIconsGaming {
     val BookADefinition get() = LucideIcons.All.BookADefinition
     val BookA: ImageVector @Composable get() = LucideIcons.All.BookA
     
-    val BookAlertDefinition get() = LucideIcons.All.BookAlertDefinition
-    val BookAlert: ImageVector @Composable get() = LucideIcons.All.BookAlert
+    val BookBookmarkDefinition get() = LucideIcons.All.BookBookmarkDefinition
+    val BookBookmark: ImageVector @Composable get() = LucideIcons.All.BookBookmark
     
     val BookCheckDefinition get() = LucideIcons.All.BookCheckDefinition
     val BookCheck: ImageVector @Composable get() = LucideIcons.All.BookCheck
     
     val BookCopyDefinition get() = LucideIcons.All.BookCopyDefinition
     val BookCopy: ImageVector @Composable get() = LucideIcons.All.BookCopy
+    
+    val BookExclamationPointDefinition get() = LucideIcons.All.BookExclamationPointDefinition
+    val BookExclamationPoint: ImageVector @Composable get() = LucideIcons.All.BookExclamationPoint
     
     val BookHeartDefinition get() = LucideIcons.All.BookHeartDefinition
     val BookHeart: ImageVector @Composable get() = LucideIcons.All.BookHeart
@@ -75,9 +87,6 @@ object LucideIconsGaming {
     
     val BookLockDefinition get() = LucideIcons.All.BookLockDefinition
     val BookLock: ImageVector @Composable get() = LucideIcons.All.BookLock
-    
-    val BookMarkedDefinition get() = LucideIcons.All.BookMarkedDefinition
-    val BookMarked: ImageVector @Composable get() = LucideIcons.All.BookMarked
     
     val BookMinusDefinition get() = LucideIcons.All.BookMinusDefinition
     val BookMinus: ImageVector @Composable get() = LucideIcons.All.BookMinus
@@ -106,11 +115,26 @@ object LucideIconsGaming {
     val BowArrowDefinition get() = LucideIcons.All.BowArrowDefinition
     val BowArrow: ImageVector @Composable get() = LucideIcons.All.BowArrow
     
+    val BowlingDefinition get() = LucideIcons.All.BowlingDefinition
+    val Bowling: ImageVector @Composable get() = LucideIcons.All.Bowling
+    
     val BoxDefinition get() = LucideIcons.All.BoxDefinition
     val Box: ImageVector @Composable get() = LucideIcons.All.Box
     
+    val BoxDashedDefinition get() = LucideIcons.All.BoxDashedDefinition
+    val BoxDashed: ImageVector @Composable get() = LucideIcons.All.BoxDashed
+    
     val BoxesDefinition get() = LucideIcons.All.BoxesDefinition
     val Boxes: ImageVector @Composable get() = LucideIcons.All.Boxes
+    
+    val BoxingGloveDefinition get() = LucideIcons.All.BoxingGloveDefinition
+    val BoxingGlove: ImageVector @Composable get() = LucideIcons.All.BoxingGlove
+    
+    val BroomDefinition get() = LucideIcons.All.BroomDefinition
+    val Broom: ImageVector @Composable get() = LucideIcons.All.Broom
+    
+    val BroomSparklesDefinition get() = LucideIcons.All.BroomSparklesDefinition
+    val BroomSparkles: ImageVector @Composable get() = LucideIcons.All.BroomSparkles
     
     val CastleDefinition get() = LucideIcons.All.CastleDefinition
     val Castle: ImageVector @Composable get() = LucideIcons.All.Castle
@@ -132,42 +156,6 @@ object LucideIconsGaming {
     
     val ChessRookDefinition get() = LucideIcons.All.ChessRookDefinition
     val ChessRook: ImageVector @Composable get() = LucideIcons.All.ChessRook
-    
-    val ChevronDownDefinition get() = LucideIcons.All.ChevronDownDefinition
-    val ChevronDown: ImageVector @Composable get() = LucideIcons.All.ChevronDown
-    
-    val ChevronUpDefinition get() = LucideIcons.All.ChevronUpDefinition
-    val ChevronUp: ImageVector @Composable get() = LucideIcons.All.ChevronUp
-    
-    val ChevronsDownDefinition get() = LucideIcons.All.ChevronsDownDefinition
-    val ChevronsDown: ImageVector @Composable get() = LucideIcons.All.ChevronsDown
-    
-    val ChevronsLeftDefinition get() = LucideIcons.All.ChevronsLeftDefinition
-    val ChevronsLeft: ImageVector @Composable get() = LucideIcons.All.ChevronsLeft
-    
-    val ChevronsLeftRightEllipsisDefinition get() = LucideIcons.All.ChevronsLeftRightEllipsisDefinition
-    val ChevronsLeftRightEllipsis: ImageVector @Composable get() = LucideIcons.All.ChevronsLeftRightEllipsis
-    
-    val ChevronsRightDefinition get() = LucideIcons.All.ChevronsRightDefinition
-    val ChevronsRight: ImageVector @Composable get() = LucideIcons.All.ChevronsRight
-    
-    val ChevronsUpDefinition get() = LucideIcons.All.ChevronsUpDefinition
-    val ChevronsUp: ImageVector @Composable get() = LucideIcons.All.ChevronsUp
-    
-    val CircleArrowDownDefinition get() = LucideIcons.All.CircleArrowDownDefinition
-    val CircleArrowDown: ImageVector @Composable get() = LucideIcons.All.CircleArrowDown
-    
-    val CircleArrowLeftDefinition get() = LucideIcons.All.CircleArrowLeftDefinition
-    val CircleArrowLeft: ImageVector @Composable get() = LucideIcons.All.CircleArrowLeft
-    
-    val CircleArrowRightDefinition get() = LucideIcons.All.CircleArrowRightDefinition
-    val CircleArrowRight: ImageVector @Composable get() = LucideIcons.All.CircleArrowRight
-    
-    val CircleArrowUpDefinition get() = LucideIcons.All.CircleArrowUpDefinition
-    val CircleArrowUp: ImageVector @Composable get() = LucideIcons.All.CircleArrowUp
-    
-    val CirclePlusDefinition get() = LucideIcons.All.CirclePlusDefinition
-    val CirclePlus: ImageVector @Composable get() = LucideIcons.All.CirclePlus
     
     val CircleStarDefinition get() = LucideIcons.All.CircleStarDefinition
     val CircleStar: ImageVector @Composable get() = LucideIcons.All.CircleStar
@@ -211,23 +199,8 @@ object LucideIconsGaming {
     val DicesDefinition get() = LucideIcons.All.DicesDefinition
     val Dices: ImageVector @Composable get() = LucideIcons.All.Dices
     
-    val DropletDefinition get() = LucideIcons.All.DropletDefinition
-    val Droplet: ImageVector @Composable get() = LucideIcons.All.Droplet
-    
-    val DropletOffDefinition get() = LucideIcons.All.DropletOffDefinition
-    val DropletOff: ImageVector @Composable get() = LucideIcons.All.DropletOff
-    
-    val EthernetPortDefinition get() = LucideIcons.All.EthernetPortDefinition
-    val EthernetPort: ImageVector @Composable get() = LucideIcons.All.EthernetPort
-    
-    val FeatherDefinition get() = LucideIcons.All.FeatherDefinition
-    val Feather: ImageVector @Composable get() = LucideIcons.All.Feather
-    
     val FlameDefinition get() = LucideIcons.All.FlameDefinition
     val Flame: ImageVector @Composable get() = LucideIcons.All.Flame
-    
-    val FlameKindlingDefinition get() = LucideIcons.All.FlameKindlingDefinition
-    val FlameKindling: ImageVector @Composable get() = LucideIcons.All.FlameKindling
     
     val FlaskConicalDefinition get() = LucideIcons.All.FlaskConicalDefinition
     val FlaskConical: ImageVector @Composable get() = LucideIcons.All.FlaskConical
@@ -238,8 +211,11 @@ object LucideIconsGaming {
     val FlaskRoundDefinition get() = LucideIcons.All.FlaskRoundDefinition
     val FlaskRound: ImageVector @Composable get() = LucideIcons.All.FlaskRound
     
-    val FlowerDefinition get() = LucideIcons.All.FlowerDefinition
-    val Flower: ImageVector @Composable get() = LucideIcons.All.Flower
+    val FootballDefinition get() = LucideIcons.All.FootballDefinition
+    val Football: ImageVector @Composable get() = LucideIcons.All.Football
+    
+    val FootballHelmetDefinition get() = LucideIcons.All.FootballHelmetDefinition
+    val FootballHelmet: ImageVector @Composable get() = LucideIcons.All.FootballHelmet
     
     val GamepadDefinition get() = LucideIcons.All.GamepadDefinition
     val Gamepad: ImageVector @Composable get() = LucideIcons.All.Gamepad
@@ -265,14 +241,8 @@ object LucideIconsGaming {
     val GpuDefinition get() = LucideIcons.All.GpuDefinition
     val Gpu: ImageVector @Composable get() = LucideIcons.All.Gpu
     
-    val HdmiPortDefinition get() = LucideIcons.All.HdmiPortDefinition
-    val HdmiPort: ImageVector @Composable get() = LucideIcons.All.HdmiPort
-    
-    val HeadphoneOffDefinition get() = LucideIcons.All.HeadphoneOffDefinition
-    val HeadphoneOff: ImageVector @Composable get() = LucideIcons.All.HeadphoneOff
-    
-    val HeadphonesDefinition get() = LucideIcons.All.HeadphonesDefinition
-    val Headphones: ImageVector @Composable get() = LucideIcons.All.Headphones
+    val GridLinesDefinition get() = LucideIcons.All.GridLinesDefinition
+    val GridLines: ImageVector @Composable get() = LucideIcons.All.GridLines
     
     val HeadsetDefinition get() = LucideIcons.All.HeadsetDefinition
     val Headset: ImageVector @Composable get() = LucideIcons.All.Headset
@@ -280,11 +250,8 @@ object LucideIconsGaming {
     val HeartDefinition get() = LucideIcons.All.HeartDefinition
     val Heart: ImageVector @Composable get() = LucideIcons.All.Heart
     
-    val HeartMinusDefinition get() = LucideIcons.All.HeartMinusDefinition
-    val HeartMinus: ImageVector @Composable get() = LucideIcons.All.HeartMinus
-    
-    val HeartPlusDefinition get() = LucideIcons.All.HeartPlusDefinition
-    val HeartPlus: ImageVector @Composable get() = LucideIcons.All.HeartPlus
+    val HeartXDefinition get() = LucideIcons.All.HeartXDefinition
+    val HeartX: ImageVector @Composable get() = LucideIcons.All.HeartX
     
     val HourglassDefinition get() = LucideIcons.All.HourglassDefinition
     val Hourglass: ImageVector @Composable get() = LucideIcons.All.Hourglass
@@ -292,20 +259,17 @@ object LucideIconsGaming {
     val JoystickDefinition get() = LucideIcons.All.JoystickDefinition
     val Joystick: ImageVector @Composable get() = LucideIcons.All.Joystick
     
-    val LandPlotDefinition get() = LucideIcons.All.LandPlotDefinition
-    val LandPlot: ImageVector @Composable get() = LucideIcons.All.LandPlot
+    val LeatherDefinition get() = LucideIcons.All.LeatherDefinition
+    val Leather: ImageVector @Composable get() = LucideIcons.All.Leather
+    
+    val LeatherOffDefinition get() = LucideIcons.All.LeatherOffDefinition
+    val LeatherOff: ImageVector @Composable get() = LucideIcons.All.LeatherOff
     
     val MedalDefinition get() = LucideIcons.All.MedalDefinition
     val Medal: ImageVector @Composable get() = LucideIcons.All.Medal
     
-    val MemoryStickDefinition get() = LucideIcons.All.MemoryStickDefinition
-    val MemoryStick: ImageVector @Composable get() = LucideIcons.All.MemoryStick
-    
-    val MilestoneDefinition get() = LucideIcons.All.MilestoneDefinition
-    val Milestone: ImageVector @Composable get() = LucideIcons.All.Milestone
-    
-    val MountainDefinition get() = LucideIcons.All.MountainDefinition
-    val Mountain: ImageVector @Composable get() = LucideIcons.All.Mountain
+    val MonitorPcDefinition get() = LucideIcons.All.MonitorPcDefinition
+    val MonitorPc: ImageVector @Composable get() = LucideIcons.All.MonitorPc
     
     val PcCaseDefinition get() = LucideIcons.All.PcCaseDefinition
     val PcCase: ImageVector @Composable get() = LucideIcons.All.PcCase
@@ -313,8 +277,17 @@ object LucideIconsGaming {
     val PickaxeDefinition get() = LucideIcons.All.PickaxeDefinition
     val Pickaxe: ImageVector @Composable get() = LucideIcons.All.Pickaxe
     
-    val PlusDefinition get() = LucideIcons.All.PlusDefinition
-    val Plus: ImageVector @Composable get() = LucideIcons.All.Plus
+    val PlayingCardDefinition get() = LucideIcons.All.PlayingCardDefinition
+    val PlayingCard: ImageVector @Composable get() = LucideIcons.All.PlayingCard
+    
+    val PlayingCardsDefinition get() = LucideIcons.All.PlayingCardsDefinition
+    val PlayingCards: ImageVector @Composable get() = LucideIcons.All.PlayingCards
+    
+    val PlayingCardsFanDefinition get() = LucideIcons.All.PlayingCardsFanDefinition
+    val PlayingCardsFan: ImageVector @Composable get() = LucideIcons.All.PlayingCardsFan
+    
+    val PodiumDefinition get() = LucideIcons.All.PodiumDefinition
+    val Podium: ImageVector @Composable get() = LucideIcons.All.Podium
     
     val PuzzleDefinition get() = LucideIcons.All.PuzzleDefinition
     val Puzzle: ImageVector @Composable get() = LucideIcons.All.Puzzle
@@ -325,8 +298,8 @@ object LucideIconsGaming {
     val RocketDefinition get() = LucideIcons.All.RocketDefinition
     val Rocket: ImageVector @Composable get() = LucideIcons.All.Rocket
     
-    val ScanDefinition get() = LucideIcons.All.ScanDefinition
-    val Scan: ImageVector @Composable get() = LucideIcons.All.Scan
+    val RugbyBallDefinition get() = LucideIcons.All.RugbyBallDefinition
+    val RugbyBall: ImageVector @Composable get() = LucideIcons.All.RugbyBall
     
     val ScrollDefinition get() = LucideIcons.All.ScrollDefinition
     val Scroll: ImageVector @Composable get() = LucideIcons.All.Scroll
@@ -339,9 +312,6 @@ object LucideIconsGaming {
     
     val ShieldDefinition get() = LucideIcons.All.ShieldDefinition
     val Shield: ImageVector @Composable get() = LucideIcons.All.Shield
-    
-    val ShieldAlertDefinition get() = LucideIcons.All.ShieldAlertDefinition
-    val ShieldAlert: ImageVector @Composable get() = LucideIcons.All.ShieldAlert
     
     val ShieldBanDefinition get() = LucideIcons.All.ShieldBanDefinition
     val ShieldBan: ImageVector @Composable get() = LucideIcons.All.ShieldBan
@@ -357,6 +327,9 @@ object LucideIconsGaming {
     
     val ShieldEllipsisDefinition get() = LucideIcons.All.ShieldEllipsisDefinition
     val ShieldEllipsis: ImageVector @Composable get() = LucideIcons.All.ShieldEllipsis
+    
+    val ShieldExclamationPointDefinition get() = LucideIcons.All.ShieldExclamationPointDefinition
+    val ShieldExclamationPoint: ImageVector @Composable get() = LucideIcons.All.ShieldExclamationPoint
     
     val ShieldHalfDefinition get() = LucideIcons.All.ShieldHalfDefinition
     val ShieldHalf: ImageVector @Composable get() = LucideIcons.All.ShieldHalf
@@ -379,11 +352,8 @@ object LucideIconsGaming {
     val ShovelDefinition get() = LucideIcons.All.ShovelDefinition
     val Shovel: ImageVector @Composable get() = LucideIcons.All.Shovel
     
-    val SignpostDefinition get() = LucideIcons.All.SignpostDefinition
-    val Signpost: ImageVector @Composable get() = LucideIcons.All.Signpost
-    
-    val SignpostBigDefinition get() = LucideIcons.All.SignpostBigDefinition
-    val SignpostBig: ImageVector @Composable get() = LucideIcons.All.SignpostBig
+    val ShuttlecockDefinition get() = LucideIcons.All.ShuttlecockDefinition
+    val Shuttlecock: ImageVector @Composable get() = LucideIcons.All.Shuttlecock
     
     val SkullDefinition get() = LucideIcons.All.SkullDefinition
     val Skull: ImageVector @Composable get() = LucideIcons.All.Skull
@@ -394,29 +364,35 @@ object LucideIconsGaming {
     val SparklesDefinition get() = LucideIcons.All.SparklesDefinition
     val Sparkles: ImageVector @Composable get() = LucideIcons.All.Sparkles
     
-    val SproutDefinition get() = LucideIcons.All.SproutDefinition
-    val Sprout: ImageVector @Composable get() = LucideIcons.All.Sprout
-    
-    val SquareArrowDownDefinition get() = LucideIcons.All.SquareArrowDownDefinition
-    val SquareArrowDown: ImageVector @Composable get() = LucideIcons.All.SquareArrowDown
-    
-    val SquareArrowDownLeftDefinition get() = LucideIcons.All.SquareArrowDownLeftDefinition
-    val SquareArrowDownLeft: ImageVector @Composable get() = LucideIcons.All.SquareArrowDownLeft
-    
-    val SquareArrowDownRightDefinition get() = LucideIcons.All.SquareArrowDownRightDefinition
-    val SquareArrowDownRight: ImageVector @Composable get() = LucideIcons.All.SquareArrowDownRight
-    
     val SquareStarDefinition get() = LucideIcons.All.SquareStarDefinition
     val SquareStar: ImageVector @Composable get() = LucideIcons.All.SquareStar
     
     val StarDefinition get() = LucideIcons.All.StarDefinition
     val Star: ImageVector @Composable get() = LucideIcons.All.Star
     
+    val StarCheckDefinition get() = LucideIcons.All.StarCheckDefinition
+    val StarCheck: ImageVector @Composable get() = LucideIcons.All.StarCheck
+    
+    val StarMinusDefinition get() = LucideIcons.All.StarMinusDefinition
+    val StarMinus: ImageVector @Composable get() = LucideIcons.All.StarMinus
+    
+    val StarPlusDefinition get() = LucideIcons.All.StarPlusDefinition
+    val StarPlus: ImageVector @Composable get() = LucideIcons.All.StarPlus
+    
+    val StarXDefinition get() = LucideIcons.All.StarXDefinition
+    val StarX: ImageVector @Composable get() = LucideIcons.All.StarX
+    
+    val SteeringWheelDefinition get() = LucideIcons.All.SteeringWheelDefinition
+    val SteeringWheel: ImageVector @Composable get() = LucideIcons.All.SteeringWheel
+    
     val SwordDefinition get() = LucideIcons.All.SwordDefinition
     val Sword: ImageVector @Composable get() = LucideIcons.All.Sword
     
     val SwordsDefinition get() = LucideIcons.All.SwordsDefinition
     val Swords: ImageVector @Composable get() = LucideIcons.All.Swords
+    
+    val TableTennisDefinition get() = LucideIcons.All.TableTennisDefinition
+    val TableTennis: ImageVector @Composable get() = LucideIcons.All.TableTennis
     
     val Tally1Definition get() = LucideIcons.All.Tally1Definition
     val Tally1: ImageVector @Composable get() = LucideIcons.All.Tally1
@@ -436,6 +412,15 @@ object LucideIconsGaming {
     val TargetDefinition get() = LucideIcons.All.TargetDefinition
     val Target: ImageVector @Composable get() = LucideIcons.All.Target
     
+    val TennisBallDefinition get() = LucideIcons.All.TennisBallDefinition
+    val TennisBall: ImageVector @Composable get() = LucideIcons.All.TennisBall
+    
+    val TicTacToeDefinition get() = LucideIcons.All.TicTacToeDefinition
+    val TicTacToe: ImageVector @Composable get() = LucideIcons.All.TicTacToe
+    
+    val TombstoneDefinition get() = LucideIcons.All.TombstoneDefinition
+    val Tombstone: ImageVector @Composable get() = LucideIcons.All.Tombstone
+    
     val ToyBrickDefinition get() = LucideIcons.All.ToyBrickDefinition
     val ToyBrick: ImageVector @Composable get() = LucideIcons.All.ToyBrick
     
@@ -444,9 +429,6 @@ object LucideIconsGaming {
     
     val VenetianMaskDefinition get() = LucideIcons.All.VenetianMaskDefinition
     val VenetianMask: ImageVector @Composable get() = LucideIcons.All.VenetianMask
-    
-    val VolleyballDefinition get() = LucideIcons.All.VolleyballDefinition
-    val Volleyball: ImageVector @Composable get() = LucideIcons.All.Volleyball
     
     val WandDefinition get() = LucideIcons.All.WandDefinition
     val Wand: ImageVector @Composable get() = LucideIcons.All.Wand

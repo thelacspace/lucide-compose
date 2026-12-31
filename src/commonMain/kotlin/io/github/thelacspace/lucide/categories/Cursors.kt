@@ -7,9 +7,6 @@ import io.github.thelacspace.lucide.all.*
 
 object LucideIconsCursors {
     
-    val CirclePlusDefinition get() = LucideIcons.All.CirclePlusDefinition
-    val CirclePlus: ImageVector @Composable get() = LucideIcons.All.CirclePlus
-    
     val HandDefinition get() = LucideIcons.All.HandDefinition
     val Hand: ImageVector @Composable get() = LucideIcons.All.Hand
     
@@ -55,8 +52,20 @@ object LucideIconsCursors {
     val MoveDiagonal2Definition get() = LucideIcons.All.MoveDiagonal2Definition
     val MoveDiagonal2: ImageVector @Composable get() = LucideIcons.All.MoveDiagonal2
     
+    val MoveDownLeftDefinition get() = LucideIcons.All.MoveDownLeftDefinition
+    val MoveDownLeft: ImageVector @Composable get() = LucideIcons.All.MoveDownLeft
+    
+    val MoveDownRightDefinition get() = LucideIcons.All.MoveDownRightDefinition
+    val MoveDownRight: ImageVector @Composable get() = LucideIcons.All.MoveDownRight
+    
     val MoveHorizontalDefinition get() = LucideIcons.All.MoveHorizontalDefinition
     val MoveHorizontal: ImageVector @Composable get() = LucideIcons.All.MoveHorizontal
+    
+    val MoveUpLeftDefinition get() = LucideIcons.All.MoveUpLeftDefinition
+    val MoveUpLeft: ImageVector @Composable get() = LucideIcons.All.MoveUpLeft
+    
+    val MoveUpRightDefinition get() = LucideIcons.All.MoveUpRightDefinition
+    val MoveUpRight: ImageVector @Composable get() = LucideIcons.All.MoveUpRight
     
     val MoveVerticalDefinition get() = LucideIcons.All.MoveVerticalDefinition
     val MoveVertical: ImageVector @Composable get() = LucideIcons.All.MoveVertical
@@ -70,6 +79,9 @@ object LucideIconsCursors {
     val PencilOffDefinition get() = LucideIcons.All.PencilOffDefinition
     val PencilOff: ImageVector @Composable get() = LucideIcons.All.PencilOff
     
+    val PencilSparklesDefinition get() = LucideIcons.All.PencilSparklesDefinition
+    val PencilSparkles: ImageVector @Composable get() = LucideIcons.All.PencilSparkles
+    
     val PlusDefinition get() = LucideIcons.All.PlusDefinition
     val Plus: ImageVector @Composable get() = LucideIcons.All.Plus
     
@@ -79,23 +91,23 @@ object LucideIconsCursors {
     val PointerOffDefinition get() = LucideIcons.All.PointerOffDefinition
     val PointerOff: ImageVector @Composable get() = LucideIcons.All.PointerOff
     
-    val SparklesDefinition get() = LucideIcons.All.SparklesDefinition
-    val Sparkles: ImageVector @Composable get() = LucideIcons.All.Sparkles
-    
     val SplinePointerDefinition get() = LucideIcons.All.SplinePointerDefinition
     val SplinePointer: ImageVector @Composable get() = LucideIcons.All.SplinePointer
     
+    val SquareDashedDefinition get() = LucideIcons.All.SquareDashedDefinition
+    val SquareDashed: ImageVector @Composable get() = LucideIcons.All.SquareDashed
+    
     val SquareDashedMousePointerDefinition get() = LucideIcons.All.SquareDashedMousePointerDefinition
     val SquareDashedMousePointer: ImageVector @Composable get() = LucideIcons.All.SquareDashedMousePointer
+    
+    val SquareDashedSearchDefinition get() = LucideIcons.All.SquareDashedSearchDefinition
+    val SquareDashedSearch: ImageVector @Composable get() = LucideIcons.All.SquareDashedSearch
     
     val SquareDashedTextDefinition get() = LucideIcons.All.SquareDashedTextDefinition
     val SquareDashedText: ImageVector @Composable get() = LucideIcons.All.SquareDashedText
     
     val SquareMousePointerDefinition get() = LucideIcons.All.SquareMousePointerDefinition
     val SquareMousePointer: ImageVector @Composable get() = LucideIcons.All.SquareMousePointer
-    
-    val StampDefinition get() = LucideIcons.All.StampDefinition
-    val Stamp: ImageVector @Composable get() = LucideIcons.All.Stamp
     
     val TextCursorDefinition get() = LucideIcons.All.TextCursorDefinition
     val TextCursor: ImageVector @Composable get() = LucideIcons.All.TextCursor

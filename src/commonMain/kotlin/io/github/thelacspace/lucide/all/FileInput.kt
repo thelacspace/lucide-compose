@@ -9,6 +9,12 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("FileInput") { strokeWidth ->
     lucidePath(strokeWidth) {
+                moveTo(14f, 2f)
+                verticalLineToRelative(5f)
+                arcToRelative(1f, 1f, 0f, false, false, 1f, 1f)
+                horizontalLineToRelative(5f)
+            }
+            lucidePath(strokeWidth) {
                 moveTo(4f, 11f)
                 verticalLineTo(4f)
                 arcToRelative(2f, 2f, 0f, false, true, 2f, -2f)
@@ -23,14 +29,8 @@ private val _ActivityDefinition = LucideIconDefinition("FileInput") { strokeWidt
                 verticalLineToRelative(-1f)
             }
             lucidePath(strokeWidth) {
-                moveTo(14f, 2f)
-                verticalLineToRelative(5f)
-                arcToRelative(1f, 1f, 0f, false, false, 1f, 1f)
-                horizontalLineToRelative(5f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(2f, 15f)
-                horizontalLineToRelative(10f)
+                moveTo(4f, 15f)
+                horizontalLineToRelative(8f)
             }
             lucidePath(strokeWidth) {
                 moveToRelative(9f, 18f)

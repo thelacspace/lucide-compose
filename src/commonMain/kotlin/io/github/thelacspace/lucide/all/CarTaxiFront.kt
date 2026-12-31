@@ -33,13 +33,13 @@ private val _ActivityDefinition = LucideIconDefinition("CarTaxiFront") { strokeW
             lucidePath(strokeWidth) {
                 moveTo(5.0f, 10.0f)
                 horizontalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(8.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(4.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-8.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-4.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
             lucidePath(strokeWidth) {

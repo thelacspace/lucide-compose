@@ -6,6 +6,7 @@ import kotlin.test.AfterTest
 import kotlin.test.BeforeTest
 import kotlin.test.Test
 import kotlin.test.assertEquals
+import kotlin.test.assertFailsWith
 import kotlin.test.assertTrue
 
 class GeneratorTest {
@@ -69,6 +70,68 @@ class GeneratorTest {
         val paths = generator.parseSvg(trophySvg)
         assertTrue(paths.isNotEmpty(), "Should parse at least one path from trophy.svg")
     }
+
+    @Test
+    fun testRectWithOnlyRxHasRoundCorners() {
+        val path = generator.parseSvg(svg("""<rect width="18" height="18" x="3" y="3" rx="2" />""")).single()
+        assertTrue(path.contains("a 2.0,2.0"), path)
+    }
+
+    @Test
+    fun testEllipseIsNotDropped() {
+        val path = generator.parseSvg(svg("""<ellipse cx="12" cy="5" rx="9" ry="3" />""")).single()
+        assertTrue(path.startsWith("M 3.0,5.0 a 9.0,3.0"), path)
+    }
+
+    @Test
+    fun testUnsupportedElementFails() {
+        assertFailsWith<IllegalStateException> { generator.parseSvg(svg("<g />")) }
+    }
+
+    @Test
+    fun testNamesDifferingOnlyByCaseKeepBothFiles() {
+        val source = File(tempOutputDir, "source").apply { mkdirs() }
+        val shape = """<svg><path d="M 1 1 L 2 2" /></svg>"""
+        File(source, "letter-s.svg").writeText(shape)
+        File(source, "letters.svg").writeText(shape)
+
+        LucideGenerator(source, tempOutputDir, templateDir, "1.0.0").generate()
+
+        assertEquals(2, File(tempOutputDir, "all").listFiles()?.size)
+    }
+
+    @Test
+    fun testEmptySourceKeepsExistingOutput() {
+        val existing = File(tempOutputDir, "all/Keep.kt").apply { parentFile.mkdirs(); writeText("") }
+        val source = File(tempOutputDir, "empty").apply { mkdirs() }
+
+        assertFailsWith<IllegalArgumentException> {
+            LucideGenerator(source, tempOutputDir, templateDir, "1.0.0").generate()
+        }
+        assertTrue(existing.exists())
+    }
+
+    @Test
+    fun testExtendsAndGroupMarkersAreResolved() {
+        val source = File(tempOutputDir, "upstream/icons").apply { mkdirs() }
+        val groups = File(tempOutputDir, "upstream/groups").apply { mkdirs() }
+        File(groups, "plus.json").writeText("""{"tags": ["add"]}""")
+        val shape = """<svg><path d="M 1 1 L 2 2" /></svg>"""
+        File(source, "clock.svg").writeText(shape)
+        File(source, "clock.json").writeText("""{"tags": ["time"], "categories": ["devices"]}""")
+        File(source, "clock-plus.svg").writeText(shape)
+        File(source, "clock-plus.json").writeText(
+            """{"tags": ["${'$'}extends:clock", "${'$'}group:plus"], "categories": ["${'$'}extends:clock"]}"""
+        )
+
+        LucideGenerator(source, tempOutputDir, templateDir, "1.0.0").generate()
+
+        val metadata = File(tempOutputDir, "metadata/LucideMetadata0.kt").readText()
+        assertTrue(metadata.contains(""""ClockPlus", listOf("time", "add"), listOf("devices")"""), metadata)
+    }
+
+    private fun svg(body: String) =
+        File(tempOutputDir, "shape.svg").apply { writeText("<svg>$body</svg>") }
 
     @Test
     fun testFullGenerationFlow() {

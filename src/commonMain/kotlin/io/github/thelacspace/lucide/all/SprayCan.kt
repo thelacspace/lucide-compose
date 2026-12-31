@@ -9,53 +9,55 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("SprayCan") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(3f, 3f)
-                horizontalLineToRelative(.01f)
+                moveToRelative(12f, 19f)
+                lineToRelative(8f, -3f)
             }
             lucidePath(strokeWidth) {
-                moveTo(7f, 5f)
-                horizontalLineToRelative(.01f)
+                moveTo(14f, 6f)
+                horizontalLineToRelative(-2f)
             }
             lucidePath(strokeWidth) {
-                moveTo(11f, 7f)
-                horizontalLineToRelative(.01f)
+                moveTo(18f, 8.172f)
+                verticalLineTo(5f)
+                arcToRelative(1f, 1f, 0f, false, false, -1f, -1f)
+                horizontalLineToRelative(-2f)
+                arcToRelative(1f, 1f, 0f, false, false, -1f, 1f)
+                verticalLineToRelative(3.172f)
             }
             lucidePath(strokeWidth) {
-                moveTo(3f, 7f)
-                horizontalLineToRelative(.01f)
+                moveToRelative(20f, 11f)
+                lineToRelative(-8f, 3f)
             }
             lucidePath(strokeWidth) {
-                moveTo(7f, 9f)
-                horizontalLineToRelative(.01f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(3f, 11f)
-                horizontalLineToRelative(.01f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(15.0f, 5.0f)
-                horizontalLineToRelative(4.0f)
-                verticalLineToRelative(4.0f)
-                horizontalLineToRelative(-4.0f)
+                moveTo(20f, 20f)
+                arcToRelative(2f, 2f, 0f, false, true, -2f, 2f)
+                horizontalLineToRelative(-4f)
+                arcToRelative(2f, 2f, 0f, false, true, -2f, -2f)
+                verticalLineToRelative(-9f)
+                arcToRelative(3f, 3f, 0f, false, true, 3f, -3f)
+                horizontalLineToRelative(2f)
+                arcToRelative(3f, 3f, 0f, false, true, 3f, 3f)
                 close()
             }
             lucidePath(strokeWidth) {
-                moveToRelative(19f, 9f)
-                lineToRelative(2f, 2f)
-                verticalLineToRelative(10f)
-                curveToRelative(0f, .6f, -.4f, 1f, -1f, 1f)
-                horizontalLineToRelative(-6f)
-                curveToRelative(-.6f, 0f, -1f, -.4f, -1f, -1f)
-                verticalLineTo(11f)
-                lineToRelative(2f, -2f)
+                moveTo(4f, 10f)
+                horizontalLineToRelative(.01f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(13f, 14f)
-                lineToRelative(8f, -2f)
+                moveTo(4f, 2f)
+                horizontalLineToRelative(.01f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(13f, 19f)
-                lineToRelative(8f, -2f)
+                moveTo(4f, 6f)
+                horizontalLineToRelative(.01f)
+            }
+            lucidePath(strokeWidth) {
+                moveTo(8f, 4f)
+                horizontalLineToRelative(.01f)
+            }
+            lucidePath(strokeWidth) {
+                moveTo(8f, 8f)
+                horizontalLineToRelative(.01f)
             }
 }
 

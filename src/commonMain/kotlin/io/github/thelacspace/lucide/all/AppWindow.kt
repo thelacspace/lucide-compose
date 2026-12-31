@@ -11,26 +11,26 @@ private val _ActivityDefinition = LucideIconDefinition("AppWindow") { strokeWidt
     lucidePath(strokeWidth) {
                 moveTo(4.0f, 4.0f)
                 horizontalLineToRelative(16.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(16.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(12.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-16.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-16.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-12.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
             lucidePath(strokeWidth) {
-                moveTo(10f, 4f)
+                moveTo(14f, 4f)
+                verticalLineToRelative(4f)
+            }
+            lucidePath(strokeWidth) {
+                moveTo(18f, 4f)
                 verticalLineToRelative(4f)
             }
             lucidePath(strokeWidth) {
                 moveTo(2f, 8f)
                 horizontalLineToRelative(20f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(6f, 4f)
-                verticalLineToRelative(4f)
             }
 }
 

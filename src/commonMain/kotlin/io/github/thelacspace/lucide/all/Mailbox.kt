@@ -17,7 +17,6 @@ private val _ActivityDefinition = LucideIconDefinition("Mailbox") { strokeWidth 
                 curveTo(2f, 7f, 4f, 5f, 6.5f, 5f)
                 horizontalLineTo(18f)
                 curveToRelative(2.2f, 0f, 4f, 1.8f, 4f, 4f)
-                verticalLineToRelative(8f)
                 close()
             }
             lucidePath(strokeWidth) {

@@ -29,23 +29,23 @@ private val _ActivityDefinition = LucideIconDefinition("Hop") { strokeWidth ->
                 moveTo(15.62f, 16.95f)
                 curveToRelative(.2f, .85f, .62f, 2.76f, .5f, 4.28f)
                 arcToRelative(.77f, .77f, 0f, false, true, -.9f, .7f)
-                arcToRelative(16.64f, 16.64f, 0f, false, true, -4.08f, -1.36f)
+                arcToRelative(16.6f, 16.6f, 0f, false, true, -4.08f, -1.36f)
             }
             lucidePath(strokeWidth) {
                 moveTo(16.13f, 21.05f)
                 curveToRelative(1.65f, .63f, 3.68f, .84f, 4.87f, .91f)
                 arcToRelative(.9f, .9f, 0f, false, false, .96f, -.96f)
-                arcToRelative(17.68f, 17.68f, 0f, false, false, -.9f, -4.87f)
+                arcToRelative(17.7f, 17.7f, 0f, false, false, -.9f, -4.87f)
             }
             lucidePath(strokeWidth) {
                 moveTo(16.94f, 15.62f)
                 curveToRelative(.86f, .2f, 2.77f, .62f, 4.29f, .5f)
                 arcToRelative(.77f, .77f, 0f, false, false, .7f, -.9f)
-                arcToRelative(16.64f, 16.64f, 0f, false, false, -1.36f, -4.08f)
+                arcToRelative(16.6f, 16.6f, 0f, false, false, -1.36f, -4.08f)
             }
             lucidePath(strokeWidth) {
                 moveTo(17.99f, 5.52f)
-                arcToRelative(20.82f, 20.82f, 0f, false, true, 3.15f, 4.5f)
+                arcToRelative(20.8f, 20.8f, 0f, false, true, 3.15f, 4.5f)
                 arcToRelative(.8f, .8f, 0f, false, true, -.68f, 1.13f)
                 curveToRelative(-2.33f, .2f, -5.3f, -.32f, -8.27f, -1.57f)
             }
@@ -58,7 +58,7 @@ private val _ActivityDefinition = LucideIconDefinition("Hop") { strokeWidth ->
                 moveTo(9.58f, 12.18f)
                 curveToRelative(1.24f, 2.98f, 1.77f, 5.95f, 1.57f, 8.28f)
                 arcToRelative(.8f, .8f, 0f, false, true, -1.13f, .68f)
-                arcToRelative(20.82f, 20.82f, 0f, false, true, -4.5f, -3.15f)
+                arcToRelative(20.8f, 20.8f, 0f, false, true, -4.5f, -3.15f)
             }
 }
 

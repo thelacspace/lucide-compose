@@ -28,7 +28,7 @@ private val _ActivityDefinition = LucideIconDefinition("Gamepad2") { strokeWidth
                 moveTo(17.32f, 5f)
                 horizontalLineTo(6.68f)
                 arcToRelative(4f, 4f, 0f, false, false, -3.978f, 3.59f)
-                curveToRelative(-.006f, .052f, -.01f, .101f, -.017f, .152f)
+                lineToRelative(-.017f, .152f)
                 curveTo(2.604f, 9.416f, 2f, 14.456f, 2f, 16f)
                 arcToRelative(3f, 3f, 0f, false, false, 3f, 3f)
                 curveToRelative(1f, 0f, 1.5f, -.5f, 2f, -1f)
@@ -40,9 +40,8 @@ private val _ActivityDefinition = LucideIconDefinition("Gamepad2") { strokeWidth
                 curveToRelative(.5f, .5f, 1f, 1f, 2f, 1f)
                 arcToRelative(3f, 3f, 0f, false, false, 3f, -3f)
                 curveToRelative(0f, -1.545f, -.604f, -6.584f, -.685f, -7.258f)
-                curveToRelative(-.007f, -.05f, -.011f, -.1f, -.017f, -.151f)
+                quadToRelative(-.01f, -.075f, -.017f, -.151f)
                 arcTo(4f, 4f, 0f, false, false, 17.32f, 5f)
-                close()
             }
 }
 

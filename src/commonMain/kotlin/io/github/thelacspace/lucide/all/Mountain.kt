@@ -9,12 +9,17 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("Mountain") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveToRelative(8f, 3f)
-                lineToRelative(4f, 8f)
-                lineToRelative(5f, -5f)
-                lineToRelative(5f, 15f)
-                horizontalLineTo(2f)
-                lineTo(8f, 3f)
+                moveTo(9.895f, 2.553f)
+                arcToRelative(1f, 1f, 0f, false, false, -1.777f, -.021f)
+                lineToRelative(-.061f, .135f)
+                lineToRelative(-6f, 17f)
+                arcTo(1f, 1f, 0f, false, false, 3f, 21f)
+                horizontalLineToRelative(18f)
+                arcToRelative(1f, 1f, 0f, false, false, .942f, -1.336f)
+                lineToRelative(-5f, -14f)
+                arcToRelative(1f, 1f, 0f, false, false, -1.717f, -.296f)
+                lineToRelative(-1.208f, 1.993f)
+                arcToRelative(1f, 1f, 0f, false, true, -1.752f, -.067f)
                 close()
             }
 }

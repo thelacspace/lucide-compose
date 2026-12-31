@@ -9,43 +9,43 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("CalendarRange") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(5.0f, 4.0f)
+                moveTo(5.0f, 3.0f)
                 horizontalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
             lucidePath(strokeWidth) {
                 moveTo(16f, 2f)
-                verticalLineToRelative(4f)
+                verticalLineToRelative(3f)
             }
             lucidePath(strokeWidth) {
-                moveTo(3f, 10f)
+                moveTo(3f, 9f)
                 horizontalLineToRelative(18f)
             }
             lucidePath(strokeWidth) {
                 moveTo(8f, 2f)
-                verticalLineToRelative(4f)
+                verticalLineToRelative(3f)
             }
             lucidePath(strokeWidth) {
-                moveTo(17f, 14f)
+                moveTo(17f, 13f)
                 horizontalLineToRelative(-6f)
             }
             lucidePath(strokeWidth) {
-                moveTo(13f, 18f)
+                moveTo(13f, 17f)
                 horizontalLineTo(7f)
             }
             lucidePath(strokeWidth) {
-                moveTo(7f, 14f)
+                moveTo(7f, 13f)
                 horizontalLineToRelative(.01f)
             }
             lucidePath(strokeWidth) {
-                moveTo(17f, 18f)
+                moveTo(17f, 17f)
                 horizontalLineToRelative(.01f)
             }
 }

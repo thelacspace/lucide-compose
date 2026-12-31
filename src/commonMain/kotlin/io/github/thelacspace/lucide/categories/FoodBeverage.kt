@@ -13,6 +13,12 @@ object LucideIconsFoodBeverage {
     val AppleDefinition get() = LucideIcons.All.AppleDefinition
     val Apple: ImageVector @Composable get() = LucideIcons.All.Apple
     
+    val AvocadoDefinition get() = LucideIcons.All.AvocadoDefinition
+    val Avocado: ImageVector @Composable get() = LucideIcons.All.Avocado
+    
+    val BaconDefinition get() = LucideIcons.All.BaconDefinition
+    val Bacon: ImageVector @Composable get() = LucideIcons.All.Bacon
+    
     val BananaDefinition get() = LucideIcons.All.BananaDefinition
     val Banana: ImageVector @Composable get() = LucideIcons.All.Banana
     
@@ -43,6 +49,9 @@ object LucideIconsFoodBeverage {
     val BottleWineDefinition get() = LucideIcons.All.BottleWineDefinition
     val BottleWine: ImageVector @Composable get() = LucideIcons.All.BottleWine
     
+    val BowlChopsticksDefinition get() = LucideIcons.All.BowlChopsticksDefinition
+    val BowlChopsticks: ImageVector @Composable get() = LucideIcons.All.BowlChopsticks
+    
     val BroccoliDefinition get() = LucideIcons.All.BroccoliDefinition
     val Broccoli: ImageVector @Composable get() = LucideIcons.All.Broccoli
     
@@ -51,6 +60,12 @@ object LucideIconsFoodBeverage {
     
     val CakeSliceDefinition get() = LucideIcons.All.CakeSliceDefinition
     val CakeSlice: ImageVector @Composable get() = LucideIcons.All.CakeSlice
+    
+    val CanDefinition get() = LucideIcons.All.CanDefinition
+    val Can: ImageVector @Composable get() = LucideIcons.All.Can
+    
+    val CanSodaDefinition get() = LucideIcons.All.CanSodaDefinition
+    val CanSoda: ImageVector @Composable get() = LucideIcons.All.CanSoda
     
     val CandyDefinition get() = LucideIcons.All.CandyDefinition
     val Candy: ImageVector @Composable get() = LucideIcons.All.Candy
@@ -64,11 +79,23 @@ object LucideIconsFoodBeverage {
     val CarrotDefinition get() = LucideIcons.All.CarrotDefinition
     val Carrot: ImageVector @Composable get() = LucideIcons.All.Carrot
     
+    val CartonDefinition get() = LucideIcons.All.CartonDefinition
+    val Carton: ImageVector @Composable get() = LucideIcons.All.Carton
+    
+    val CartonOffDefinition get() = LucideIcons.All.CartonOffDefinition
+    val CartonOff: ImageVector @Composable get() = LucideIcons.All.CartonOff
+    
+    val CheeseDefinition get() = LucideIcons.All.CheeseDefinition
+    val Cheese: ImageVector @Composable get() = LucideIcons.All.Cheese
+    
     val ChefHatDefinition get() = LucideIcons.All.ChefHatDefinition
     val ChefHat: ImageVector @Composable get() = LucideIcons.All.ChefHat
     
     val CherryDefinition get() = LucideIcons.All.CherryDefinition
     val Cherry: ImageVector @Composable get() = LucideIcons.All.Cherry
+    
+    val ChocolateBarDefinition get() = LucideIcons.All.ChocolateBarDefinition
+    val ChocolateBar: ImageVector @Composable get() = LucideIcons.All.ChocolateBar
     
     val CitrusDefinition get() = LucideIcons.All.CitrusDefinition
     val Citrus: ImageVector @Composable get() = LucideIcons.All.Citrus
@@ -85,11 +112,11 @@ object LucideIconsFoodBeverage {
     val CroissantDefinition get() = LucideIcons.All.CroissantDefinition
     val Croissant: ImageVector @Composable get() = LucideIcons.All.Croissant
     
-    val CuboidDefinition get() = LucideIcons.All.CuboidDefinition
-    val Cuboid: ImageVector @Composable get() = LucideIcons.All.Cuboid
-    
     val CupSodaDefinition get() = LucideIcons.All.CupSodaDefinition
     val CupSoda: ImageVector @Composable get() = LucideIcons.All.CupSoda
+    
+    val CupcakeDefinition get() = LucideIcons.All.CupcakeDefinition
+    val Cupcake: ImageVector @Composable get() = LucideIcons.All.Cupcake
     
     val DessertDefinition get() = LucideIcons.All.DessertDefinition
     val Dessert: ImageVector @Composable get() = LucideIcons.All.Dessert
@@ -106,11 +133,17 @@ object LucideIconsFoodBeverage {
     val EggDefinition get() = LucideIcons.All.EggDefinition
     val Egg: ImageVector @Composable get() = LucideIcons.All.Egg
     
+    val EggCrackDefinition get() = LucideIcons.All.EggCrackDefinition
+    val EggCrack: ImageVector @Composable get() = LucideIcons.All.EggCrack
+    
     val EggFriedDefinition get() = LucideIcons.All.EggFriedDefinition
     val EggFried: ImageVector @Composable get() = LucideIcons.All.EggFried
     
     val EggOffDefinition get() = LucideIcons.All.EggOffDefinition
     val EggOff: ImageVector @Composable get() = LucideIcons.All.EggOff
+    
+    val FaucetDefinition get() = LucideIcons.All.FaucetDefinition
+    val Faucet: ImageVector @Composable get() = LucideIcons.All.Faucet
     
     val FishDefinition get() = LucideIcons.All.FishDefinition
     val Fish: ImageVector @Composable get() = LucideIcons.All.Fish
@@ -126,6 +159,9 @@ object LucideIconsFoodBeverage {
     
     val GrapeDefinition get() = LucideIcons.All.GrapeDefinition
     val Grape: ImageVector @Composable get() = LucideIcons.All.Grape
+    
+    val GroceriesDefinition get() = LucideIcons.All.GroceriesDefinition
+    val Groceries: ImageVector @Composable get() = LucideIcons.All.Groceries
     
     val HamDefinition get() = LucideIcons.All.HamDefinition
     val Ham: ImageVector @Composable get() = LucideIcons.All.Ham
@@ -154,6 +190,9 @@ object LucideIconsFoodBeverage {
     val LollipopDefinition get() = LucideIcons.All.LollipopDefinition
     val Lollipop: ImageVector @Composable get() = LucideIcons.All.Lollipop
     
+    val MangoDefinition get() = LucideIcons.All.MangoDefinition
+    val Mango: ImageVector @Composable get() = LucideIcons.All.Mango
+    
     val MartiniDefinition get() = LucideIcons.All.MartiniDefinition
     val Martini: ImageVector @Composable get() = LucideIcons.All.Martini
     
@@ -171,6 +210,9 @@ object LucideIconsFoodBeverage {
     
     val NutOffDefinition get() = LucideIcons.All.NutOffDefinition
     val NutOff: ImageVector @Composable get() = LucideIcons.All.NutOff
+    
+    val PaperBagDefinition get() = LucideIcons.All.PaperBagDefinition
+    val PaperBag: ImageVector @Composable get() = LucideIcons.All.PaperBag
     
     val PizzaDefinition get() = LucideIcons.All.PizzaDefinition
     val Pizza: ImageVector @Composable get() = LucideIcons.All.Pizza
@@ -190,8 +232,11 @@ object LucideIconsFoodBeverage {
     val SandwichDefinition get() = LucideIcons.All.SandwichDefinition
     val Sandwich: ImageVector @Composable get() = LucideIcons.All.Sandwich
     
-    val ShellDefinition get() = LucideIcons.All.ShellDefinition
-    val Shell: ImageVector @Composable get() = LucideIcons.All.Shell
+    val ShrimpDefinition get() = LucideIcons.All.ShrimpDefinition
+    val Shrimp: ImageVector @Composable get() = LucideIcons.All.Shrimp
+    
+    val ShrimpOffDefinition get() = LucideIcons.All.ShrimpOffDefinition
+    val ShrimpOff: ImageVector @Composable get() = LucideIcons.All.ShrimpOff
     
     val SnailDefinition get() = LucideIcons.All.SnailDefinition
     val Snail: ImageVector @Composable get() = LucideIcons.All.Snail

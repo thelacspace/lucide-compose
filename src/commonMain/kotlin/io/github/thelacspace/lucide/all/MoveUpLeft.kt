@@ -11,11 +11,11 @@ private val _ActivityDefinition = LucideIconDefinition("MoveUpLeft") { strokeWid
     lucidePath(strokeWidth) {
                 moveTo(5f, 11f)
                 verticalLineTo(5f)
-                horizontalLineTo(11f)
+                horizontalLineToRelative(6f)
             }
             lucidePath(strokeWidth) {
-                moveTo(5f, 5f)
-                lineTo(19f, 19f)
+                moveToRelative(5f, 5f)
+                lineToRelative(14f, 14f)
             }
 }
 

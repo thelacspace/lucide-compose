@@ -30,13 +30,13 @@ private val _ActivityDefinition = LucideIconDefinition("Gift") { strokeWidth ->
             lucidePath(strokeWidth) {
                 moveTo(4.0f, 7.0f)
                 horizontalLineToRelative(16.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, 1.0f, 0.0f)
-                verticalLineToRelative(4.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, -1.0f, 0.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, 1.0f, 1.0f)
+                verticalLineToRelative(2.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, -1.0f, 1.0f)
                 horizontalLineToRelative(-16.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, -1.0f, -0.0f)
-                verticalLineToRelative(-4.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, 1.0f, -0.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, -1.0f, -1.0f)
+                verticalLineToRelative(-2.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, 1.0f, -1.0f)
                 close()
             }
 }

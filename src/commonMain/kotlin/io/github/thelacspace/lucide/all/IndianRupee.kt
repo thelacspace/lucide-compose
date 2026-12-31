@@ -9,24 +9,18 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("IndianRupee") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(6f, 3f)
+                moveToRelative(14f, 20f)
+                lineToRelative(-8f, -8f)
+                horizontalLineToRelative(4f)
+                curveToRelative(5.333f, 0f, 5.333f, -8f, 0f, -8f)
+            }
+            lucidePath(strokeWidth) {
+                moveTo(6f, 4f)
                 horizontalLineToRelative(12f)
             }
             lucidePath(strokeWidth) {
                 moveTo(6f, 8f)
                 horizontalLineToRelative(12f)
-            }
-            lucidePath(strokeWidth) {
-                moveToRelative(6f, 13f)
-                lineToRelative(8.5f, 8f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(6f, 13f)
-                horizontalLineToRelative(3f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(9f, 13f)
-                curveToRelative(6.667f, 0f, 6.667f, -10f, 0f, -10f)
             }
 }
 

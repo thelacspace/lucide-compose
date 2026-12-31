@@ -9,19 +9,19 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("LoaderPinwheel") { strokeWidth ->
     lucidePath(strokeWidth) {
+                moveTo(17f, 3.34f)
+                arcTo(5f, 5f, 0f, true, true, 12f, 12f)
+                arcToRelative(5f, 5f, 0f, true, false, -5f, 8.66f)
+            }
+            lucidePath(strokeWidth) {
                 moveTo(22f, 12f)
-                arcToRelative(1f, 1f, 0f, false, true, -10f, 0f)
-                arcToRelative(1f, 1f, 0f, false, false, -10f, 0f)
+                arcToRelative(5f, 5f, 0f, false, true, -10f, 0f)
+                arcToRelative(5f, 5f, 0f, false, false, -10f, 0f)
             }
             lucidePath(strokeWidth) {
-                moveTo(7f, 20.7f)
-                arcToRelative(1f, 1f, 0f, true, true, 5f, -8.7f)
-                arcToRelative(1f, 1f, 0f, true, false, 5f, -8.6f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(7f, 3.3f)
-                arcToRelative(1f, 1f, 0f, true, true, 5f, 8.6f)
-                arcToRelative(1f, 1f, 0f, true, false, 5f, 8.6f)
+                moveTo(7f, 3.34f)
+                arcTo(5f, 5f, 0f, true, true, 12f, 12f)
+                arcToRelative(5f, 5f, 0f, true, false, 5f, 8.66f)
             }
             lucidePath(strokeWidth) {
                 moveTo(2.0f, 12.0f)

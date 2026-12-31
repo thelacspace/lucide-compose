@@ -14,26 +14,26 @@ private val _ActivityDefinition = LucideIconDefinition("Toolbox") { strokeWidth 
             }
             lucidePath(strokeWidth) {
                 moveTo(16f, 6f)
-                arcToRelative(2f, 2f, 0f, false, true, 1.414f, .586f)
-                lineToRelative(4f, 4f)
-                arcTo(2f, 2f, 0f, false, true, 22f, 12f)
-                verticalLineToRelative(7f)
-                arcToRelative(2f, 2f, 0f, false, true, -2f, 2f)
-                horizontalLineTo(4f)
-                arcToRelative(2f, 2f, 0f, false, true, -2f, -2f)
-                verticalLineToRelative(-7f)
-                arcToRelative(2f, 2f, 0f, false, true, .586f, -1.414f)
-                lineToRelative(4f, -4f)
-                arcTo(2f, 2f, 0f, false, true, 8f, 6f)
-                close()
-            }
-            lucidePath(strokeWidth) {
-                moveTo(16f, 6f)
                 verticalLineTo(4f)
                 arcToRelative(2f, 2f, 0f, false, false, -2f, -2f)
                 horizontalLineToRelative(-4f)
                 arcToRelative(2f, 2f, 0f, false, false, -2f, 2f)
                 verticalLineToRelative(2f)
+            }
+            lucidePath(strokeWidth) {
+                moveTo(17f, 6f)
+                arcToRelative(2f, 2f, 0f, false, true, 1.414f, .586f)
+                lineToRelative(3f, 3f)
+                arcTo(2f, 2f, 0f, false, true, 22f, 11f)
+                verticalLineToRelative(8f)
+                arcToRelative(2f, 2f, 0f, false, true, -2f, 2f)
+                horizontalLineTo(4f)
+                arcToRelative(2f, 2f, 0f, false, true, -2f, -2f)
+                verticalLineToRelative(-8f)
+                arcToRelative(2f, 2f, 0f, false, true, .586f, -1.414f)
+                lineToRelative(3f, -3f)
+                arcTo(2f, 2f, 0f, false, true, 7f, 6f)
+                close()
             }
             lucidePath(strokeWidth) {
                 moveTo(2f, 14f)

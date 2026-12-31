@@ -16,7 +16,7 @@ private val _ActivityDefinition = LucideIconDefinition("Speech") { strokeWidth -
                 verticalLineTo(8.3f)
                 arcTo(5.37f, 5.37f, 0f, false, false, 2f, 8.25f)
                 curveToRelative(0f, 2.8f, .656f, 3.054f, 1f, 4.55f)
-                arcToRelative(5.77f, 5.77f, 0f, false, true, .029f, 2.758f)
+                arcToRelative(5.8f, 5.8f, 0f, false, true, .029f, 2.758f)
                 lineTo(2f, 20f)
             }
             lucidePath(strokeWidth) {

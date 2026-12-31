@@ -23,11 +23,11 @@ private val _ActivityDefinition = LucideIconDefinition("Captions") { strokeWidth
             lucidePath(strokeWidth) {
                 moveTo(7f, 15f)
                 horizontalLineToRelative(4f)
-                moveTo(15f, 15f)
+                moveToRelative(4f, 0f)
                 horizontalLineToRelative(2f)
                 moveTo(7f, 11f)
                 horizontalLineToRelative(2f)
-                moveTo(13f, 11f)
+                moveToRelative(4f, 0f)
                 horizontalLineToRelative(4f)
             }
 }

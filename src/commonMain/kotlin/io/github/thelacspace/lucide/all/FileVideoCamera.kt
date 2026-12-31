@@ -36,13 +36,13 @@ private val _ActivityDefinition = LucideIconDefinition("FileVideoCamera") { stro
             lucidePath(strokeWidth) {
                 moveTo(4.0f, 16.0f)
                 horizontalLineToRelative(5.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, 1.0f, 0.0f)
-                verticalLineToRelative(6.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, -1.0f, 0.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, 1.0f, 1.0f)
+                verticalLineToRelative(4.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, -1.0f, 1.0f)
                 horizontalLineToRelative(-5.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, -1.0f, -0.0f)
-                verticalLineToRelative(-6.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, 1.0f, -0.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, -1.0f, -1.0f)
+                verticalLineToRelative(-4.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, 1.0f, -1.0f)
                 close()
             }
 }

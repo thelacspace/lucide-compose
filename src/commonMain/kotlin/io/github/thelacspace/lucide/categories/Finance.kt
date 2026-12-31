@@ -7,6 +7,12 @@ import io.github.thelacspace.lucide.all.*
 
 object LucideIconsFinance {
     
+    val ArmenianDramDefinition get() = LucideIcons.All.ArmenianDramDefinition
+    val ArmenianDram: ImageVector @Composable get() = LucideIcons.All.ArmenianDram
+    
+    val AzerbaijaniManatDefinition get() = LucideIcons.All.AzerbaijaniManatDefinition
+    val AzerbaijaniManat: ImageVector @Composable get() = LucideIcons.All.AzerbaijaniManat
+    
     val BadgeCentDefinition get() = LucideIcons.All.BadgeCentDefinition
     val BadgeCent: ImageVector @Composable get() = LucideIcons.All.BadgeCent
     
@@ -37,8 +43,14 @@ object LucideIconsFinance {
     val BadgeTurkishLiraDefinition get() = LucideIcons.All.BadgeTurkishLiraDefinition
     val BadgeTurkishLira: ImageVector @Composable get() = LucideIcons.All.BadgeTurkishLira
     
+    val BangladeshiTakaDefinition get() = LucideIcons.All.BangladeshiTakaDefinition
+    val BangladeshiTaka: ImageVector @Composable get() = LucideIcons.All.BangladeshiTaka
+    
     val BanknoteDefinition get() = LucideIcons.All.BanknoteDefinition
     val Banknote: ImageVector @Composable get() = LucideIcons.All.Banknote
+    
+    val BanknoteArrowBendUpLeftDefinition get() = LucideIcons.All.BanknoteArrowBendUpLeftDefinition
+    val BanknoteArrowBendUpLeft: ImageVector @Composable get() = LucideIcons.All.BanknoteArrowBendUpLeft
     
     val BanknoteArrowDownDefinition get() = LucideIcons.All.BanknoteArrowDownDefinition
     val BanknoteArrowDown: ImageVector @Composable get() = LucideIcons.All.BanknoteArrowDown
@@ -46,8 +58,14 @@ object LucideIconsFinance {
     val BanknoteArrowUpDefinition get() = LucideIcons.All.BanknoteArrowUpDefinition
     val BanknoteArrowUp: ImageVector @Composable get() = LucideIcons.All.BanknoteArrowUp
     
+    val BanknoteCheckDefinition get() = LucideIcons.All.BanknoteCheckDefinition
+    val BanknoteCheck: ImageVector @Composable get() = LucideIcons.All.BanknoteCheck
+    
     val BanknoteXDefinition get() = LucideIcons.All.BanknoteXDefinition
     val BanknoteX: ImageVector @Composable get() = LucideIcons.All.BanknoteX
+    
+    val BelarusianRubleDefinition get() = LucideIcons.All.BelarusianRubleDefinition
+    val BelarusianRuble: ImageVector @Composable get() = LucideIcons.All.BelarusianRuble
     
     val BitcoinDefinition get() = LucideIcons.All.BitcoinDefinition
     val Bitcoin: ImageVector @Composable get() = LucideIcons.All.Bitcoin
@@ -58,23 +76,53 @@ object LucideIconsFinance {
     val CircleDollarSignDefinition get() = LucideIcons.All.CircleDollarSignDefinition
     val CircleDollarSign: ImageVector @Composable get() = LucideIcons.All.CircleDollarSign
     
+    val CircleDollarSignOffDefinition get() = LucideIcons.All.CircleDollarSignOffDefinition
+    val CircleDollarSignOff: ImageVector @Composable get() = LucideIcons.All.CircleDollarSignOff
+    
+    val CircleEuroDefinition get() = LucideIcons.All.CircleEuroDefinition
+    val CircleEuro: ImageVector @Composable get() = LucideIcons.All.CircleEuro
+    
     val CirclePercentDefinition get() = LucideIcons.All.CirclePercentDefinition
     val CirclePercent: ImageVector @Composable get() = LucideIcons.All.CirclePercent
     
     val CirclePoundSterlingDefinition get() = LucideIcons.All.CirclePoundSterlingDefinition
     val CirclePoundSterling: ImageVector @Composable get() = LucideIcons.All.CirclePoundSterling
     
+    val CoinsDefinition get() = LucideIcons.All.CoinsDefinition
+    val Coins: ImageVector @Composable get() = LucideIcons.All.Coins
+    
     val CreditCardDefinition get() = LucideIcons.All.CreditCardDefinition
     val CreditCard: ImageVector @Composable get() = LucideIcons.All.CreditCard
     
+    val CreditCardCheckDefinition get() = LucideIcons.All.CreditCardCheckDefinition
+    val CreditCardCheck: ImageVector @Composable get() = LucideIcons.All.CreditCardCheck
+    
+    val CreditCardMinusDefinition get() = LucideIcons.All.CreditCardMinusDefinition
+    val CreditCardMinus: ImageVector @Composable get() = LucideIcons.All.CreditCardMinus
+    
+    val CreditCardPlusDefinition get() = LucideIcons.All.CreditCardPlusDefinition
+    val CreditCardPlus: ImageVector @Composable get() = LucideIcons.All.CreditCardPlus
+    
+    val CreditCardReaderDefinition get() = LucideIcons.All.CreditCardReaderDefinition
+    val CreditCardReader: ImageVector @Composable get() = LucideIcons.All.CreditCardReader
+    
+    val CreditCardXDefinition get() = LucideIcons.All.CreditCardXDefinition
+    val CreditCardX: ImageVector @Composable get() = LucideIcons.All.CreditCardX
+    
     val CurrencyDefinition get() = LucideIcons.All.CurrencyDefinition
     val Currency: ImageVector @Composable get() = LucideIcons.All.Currency
+    
+    val DiagramSankeyDefinition get() = LucideIcons.All.DiagramSankeyDefinition
+    val DiagramSankey: ImageVector @Composable get() = LucideIcons.All.DiagramSankey
     
     val DiamondPercentDefinition get() = LucideIcons.All.DiamondPercentDefinition
     val DiamondPercent: ImageVector @Composable get() = LucideIcons.All.DiamondPercent
     
     val DollarSignDefinition get() = LucideIcons.All.DollarSignDefinition
     val DollarSign: ImageVector @Composable get() = LucideIcons.All.DollarSign
+    
+    val EmiratiDirhamDefinition get() = LucideIcons.All.EmiratiDirhamDefinition
+    val EmiratiDirham: ImageVector @Composable get() = LucideIcons.All.EmiratiDirham
     
     val EuroDefinition get() = LucideIcons.All.EuroDefinition
     val Euro: ImageVector @Composable get() = LucideIcons.All.Euro
@@ -84,6 +132,9 @@ object LucideIconsFinance {
     
     val GeorgianLariDefinition get() = LucideIcons.All.GeorgianLariDefinition
     val GeorgianLari: ImageVector @Composable get() = LucideIcons.All.GeorgianLari
+    
+    val GraphPathDefinition get() = LucideIcons.All.GraphPathDefinition
+    val GraphPath: ImageVector @Composable get() = LucideIcons.All.GraphPath
     
     val HandCoinsDefinition get() = LucideIcons.All.HandCoinsDefinition
     val HandCoins: ImageVector @Composable get() = LucideIcons.All.HandCoins
@@ -97,11 +148,20 @@ object LucideIconsFinance {
     val JapaneseYenDefinition get() = LucideIcons.All.JapaneseYenDefinition
     val JapaneseYen: ImageVector @Composable get() = LucideIcons.All.JapaneseYen
     
+    val KazakhTengeDefinition get() = LucideIcons.All.KazakhTengeDefinition
+    val KazakhTenge: ImageVector @Composable get() = LucideIcons.All.KazakhTenge
+    
     val LandmarkDefinition get() = LucideIcons.All.LandmarkDefinition
     val Landmark: ImageVector @Composable get() = LucideIcons.All.Landmark
     
+    val NepaliRupeeDefinition get() = LucideIcons.All.NepaliRupeeDefinition
+    val NepaliRupee: ImageVector @Composable get() = LucideIcons.All.NepaliRupee
+    
     val NfcDefinition get() = LucideIcons.All.NfcDefinition
     val Nfc: ImageVector @Composable get() = LucideIcons.All.Nfc
+    
+    val NigerianNairaDefinition get() = LucideIcons.All.NigerianNairaDefinition
+    val NigerianNaira: ImageVector @Composable get() = LucideIcons.All.NigerianNaira
     
     val PercentDefinition get() = LucideIcons.All.PercentDefinition
     val Percent: ImageVector @Composable get() = LucideIcons.All.Percent
@@ -165,6 +225,9 @@ object LucideIconsFinance {
     
     val TurkishLiraDefinition get() = LucideIcons.All.TurkishLiraDefinition
     val TurkishLira: ImageVector @Composable get() = LucideIcons.All.TurkishLira
+    
+    val VaultDefinition get() = LucideIcons.All.VaultDefinition
+    val Vault: ImageVector @Composable get() = LucideIcons.All.Vault
     
     val WalletDefinition get() = LucideIcons.All.WalletDefinition
     val Wallet: ImageVector @Composable get() = LucideIcons.All.Wallet

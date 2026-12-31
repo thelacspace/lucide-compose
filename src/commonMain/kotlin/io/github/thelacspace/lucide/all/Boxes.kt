@@ -18,7 +18,6 @@ private val _ActivityDefinition = LucideIconDefinition("Boxes") { strokeWidth ->
                 lineTo(12f, 19f)
                 verticalLineToRelative(-5.5f)
                 lineToRelative(-5f, -3f)
-                lineToRelative(-4.03f, 2.42f)
                 close()
             }
             lucidePath(strokeWidth) {
@@ -43,7 +42,6 @@ private val _ActivityDefinition = LucideIconDefinition("Boxes") { strokeWidth ->
                 verticalLineToRelative(-3.24f)
                 arcToRelative(2f, 2f, 0f, false, false, -.97f, -1.71f)
                 lineTo(17f, 10.5f)
-                lineToRelative(-5f, 3f)
                 close()
             }
             lucidePath(strokeWidth) {
@@ -68,7 +66,6 @@ private val _ActivityDefinition = LucideIconDefinition("Boxes") { strokeWidth ->
                 arcToRelative(2f, 2f, 0f, false, false, -.97f, -1.71f)
                 lineToRelative(-3f, -1.8f)
                 arcToRelative(2f, 2f, 0f, false, false, -2.06f, 0f)
-                lineToRelative(-3f, 1.8f)
                 close()
             }
             lucidePath(strokeWidth) {

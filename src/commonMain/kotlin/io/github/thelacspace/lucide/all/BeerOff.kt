@@ -45,7 +45,7 @@ private val _ActivityDefinition = LucideIconDefinition("BeerOff") { strokeWidth 
                 reflectiveCurveToRelative(1.72f, -.5f, 2.5f, -.5f)
                 arcToRelative(1f, 1f, 0f, true, true, 0f, 5f)
                 curveToRelative(-.78f, 0f, -1.5f, -.5f, -2.5f, -.5f)
-                arcToRelative(3.149f, 3.149f, 0f, false, false, -.842f, .12f)
+                arcToRelative(3.2f, 3.2f, 0f, false, false, -.842f, .12f)
             }
             lucidePath(strokeWidth) {
                 moveTo(9f, 14.6f)

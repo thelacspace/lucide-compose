@@ -9,20 +9,30 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("ChefHat") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(17f, 21f)
-                arcToRelative(1f, 1f, 0f, false, false, 1f, -1f)
-                verticalLineToRelative(-5.35f)
-                curveToRelative(0f, -.457f, .316f, -.844f, .727f, -1.041f)
-                arcToRelative(4f, 4f, 0f, false, false, -2.134f, -7.589f)
-                arcToRelative(5f, 5f, 0f, false, false, -9.186f, 0f)
-                arcToRelative(4f, 4f, 0f, false, false, -2.134f, 7.588f)
-                curveToRelative(.411f, .198f, .727f, .585f, .727f, 1.041f)
-                verticalLineTo(20f)
-                arcToRelative(1f, 1f, 0f, false, false, 1f, 1f)
+                moveTo(10f, 11f)
+                verticalLineToRelative(5f)
+            }
+            lucidePath(strokeWidth) {
+                moveTo(14f, 11f)
+                verticalLineToRelative(5f)
+            }
+            lucidePath(strokeWidth) {
+                moveTo(6f, 12.65f)
+                curveToRelative(0f, -.457f, -.316f, -.844f, -.727f, -1.041f)
+                arcTo(4f, 4f, 0f, false, true, 7.52f, 4.034f)
+                arcToRelative(1.53f, 1.53f, 0f, false, false, 1.367f, -.547f)
+                arcToRelative(4f, 4f, 0f, false, true, 6.225f, 0f)
+                arcToRelative(1.53f, 1.53f, 0f, false, false, 1.367f, .547f)
+                arcToRelative(4f, 4f, 0f, false, true, 2.248f, 7.575f)
+                curveToRelative(-.411f, .197f, -.727f, .584f, -.727f, 1.04f)
+                verticalLineTo(19f)
+                arcToRelative(2f, 2f, 0f, false, true, -2f, 2f)
+                horizontalLineTo(8f)
+                arcToRelative(2f, 2f, 0f, false, true, -2f, -2f)
                 close()
             }
             lucidePath(strokeWidth) {
-                moveTo(6f, 17f)
+                moveTo(6f, 16f)
                 horizontalLineToRelative(12f)
             }
 }

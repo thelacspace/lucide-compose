@@ -17,7 +17,6 @@ private val _ActivityDefinition = LucideIconDefinition("Fan") { strokeWidth ->
                 arcToRelative(6.082f, 6.082f, 0f, false, true, 8.618f, 7.002f)
                 lineToRelative(-5.412f, -1.45f)
                 arcToRelative(6.082f, 6.082f, 0f, false, true, -7.002f, 8.618f)
-                lineToRelative(1.45f, -5.412f)
                 close()
             }
             lucidePath(strokeWidth) {

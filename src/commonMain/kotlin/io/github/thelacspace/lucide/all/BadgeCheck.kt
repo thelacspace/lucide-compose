@@ -18,12 +18,11 @@ private val _ActivityDefinition = LucideIconDefinition("BadgeCheck") { strokeWid
                 arcToRelative(4f, 4f, 0f, false, true, -6.75f, 0f)
                 arcToRelative(4f, 4f, 0f, false, true, -4.78f, -4.77f)
                 arcToRelative(4f, 4f, 0f, false, true, 0f, -6.76f)
-                close()
             }
             lucidePath(strokeWidth) {
-                moveToRelative(9f, 12f)
-                lineToRelative(2f, 2f)
-                lineToRelative(4f, -4f)
+                moveToRelative(16f, 9f)
+                lineToRelative(-5.5f, 5.5f)
+                lineTo(8f, 12f)
             }
 }
 

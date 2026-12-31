@@ -11,7 +11,7 @@ private val _ActivityDefinition = LucideIconDefinition("MoveDownLeft") { strokeW
     lucidePath(strokeWidth) {
                 moveTo(11f, 19f)
                 horizontalLineTo(5f)
-                verticalLineTo(13f)
+                verticalLineToRelative(-6f)
             }
             lucidePath(strokeWidth) {
                 moveTo(19f, 5f)

@@ -7,20 +7,23 @@ import io.github.thelacspace.lucide.all.*
 
 object LucideIconsMultimedia {
     
-    val ActivityDefinition get() = LucideIcons.All.ActivityDefinition
-    val Activity: ImageVector @Composable get() = LucideIcons.All.Activity
+    val AdDefinition get() = LucideIcons.All.AdDefinition
+    val Ad: ImageVector @Composable get() = LucideIcons.All.Ad
     
     val AirplayDefinition get() = LucideIcons.All.AirplayDefinition
     val Airplay: ImageVector @Composable get() = LucideIcons.All.Airplay
-    
-    val AlbumDefinition get() = LucideIcons.All.AlbumDefinition
-    val Album: ImageVector @Composable get() = LucideIcons.All.Album
     
     val AntennaDefinition get() = LucideIcons.All.AntennaDefinition
     val Antenna: ImageVector @Composable get() = LucideIcons.All.Antenna
     
     val AudioLinesDefinition get() = LucideIcons.All.AudioLinesDefinition
     val AudioLines: ImageVector @Composable get() = LucideIcons.All.AudioLines
+    
+    val AudioLinesOffDefinition get() = LucideIcons.All.AudioLinesOffDefinition
+    val AudioLinesOff: ImageVector @Composable get() = LucideIcons.All.AudioLinesOff
+    
+    val AudioLinesXDefinition get() = LucideIcons.All.AudioLinesXDefinition
+    val AudioLinesX: ImageVector @Composable get() = LucideIcons.All.AudioLinesX
     
     val AudioWaveformDefinition get() = LucideIcons.All.AudioWaveformDefinition
     val AudioWaveform: ImageVector @Composable get() = LucideIcons.All.AudioWaveform
@@ -40,14 +43,17 @@ object LucideIconsMultimedia {
     val CableDefinition get() = LucideIcons.All.CableDefinition
     val Cable: ImageVector @Composable get() = LucideIcons.All.Cable
     
+    val CamcorderDefinition get() = LucideIcons.All.CamcorderDefinition
+    val Camcorder: ImageVector @Composable get() = LucideIcons.All.Camcorder
+    
+    val CamcorderOffDefinition get() = LucideIcons.All.CamcorderOffDefinition
+    val CamcorderOff: ImageVector @Composable get() = LucideIcons.All.CamcorderOff
+    
     val CaptionsDefinition get() = LucideIcons.All.CaptionsDefinition
     val Captions: ImageVector @Composable get() = LucideIcons.All.Captions
     
     val CaptionsOffDefinition get() = LucideIcons.All.CaptionsOffDefinition
     val CaptionsOff: ImageVector @Composable get() = LucideIcons.All.CaptionsOff
-    
-    val CardSimDefinition get() = LucideIcons.All.CardSimDefinition
-    val CardSim: ImageVector @Composable get() = LucideIcons.All.CardSim
     
     val CassetteTapeDefinition get() = LucideIcons.All.CassetteTapeDefinition
     val CassetteTape: ImageVector @Composable get() = LucideIcons.All.CassetteTape
@@ -58,8 +64,17 @@ object LucideIconsMultimedia {
     val ChevronLastDefinition get() = LucideIcons.All.ChevronLastDefinition
     val ChevronLast: ImageVector @Composable get() = LucideIcons.All.ChevronLast
     
-    val ChevronsLeftRightEllipsisDefinition get() = LucideIcons.All.ChevronsLeftRightEllipsisDefinition
-    val ChevronsLeftRightEllipsis: ImageVector @Composable get() = LucideIcons.All.ChevronsLeftRightEllipsis
+    val CinemaDefinition get() = LucideIcons.All.CinemaDefinition
+    val Cinema: ImageVector @Composable get() = LucideIcons.All.Cinema
+    
+    val CircleChevronsLeftDefinition get() = LucideIcons.All.CircleChevronsLeftDefinition
+    val CircleChevronsLeft: ImageVector @Composable get() = LucideIcons.All.CircleChevronsLeft
+    
+    val CircleChevronsRightDefinition get() = LucideIcons.All.CircleChevronsRightDefinition
+    val CircleChevronsRight: ImageVector @Composable get() = LucideIcons.All.CircleChevronsRight
+    
+    val CircleFadingPlayDefinition get() = LucideIcons.All.CircleFadingPlayDefinition
+    val CircleFadingPlay: ImageVector @Composable get() = LucideIcons.All.CircleFadingPlay
     
     val CirclePauseDefinition get() = LucideIcons.All.CirclePauseDefinition
     val CirclePause: ImageVector @Composable get() = LucideIcons.All.CirclePause
@@ -72,6 +87,15 @@ object LucideIconsMultimedia {
     
     val ClapperboardDefinition get() = LucideIcons.All.ClapperboardDefinition
     val Clapperboard: ImageVector @Composable get() = LucideIcons.All.Clapperboard
+    
+    val ClefAltoDefinition get() = LucideIcons.All.ClefAltoDefinition
+    val ClefAlto: ImageVector @Composable get() = LucideIcons.All.ClefAlto
+    
+    val ClefBassDefinition get() = LucideIcons.All.ClefBassDefinition
+    val ClefBass: ImageVector @Composable get() = LucideIcons.All.ClefBass
+    
+    val ClefTrebleDefinition get() = LucideIcons.All.ClefTrebleDefinition
+    val ClefTreble: ImageVector @Composable get() = LucideIcons.All.ClefTreble
     
     val ClosedCaptionDefinition get() = LucideIcons.All.ClosedCaptionDefinition
     val ClosedCaption: ImageVector @Composable get() = LucideIcons.All.ClosedCaption
@@ -94,20 +118,44 @@ object LucideIconsMultimedia {
     val DiscAlbumDefinition get() = LucideIcons.All.DiscAlbumDefinition
     val DiscAlbum: ImageVector @Composable get() = LucideIcons.All.DiscAlbum
     
+    val DisplayPortDefinition get() = LucideIcons.All.DisplayPortDefinition
+    val DisplayPort: ImageVector @Composable get() = LucideIcons.All.DisplayPort
+    
     val DramaDefinition get() = LucideIcons.All.DramaDefinition
     val Drama: ImageVector @Composable get() = LucideIcons.All.Drama
     
     val DrumDefinition get() = LucideIcons.All.DrumDefinition
     val Drum: ImageVector @Composable get() = LucideIcons.All.Drum
     
-    val EthernetPortDefinition get() = LucideIcons.All.EthernetPortDefinition
-    val EthernetPort: ImageVector @Composable get() = LucideIcons.All.EthernetPort
+    val EighthNoteDefinition get() = LucideIcons.All.EighthNoteDefinition
+    val EighthNote: ImageVector @Composable get() = LucideIcons.All.EighthNote
+    
+    val EighthNotesDefinition get() = LucideIcons.All.EighthNotesDefinition
+    val EighthNotes: ImageVector @Composable get() = LucideIcons.All.EighthNotes
+    
+    val EjectDefinition get() = LucideIcons.All.EjectDefinition
+    val Eject: ImageVector @Composable get() = LucideIcons.All.Eject
     
     val FastForwardDefinition get() = LucideIcons.All.FastForwardDefinition
     val FastForward: ImageVector @Composable get() = LucideIcons.All.FastForward
     
+    val FileHeadphoneDefinition get() = LucideIcons.All.FileHeadphoneDefinition
+    val FileHeadphone: ImageVector @Composable get() = LucideIcons.All.FileHeadphone
+    
     val FileMusicDefinition get() = LucideIcons.All.FileMusicDefinition
     val FileMusic: ImageVector @Composable get() = LucideIcons.All.FileMusic
+    
+    val FilePlayDefinition get() = LucideIcons.All.FilePlayDefinition
+    val FilePlay: ImageVector @Composable get() = LucideIcons.All.FilePlay
+    
+    val FileSignalDefinition get() = LucideIcons.All.FileSignalDefinition
+    val FileSignal: ImageVector @Composable get() = LucideIcons.All.FileSignal
+    
+    val FileVideoCameraDefinition get() = LucideIcons.All.FileVideoCameraDefinition
+    val FileVideoCamera: ImageVector @Composable get() = LucideIcons.All.FileVideoCamera
+    
+    val FileVolumeDefinition get() = LucideIcons.All.FileVolumeDefinition
+    val FileVolume: ImageVector @Composable get() = LucideIcons.All.FileVolume
     
     val FilmDefinition get() = LucideIcons.All.FilmDefinition
     val Film: ImageVector @Composable get() = LucideIcons.All.Film
@@ -133,6 +181,12 @@ object LucideIconsMultimedia {
     val GuitarDefinition get() = LucideIcons.All.GuitarDefinition
     val Guitar: ImageVector @Composable get() = LucideIcons.All.Guitar
     
+    val GuitarElectricDefinition get() = LucideIcons.All.GuitarElectricDefinition
+    val GuitarElectric: ImageVector @Composable get() = LucideIcons.All.GuitarElectric
+    
+    val HalfNoteDefinition get() = LucideIcons.All.HalfNoteDefinition
+    val HalfNote: ImageVector @Composable get() = LucideIcons.All.HalfNote
+    
     val HandMetalDefinition get() = LucideIcons.All.HandMetalDefinition
     val HandMetal: ImageVector @Composable get() = LucideIcons.All.HandMetal
     
@@ -151,26 +205,14 @@ object LucideIconsMultimedia {
     val HeadsetDefinition get() = LucideIcons.All.HeadsetDefinition
     val Headset: ImageVector @Composable get() = LucideIcons.All.Headset
     
-    val HeartDefinition get() = LucideIcons.All.HeartDefinition
-    val Heart: ImageVector @Composable get() = LucideIcons.All.Heart
-    
-    val HeartMinusDefinition get() = LucideIcons.All.HeartMinusDefinition
-    val HeartMinus: ImageVector @Composable get() = LucideIcons.All.HeartMinus
-    
-    val HeartOffDefinition get() = LucideIcons.All.HeartOffDefinition
-    val HeartOff: ImageVector @Composable get() = LucideIcons.All.HeartOff
-    
-    val HeartPlusDefinition get() = LucideIcons.All.HeartPlusDefinition
-    val HeartPlus: ImageVector @Composable get() = LucideIcons.All.HeartPlus
-    
-    val HeartXDefinition get() = LucideIcons.All.HeartXDefinition
-    val HeartX: ImageVector @Composable get() = LucideIcons.All.HeartX
-    
     val ImageDefinition get() = LucideIcons.All.ImageDefinition
     val Image: ImageVector @Composable get() = LucideIcons.All.Image
     
     val ImageDownDefinition get() = LucideIcons.All.ImageDownDefinition
     val ImageDown: ImageVector @Composable get() = LucideIcons.All.ImageDown
+    
+    val ImageExclamationPointDefinition get() = LucideIcons.All.ImageExclamationPointDefinition
+    val ImageExclamationPoint: ImageVector @Composable get() = LucideIcons.All.ImageExclamationPoint
     
     val ImageMinusDefinition get() = LucideIcons.All.ImageMinusDefinition
     val ImageMinus: ImageVector @Composable get() = LucideIcons.All.ImageMinus
@@ -183,6 +225,9 @@ object LucideIconsMultimedia {
     
     val ImagePlusDefinition get() = LucideIcons.All.ImagePlusDefinition
     val ImagePlus: ImageVector @Composable get() = LucideIcons.All.ImagePlus
+    
+    val ImageSparklesDefinition get() = LucideIcons.All.ImageSparklesDefinition
+    val ImageSparkles: ImageVector @Composable get() = LucideIcons.All.ImageSparkles
     
     val ImageUpDefinition get() = LucideIcons.All.ImageUpDefinition
     val ImageUp: ImageVector @Composable get() = LucideIcons.All.ImageUp
@@ -198,9 +243,6 @@ object LucideIconsMultimedia {
     
     val KeyboardMusicDefinition get() = LucideIcons.All.KeyboardMusicDefinition
     val KeyboardMusic: ImageVector @Composable get() = LucideIcons.All.KeyboardMusic
-    
-    val LecternDefinition get() = LucideIcons.All.LecternDefinition
-    val Lectern: ImageVector @Composable get() = LucideIcons.All.Lectern
     
     val LibraryDefinition get() = LucideIcons.All.LibraryDefinition
     val Library: ImageVector @Composable get() = LucideIcons.All.Library
@@ -232,11 +274,8 @@ object LucideIconsMultimedia {
     val ListXDefinition get() = LucideIcons.All.ListXDefinition
     val ListX: ImageVector @Composable get() = LucideIcons.All.ListX
     
-    val LoaderDefinition get() = LucideIcons.All.LoaderDefinition
-    val Loader: ImageVector @Composable get() = LucideIcons.All.Loader
-    
-    val LoaderCircleDefinition get() = LucideIcons.All.LoaderCircleDefinition
-    val LoaderCircle: ImageVector @Composable get() = LucideIcons.All.LoaderCircle
+    val ListXCornerDefinition get() = LucideIcons.All.ListXCornerDefinition
+    val ListXCorner: ImageVector @Composable get() = LucideIcons.All.ListXCorner
     
     val MegaphoneDefinition get() = LucideIcons.All.MegaphoneDefinition
     val Megaphone: ImageVector @Composable get() = LucideIcons.All.Megaphone
@@ -250,11 +289,20 @@ object LucideIconsMultimedia {
     val MicDefinition get() = LucideIcons.All.MicDefinition
     val Mic: ImageVector @Composable get() = LucideIcons.All.Mic
     
+    val MicAudioLinesDefinition get() = LucideIcons.All.MicAudioLinesDefinition
+    val MicAudioLines: ImageVector @Composable get() = LucideIcons.All.MicAudioLines
+    
     val MicOffDefinition get() = LucideIcons.All.MicOffDefinition
     val MicOff: ImageVector @Composable get() = LucideIcons.All.MicOff
     
+    val MicSignalDefinition get() = LucideIcons.All.MicSignalDefinition
+    val MicSignal: ImageVector @Composable get() = LucideIcons.All.MicSignal
+    
     val MicVocalDefinition get() = LucideIcons.All.MicVocalDefinition
     val MicVocal: ImageVector @Composable get() = LucideIcons.All.MicVocal
+    
+    val MidiPortDefinition get() = LucideIcons.All.MidiPortDefinition
+    val MidiPort: ImageVector @Composable get() = LucideIcons.All.MidiPort
     
     val MonitorPauseDefinition get() = LucideIcons.All.MonitorPauseDefinition
     val MonitorPause: ImageVector @Composable get() = LucideIcons.All.MonitorPause
@@ -264,18 +312,6 @@ object LucideIconsMultimedia {
     
     val MonitorStopDefinition get() = LucideIcons.All.MonitorStopDefinition
     val MonitorStop: ImageVector @Composable get() = LucideIcons.All.MonitorStop
-    
-    val MusicDefinition get() = LucideIcons.All.MusicDefinition
-    val Music: ImageVector @Composable get() = LucideIcons.All.Music
-    
-    val Music2Definition get() = LucideIcons.All.Music2Definition
-    val Music2: ImageVector @Composable get() = LucideIcons.All.Music2
-    
-    val Music3Definition get() = LucideIcons.All.Music3Definition
-    val Music3: ImageVector @Composable get() = LucideIcons.All.Music3
-    
-    val Music4Definition get() = LucideIcons.All.Music4Definition
-    val Music4: ImageVector @Composable get() = LucideIcons.All.Music4
     
     val NewspaperDefinition get() = LucideIcons.All.NewspaperDefinition
     val Newspaper: ImageVector @Composable get() = LucideIcons.All.Newspaper
@@ -298,8 +334,8 @@ object LucideIconsMultimedia {
     val PlayDefinition get() = LucideIcons.All.PlayDefinition
     val Play: ImageVector @Composable get() = LucideIcons.All.Play
     
-    val PodcastDefinition get() = LucideIcons.All.PodcastDefinition
-    val Podcast: ImageVector @Composable get() = LucideIcons.All.Podcast
+    val PlayOffDefinition get() = LucideIcons.All.PlayOffDefinition
+    val PlayOff: ImageVector @Composable get() = LucideIcons.All.PlayOff
     
     val PopcornDefinition get() = LucideIcons.All.PopcornDefinition
     val Popcorn: ImageVector @Composable get() = LucideIcons.All.Popcorn
@@ -316,11 +352,17 @@ object LucideIconsMultimedia {
     val RadioOffDefinition get() = LucideIcons.All.RadioOffDefinition
     val RadioOff: ImageVector @Composable get() = LucideIcons.All.RadioOff
     
+    val RadioReceiverDefinition get() = LucideIcons.All.RadioReceiverDefinition
+    val RadioReceiver: ImageVector @Composable get() = LucideIcons.All.RadioReceiver
+    
     val RadioTowerDefinition get() = LucideIcons.All.RadioTowerDefinition
     val RadioTower: ImageVector @Composable get() = LucideIcons.All.RadioTower
     
     val RectangleGogglesDefinition get() = LucideIcons.All.RectangleGogglesDefinition
     val RectangleGoggles: ImageVector @Composable get() = LucideIcons.All.RectangleGoggles
+    
+    val RectangleHorizontalPlayDefinition get() = LucideIcons.All.RectangleHorizontalPlayDefinition
+    val RectangleHorizontalPlay: ImageVector @Composable get() = LucideIcons.All.RectangleHorizontalPlay
     
     val RepeatDefinition get() = LucideIcons.All.RepeatDefinition
     val Repeat: ImageVector @Composable get() = LucideIcons.All.Repeat
@@ -340,20 +382,23 @@ object LucideIconsMultimedia {
     val SatelliteDishDefinition get() = LucideIcons.All.SatelliteDishDefinition
     val SatelliteDish: ImageVector @Composable get() = LucideIcons.All.SatelliteDish
     
-    val ScanEyeDefinition get() = LucideIcons.All.ScanEyeDefinition
-    val ScanEye: ImageVector @Composable get() = LucideIcons.All.ScanEye
-    
     val ScanSearchDefinition get() = LucideIcons.All.ScanSearchDefinition
     val ScanSearch: ImageVector @Composable get() = LucideIcons.All.ScanSearch
     
     val ShuffleDefinition get() = LucideIcons.All.ShuffleDefinition
     val Shuffle: ImageVector @Composable get() = LucideIcons.All.Shuffle
     
+    val SixteenthNotesDefinition get() = LucideIcons.All.SixteenthNotesDefinition
+    val SixteenthNotes: ImageVector @Composable get() = LucideIcons.All.SixteenthNotes
+    
     val SkipBackDefinition get() = LucideIcons.All.SkipBackDefinition
     val SkipBack: ImageVector @Composable get() = LucideIcons.All.SkipBack
     
     val SkipForwardDefinition get() = LucideIcons.All.SkipForwardDefinition
     val SkipForward: ImageVector @Composable get() = LucideIcons.All.SkipForward
+    
+    val SmartphoneMusicDefinition get() = LucideIcons.All.SmartphoneMusicDefinition
+    val SmartphoneMusic: ImageVector @Composable get() = LucideIcons.All.SmartphoneMusic
     
     val SparklesDefinition get() = LucideIcons.All.SparklesDefinition
     val Sparkles: ImageVector @Composable get() = LucideIcons.All.Sparkles
@@ -370,11 +415,20 @@ object LucideIconsMultimedia {
     val SquareActivityDefinition get() = LucideIcons.All.SquareActivityDefinition
     val SquareActivity: ImageVector @Composable get() = LucideIcons.All.SquareActivity
     
-    val SquareArrowRightEnterDefinition get() = LucideIcons.All.SquareArrowRightEnterDefinition
-    val SquareArrowRightEnter: ImageVector @Composable get() = LucideIcons.All.SquareArrowRightEnter
+    val SquareBookmarkDefinition get() = LucideIcons.All.SquareBookmarkDefinition
+    val SquareBookmark: ImageVector @Composable get() = LucideIcons.All.SquareBookmark
     
-    val SquareArrowRightExitDefinition get() = LucideIcons.All.SquareArrowRightExitDefinition
-    val SquareArrowRightExit: ImageVector @Composable get() = LucideIcons.All.SquareArrowRightExit
+    val SquareChevronsDownDefinition get() = LucideIcons.All.SquareChevronsDownDefinition
+    val SquareChevronsDown: ImageVector @Composable get() = LucideIcons.All.SquareChevronsDown
+    
+    val SquareChevronsLeftDefinition get() = LucideIcons.All.SquareChevronsLeftDefinition
+    val SquareChevronsLeft: ImageVector @Composable get() = LucideIcons.All.SquareChevronsLeft
+    
+    val SquareChevronsRightDefinition get() = LucideIcons.All.SquareChevronsRightDefinition
+    val SquareChevronsRight: ImageVector @Composable get() = LucideIcons.All.SquareChevronsRight
+    
+    val SquareChevronsUpDefinition get() = LucideIcons.All.SquareChevronsUpDefinition
+    val SquareChevronsUp: ImageVector @Composable get() = LucideIcons.All.SquareChevronsUp
     
     val SquareLibraryDefinition get() = LucideIcons.All.SquareLibraryDefinition
     val SquareLibrary: ImageVector @Composable get() = LucideIcons.All.SquareLibrary
@@ -385,17 +439,11 @@ object LucideIconsMultimedia {
     val SquarePlayDefinition get() = LucideIcons.All.SquarePlayDefinition
     val SquarePlay: ImageVector @Composable get() = LucideIcons.All.SquarePlay
     
+    val SquareSparklesDefinition get() = LucideIcons.All.SquareSparklesDefinition
+    val SquareSparkles: ImageVector @Composable get() = LucideIcons.All.SquareSparkles
+    
     val SquareStopDefinition get() = LucideIcons.All.SquareStopDefinition
     val SquareStop: ImageVector @Composable get() = LucideIcons.All.SquareStop
-    
-    val StarDefinition get() = LucideIcons.All.StarDefinition
-    val Star: ImageVector @Composable get() = LucideIcons.All.Star
-    
-    val StarHalfDefinition get() = LucideIcons.All.StarHalfDefinition
-    val StarHalf: ImageVector @Composable get() = LucideIcons.All.StarHalf
-    
-    val StarOffDefinition get() = LucideIcons.All.StarOffDefinition
-    val StarOff: ImageVector @Composable get() = LucideIcons.All.StarOff
     
     val StepBackDefinition get() = LucideIcons.All.StepBackDefinition
     val StepBack: ImageVector @Composable get() = LucideIcons.All.StepBack
@@ -415,8 +463,14 @@ object LucideIconsMultimedia {
     val TvMinimalPlayDefinition get() = LucideIcons.All.TvMinimalPlayDefinition
     val TvMinimalPlay: ImageVector @Composable get() = LucideIcons.All.TvMinimalPlay
     
-    val UsbDefinition get() = LucideIcons.All.UsbDefinition
-    val Usb: ImageVector @Composable get() = LucideIcons.All.Usb
+    val VideoDefinition get() = LucideIcons.All.VideoDefinition
+    val Video: ImageVector @Composable get() = LucideIcons.All.Video
+    
+    val VideoOffDefinition get() = LucideIcons.All.VideoOffDefinition
+    val VideoOff: ImageVector @Composable get() = LucideIcons.All.VideoOff
+    
+    val VideotapeDefinition get() = LucideIcons.All.VideotapeDefinition
+    val Videotape: ImageVector @Composable get() = LucideIcons.All.Videotape
     
     val VolumeDefinition get() = LucideIcons.All.VolumeDefinition
     val Volume: ImageVector @Composable get() = LucideIcons.All.Volume

@@ -14,11 +14,11 @@ private val _ActivityDefinition = LucideIconDefinition("FishOff") { strokeWidth 
                 moveToRelative(0f, -.5f)
                 verticalLineToRelative(.47f)
                 moveToRelative(-.475f, 5.056f)
-                arcTo(6.744f, 6.744f, 0f, false, true, 15f, 18f)
+                arcTo(6.7f, 6.7f, 0f, false, true, 15f, 18f)
                 curveToRelative(-3.56f, 0f, -7.56f, -2.53f, -8.5f, -6f)
                 curveToRelative(.348f, -1.28f, 1.114f, -2.433f, 2.121f, -3.38f)
                 moveToRelative(3.444f, -2.088f)
-                arcTo(8.802f, 8.802f, 0f, false, true, 15f, 6f)
+                arcTo(8.8f, 8.8f, 0f, false, true, 15f, 6f)
                 curveToRelative(3.56f, 0f, 6.06f, 2.54f, 7f, 6f)
                 curveToRelative(-.309f, 1.14f, -.786f, 2.177f, -1.413f, 3.058f)
             }
@@ -29,9 +29,9 @@ private val _ActivityDefinition = LucideIconDefinition("FishOff") { strokeWidth 
                 curveToRelative(-1.24f, 1.5f, -1.24f, 5f, -.23f, 6.5f)
                 curveTo(5.58f, 18.03f, 7f, 16f, 7f, 13.33f)
                 moveToRelative(7.48f, -4.372f)
-                arcTo(9.77f, 9.77f, 0f, false, true, 16f, 6.07f)
+                arcTo(9.8f, 9.8f, 0f, false, true, 16f, 6.07f)
                 moveToRelative(0f, 11.86f)
-                arcToRelative(9.77f, 9.77f, 0f, false, true, -1.728f, -3.618f)
+                arcToRelative(9.8f, 9.8f, 0f, false, true, -1.728f, -3.618f)
             }
             lucidePath(strokeWidth) {
                 moveToRelative(16.01f, 17.93f)

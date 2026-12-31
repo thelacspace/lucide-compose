@@ -22,7 +22,6 @@ private val _ActivityDefinition = LucideIconDefinition("Bolt") { strokeWidth ->
                 arcToRelative(2f, 2f, 0f, false, false, 2f, 0f)
                 lineToRelative(7f, -4f)
                 arcTo(2f, 2f, 0f, false, false, 21f, 16f)
-                close()
             }
             lucidePath(strokeWidth) {
                 moveTo(8.0f, 12.0f)

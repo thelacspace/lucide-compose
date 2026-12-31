@@ -16,21 +16,21 @@ private val _ActivityDefinition = LucideIconDefinition("MapPinned") { strokeWidt
                 arcToRelative(6f, 6f, 0f, false, true, 12f, 0f)
             }
             lucidePath(strokeWidth) {
+                moveTo(4.474f, 15f)
+                horizontalLineToRelative(-.197f)
+                arcToRelative(1f, 1f, 0f, false, false, -.969f, .753f)
+                lineToRelative(-1.097f, 4.35f)
+                arcToRelative(1.5f, 1.5f, 0f, false, false, 1.444f, 1.898f)
+                lineTo(20.344f, 22f)
+                arcToRelative(1.5f, 1.5f, 0f, false, false, 1.446f, -1.897f)
+                lineToRelative(-1.098f, -4.35f)
+                arcToRelative(1f, 1f, 0f, false, false, -.969f, -.753f)
+                horizontalLineToRelative(-.197f)
+            }
+            lucidePath(strokeWidth) {
                 moveTo(10.0f, 8.0f)
                 arcToRelative(2.0f, 2.0f, 0f, true, false, 4.0f, 0f)
                 arcToRelative(2.0f, 2.0f, 0f, true, false, -4.0f, 0f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(8.714f, 14f)
-                horizontalLineToRelative(-3.71f)
-                arcToRelative(1f, 1f, 0f, false, false, -.948f, .683f)
-                lineToRelative(-2.004f, 6f)
-                arcTo(1f, 1f, 0f, false, false, 3f, 22f)
-                horizontalLineToRelative(18f)
-                arcToRelative(1f, 1f, 0f, false, false, .948f, -1.316f)
-                lineToRelative(-2f, -6f)
-                arcToRelative(1f, 1f, 0f, false, false, -.949f, -.684f)
-                horizontalLineToRelative(-3.712f)
             }
 }
 

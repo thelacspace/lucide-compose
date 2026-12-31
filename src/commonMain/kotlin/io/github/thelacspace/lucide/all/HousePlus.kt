@@ -22,7 +22,7 @@ private val _ActivityDefinition = LucideIconDefinition("HousePlus") { strokeWidt
             }
             lucidePath(strokeWidth) {
                 moveTo(14.8f, 12.4f)
-                arcTo(1f, 1f, 0f, false, false, 14f, 12f)
+                arcToRelative(1f, 1f, 0f, false, false, -.8f, -.4f)
                 horizontalLineToRelative(-4f)
                 arcToRelative(1f, 1f, 0f, false, false, -1f, 1f)
                 verticalLineToRelative(8f)

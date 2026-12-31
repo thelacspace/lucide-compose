@@ -19,7 +19,6 @@ private val _ActivityDefinition = LucideIconDefinition("MailOpen") { strokeWidth
                 arcToRelative(2f, 2f, 0f, false, true, .8f, -1.6f)
                 lineToRelative(8f, -6f)
                 arcToRelative(2f, 2f, 0f, false, true, 2.4f, 0f)
-                lineToRelative(8f, 6f)
                 close()
             }
             lucidePath(strokeWidth) {

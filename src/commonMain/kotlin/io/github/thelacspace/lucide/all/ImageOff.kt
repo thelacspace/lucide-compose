@@ -26,7 +26,7 @@ private val _ActivityDefinition = LucideIconDefinition("ImageOff") { strokeWidth
             }
             lucidePath(strokeWidth) {
                 moveTo(3.59f, 3.59f)
-                arcTo(1.99f, 1.99f, 0f, false, false, 3f, 5f)
+                arcTo(2f, 2f, 0f, false, false, 3f, 5f)
                 verticalLineToRelative(14f)
                 arcToRelative(2f, 2f, 0f, false, false, 2f, 2f)
                 horizontalLineToRelative(14f)

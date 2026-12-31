@@ -9,21 +9,20 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("Superscript") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveToRelative(4f, 19f)
-                lineToRelative(8f, -8f)
+                moveTo(13f, 17f)
+                lineTo(3f, 7f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(12f, 19f)
-                lineToRelative(-8f, -8f)
+                moveTo(21f, 10f)
+                horizontalLineToRelative(-3.5f)
+                arcToRelative(.5f, .5f, 0f, false, true, -.5f, -.5f)
+                curveToRelative(0f, -2.68f, 4f, -2.932f, 4f, -5.5f)
+                arcToRelative(2f, 2f, 0f, false, false, -2f, -2f)
+                arcToRelative(2.5f, 2.5f, 0f, false, false, -2f, 1f)
             }
             lucidePath(strokeWidth) {
-                moveTo(20f, 12f)
-                horizontalLineToRelative(-4f)
-                curveToRelative(0f, -1.5f, .442f, -2f, 1.5f, -2.5f)
-                reflectiveCurveTo(20f, 8.334f, 20f, 7.002f)
-                curveToRelative(0f, -.472f, -.17f, -.93f, -.484f, -1.29f)
-                arcToRelative(2.105f, 2.105f, 0f, false, false, -2.617f, -.436f)
-                curveToRelative(-.42f, .239f, -.738f, .614f, -.899f, 1.06f)
+                moveTo(3f, 17f)
+                lineTo(13f, 7f)
             }
 }
 

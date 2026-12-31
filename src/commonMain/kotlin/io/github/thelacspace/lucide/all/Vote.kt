@@ -20,7 +20,6 @@ private val _ActivityDefinition = LucideIconDefinition("Vote") { strokeWidth ->
                 arcToRelative(2f, 2f, 0f, false, true, 2f, 2f)
                 verticalLineToRelative(12f)
                 horizontalLineTo(5f)
-                verticalLineTo(7f)
                 close()
             }
             lucidePath(strokeWidth) {

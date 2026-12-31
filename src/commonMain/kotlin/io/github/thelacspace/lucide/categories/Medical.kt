@@ -7,9 +7,6 @@ import io.github.thelacspace.lucide.all.*
 
 object LucideIconsMedical {
     
-    val AccessibilityDefinition get() = LucideIcons.All.AccessibilityDefinition
-    val Accessibility: ImageVector @Composable get() = LucideIcons.All.Accessibility
-    
     val ActivityDefinition get() = LucideIcons.All.ActivityDefinition
     val Activity: ImageVector @Composable get() = LucideIcons.All.Activity
     
@@ -22,8 +19,14 @@ object LucideIconsMedical {
     val BoneDefinition get() = LucideIcons.All.BoneDefinition
     val Bone: ImageVector @Composable get() = LucideIcons.All.Bone
     
+    val BoneFractureDefinition get() = LucideIcons.All.BoneFractureDefinition
+    val BoneFracture: ImageVector @Composable get() = LucideIcons.All.BoneFracture
+    
     val BrainDefinition get() = LucideIcons.All.BrainDefinition
     val Brain: ImageVector @Composable get() = LucideIcons.All.Brain
+    
+    val BrainOffDefinition get() = LucideIcons.All.BrainOffDefinition
+    val BrainOff: ImageVector @Composable get() = LucideIcons.All.BrainOff
     
     val BriefcaseMedicalDefinition get() = LucideIcons.All.BriefcaseMedicalDefinition
     val BriefcaseMedical: ImageVector @Composable get() = LucideIcons.All.BriefcaseMedical
@@ -34,14 +37,11 @@ object LucideIconsMedical {
     val CigaretteOffDefinition get() = LucideIcons.All.CigaretteOffDefinition
     val CigaretteOff: ImageVector @Composable get() = LucideIcons.All.CigaretteOff
     
-    val CircleSmallDefinition get() = LucideIcons.All.CircleSmallDefinition
-    val CircleSmall: ImageVector @Composable get() = LucideIcons.All.CircleSmall
-    
-    val ClipboardMinusDefinition get() = LucideIcons.All.ClipboardMinusDefinition
-    val ClipboardMinus: ImageVector @Composable get() = LucideIcons.All.ClipboardMinus
-    
     val ClipboardPlusDefinition get() = LucideIcons.All.ClipboardPlusDefinition
     val ClipboardPlus: ImageVector @Composable get() = LucideIcons.All.ClipboardPlus
+    
+    val CrossDefinition get() = LucideIcons.All.CrossDefinition
+    val Cross: ImageVector @Composable get() = LucideIcons.All.Cross
     
     val DnaDefinition get() = LucideIcons.All.DnaDefinition
     val Dna: ImageVector @Composable get() = LucideIcons.All.Dna
@@ -55,17 +55,14 @@ object LucideIconsMedical {
     val EarOffDefinition get() = LucideIcons.All.EarOffDefinition
     val EarOff: ImageVector @Composable get() = LucideIcons.All.EarOff
     
-    val FingerprintPatternDefinition get() = LucideIcons.All.FingerprintPatternDefinition
-    val FingerprintPattern: ImageVector @Composable get() = LucideIcons.All.FingerprintPattern
+    val GermDefinition get() = LucideIcons.All.GermDefinition
+    val Germ: ImageVector @Composable get() = LucideIcons.All.Germ
+    
+    val GermOffDefinition get() = LucideIcons.All.GermOffDefinition
+    val GermOff: ImageVector @Composable get() = LucideIcons.All.GermOff
     
     val HeartDefinition get() = LucideIcons.All.HeartDefinition
     val Heart: ImageVector @Composable get() = LucideIcons.All.Heart
-    
-    val HeartMinusDefinition get() = LucideIcons.All.HeartMinusDefinition
-    val HeartMinus: ImageVector @Composable get() = LucideIcons.All.HeartMinus
-    
-    val HeartPlusDefinition get() = LucideIcons.All.HeartPlusDefinition
-    val HeartPlus: ImageVector @Composable get() = LucideIcons.All.HeartPlus
     
     val HeartPulseDefinition get() = LucideIcons.All.HeartPulseDefinition
     val HeartPulse: ImageVector @Composable get() = LucideIcons.All.HeartPulse
@@ -73,11 +70,14 @@ object LucideIconsMedical {
     val HospitalDefinition get() = LucideIcons.All.HospitalDefinition
     val Hospital: ImageVector @Composable get() = LucideIcons.All.Hospital
     
-    val HouseHeartDefinition get() = LucideIcons.All.HouseHeartDefinition
-    val HouseHeart: ImageVector @Composable get() = LucideIcons.All.HouseHeart
-    
     val HousePlusDefinition get() = LucideIcons.All.HousePlusDefinition
     val HousePlus: ImageVector @Composable get() = LucideIcons.All.HousePlus
+    
+    val HousePlusCenterDefinition get() = LucideIcons.All.HousePlusCenterDefinition
+    val HousePlusCenter: ImageVector @Composable get() = LucideIcons.All.HousePlusCenter
+    
+    val IvBagDefinition get() = LucideIcons.All.IvBagDefinition
+    val IvBag: ImageVector @Composable get() = LucideIcons.All.IvBag
     
     val LifeBuoyDefinition get() = LucideIcons.All.LifeBuoyDefinition
     val LifeBuoy: ImageVector @Composable get() = LucideIcons.All.LifeBuoy
@@ -91,8 +91,32 @@ object LucideIconsMedical {
     val MicroscopeDefinition get() = LucideIcons.All.MicroscopeDefinition
     val Microscope: ImageVector @Composable get() = LucideIcons.All.Microscope
     
+    val MouthDefinition get() = LucideIcons.All.MouthDefinition
+    val Mouth: ImageVector @Composable get() = LucideIcons.All.Mouth
+    
+    val MouthOffDefinition get() = LucideIcons.All.MouthOffDefinition
+    val MouthOff: ImageVector @Composable get() = LucideIcons.All.MouthOff
+    
     val NonBinaryDefinition get() = LucideIcons.All.NonBinaryDefinition
     val NonBinary: ImageVector @Composable get() = LucideIcons.All.NonBinary
+    
+    val PersonDefinition get() = LucideIcons.All.PersonDefinition
+    val Person: ImageVector @Composable get() = LucideIcons.All.Person
+    
+    val PersonHeightDefinition get() = LucideIcons.All.PersonHeightDefinition
+    val PersonHeight: ImageVector @Composable get() = LucideIcons.All.PersonHeight
+    
+    val PersonSittingDefinition get() = LucideIcons.All.PersonSittingDefinition
+    val PersonSitting: ImageVector @Composable get() = LucideIcons.All.PersonSitting
+    
+    val PersonWalkingStickDefinition get() = LucideIcons.All.PersonWalkingStickDefinition
+    val PersonWalkingStick: ImageVector @Composable get() = LucideIcons.All.PersonWalkingStick
+    
+    val PersonWheelchairDefinition get() = LucideIcons.All.PersonWheelchairDefinition
+    val PersonWheelchair: ImageVector @Composable get() = LucideIcons.All.PersonWheelchair
+    
+    val PersonWheelchairMobilityDefinition get() = LucideIcons.All.PersonWheelchairMobilityDefinition
+    val PersonWheelchairMobility: ImageVector @Composable get() = LucideIcons.All.PersonWheelchairMobility
     
     val PillDefinition get() = LucideIcons.All.PillDefinition
     val Pill: ImageVector @Composable get() = LucideIcons.All.Pill
@@ -112,6 +136,9 @@ object LucideIconsMedical {
     val SirenDefinition get() = LucideIcons.All.SirenDefinition
     val Siren: ImageVector @Composable get() = LucideIcons.All.Siren
     
+    val SirenOffDefinition get() = LucideIcons.All.SirenOffDefinition
+    val SirenOff: ImageVector @Composable get() = LucideIcons.All.SirenOff
+    
     val SquareActivityDefinition get() = LucideIcons.All.SquareActivityDefinition
     val SquareActivity: ImageVector @Composable get() = LucideIcons.All.SquareActivity
     
@@ -124,13 +151,31 @@ object LucideIconsMedical {
     val TabletsDefinition get() = LucideIcons.All.TabletsDefinition
     val Tablets: ImageVector @Composable get() = LucideIcons.All.Tablets
     
+    val ToothbrushDefinition get() = LucideIcons.All.ToothbrushDefinition
+    val Toothbrush: ImageVector @Composable get() = LucideIcons.All.Toothbrush
+    
+    val ToothbrushSparklesDefinition get() = LucideIcons.All.ToothbrushSparklesDefinition
+    val ToothbrushSparkles: ImageVector @Composable get() = LucideIcons.All.ToothbrushSparkles
+    
     val TransgenderDefinition get() = LucideIcons.All.TransgenderDefinition
     val Transgender: ImageVector @Composable get() = LucideIcons.All.Transgender
+    
+    val TubeLotionDefinition get() = LucideIcons.All.TubeLotionDefinition
+    val TubeLotion: ImageVector @Composable get() = LucideIcons.All.TubeLotion
+    
+    val UserRoundStethoscopeDefinition get() = LucideIcons.All.UserRoundStethoscopeDefinition
+    val UserRoundStethoscope: ImageVector @Composable get() = LucideIcons.All.UserRoundStethoscope
     
     val VenusDefinition get() = LucideIcons.All.VenusDefinition
     val Venus: ImageVector @Composable get() = LucideIcons.All.Venus
     
     val VenusAndMarsDefinition get() = LucideIcons.All.VenusAndMarsDefinition
     val VenusAndMars: ImageVector @Composable get() = LucideIcons.All.VenusAndMars
+    
+    val VirusDefinition get() = LucideIcons.All.VirusDefinition
+    val Virus: ImageVector @Composable get() = LucideIcons.All.Virus
+    
+    val VirusOffDefinition get() = LucideIcons.All.VirusOffDefinition
+    val VirusOff: ImageVector @Composable get() = LucideIcons.All.VirusOff
     
 }

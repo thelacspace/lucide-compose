@@ -8,6 +8,8 @@ object LucideIcons {
     
     val Account = LucideIconsAccount
     
+    val Ai = LucideIconsAi
+    
     val Animals = LucideIconsAnimals
     
     val Arrows = LucideIconsArrows
@@ -28,6 +30,8 @@ object LucideIcons {
     
     val Devices = LucideIconsDevices
     
+    val Education = LucideIconsEducation
+    
     val Emoji = LucideIconsEmoji
     
     val Files = LucideIconsFiles
@@ -41,6 +45,10 @@ object LucideIcons {
     val Home = LucideIconsHome
     
     val Layout = LucideIconsLayout
+    
+    val LettersDigits = LucideIconsLettersDigits
+    
+    val Logistics = LucideIconsLogistics
     
     val Mail = LucideIconsMail
     
@@ -61,8 +69,6 @@ object LucideIcons {
     val Photography = LucideIconsPhotography
     
     val Science = LucideIconsScience
-    
-    val Seasons = LucideIconsSeasons
     
     val Security = LucideIconsSecurity
     

@@ -16,7 +16,6 @@ private val _ActivityDefinition = LucideIconDefinition("Trees") { strokeWidth ->
                 arcToRelative(3f, 3f, 0f, false, true, -1f, -5.8f)
                 verticalLineTo(10f)
                 arcToRelative(3f, 3f, 0f, false, true, 6f, 0f)
-                close()
             }
             lucidePath(strokeWidth) {
                 moveTo(7f, 16f)

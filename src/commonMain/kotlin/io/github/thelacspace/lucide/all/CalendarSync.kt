@@ -20,7 +20,7 @@ private val _ActivityDefinition = LucideIconDefinition("CalendarSync") { strokeW
             }
             lucidePath(strokeWidth) {
                 moveTo(16f, 2f)
-                verticalLineToRelative(4f)
+                verticalLineToRelative(3f)
             }
             lucidePath(strokeWidth) {
                 moveToRelative(21f, 18f)
@@ -33,22 +33,22 @@ private val _ActivityDefinition = LucideIconDefinition("CalendarSync") { strokeW
                 horizontalLineToRelative(-4f)
             }
             lucidePath(strokeWidth) {
-                moveTo(21f, 8.5f)
-                verticalLineTo(6f)
+                moveTo(21f, 8.517f)
+                verticalLineTo(5f)
                 arcToRelative(2f, 2f, 0f, false, false, -2f, -2f)
                 horizontalLineTo(5f)
                 arcToRelative(2f, 2f, 0f, false, false, -2f, 2f)
                 verticalLineToRelative(14f)
                 arcToRelative(2f, 2f, 0f, false, false, 2f, 2f)
-                horizontalLineToRelative(4.3f)
+                horizontalLineToRelative(3.517f)
             }
             lucidePath(strokeWidth) {
-                moveTo(3f, 10f)
+                moveTo(3f, 9f)
                 horizontalLineToRelative(4f)
             }
             lucidePath(strokeWidth) {
                 moveTo(8f, 2f)
-                verticalLineToRelative(4f)
+                verticalLineToRelative(3f)
             }
 }
 

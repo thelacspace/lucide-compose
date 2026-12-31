@@ -12,7 +12,7 @@ private val _ActivityDefinition = LucideIconDefinition("TestTube") { strokeWidth
                 moveTo(14.5f, 2f)
                 verticalLineToRelative(17.5f)
                 curveToRelative(0f, 1.4f, -1.1f, 2.5f, -2.5f, 2.5f)
-                curveToRelative(-1.4f, 0f, -2.5f, -1.1f, -2.5f, -2.5f)
+                reflectiveCurveToRelative(-2.5f, -1.1f, -2.5f, -2.5f)
                 verticalLineTo(2f)
             }
             lucidePath(strokeWidth) {

@@ -23,7 +23,6 @@ private val _ActivityDefinition = LucideIconDefinition("ThumbsUp") { strokeWidth
                 arcToRelative(2f, 2f, 0f, false, false, 1.79f, -1.11f)
                 lineTo(12f, 2f)
                 arcToRelative(3.13f, 3.13f, 0f, false, true, 3f, 3.88f)
-                close()
             }
             lucidePath(strokeWidth) {
                 moveTo(7f, 10f)

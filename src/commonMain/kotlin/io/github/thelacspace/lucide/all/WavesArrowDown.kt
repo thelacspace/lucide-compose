@@ -9,29 +9,29 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("WavesArrowDown") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(12f, 10f)
-                lineTo(12f, 2f)
+                moveTo(12f, 3f)
+                verticalLineToRelative(6f)
+                lineToRelative(3f, -3f)
             }
             lucidePath(strokeWidth) {
-                moveTo(16f, 6f)
-                lineTo(12f, 10f)
-                lineTo(8f, 6f)
+                moveTo(2f, 14f)
+                curveToRelative(.6f, .5f, 1.2f, 1f, 2.5f, 1f)
+                curveToRelative(2.5f, 0f, 2.5f, -2f, 5f, -2f)
+                curveToRelative(2.6f, 0f, 2.4f, 2f, 5f, 2f)
+                curveToRelative(2.5f, 0f, 2.5f, -2f, 5f, -2f)
+                curveToRelative(1.3f, 0f, 1.9f, .5f, 2.5f, 1f)
             }
             lucidePath(strokeWidth) {
-                moveTo(2f, 15f)
-                curveTo(2.6f, 15.5f, 3.2f, 16f, 4.5f, 16f)
-                curveTo(7f, 16f, 7f, 14f, 9.5f, 14f)
-                curveTo(12.1f, 14f, 11.9f, 16f, 14.5f, 16f)
-                curveTo(17f, 16f, 17f, 14f, 19.5f, 14f)
-                curveTo(20.8f, 14f, 21.4f, 14.5f, 22f, 15f)
+                moveTo(2f, 20f)
+                curveToRelative(.6f, .5f, 1.2f, 1f, 2.5f, 1f)
+                curveToRelative(2.5f, 0f, 2.5f, -2f, 5f, -2f)
+                curveToRelative(2.6f, 0f, 2.4f, 2f, 5f, 2f)
+                curveToRelative(2.5f, 0f, 2.5f, -2f, 5f, -2f)
+                curveToRelative(1.3f, 0f, 1.9f, .5f, 2.5f, 1f)
             }
             lucidePath(strokeWidth) {
-                moveTo(2f, 21f)
-                curveTo(2.6f, 21.5f, 3.2f, 22f, 4.5f, 22f)
-                curveTo(7f, 22f, 7f, 20f, 9.5f, 20f)
-                curveTo(12.1f, 20f, 11.9f, 22f, 14.5f, 22f)
-                curveTo(17f, 22f, 17f, 20f, 19.5f, 20f)
-                curveTo(20.8f, 20f, 21.4f, 20.5f, 22f, 21f)
+                moveToRelative(9f, 6f)
+                lineToRelative(3f, 3f)
             }
 }
 

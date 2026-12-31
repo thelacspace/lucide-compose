@@ -14,7 +14,7 @@ private val _ActivityDefinition = LucideIconDefinition("MessageSquareReply") { s
                 horizontalLineTo(6.828f)
                 arcToRelative(2f, 2f, 0f, false, false, -1.414f, .586f)
                 lineToRelative(-2.202f, 2.202f)
-                arcTo(.71f, .71f, 0f, false, true, 2f, 21.286f)
+                arcTo(.7f, .7f, 0f, false, true, 2f, 21.286f)
                 verticalLineTo(5f)
                 arcToRelative(2f, 2f, 0f, false, true, 2f, -2f)
                 horizontalLineToRelative(16f)
@@ -22,15 +22,15 @@ private val _ActivityDefinition = LucideIconDefinition("MessageSquareReply") { s
                 close()
             }
             lucidePath(strokeWidth) {
-                moveToRelative(10f, 8f)
-                lineToRelative(-3f, 3f)
-                lineToRelative(3f, 3f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(17f, 14f)
+                moveTo(16f, 14f)
                 verticalLineToRelative(-1f)
                 arcToRelative(2f, 2f, 0f, false, false, -2f, -2f)
-                horizontalLineTo(7f)
+                horizontalLineTo(8f)
+            }
+            lucidePath(strokeWidth) {
+                moveToRelative(11f, 8f)
+                lineToRelative(-3f, 3f)
+                lineToRelative(3f, 3f)
             }
 }
 

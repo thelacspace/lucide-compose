@@ -9,23 +9,23 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("WindArrowDown") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(10f, 2f)
-                verticalLineToRelative(8f)
+                moveTo(11f, 3f)
+                verticalLineToRelative(6f)
             }
             lucidePath(strokeWidth) {
-                moveTo(12.8f, 21.6f)
-                arcTo(2f, 2f, 0f, true, false, 14f, 18f)
+                moveTo(12.8f, 20.6f)
+                arcTo(2f, 2f, 0f, true, false, 14f, 17f)
                 horizontalLineTo(2f)
             }
             lucidePath(strokeWidth) {
-                moveTo(17.5f, 10f)
+                moveTo(17.5f, 9f)
                 arcToRelative(2.5f, 2.5f, 0f, true, true, 2f, 4f)
                 horizontalLineTo(2f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(6f, 6f)
-                lineToRelative(4f, 4f)
-                lineToRelative(4f, -4f)
+                moveToRelative(8f, 6f)
+                lineToRelative(3f, 3f)
+                lineToRelative(3f, -3f)
             }
 }
 

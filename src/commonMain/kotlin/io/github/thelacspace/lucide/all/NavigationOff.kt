@@ -9,20 +9,24 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("NavigationOff") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(8.43f, 8.43f)
-                lineTo(3f, 11f)
-                lineToRelative(8f, 2f)
-                lineToRelative(2f, 8f)
-                lineToRelative(2.57f, -5.43f)
+                moveToRelative(11.9f, 6.25f)
+                lineToRelative(7.72f, -3.18f)
+                arcToRelative(1f, 1f, 0f, false, true, 1.3f, 1.31f)
+                lineToRelative(-3.17f, 7.71f)
             }
             lucidePath(strokeWidth) {
-                moveTo(17.39f, 11.73f)
-                lineTo(22f, 2f)
-                lineToRelative(-9.73f, 4.61f)
+                moveToRelative(16.1f, 16.1f)
+                lineToRelative(-2.17f, 5.28f)
+                arcToRelative(1f, 1f, 0f, false, true, -1.87f, -.04f)
+                lineToRelative(-2.03f, -5.58f)
+                arcToRelative(3f, 3f, 0f, false, false, -1.8f, -1.8f)
+                lineToRelative(-5.71f, -2.08f)
+                arcToRelative(1f, 1f, 0f, false, true, .1f, -1.8f)
+                lineTo(7.9f, 7.9f)
             }
             lucidePath(strokeWidth) {
-                moveTo(2f, 2f)
-                lineTo(22f, 22f)
+                moveToRelative(2f, 2f)
+                lineToRelative(20f, 20f)
             }
 }
 

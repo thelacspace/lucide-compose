@@ -7,14 +7,17 @@ import io.github.thelacspace.lucide.all.*
 
 object LucideIconsWeather {
     
-    val BubblesDefinition get() = LucideIcons.All.BubblesDefinition
-    val Bubbles: ImageVector @Composable get() = LucideIcons.All.Bubbles
+    val BigWaveDefinition get() = LucideIcons.All.BigWaveDefinition
+    val BigWave: ImageVector @Composable get() = LucideIcons.All.BigWave
     
     val CloudDefinition get() = LucideIcons.All.CloudDefinition
     val Cloud: ImageVector @Composable get() = LucideIcons.All.Cloud
     
     val CloudDrizzleDefinition get() = LucideIcons.All.CloudDrizzleDefinition
     val CloudDrizzle: ImageVector @Composable get() = LucideIcons.All.CloudDrizzle
+    
+    val CloudExclamationPointDefinition get() = LucideIcons.All.CloudExclamationPointDefinition
+    val CloudExclamationPoint: ImageVector @Composable get() = LucideIcons.All.CloudExclamationPoint
     
     val CloudFogDefinition get() = LucideIcons.All.CloudFogDefinition
     val CloudFog: ImageVector @Composable get() = LucideIcons.All.CloudFog
@@ -67,23 +70,20 @@ object LucideIconsWeather {
     val HazeDefinition get() = LucideIcons.All.HazeDefinition
     val Haze: ImageVector @Composable get() = LucideIcons.All.Haze
     
+    val MoonDefinition get() = LucideIcons.All.MoonDefinition
+    val Moon: ImageVector @Composable get() = LucideIcons.All.Moon
+    
     val MoonStarDefinition get() = LucideIcons.All.MoonStarDefinition
     val MoonStar: ImageVector @Composable get() = LucideIcons.All.MoonStar
+    
+    val ParasolDefinition get() = LucideIcons.All.ParasolDefinition
+    val Parasol: ImageVector @Composable get() = LucideIcons.All.Parasol
     
     val RainbowDefinition get() = LucideIcons.All.RainbowDefinition
     val Rainbow: ImageVector @Composable get() = LucideIcons.All.Rainbow
     
     val SnowflakeDefinition get() = LucideIcons.All.SnowflakeDefinition
     val Snowflake: ImageVector @Composable get() = LucideIcons.All.Snowflake
-    
-    val SolarPanelDefinition get() = LucideIcons.All.SolarPanelDefinition
-    val SolarPanel: ImageVector @Composable get() = LucideIcons.All.SolarPanel
-    
-    val SparklesDefinition get() = LucideIcons.All.SparklesDefinition
-    val Sparkles: ImageVector @Composable get() = LucideIcons.All.Sparkles
-    
-    val StarDefinition get() = LucideIcons.All.StarDefinition
-    val Star: ImageVector @Composable get() = LucideIcons.All.Star
     
     val SunDefinition get() = LucideIcons.All.SunDefinition
     val Sun: ImageVector @Composable get() = LucideIcons.All.Sun
@@ -121,6 +121,9 @@ object LucideIconsWeather {
     val UmbrellaOffDefinition get() = LucideIcons.All.UmbrellaOffDefinition
     val UmbrellaOff: ImageVector @Composable get() = LucideIcons.All.UmbrellaOff
     
+    val VolcanoDefinition get() = LucideIcons.All.VolcanoDefinition
+    val Volcano: ImageVector @Composable get() = LucideIcons.All.Volcano
+    
     val WavesArrowDownDefinition get() = LucideIcons.All.WavesArrowDownDefinition
     val WavesArrowDown: ImageVector @Composable get() = LucideIcons.All.WavesArrowDown
     
@@ -139,10 +142,10 @@ object LucideIconsWeather {
     val WindArrowDownDefinition get() = LucideIcons.All.WindArrowDownDefinition
     val WindArrowDown: ImageVector @Composable get() = LucideIcons.All.WindArrowDown
     
+    val WindArrowUpDefinition get() = LucideIcons.All.WindArrowUpDefinition
+    val WindArrowUp: ImageVector @Composable get() = LucideIcons.All.WindArrowUp
+    
     val ZapDefinition get() = LucideIcons.All.ZapDefinition
     val Zap: ImageVector @Composable get() = LucideIcons.All.Zap
-    
-    val ZapOffDefinition get() = LucideIcons.All.ZapOffDefinition
-    val ZapOff: ImageVector @Composable get() = LucideIcons.All.ZapOff
     
 }

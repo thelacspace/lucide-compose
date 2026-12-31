@@ -23,7 +23,6 @@ private val _ActivityDefinition = LucideIconDefinition("Turtle") { strokeWidth -
                 arcToRelative(1f, 1f, 0f, false, false, 1f, -1f)
                 verticalLineToRelative(-3f)
                 lineToRelative(2f, -4f)
-                horizontalLineToRelative(4f)
                 close()
             }
             lucidePath(strokeWidth) {

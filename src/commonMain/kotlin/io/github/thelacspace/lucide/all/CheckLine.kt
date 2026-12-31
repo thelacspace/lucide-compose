@@ -14,11 +14,11 @@ private val _ActivityDefinition = LucideIconDefinition("CheckLine") { strokeWidt
             }
             lucidePath(strokeWidth) {
                 moveTo(21f, 19f)
-                lineTo(3f, 19f)
+                horizontalLineTo(3f)
             }
             lucidePath(strokeWidth) {
-                moveTo(9f, 15f)
-                lineTo(4f, 10f)
+                moveToRelative(9f, 15f)
+                lineToRelative(-5f, -5f)
             }
 }
 

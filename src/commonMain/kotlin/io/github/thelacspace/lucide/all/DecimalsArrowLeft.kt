@@ -24,13 +24,13 @@ private val _ActivityDefinition = LucideIconDefinition("DecimalsArrowLeft") { st
             lucidePath(strokeWidth) {
                 moveTo(8.5f, 3.0f)
                 horizontalLineToRelative(0.0f)
-                arcToRelative(2.5f, 0.0f, 0f, false, true, 2.5f, 0.0f)
-                verticalLineToRelative(8.0f)
-                arcToRelative(2.5f, 0.0f, 0f, false, true, -2.5f, 0.0f)
+                arcToRelative(2.5f, 2.5f, 0f, false, true, 2.5f, 2.5f)
+                verticalLineToRelative(3.0f)
+                arcToRelative(2.5f, 2.5f, 0f, false, true, -2.5f, 2.5f)
                 horizontalLineToRelative(-0.0f)
-                arcToRelative(2.5f, 0.0f, 0f, false, true, -2.5f, -0.0f)
-                verticalLineToRelative(-8.0f)
-                arcToRelative(2.5f, 0.0f, 0f, false, true, 2.5f, -0.0f)
+                arcToRelative(2.5f, 2.5f, 0f, false, true, -2.5f, -2.5f)
+                verticalLineToRelative(-3.0f)
+                arcToRelative(2.5f, 2.5f, 0f, false, true, 2.5f, -2.5f)
                 close()
             }
 }

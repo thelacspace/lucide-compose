@@ -9,12 +9,12 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("Smartphone") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(7.0f, 2.0f)
-                horizontalLineToRelative(10.0f)
+                moveTo(8.0f, 2.0f)
+                horizontalLineToRelative(8.0f)
                 arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
                 verticalLineToRelative(16.0f)
                 arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
-                horizontalLineToRelative(-10.0f)
+                horizontalLineToRelative(-8.0f)
                 arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
                 verticalLineToRelative(-16.0f)
                 arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)

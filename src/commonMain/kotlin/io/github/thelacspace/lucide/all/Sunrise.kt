@@ -9,37 +9,37 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("Sunrise") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(12f, 2f)
-                verticalLineToRelative(8f)
+                moveTo(12f, 3f)
+                verticalLineToRelative(6f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(4.93f, 10.93f)
-                lineToRelative(1.41f, 1.41f)
+                moveTo(16f, 17f)
+                arcToRelative(4f, 4f, 0f, false, false, -8f, 0f)
             }
             lucidePath(strokeWidth) {
-                moveTo(2f, 18f)
-                horizontalLineToRelative(2f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(20f, 18f)
-                horizontalLineToRelative(2f)
-            }
-            lucidePath(strokeWidth) {
-                moveToRelative(19.07f, 10.93f)
+                moveToRelative(19.07f, 9.93f)
                 lineToRelative(-1.41f, 1.41f)
             }
             lucidePath(strokeWidth) {
-                moveTo(22f, 22f)
+                moveTo(2f, 17f)
+                horizontalLineToRelative(2f)
+            }
+            lucidePath(strokeWidth) {
+                moveTo(20f, 17f)
+                horizontalLineToRelative(2f)
+            }
+            lucidePath(strokeWidth) {
+                moveTo(22f, 21f)
                 horizontalLineTo(2f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(8f, 6f)
-                lineToRelative(4f, -4f)
-                lineToRelative(4f, 4f)
+                moveToRelative(4.93f, 9.93f)
+                lineToRelative(1.41f, 1.41f)
             }
             lucidePath(strokeWidth) {
-                moveTo(16f, 18f)
-                arcToRelative(4f, 4f, 0f, false, false, -8f, 0f)
+                moveToRelative(9f, 6f)
+                lineToRelative(3f, -3f)
+                lineToRelative(3f, 3f)
             }
 }
 

@@ -18,7 +18,7 @@ private val _ActivityDefinition = LucideIconDefinition("PackageOpen") { strokeWi
                 lineTo(21f, 4.57f)
                 arcToRelative(1.93f, 1.93f, 0f, false, true, 0f, 3.36f)
                 lineTo(8.82f, 14.79f)
-                arcToRelative(1.655f, 1.655f, 0f, false, true, -1.64f, 0f)
+                arcToRelative(1.66f, 1.66f, 0f, false, true, -1.64f, 0f)
                 lineTo(3f, 12.43f)
                 arcToRelative(1.93f, 1.93f, 0f, false, true, 0f, -3.36f)
                 close()
@@ -41,7 +41,7 @@ private val _ActivityDefinition = LucideIconDefinition("PackageOpen") { strokeWi
                 lineTo(3f, 4.57f)
                 arcToRelative(1.93f, 1.93f, 0f, false, false, 0f, 3.36f)
                 lineToRelative(12.18f, 6.86f)
-                arcToRelative(1.636f, 1.636f, 0f, false, false, 1.63f, 0f)
+                arcToRelative(1.64f, 1.64f, 0f, false, false, 1.63f, 0f)
                 close()
             }
 }

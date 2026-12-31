@@ -9,20 +9,16 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("PoundSterling") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(18f, 7f)
-                curveToRelative(0f, -5.333f, -8f, -5.333f, -8f, 0f)
+                moveTo(17f, 18f)
+                arcToRelative(2f, 2f, 0f, false, true, -2f, 2f)
+                horizontalLineTo(5f)
+                arcToRelative(3f, 3f, 0f, false, false, 3f, -3f)
+                verticalLineTo(8f)
+                arcToRelative(4f, 4f, 0f, false, true, 8f, 0f)
             }
             lucidePath(strokeWidth) {
-                moveTo(10f, 7f)
-                verticalLineToRelative(14f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(6f, 21f)
-                horizontalLineToRelative(12f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(6f, 13f)
-                horizontalLineToRelative(10f)
+                moveTo(6f, 12f)
+                horizontalLineToRelative(7f)
             }
 }
 

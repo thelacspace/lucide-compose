@@ -18,16 +18,16 @@ private val _ActivityDefinition = LucideIconDefinition("BellCheck") { strokeWidt
                 lineToRelative(4f, -4f)
             }
             lucidePath(strokeWidth) {
-                moveTo(16.8607f, 4.4824f)
+                moveTo(16.86f, 4.482f)
                 arcTo(6f, 6f, 0f, false, false, 6f, 8f)
-                curveTo(6f, 12.499f, 4.589f, 13.956f, 3.262f, 15.326f)
+                curveToRelative(0f, 4.499f, -1.411f, 5.956f, -2.738f, 7.326f)
             }
             lucidePath(strokeWidth) {
                 moveTo(3.262f, 15.326f)
                 arcTo(1f, 1f, 0f, false, false, 4f, 17f)
-                horizontalLineTo(20f)
-                arcTo(1f, 1f, 0f, false, false, 20.74f, 15.327f)
-                curveTo(20.209f, 14.779f, 19.665f, 14.218f, 19.203f, 13.454f)
+                horizontalLineToRelative(16f)
+                arcToRelative(1f, 1f, 0f, false, false, .74f, -1.673f)
+                curveToRelative(-.531f, -.548f, -1.075f, -1.109f, -1.537f, -1.873f)
             }
 }
 

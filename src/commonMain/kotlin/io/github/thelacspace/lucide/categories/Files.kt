@@ -7,17 +7,23 @@ import io.github.thelacspace.lucide.all.*
 
 object LucideIconsFiles {
     
-    val AppWindowDefinition get() = LucideIcons.All.AppWindowDefinition
-    val AppWindow: ImageVector @Composable get() = LucideIcons.All.AppWindow
+    val AppWindowMinusDefinition get() = LucideIcons.All.AppWindowMinusDefinition
+    val AppWindowMinus: ImageVector @Composable get() = LucideIcons.All.AppWindowMinus
     
-    val AppWindowMacDefinition get() = LucideIcons.All.AppWindowMacDefinition
-    val AppWindowMac: ImageVector @Composable get() = LucideIcons.All.AppWindowMac
+    val AppWindowPlusDefinition get() = LucideIcons.All.AppWindowPlusDefinition
+    val AppWindowPlus: ImageVector @Composable get() = LucideIcons.All.AppWindowPlus
+    
+    val AppWindowXDefinition get() = LucideIcons.All.AppWindowXDefinition
+    val AppWindowX: ImageVector @Composable get() = LucideIcons.All.AppWindowX
     
     val ArchiveDefinition get() = LucideIcons.All.ArchiveDefinition
     val Archive: ImageVector @Composable get() = LucideIcons.All.Archive
     
-    val ArchiveRestoreDefinition get() = LucideIcons.All.ArchiveRestoreDefinition
-    val ArchiveRestore: ImageVector @Composable get() = LucideIcons.All.ArchiveRestore
+    val ArchiveArrowDownDefinition get() = LucideIcons.All.ArchiveArrowDownDefinition
+    val ArchiveArrowDown: ImageVector @Composable get() = LucideIcons.All.ArchiveArrowDown
+    
+    val ArchiveArrowUpDefinition get() = LucideIcons.All.ArchiveArrowUpDefinition
+    val ArchiveArrowUp: ImageVector @Composable get() = LucideIcons.All.ArchiveArrowUp
     
     val ArchiveXDefinition get() = LucideIcons.All.ArchiveXDefinition
     val ArchiveX: ImageVector @Composable get() = LucideIcons.All.ArchiveX
@@ -37,23 +43,20 @@ object LucideIconsFiles {
     val ArrowUpToLineDefinition get() = LucideIcons.All.ArrowUpToLineDefinition
     val ArrowUpToLine: ImageVector @Composable get() = LucideIcons.All.ArrowUpToLine
     
-    val BookImageDefinition get() = LucideIcons.All.BookImageDefinition
-    val BookImage: ImageVector @Composable get() = LucideIcons.All.BookImage
-    
     val BracesDefinition get() = LucideIcons.All.BracesDefinition
     val Braces: ImageVector @Composable get() = LucideIcons.All.Braces
     
     val BracketsDefinition get() = LucideIcons.All.BracketsDefinition
     val Brackets: ImageVector @Composable get() = LucideIcons.All.Brackets
     
+    val BriefcasePlusDefinition get() = LucideIcons.All.BriefcasePlusDefinition
+    val BriefcasePlus: ImageVector @Composable get() = LucideIcons.All.BriefcasePlus
+    
     val CalendarFoldDefinition get() = LucideIcons.All.CalendarFoldDefinition
     val CalendarFold: ImageVector @Composable get() = LucideIcons.All.CalendarFold
     
-    val CassetteTapeDefinition get() = LucideIcons.All.CassetteTapeDefinition
-    val CassetteTape: ImageVector @Composable get() = LucideIcons.All.CassetteTape
-    
-    val ChartPieDefinition get() = LucideIcons.All.ChartPieDefinition
-    val ChartPie: ImageVector @Composable get() = LucideIcons.All.ChartPie
+    val CertificateDefinition get() = LucideIcons.All.CertificateDefinition
+    val Certificate: ImageVector @Composable get() = LucideIcons.All.Certificate
     
     val CloudBackupDefinition get() = LucideIcons.All.CloudBackupDefinition
     val CloudBackup: ImageVector @Composable get() = LucideIcons.All.CloudBackup
@@ -73,11 +76,11 @@ object LucideIconsFiles {
     val DiffDefinition get() = LucideIcons.All.DiffDefinition
     val Diff: ImageVector @Composable get() = LucideIcons.All.Diff
     
-    val DockDefinition get() = LucideIcons.All.DockDefinition
-    val Dock: ImageVector @Composable get() = LucideIcons.All.Dock
-    
     val DownloadDefinition get() = LucideIcons.All.DownloadDefinition
     val Download: ImageVector @Composable get() = LucideIcons.All.Download
+    
+    val EjectDefinition get() = LucideIcons.All.EjectDefinition
+    val Eject: ImageVector @Composable get() = LucideIcons.All.Eject
     
     val FileDefinition get() = LucideIcons.All.FileDefinition
     val File: ImageVector @Composable get() = LucideIcons.All.File
@@ -129,6 +132,9 @@ object LucideIconsFiles {
     
     val FileCogDefinition get() = LucideIcons.All.FileCogDefinition
     val FileCog: ImageVector @Composable get() = LucideIcons.All.FileCog
+    
+    val FileDatabaseDefinition get() = LucideIcons.All.FileDatabaseDefinition
+    val FileDatabase: ImageVector @Composable get() = LucideIcons.All.FileDatabase
     
     val FileDiffDefinition get() = LucideIcons.All.FileDiffDefinition
     val FileDiff: ImageVector @Composable get() = LucideIcons.All.FileDiff
@@ -220,6 +226,9 @@ object LucideIconsFiles {
     val FileTextDefinition get() = LucideIcons.All.FileTextDefinition
     val FileText: ImageVector @Composable get() = LucideIcons.All.FileText
     
+    val FileTextSparklesDefinition get() = LucideIcons.All.FileTextSparklesDefinition
+    val FileTextSparkles: ImageVector @Composable get() = LucideIcons.All.FileTextSparkles
+    
     val FileTypeDefinition get() = LucideIcons.All.FileTypeDefinition
     val FileType: ImageVector @Composable get() = LucideIcons.All.FileType
     
@@ -255,6 +264,9 @@ object LucideIconsFiles {
     
     val FolderBookmarkDefinition get() = LucideIcons.All.FolderBookmarkDefinition
     val FolderBookmark: ImageVector @Composable get() = LucideIcons.All.FolderBookmark
+    
+    val FolderBoxDefinition get() = LucideIcons.All.FolderBoxDefinition
+    val FolderBox: ImageVector @Composable get() = LucideIcons.All.FolderBox
     
     val FolderCheckDefinition get() = LucideIcons.All.FolderCheckDefinition
     val FolderCheck: ImageVector @Composable get() = LucideIcons.All.FolderCheck
@@ -301,6 +313,12 @@ object LucideIconsFiles {
     val FolderMinusDefinition get() = LucideIcons.All.FolderMinusDefinition
     val FolderMinus: ImageVector @Composable get() = LucideIcons.All.FolderMinus
     
+    val FolderNetworkDefinition get() = LucideIcons.All.FolderNetworkDefinition
+    val FolderNetwork: ImageVector @Composable get() = LucideIcons.All.FolderNetwork
+    
+    val FolderOffDefinition get() = LucideIcons.All.FolderOffDefinition
+    val FolderOff: ImageVector @Composable get() = LucideIcons.All.FolderOff
+    
     val FolderOpenDefinition get() = LucideIcons.All.FolderOpenDefinition
     val FolderOpen: ImageVector @Composable get() = LucideIcons.All.FolderOpen
     
@@ -315,6 +333,9 @@ object LucideIconsFiles {
     
     val FolderPlusDefinition get() = LucideIcons.All.FolderPlusDefinition
     val FolderPlus: ImageVector @Composable get() = LucideIcons.All.FolderPlus
+    
+    val FolderPlusCornerDefinition get() = LucideIcons.All.FolderPlusCornerDefinition
+    val FolderPlusCorner: ImageVector @Composable get() = LucideIcons.All.FolderPlusCorner
     
     val FolderRootDefinition get() = LucideIcons.All.FolderRootDefinition
     val FolderRoot: ImageVector @Composable get() = LucideIcons.All.FolderRoot
@@ -337,6 +358,12 @@ object LucideIconsFiles {
     val FolderUpDefinition get() = LucideIcons.All.FolderUpDefinition
     val FolderUp: ImageVector @Composable get() = LucideIcons.All.FolderUp
     
+    val FolderUserDefinition get() = LucideIcons.All.FolderUserDefinition
+    val FolderUser: ImageVector @Composable get() = LucideIcons.All.FolderUser
+    
+    val FolderUsersDefinition get() = LucideIcons.All.FolderUsersDefinition
+    val FolderUsers: ImageVector @Composable get() = LucideIcons.All.FolderUsers
+    
     val FolderXDefinition get() = LucideIcons.All.FolderXDefinition
     val FolderX: ImageVector @Composable get() = LucideIcons.All.FolderX
     
@@ -349,8 +376,8 @@ object LucideIconsFiles {
     val GalleryVerticalEndDefinition get() = LucideIcons.All.GalleryVerticalEndDefinition
     val GalleryVerticalEnd: ImageVector @Composable get() = LucideIcons.All.GalleryVerticalEnd
     
-    val GroupDefinition get() = LucideIcons.All.GroupDefinition
-    val Group: ImageVector @Composable get() = LucideIcons.All.Group
+    val HardDriveDefinition get() = LucideIcons.All.HardDriveDefinition
+    val HardDrive: ImageVector @Composable get() = LucideIcons.All.HardDrive
     
     val HardDriveDownloadDefinition get() = LucideIcons.All.HardDriveDownloadDefinition
     val HardDriveDownload: ImageVector @Composable get() = LucideIcons.All.HardDriveDownload
@@ -358,17 +385,14 @@ object LucideIconsFiles {
     val HardDriveUploadDefinition get() = LucideIcons.All.HardDriveUploadDefinition
     val HardDriveUpload: ImageVector @Composable get() = LucideIcons.All.HardDriveUpload
     
-    val HeadphonesDefinition get() = LucideIcons.All.HeadphonesDefinition
-    val Headphones: ImageVector @Composable get() = LucideIcons.All.Headphones
-    
-    val HeadsetDefinition get() = LucideIcons.All.HeadsetDefinition
-    val Headset: ImageVector @Composable get() = LucideIcons.All.Headset
-    
     val ImageDefinition get() = LucideIcons.All.ImageDefinition
     val Image: ImageVector @Composable get() = LucideIcons.All.Image
     
     val ImageDownDefinition get() = LucideIcons.All.ImageDownDefinition
     val ImageDown: ImageVector @Composable get() = LucideIcons.All.ImageDown
+    
+    val ImageExclamationPointDefinition get() = LucideIcons.All.ImageExclamationPointDefinition
+    val ImageExclamationPoint: ImageVector @Composable get() = LucideIcons.All.ImageExclamationPoint
     
     val ImageMinusDefinition get() = LucideIcons.All.ImageMinusDefinition
     val ImageMinus: ImageVector @Composable get() = LucideIcons.All.ImageMinus
@@ -397,35 +421,41 @@ object LucideIconsFiles {
     val MessageSquareDiffDefinition get() = LucideIcons.All.MessageSquareDiffDefinition
     val MessageSquareDiff: ImageVector @Composable get() = LucideIcons.All.MessageSquareDiff
     
-    val MusicDefinition get() = LucideIcons.All.MusicDefinition
-    val Music: ImageVector @Composable get() = LucideIcons.All.Music
-    
-    val Music2Definition get() = LucideIcons.All.Music2Definition
-    val Music2: ImageVector @Composable get() = LucideIcons.All.Music2
-    
-    val Music3Definition get() = LucideIcons.All.Music3Definition
-    val Music3: ImageVector @Composable get() = LucideIcons.All.Music3
-    
-    val Music4Definition get() = LucideIcons.All.Music4Definition
-    val Music4: ImageVector @Composable get() = LucideIcons.All.Music4
-    
     val PackageDefinition get() = LucideIcons.All.PackageDefinition
     val Package: ImageVector @Composable get() = LucideIcons.All.Package
     
     val Package2Definition get() = LucideIcons.All.Package2Definition
     val Package2: ImageVector @Composable get() = LucideIcons.All.Package2
     
+    val PackageArrowBendUpLeftDefinition get() = LucideIcons.All.PackageArrowBendUpLeftDefinition
+    val PackageArrowBendUpLeft: ImageVector @Composable get() = LucideIcons.All.PackageArrowBendUpLeft
+    
+    val PackageCheckDefinition get() = LucideIcons.All.PackageCheckDefinition
+    val PackageCheck: ImageVector @Composable get() = LucideIcons.All.PackageCheck
+    
+    val PackageMinusDefinition get() = LucideIcons.All.PackageMinusDefinition
+    val PackageMinus: ImageVector @Composable get() = LucideIcons.All.PackageMinus
+    
     val PackageOpenDefinition get() = LucideIcons.All.PackageOpenDefinition
     val PackageOpen: ImageVector @Composable get() = LucideIcons.All.PackageOpen
+    
+    val PackagePenDefinition get() = LucideIcons.All.PackagePenDefinition
+    val PackagePen: ImageVector @Composable get() = LucideIcons.All.PackagePen
+    
+    val PackagePlusDefinition get() = LucideIcons.All.PackagePlusDefinition
+    val PackagePlus: ImageVector @Composable get() = LucideIcons.All.PackagePlus
+    
+    val PackageQuestionMarkDefinition get() = LucideIcons.All.PackageQuestionMarkDefinition
+    val PackageQuestionMark: ImageVector @Composable get() = LucideIcons.All.PackageQuestionMark
     
     val PackageSearchDefinition get() = LucideIcons.All.PackageSearchDefinition
     val PackageSearch: ImageVector @Composable get() = LucideIcons.All.PackageSearch
     
+    val PackageXDefinition get() = LucideIcons.All.PackageXDefinition
+    val PackageX: ImageVector @Composable get() = LucideIcons.All.PackageX
+    
     val PaperclipDefinition get() = LucideIcons.All.PaperclipDefinition
     val Paperclip: ImageVector @Composable get() = LucideIcons.All.Paperclip
-    
-    val ParenthesesDefinition get() = LucideIcons.All.ParenthesesDefinition
-    val Parentheses: ImageVector @Composable get() = LucideIcons.All.Parentheses
     
     val SaveDefinition get() = LucideIcons.All.SaveDefinition
     val Save: ImageVector @Composable get() = LucideIcons.All.Save
@@ -433,14 +463,32 @@ object LucideIconsFiles {
     val SaveAllDefinition get() = LucideIcons.All.SaveAllDefinition
     val SaveAll: ImageVector @Composable get() = LucideIcons.All.SaveAll
     
+    val SaveCheckDefinition get() = LucideIcons.All.SaveCheckDefinition
+    val SaveCheck: ImageVector @Composable get() = LucideIcons.All.SaveCheck
+    
     val SaveOffDefinition get() = LucideIcons.All.SaveOffDefinition
     val SaveOff: ImageVector @Composable get() = LucideIcons.All.SaveOff
+    
+    val SavePenDefinition get() = LucideIcons.All.SavePenDefinition
+    val SavePen: ImageVector @Composable get() = LucideIcons.All.SavePen
+    
+    val SavePlusDefinition get() = LucideIcons.All.SavePlusDefinition
+    val SavePlus: ImageVector @Composable get() = LucideIcons.All.SavePlus
+    
+    val ServerNasDefinition get() = LucideIcons.All.ServerNasDefinition
+    val ServerNas: ImageVector @Composable get() = LucideIcons.All.ServerNas
     
     val SheetDefinition get() = LucideIcons.All.SheetDefinition
     val Sheet: ImageVector @Composable get() = LucideIcons.All.Sheet
     
     val ShredderDefinition get() = LucideIcons.All.ShredderDefinition
     val Shredder: ImageVector @Composable get() = LucideIcons.All.Shredder
+    
+    val SquareArrowDownEnterDefinition get() = LucideIcons.All.SquareArrowDownEnterDefinition
+    val SquareArrowDownEnter: ImageVector @Composable get() = LucideIcons.All.SquareArrowDownEnter
+    
+    val SquareArrowUpExitDefinition get() = LucideIcons.All.SquareArrowUpExitDefinition
+    val SquareArrowUpExit: ImageVector @Composable get() = LucideIcons.All.SquareArrowUpExit
     
     val SquareBottomDashedScissorsDefinition get() = LucideIcons.All.SquareBottomDashedScissorsDefinition
     val SquareBottomDashedScissors: ImageVector @Composable get() = LucideIcons.All.SquareBottomDashedScissors
@@ -472,6 +520,9 @@ object LucideIconsFiles {
     val TableColumnsSplitDefinition get() = LucideIcons.All.TableColumnsSplitDefinition
     val TableColumnsSplit: ImageVector @Composable get() = LucideIcons.All.TableColumnsSplit
     
+    val TableDictionaryDefinition get() = LucideIcons.All.TableDictionaryDefinition
+    val TableDictionary: ImageVector @Composable get() = LucideIcons.All.TableDictionary
+    
     val TablePropertiesDefinition get() = LucideIcons.All.TablePropertiesDefinition
     val TableProperties: ImageVector @Composable get() = LucideIcons.All.TableProperties
     
@@ -481,8 +532,14 @@ object LucideIconsFiles {
     val TrashDefinition get() = LucideIcons.All.TrashDefinition
     val Trash: ImageVector @Composable get() = LucideIcons.All.Trash
     
-    val Trash2Definition get() = LucideIcons.All.Trash2Definition
-    val Trash2: ImageVector @Composable get() = LucideIcons.All.Trash2
+    val TrashLeafDefinition get() = LucideIcons.All.TrashLeafDefinition
+    val TrashLeaf: ImageVector @Composable get() = LucideIcons.All.TrashLeaf
+    
+    val TrashOffDefinition get() = LucideIcons.All.TrashOffDefinition
+    val TrashOff: ImageVector @Composable get() = LucideIcons.All.TrashOff
+    
+    val TrashRotateCcwDefinition get() = LucideIcons.All.TrashRotateCcwDefinition
+    val TrashRotateCcw: ImageVector @Composable get() = LucideIcons.All.TrashRotateCcw
     
     val UngroupDefinition get() = LucideIcons.All.UngroupDefinition
     val Ungroup: ImageVector @Composable get() = LucideIcons.All.Ungroup
@@ -492,8 +549,5 @@ object LucideIconsFiles {
     
     val VideotapeDefinition get() = LucideIcons.All.VideotapeDefinition
     val Videotape: ImageVector @Composable get() = LucideIcons.All.Videotape
-    
-    val WifiCogDefinition get() = LucideIcons.All.WifiCogDefinition
-    val WifiCog: ImageVector @Composable get() = LucideIcons.All.WifiCog
     
 }

@@ -25,6 +25,9 @@ object LucideIconsCharts {
     val ChartBarStackedDefinition get() = LucideIcons.All.ChartBarStackedDefinition
     val ChartBarStacked: ImageVector @Composable get() = LucideIcons.All.ChartBarStacked
     
+    val ChartBellCurveDefinition get() = LucideIcons.All.ChartBellCurveDefinition
+    val ChartBellCurve: ImageVector @Composable get() = LucideIcons.All.ChartBellCurve
+    
     val ChartCandlestickDefinition get() = LucideIcons.All.ChartCandlestickDefinition
     val ChartCandlestick: ImageVector @Composable get() = LucideIcons.All.ChartCandlestick
     
@@ -70,14 +73,53 @@ object LucideIconsCharts {
     val ChartPieDefinition get() = LucideIcons.All.ChartPieDefinition
     val ChartPie: ImageVector @Composable get() = LucideIcons.All.ChartPie
     
+    val ChartQuadrantDefinition get() = LucideIcons.All.ChartQuadrantDefinition
+    val ChartQuadrant: ImageVector @Composable get() = LucideIcons.All.ChartQuadrant
+    
+    val ChartRadarDefinition get() = LucideIcons.All.ChartRadarDefinition
+    val ChartRadar: ImageVector @Composable get() = LucideIcons.All.ChartRadar
+    
     val ChartScatterDefinition get() = LucideIcons.All.ChartScatterDefinition
     val ChartScatter: ImageVector @Composable get() = LucideIcons.All.ChartScatter
     
     val ChartSplineDefinition get() = LucideIcons.All.ChartSplineDefinition
     val ChartSpline: ImageVector @Composable get() = LucideIcons.All.ChartSpline
     
+    val DiagramFlowHorizontalDefinition get() = LucideIcons.All.DiagramFlowHorizontalDefinition
+    val DiagramFlowHorizontal: ImageVector @Composable get() = LucideIcons.All.DiagramFlowHorizontal
+    
+    val DiagramFlowVerticalDefinition get() = LucideIcons.All.DiagramFlowVerticalDefinition
+    val DiagramFlowVertical: ImageVector @Composable get() = LucideIcons.All.DiagramFlowVertical
+    
+    val DiagramSankeyDefinition get() = LucideIcons.All.DiagramSankeyDefinition
+    val DiagramSankey: ImageVector @Composable get() = LucideIcons.All.DiagramSankey
+    
+    val FileChartColumnDefinition get() = LucideIcons.All.FileChartColumnDefinition
+    val FileChartColumn: ImageVector @Composable get() = LucideIcons.All.FileChartColumn
+    
+    val FileChartColumnIncreasingDefinition get() = LucideIcons.All.FileChartColumnIncreasingDefinition
+    val FileChartColumnIncreasing: ImageVector @Composable get() = LucideIcons.All.FileChartColumnIncreasing
+    
+    val FileChartLineDefinition get() = LucideIcons.All.FileChartLineDefinition
+    val FileChartLine: ImageVector @Composable get() = LucideIcons.All.FileChartLine
+    
+    val FileChartPieDefinition get() = LucideIcons.All.FileChartPieDefinition
+    val FileChartPie: ImageVector @Composable get() = LucideIcons.All.FileChartPie
+    
     val FolderKanbanDefinition get() = LucideIcons.All.FolderKanbanDefinition
     val FolderKanban: ImageVector @Composable get() = LucideIcons.All.FolderKanban
+    
+    val GaugeDefinition get() = LucideIcons.All.GaugeDefinition
+    val Gauge: ImageVector @Composable get() = LucideIcons.All.Gauge
+    
+    val GraphPathDefinition get() = LucideIcons.All.GraphPathDefinition
+    val GraphPath: ImageVector @Composable get() = LucideIcons.All.GraphPath
+    
+    val GraphRingDefinition get() = LucideIcons.All.GraphRingDefinition
+    val GraphRing: ImageVector @Composable get() = LucideIcons.All.GraphRing
+    
+    val GraphStarDefinition get() = LucideIcons.All.GraphStarDefinition
+    val GraphStar: ImageVector @Composable get() = LucideIcons.All.GraphStar
     
     val KanbanDefinition get() = LucideIcons.All.KanbanDefinition
     val Kanban: ImageVector @Composable get() = LucideIcons.All.Kanban
@@ -90,6 +132,9 @@ object LucideIconsCharts {
     
     val SquareKanbanDefinition get() = LucideIcons.All.SquareKanbanDefinition
     val SquareKanban: ImageVector @Composable get() = LucideIcons.All.SquareKanban
+    
+    val SquareKanbanPlusDefinition get() = LucideIcons.All.SquareKanbanPlusDefinition
+    val SquareKanbanPlus: ImageVector @Composable get() = LucideIcons.All.SquareKanbanPlus
     
     val TrendingDownDefinition get() = LucideIcons.All.TrendingDownDefinition
     val TrendingDown: ImageVector @Composable get() = LucideIcons.All.TrendingDown

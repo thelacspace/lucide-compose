@@ -16,6 +16,12 @@ object LucideIconsHome {
     val ArmchairDefinition get() = LucideIcons.All.ArmchairDefinition
     val Armchair: ImageVector @Composable get() = LucideIcons.All.Armchair
     
+    val BalconyDefinition get() = LucideIcons.All.BalconyDefinition
+    val Balcony: ImageVector @Composable get() = LucideIcons.All.Balcony
+    
+    val BathDefinition get() = LucideIcons.All.BathDefinition
+    val Bath: ImageVector @Composable get() = LucideIcons.All.Bath
+    
     val BedDefinition get() = LucideIcons.All.BedDefinition
     val Bed: ImageVector @Composable get() = LucideIcons.All.Bed
     
@@ -43,23 +49,38 @@ object LucideIconsHome {
     val BrickWallDefinition get() = LucideIcons.All.BrickWallDefinition
     val BrickWall: ImageVector @Composable get() = LucideIcons.All.BrickWall
     
-    val BrickWallFireDefinition get() = LucideIcons.All.BrickWallFireDefinition
-    val BrickWallFire: ImageVector @Composable get() = LucideIcons.All.BrickWallFire
+    val BroomDefinition get() = LucideIcons.All.BroomDefinition
+    val Broom: ImageVector @Composable get() = LucideIcons.All.Broom
     
-    val BrickWallShieldDefinition get() = LucideIcons.All.BrickWallShieldDefinition
-    val BrickWallShield: ImageVector @Composable get() = LucideIcons.All.BrickWallShield
+    val BroomSparklesDefinition get() = LucideIcons.All.BroomSparklesDefinition
+    val BroomSparkles: ImageVector @Composable get() = LucideIcons.All.BroomSparkles
     
     val BrushCleaningDefinition get() = LucideIcons.All.BrushCleaningDefinition
     val BrushCleaning: ImageVector @Composable get() = LucideIcons.All.BrushCleaning
     
+    val BubblesDefinition get() = LucideIcons.All.BubblesDefinition
+    val Bubbles: ImageVector @Composable get() = LucideIcons.All.Bubbles
+    
+    val ClothesIronDefinition get() = LucideIcons.All.ClothesIronDefinition
+    val ClothesIron: ImageVector @Composable get() = LucideIcons.All.ClothesIron
+    
     val CookingPotDefinition get() = LucideIcons.All.CookingPotDefinition
     val CookingPot: ImageVector @Composable get() = LucideIcons.All.CookingPot
+    
+    val DoghouseDefinition get() = LucideIcons.All.DoghouseDefinition
+    val Doghouse: ImageVector @Composable get() = LucideIcons.All.Doghouse
     
     val DoorClosedDefinition get() = LucideIcons.All.DoorClosedDefinition
     val DoorClosed: ImageVector @Composable get() = LucideIcons.All.DoorClosed
     
+    val DoorClosedCogDefinition get() = LucideIcons.All.DoorClosedCogDefinition
+    val DoorClosedCog: ImageVector @Composable get() = LucideIcons.All.DoorClosedCog
+    
     val DoorClosedLockedDefinition get() = LucideIcons.All.DoorClosedLockedDefinition
     val DoorClosedLocked: ImageVector @Composable get() = LucideIcons.All.DoorClosedLocked
+    
+    val DoorClosedPackageDefinition get() = LucideIcons.All.DoorClosedPackageDefinition
+    val DoorClosedPackage: ImageVector @Composable get() = LucideIcons.All.DoorClosedPackage
     
     val DoorOpenDefinition get() = LucideIcons.All.DoorOpenDefinition
     val DoorOpen: ImageVector @Composable get() = LucideIcons.All.DoorOpen
@@ -67,8 +88,14 @@ object LucideIconsHome {
     val DrillDefinition get() = LucideIcons.All.DrillDefinition
     val Drill: ImageVector @Composable get() = LucideIcons.All.Drill
     
+    val ElevatorDefinition get() = LucideIcons.All.ElevatorDefinition
+    val Elevator: ImageVector @Composable get() = LucideIcons.All.Elevator
+    
     val FanDefinition get() = LucideIcons.All.FanDefinition
     val Fan: ImageVector @Composable get() = LucideIcons.All.Fan
+    
+    val FaucetDefinition get() = LucideIcons.All.FaucetDefinition
+    val Faucet: ImageVector @Composable get() = LucideIcons.All.Faucet
     
     val FenceDefinition get() = LucideIcons.All.FenceDefinition
     val Fence: ImageVector @Composable get() = LucideIcons.All.Fence
@@ -85,14 +112,29 @@ object LucideIconsHome {
     val HouseDefinition get() = LucideIcons.All.HouseDefinition
     val House: ImageVector @Composable get() = LucideIcons.All.House
     
+    val HouseArrowLeftDefinition get() = LucideIcons.All.HouseArrowLeftDefinition
+    val HouseArrowLeft: ImageVector @Composable get() = LucideIcons.All.HouseArrowLeft
+    
+    val HouseArrowRightDefinition get() = LucideIcons.All.HouseArrowRightDefinition
+    val HouseArrowRight: ImageVector @Composable get() = LucideIcons.All.HouseArrowRight
+    
+    val HouseCogDefinition get() = LucideIcons.All.HouseCogDefinition
+    val HouseCog: ImageVector @Composable get() = LucideIcons.All.HouseCog
+    
     val HouseHeartDefinition get() = LucideIcons.All.HouseHeartDefinition
     val HouseHeart: ImageVector @Composable get() = LucideIcons.All.HouseHeart
     
     val HousePlugDefinition get() = LucideIcons.All.HousePlugDefinition
     val HousePlug: ImageVector @Composable get() = LucideIcons.All.HousePlug
     
+    val HousePlusCenterDefinition get() = LucideIcons.All.HousePlusCenterDefinition
+    val HousePlusCenter: ImageVector @Composable get() = LucideIcons.All.HousePlusCenter
+    
     val HouseWifiDefinition get() = LucideIcons.All.HouseWifiDefinition
     val HouseWifi: ImageVector @Composable get() = LucideIcons.All.HouseWifi
+    
+    val HousesDefinition get() = LucideIcons.All.HousesDefinition
+    val Houses: ImageVector @Composable get() = LucideIcons.All.Houses
     
     val LampDefinition get() = LucideIcons.All.LampDefinition
     val Lamp: ImageVector @Composable get() = LucideIcons.All.Lamp
@@ -112,6 +154,12 @@ object LucideIconsHome {
     val LampWallUpDefinition get() = LucideIcons.All.LampWallUpDefinition
     val LampWallUp: ImageVector @Composable get() = LucideIcons.All.LampWallUp
     
+    val LightbulbDefinition get() = LucideIcons.All.LightbulbDefinition
+    val Lightbulb: ImageVector @Composable get() = LucideIcons.All.Lightbulb
+    
+    val LightbulbOffDefinition get() = LucideIcons.All.LightbulbOffDefinition
+    val LightbulbOff: ImageVector @Composable get() = LucideIcons.All.LightbulbOff
+    
     val MicrowaveDefinition get() = LucideIcons.All.MicrowaveDefinition
     val Microwave: ImageVector @Composable get() = LucideIcons.All.Microwave
     
@@ -120,6 +168,12 @@ object LucideIconsHome {
     
     val MirrorRoundDefinition get() = LucideIcons.All.MirrorRoundDefinition
     val MirrorRound: ImageVector @Composable get() = LucideIcons.All.MirrorRound
+    
+    val MopDefinition get() = LucideIcons.All.MopDefinition
+    val Mop: ImageVector @Composable get() = LucideIcons.All.Mop
+    
+    val MopSparklesDefinition get() = LucideIcons.All.MopSparklesDefinition
+    val MopSparkles: ImageVector @Composable get() = LucideIcons.All.MopSparkles
     
     val PaintRollerDefinition get() = LucideIcons.All.PaintRollerDefinition
     val PaintRoller: ImageVector @Composable get() = LucideIcons.All.PaintRoller
@@ -130,23 +184,26 @@ object LucideIconsHome {
     val PaintbrushVerticalDefinition get() = LucideIcons.All.PaintbrushVerticalDefinition
     val PaintbrushVertical: ImageVector @Composable get() = LucideIcons.All.PaintbrushVertical
     
+    val PlantPotDefinition get() = LucideIcons.All.PlantPotDefinition
+    val PlantPot: ImageVector @Composable get() = LucideIcons.All.PlantPot
+    
     val RefrigeratorDefinition get() = LucideIcons.All.RefrigeratorDefinition
     val Refrigerator: ImageVector @Composable get() = LucideIcons.All.Refrigerator
+    
+    val RobotVacuumDefinition get() = LucideIcons.All.RobotVacuumDefinition
+    val RobotVacuum: ImageVector @Composable get() = LucideIcons.All.RobotVacuum
     
     val RockingChairDefinition get() = LucideIcons.All.RockingChairDefinition
     val RockingChair: ImageVector @Composable get() = LucideIcons.All.RockingChair
     
-    val RoseDefinition get() = LucideIcons.All.RoseDefinition
-    val Rose: ImageVector @Composable get() = LucideIcons.All.Rose
-    
     val RouterDefinition get() = LucideIcons.All.RouterDefinition
     val Router: ImageVector @Composable get() = LucideIcons.All.Router
     
-    val ShellDefinition get() = LucideIcons.All.ShellDefinition
-    val Shell: ImageVector @Composable get() = LucideIcons.All.Shell
-    
     val ShelvingUnitDefinition get() = LucideIcons.All.ShelvingUnitDefinition
     val ShelvingUnit: ImageVector @Composable get() = LucideIcons.All.ShelvingUnit
+    
+    val ShieldHouseDefinition get() = LucideIcons.All.ShieldHouseDefinition
+    val ShieldHouse: ImageVector @Composable get() = LucideIcons.All.ShieldHouse
     
     val ShowerHeadDefinition get() = LucideIcons.All.ShowerHeadDefinition
     val ShowerHead: ImageVector @Composable get() = LucideIcons.All.ShowerHead
@@ -160,9 +217,6 @@ object LucideIconsHome {
     val SolarPanelDefinition get() = LucideIcons.All.SolarPanelDefinition
     val SolarPanel: ImageVector @Composable get() = LucideIcons.All.SolarPanel
     
-    val SwatchBookDefinition get() = LucideIcons.All.SwatchBookDefinition
-    val SwatchBook: ImageVector @Composable get() = LucideIcons.All.SwatchBook
-    
     val ToiletDefinition get() = LucideIcons.All.ToiletDefinition
     val Toilet: ImageVector @Composable get() = LucideIcons.All.Toilet
     
@@ -172,20 +226,44 @@ object LucideIconsHome {
     val ToolboxDefinition get() = LucideIcons.All.ToolboxDefinition
     val Toolbox: ImageVector @Composable get() = LucideIcons.All.Toolbox
     
+    val ToothbrushDefinition get() = LucideIcons.All.ToothbrushDefinition
+    val Toothbrush: ImageVector @Composable get() = LucideIcons.All.Toothbrush
+    
+    val ToothbrushSparklesDefinition get() = LucideIcons.All.ToothbrushSparklesDefinition
+    val ToothbrushSparkles: ImageVector @Composable get() = LucideIcons.All.ToothbrushSparkles
+    
     val TowelRackDefinition get() = LucideIcons.All.TowelRackDefinition
     val TowelRack: ImageVector @Composable get() = LucideIcons.All.TowelRack
     
+    val TubeLotionDefinition get() = LucideIcons.All.TubeLotionDefinition
+    val TubeLotion: ImageVector @Composable get() = LucideIcons.All.TubeLotion
+    
     val TurntableDefinition get() = LucideIcons.All.TurntableDefinition
     val Turntable: ImageVector @Composable get() = LucideIcons.All.Turntable
-    
-    val UsbDefinition get() = LucideIcons.All.UsbDefinition
-    val Usb: ImageVector @Composable get() = LucideIcons.All.Usb
     
     val UtilityPoleDefinition get() = LucideIcons.All.UtilityPoleDefinition
     val UtilityPole: ImageVector @Composable get() = LucideIcons.All.UtilityPole
     
     val VaultDefinition get() = LucideIcons.All.VaultDefinition
     val Vault: ImageVector @Composable get() = LucideIcons.All.Vault
+    
+    val WardrobeDefinition get() = LucideIcons.All.WardrobeDefinition
+    val Wardrobe: ImageVector @Composable get() = LucideIcons.All.Wardrobe
+    
+    val WarehouseArrowDownDefinition get() = LucideIcons.All.WarehouseArrowDownDefinition
+    val WarehouseArrowDown: ImageVector @Composable get() = LucideIcons.All.WarehouseArrowDown
+    
+    val WarehouseArrowUpDefinition get() = LucideIcons.All.WarehouseArrowUpDefinition
+    val WarehouseArrowUp: ImageVector @Composable get() = LucideIcons.All.WarehouseArrowUp
+    
+    val WarehouseLockDefinition get() = LucideIcons.All.WarehouseLockDefinition
+    val WarehouseLock: ImageVector @Composable get() = LucideIcons.All.WarehouseLock
+    
+    val WarehouseOpenedDefinition get() = LucideIcons.All.WarehouseOpenedDefinition
+    val WarehouseOpened: ImageVector @Composable get() = LucideIcons.All.WarehouseOpened
+    
+    val WarehousePlugDefinition get() = LucideIcons.All.WarehousePlugDefinition
+    val WarehousePlug: ImageVector @Composable get() = LucideIcons.All.WarehousePlug
     
     val WashingMachineDefinition get() = LucideIcons.All.WashingMachineDefinition
     val WashingMachine: ImageVector @Composable get() = LucideIcons.All.WashingMachine

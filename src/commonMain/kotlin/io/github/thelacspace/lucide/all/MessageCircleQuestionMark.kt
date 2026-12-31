@@ -18,9 +18,9 @@ private val _ActivityDefinition = LucideIconDefinition("MessageCircleQuestionMar
                 arcToRelative(10f, 10f, 0f, true, false, -4.777f, -4.719f)
             }
             lucidePath(strokeWidth) {
-                moveTo(9.09f, 9f)
-                arcToRelative(3f, 3f, 0f, false, true, 5.83f, 1f)
-                curveToRelative(0f, 2f, -3f, 3f, -3f, 3f)
+                moveTo(9f, 9.5f)
+                arcToRelative(3f, 2.5f, 0f, false, true, 6f, 0f)
+                curveToRelative(0f, 2f, -2f, 2f, -3f, 3.5f)
             }
             lucidePath(strokeWidth) {
                 moveTo(12f, 17f)

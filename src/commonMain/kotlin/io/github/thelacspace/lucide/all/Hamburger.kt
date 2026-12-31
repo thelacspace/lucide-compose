@@ -29,7 +29,6 @@ private val _ActivityDefinition = LucideIconDefinition("Hamburger") { strokeWidt
                 horizontalLineToRelative(12f)
                 arcToRelative(3f, 3f, 0f, false, false, 3f, -3f)
                 arcToRelative(2f, 2f, 0f, false, false, -2f, -2f)
-                quadToRelative(0f, 0f, 0f, 0f)
             }
             lucidePath(strokeWidth) {
                 moveToRelative(6.67f, 12f)

@@ -16,13 +16,13 @@ private val _ActivityDefinition = LucideIconDefinition("ToggleRight") { strokeWi
             lucidePath(strokeWidth) {
                 moveTo(9.0f, 5.0f)
                 horizontalLineToRelative(6.0f)
-                arcToRelative(7.0f, 0.0f, 0f, false, true, 7.0f, 0.0f)
-                verticalLineToRelative(14.0f)
-                arcToRelative(7.0f, 0.0f, 0f, false, true, -7.0f, 0.0f)
+                arcToRelative(7.0f, 7.0f, 0f, false, true, 7.0f, 7.0f)
+                verticalLineToRelative(0.0f)
+                arcToRelative(7.0f, 7.0f, 0f, false, true, -7.0f, 7.0f)
                 horizontalLineToRelative(-6.0f)
-                arcToRelative(7.0f, 0.0f, 0f, false, true, -7.0f, -0.0f)
-                verticalLineToRelative(-14.0f)
-                arcToRelative(7.0f, 0.0f, 0f, false, true, 7.0f, -0.0f)
+                arcToRelative(7.0f, 7.0f, 0f, false, true, -7.0f, -7.0f)
+                verticalLineToRelative(-0.0f)
+                arcToRelative(7.0f, 7.0f, 0f, false, true, 7.0f, -7.0f)
                 close()
             }
 }

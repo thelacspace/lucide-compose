@@ -28,8 +28,8 @@ private val _ActivityDefinition = LucideIconDefinition("Drama") { strokeWidth ->
                 moveTo(22f, 5f)
                 curveToRelative(0f, 9f, -4f, 12f, -6f, 12f)
                 reflectiveCurveToRelative(-6f, -3f, -6f, -12f)
-                curveToRelative(0f, -2f, 2f, -3f, 6f, -3f)
-                reflectiveCurveToRelative(6f, 1f, 6f, 3f)
+                quadToRelative(0f, -3f, 6f, -3f)
+                curveToRelative(6f, 0f, 6f, 1f, 6f, 3f)
             }
             lucidePath(strokeWidth) {
                 moveTo(17.4f, 9.9f)

@@ -79,6 +79,24 @@ object LucideIconsLayout {
     val AppWindowMacDefinition get() = LucideIcons.All.AppWindowMacDefinition
     val AppWindowMac: ImageVector @Composable get() = LucideIcons.All.AppWindowMac
     
+    val AppWindowMacMinusDefinition get() = LucideIcons.All.AppWindowMacMinusDefinition
+    val AppWindowMacMinus: ImageVector @Composable get() = LucideIcons.All.AppWindowMacMinus
+    
+    val AppWindowMacPlusDefinition get() = LucideIcons.All.AppWindowMacPlusDefinition
+    val AppWindowMacPlus: ImageVector @Composable get() = LucideIcons.All.AppWindowMacPlus
+    
+    val AppWindowMacXDefinition get() = LucideIcons.All.AppWindowMacXDefinition
+    val AppWindowMacX: ImageVector @Composable get() = LucideIcons.All.AppWindowMacX
+    
+    val AppWindowMinusDefinition get() = LucideIcons.All.AppWindowMinusDefinition
+    val AppWindowMinus: ImageVector @Composable get() = LucideIcons.All.AppWindowMinus
+    
+    val AppWindowPlusDefinition get() = LucideIcons.All.AppWindowPlusDefinition
+    val AppWindowPlus: ImageVector @Composable get() = LucideIcons.All.AppWindowPlus
+    
+    val AppWindowXDefinition get() = LucideIcons.All.AppWindowXDefinition
+    val AppWindowX: ImageVector @Composable get() = LucideIcons.All.AppWindowX
+    
     val ArrowDown01Definition get() = LucideIcons.All.ArrowDown01Definition
     val ArrowDown01: ImageVector @Composable get() = LucideIcons.All.ArrowDown01
     
@@ -115,6 +133,30 @@ object LucideIconsLayout {
     val ArrowUpZADefinition get() = LucideIcons.All.ArrowUpZADefinition
     val ArrowUpZA: ImageVector @Composable get() = LucideIcons.All.ArrowUpZA
     
+    val ArrowsFromAxisDashedHorizontalDefinition get() = LucideIcons.All.ArrowsFromAxisDashedHorizontalDefinition
+    val ArrowsFromAxisDashedHorizontal: ImageVector @Composable get() = LucideIcons.All.ArrowsFromAxisDashedHorizontal
+    
+    val ArrowsFromAxisDashedVerticalDefinition get() = LucideIcons.All.ArrowsFromAxisDashedVerticalDefinition
+    val ArrowsFromAxisDashedVertical: ImageVector @Composable get() = LucideIcons.All.ArrowsFromAxisDashedVertical
+    
+    val ArrowsFromAxisHorizontalDefinition get() = LucideIcons.All.ArrowsFromAxisHorizontalDefinition
+    val ArrowsFromAxisHorizontal: ImageVector @Composable get() = LucideIcons.All.ArrowsFromAxisHorizontal
+    
+    val ArrowsFromAxisVerticalDefinition get() = LucideIcons.All.ArrowsFromAxisVerticalDefinition
+    val ArrowsFromAxisVertical: ImageVector @Composable get() = LucideIcons.All.ArrowsFromAxisVertical
+    
+    val ArrowsToAxisDashedHorizontalDefinition get() = LucideIcons.All.ArrowsToAxisDashedHorizontalDefinition
+    val ArrowsToAxisDashedHorizontal: ImageVector @Composable get() = LucideIcons.All.ArrowsToAxisDashedHorizontal
+    
+    val ArrowsToAxisDashedVerticalDefinition get() = LucideIcons.All.ArrowsToAxisDashedVerticalDefinition
+    val ArrowsToAxisDashedVertical: ImageVector @Composable get() = LucideIcons.All.ArrowsToAxisDashedVertical
+    
+    val ArrowsToAxisHorizontalDefinition get() = LucideIcons.All.ArrowsToAxisHorizontalDefinition
+    val ArrowsToAxisHorizontal: ImageVector @Composable get() = LucideIcons.All.ArrowsToAxisHorizontal
+    
+    val ArrowsToAxisVerticalDefinition get() = LucideIcons.All.ArrowsToAxisVerticalDefinition
+    val ArrowsToAxisVertical: ImageVector @Composable get() = LucideIcons.All.ArrowsToAxisVertical
+    
     val BetweenHorizontalEndDefinition get() = LucideIcons.All.BetweenHorizontalEndDefinition
     val BetweenHorizontalEnd: ImageVector @Composable get() = LucideIcons.All.BetweenHorizontalEnd
     
@@ -133,11 +175,44 @@ object LucideIconsLayout {
     val BringToFrontDefinition get() = LucideIcons.All.BringToFrontDefinition
     val BringToFront: ImageVector @Composable get() = LucideIcons.All.BringToFront
     
+    val ChevronsFromAxisDashedHorizontalDefinition get() = LucideIcons.All.ChevronsFromAxisDashedHorizontalDefinition
+    val ChevronsFromAxisDashedHorizontal: ImageVector @Composable get() = LucideIcons.All.ChevronsFromAxisDashedHorizontal
+    
+    val ChevronsFromAxisDashedVerticalDefinition get() = LucideIcons.All.ChevronsFromAxisDashedVerticalDefinition
+    val ChevronsFromAxisDashedVertical: ImageVector @Composable get() = LucideIcons.All.ChevronsFromAxisDashedVertical
+    
+    val ChevronsFromAxisHorizontalDefinition get() = LucideIcons.All.ChevronsFromAxisHorizontalDefinition
+    val ChevronsFromAxisHorizontal: ImageVector @Composable get() = LucideIcons.All.ChevronsFromAxisHorizontal
+    
+    val ChevronsFromAxisVerticalDefinition get() = LucideIcons.All.ChevronsFromAxisVerticalDefinition
+    val ChevronsFromAxisVertical: ImageVector @Composable get() = LucideIcons.All.ChevronsFromAxisVertical
+    
+    val ChevronsToAxisDashedHorizontalDefinition get() = LucideIcons.All.ChevronsToAxisDashedHorizontalDefinition
+    val ChevronsToAxisDashedHorizontal: ImageVector @Composable get() = LucideIcons.All.ChevronsToAxisDashedHorizontal
+    
+    val ChevronsToAxisDashedVerticalDefinition get() = LucideIcons.All.ChevronsToAxisDashedVerticalDefinition
+    val ChevronsToAxisDashedVertical: ImageVector @Composable get() = LucideIcons.All.ChevronsToAxisDashedVertical
+    
+    val ChevronsToAxisHorizontalDefinition get() = LucideIcons.All.ChevronsToAxisHorizontalDefinition
+    val ChevronsToAxisHorizontal: ImageVector @Composable get() = LucideIcons.All.ChevronsToAxisHorizontal
+    
+    val ChevronsToAxisVerticalDefinition get() = LucideIcons.All.ChevronsToAxisVerticalDefinition
+    val ChevronsToAxisVertical: ImageVector @Composable get() = LucideIcons.All.ChevronsToAxisVertical
+    
     val CircleEllipsisDefinition get() = LucideIcons.All.CircleEllipsisDefinition
     val CircleEllipsis: ImageVector @Composable get() = LucideIcons.All.CircleEllipsis
     
+    val CircleListDefinition get() = LucideIcons.All.CircleListDefinition
+    val CircleList: ImageVector @Composable get() = LucideIcons.All.CircleList
+    
     val Columns2Definition get() = LucideIcons.All.Columns2Definition
     val Columns2: ImageVector @Composable get() = LucideIcons.All.Columns2
+    
+    val Columns2PlusLeftDefinition get() = LucideIcons.All.Columns2PlusLeftDefinition
+    val Columns2PlusLeft: ImageVector @Composable get() = LucideIcons.All.Columns2PlusLeft
+    
+    val Columns2PlusRightDefinition get() = LucideIcons.All.Columns2PlusRightDefinition
+    val Columns2PlusRight: ImageVector @Composable get() = LucideIcons.All.Columns2PlusRight
     
     val Columns3Definition get() = LucideIcons.All.Columns3Definition
     val Columns3: ImageVector @Composable get() = LucideIcons.All.Columns3
@@ -157,11 +232,8 @@ object LucideIconsLayout {
     val EllipsisVerticalDefinition get() = LucideIcons.All.EllipsisVerticalDefinition
     val EllipsisVertical: ImageVector @Composable get() = LucideIcons.All.EllipsisVertical
     
-    val FoldHorizontalDefinition get() = LucideIcons.All.FoldHorizontalDefinition
-    val FoldHorizontal: ImageVector @Composable get() = LucideIcons.All.FoldHorizontal
-    
-    val FoldVerticalDefinition get() = LucideIcons.All.FoldVerticalDefinition
-    val FoldVertical: ImageVector @Composable get() = LucideIcons.All.FoldVertical
+    val ExpandDefinition get() = LucideIcons.All.ExpandDefinition
+    val Expand: ImageVector @Composable get() = LucideIcons.All.Expand
     
     val FullscreenDefinition get() = LucideIcons.All.FullscreenDefinition
     val Fullscreen: ImageVector @Composable get() = LucideIcons.All.Fullscreen
@@ -190,6 +262,12 @@ object LucideIconsLayout {
     val GalleryVerticalEndDefinition get() = LucideIcons.All.GalleryVerticalEndDefinition
     val GalleryVerticalEnd: ImageVector @Composable get() = LucideIcons.All.GalleryVerticalEnd
     
+    val GapHorizontalDefinition get() = LucideIcons.All.GapHorizontalDefinition
+    val GapHorizontal: ImageVector @Composable get() = LucideIcons.All.GapHorizontal
+    
+    val GapVerticalDefinition get() = LucideIcons.All.GapVerticalDefinition
+    val GapVertical: ImageVector @Composable get() = LucideIcons.All.GapVertical
+    
     val Grid2x2Definition get() = LucideIcons.All.Grid2x2Definition
     val Grid2x2: ImageVector @Composable get() = LucideIcons.All.Grid2x2
     
@@ -208,6 +286,18 @@ object LucideIconsLayout {
     val Grid3x3Definition get() = LucideIcons.All.Grid3x3Definition
     val Grid3x3: ImageVector @Composable get() = LucideIcons.All.Grid3x3
     
+    val Grid3x3OffDefinition get() = LucideIcons.All.Grid3x3OffDefinition
+    val Grid3x3Off: ImageVector @Composable get() = LucideIcons.All.Grid3x3Off
+    
+    val GridLinesDefinition get() = LucideIcons.All.GridLinesDefinition
+    val GridLines: ImageVector @Composable get() = LucideIcons.All.GridLines
+    
+    val GridLinesHorizontalDefinition get() = LucideIcons.All.GridLinesHorizontalDefinition
+    val GridLinesHorizontal: ImageVector @Composable get() = LucideIcons.All.GridLinesHorizontal
+    
+    val GridLinesVerticalDefinition get() = LucideIcons.All.GridLinesVerticalDefinition
+    val GridLinesVertical: ImageVector @Composable get() = LucideIcons.All.GridLinesVertical
+    
     val GripDefinition get() = LucideIcons.All.GripDefinition
     val Grip: ImageVector @Composable get() = LucideIcons.All.Grip
     
@@ -217,8 +307,20 @@ object LucideIconsLayout {
     val GripVerticalDefinition get() = LucideIcons.All.GripVerticalDefinition
     val GripVertical: ImageVector @Composable get() = LucideIcons.All.GripVertical
     
+    val GroupDefinition get() = LucideIcons.All.GroupDefinition
+    val Group: ImageVector @Composable get() = LucideIcons.All.Group
+    
     val HandGrabDefinition get() = LucideIcons.All.HandGrabDefinition
     val HandGrab: ImageVector @Composable get() = LucideIcons.All.HandGrab
+    
+    val HandleBottomRightDefinition get() = LucideIcons.All.HandleBottomRightDefinition
+    val HandleBottomRight: ImageVector @Composable get() = LucideIcons.All.HandleBottomRight
+    
+    val LayerArrowDownDefinition get() = LucideIcons.All.LayerArrowDownDefinition
+    val LayerArrowDown: ImageVector @Composable get() = LucideIcons.All.LayerArrowDown
+    
+    val LayerArrowUpDefinition get() = LucideIcons.All.LayerArrowUpDefinition
+    val LayerArrowUp: ImageVector @Composable get() = LucideIcons.All.LayerArrowUp
     
     val LayersDefinition get() = LucideIcons.All.LayersDefinition
     val Layers: ImageVector @Composable get() = LucideIcons.All.Layers
@@ -226,17 +328,38 @@ object LucideIconsLayout {
     val Layers2Definition get() = LucideIcons.All.Layers2Definition
     val Layers2: ImageVector @Composable get() = LucideIcons.All.Layers2
     
+    val LayersArrowDownDefinition get() = LucideIcons.All.LayersArrowDownDefinition
+    val LayersArrowDown: ImageVector @Composable get() = LucideIcons.All.LayersArrowDown
+    
+    val LayersArrowUpDefinition get() = LucideIcons.All.LayersArrowUpDefinition
+    val LayersArrowUp: ImageVector @Composable get() = LucideIcons.All.LayersArrowUp
+    
     val LayersMinusDefinition get() = LucideIcons.All.LayersMinusDefinition
     val LayersMinus: ImageVector @Composable get() = LucideIcons.All.LayersMinus
     
     val LayersPlusDefinition get() = LucideIcons.All.LayersPlusDefinition
     val LayersPlus: ImageVector @Composable get() = LucideIcons.All.LayersPlus
     
+    val LayoutArrowDownDefinition get() = LucideIcons.All.LayoutArrowDownDefinition
+    val LayoutArrowDown: ImageVector @Composable get() = LucideIcons.All.LayoutArrowDown
+    
+    val LayoutArrowRightDefinition get() = LucideIcons.All.LayoutArrowRightDefinition
+    val LayoutArrowRight: ImageVector @Composable get() = LucideIcons.All.LayoutArrowRight
+    
     val LayoutDashboardDefinition get() = LucideIcons.All.LayoutDashboardDefinition
     val LayoutDashboard: ImageVector @Composable get() = LucideIcons.All.LayoutDashboard
     
+    val LayoutFreeformDefinition get() = LucideIcons.All.LayoutFreeformDefinition
+    val LayoutFreeform: ImageVector @Composable get() = LucideIcons.All.LayoutFreeform
+    
     val LayoutGridDefinition get() = LucideIcons.All.LayoutGridDefinition
     val LayoutGrid: ImageVector @Composable get() = LucideIcons.All.LayoutGrid
+    
+    val LayoutGridCirclesDefinition get() = LucideIcons.All.LayoutGridCirclesDefinition
+    val LayoutGridCircles: ImageVector @Composable get() = LucideIcons.All.LayoutGridCircles
+    
+    val LayoutGridPlusDefinition get() = LucideIcons.All.LayoutGridPlusDefinition
+    val LayoutGridPlus: ImageVector @Composable get() = LucideIcons.All.LayoutGridPlus
     
     val LayoutListDefinition get() = LucideIcons.All.LayoutListDefinition
     val LayoutList: ImageVector @Composable get() = LucideIcons.All.LayoutList
@@ -250,17 +373,41 @@ object LucideIconsLayout {
     val LayoutTemplateDefinition get() = LucideIcons.All.LayoutTemplateDefinition
     val LayoutTemplate: ImageVector @Composable get() = LucideIcons.All.LayoutTemplate
     
+    val ListFilterDefinition get() = LucideIcons.All.ListFilterDefinition
+    val ListFilter: ImageVector @Composable get() = LucideIcons.All.ListFilter
+    
     val ListFilterPlusDefinition get() = LucideIcons.All.ListFilterPlusDefinition
     val ListFilterPlus: ImageVector @Composable get() = LucideIcons.All.ListFilterPlus
+    
+    val ListSortAscendingDefinition get() = LucideIcons.All.ListSortAscendingDefinition
+    val ListSortAscending: ImageVector @Composable get() = LucideIcons.All.ListSortAscending
+    
+    val ListSortDescendingDefinition get() = LucideIcons.All.ListSortDescendingDefinition
+    val ListSortDescending: ImageVector @Composable get() = LucideIcons.All.ListSortDescending
     
     val ListTreeDefinition get() = LucideIcons.All.ListTreeDefinition
     val ListTree: ImageVector @Composable get() = LucideIcons.All.ListTree
     
-    val LoaderDefinition get() = LucideIcons.All.LoaderDefinition
-    val Loader: ImageVector @Composable get() = LucideIcons.All.Loader
+    val MarginDefinition get() = LucideIcons.All.MarginDefinition
+    val Margin: ImageVector @Composable get() = LucideIcons.All.Margin
     
-    val LoaderCircleDefinition get() = LucideIcons.All.LoaderCircleDefinition
-    val LoaderCircle: ImageVector @Composable get() = LucideIcons.All.LoaderCircle
+    val MarginBottomDefinition get() = LucideIcons.All.MarginBottomDefinition
+    val MarginBottom: ImageVector @Composable get() = LucideIcons.All.MarginBottom
+    
+    val MarginHorizontalDefinition get() = LucideIcons.All.MarginHorizontalDefinition
+    val MarginHorizontal: ImageVector @Composable get() = LucideIcons.All.MarginHorizontal
+    
+    val MarginLeftDefinition get() = LucideIcons.All.MarginLeftDefinition
+    val MarginLeft: ImageVector @Composable get() = LucideIcons.All.MarginLeft
+    
+    val MarginRightDefinition get() = LucideIcons.All.MarginRightDefinition
+    val MarginRight: ImageVector @Composable get() = LucideIcons.All.MarginRight
+    
+    val MarginTopDefinition get() = LucideIcons.All.MarginTopDefinition
+    val MarginTop: ImageVector @Composable get() = LucideIcons.All.MarginTop
+    
+    val MarginVerticalDefinition get() = LucideIcons.All.MarginVerticalDefinition
+    val MarginVertical: ImageVector @Composable get() = LucideIcons.All.MarginVertical
     
     val MaximizeDefinition get() = LucideIcons.All.MaximizeDefinition
     val Maximize: ImageVector @Composable get() = LucideIcons.All.Maximize
@@ -349,14 +496,14 @@ object LucideIconsLayout {
     val RatioDefinition get() = LucideIcons.All.RatioDefinition
     val Ratio: ImageVector @Composable get() = LucideIcons.All.Ratio
     
-    val RotateCcwSquareDefinition get() = LucideIcons.All.RotateCcwSquareDefinition
-    val RotateCcwSquare: ImageVector @Composable get() = LucideIcons.All.RotateCcwSquare
-    
-    val RotateCwSquareDefinition get() = LucideIcons.All.RotateCwSquareDefinition
-    val RotateCwSquare: ImageVector @Composable get() = LucideIcons.All.RotateCwSquare
-    
     val Rows2Definition get() = LucideIcons.All.Rows2Definition
     val Rows2: ImageVector @Composable get() = LucideIcons.All.Rows2
+    
+    val Rows2PlusBottomDefinition get() = LucideIcons.All.Rows2PlusBottomDefinition
+    val Rows2PlusBottom: ImageVector @Composable get() = LucideIcons.All.Rows2PlusBottom
+    
+    val Rows2PlusTopDefinition get() = LucideIcons.All.Rows2PlusTopDefinition
+    val Rows2PlusTop: ImageVector @Composable get() = LucideIcons.All.Rows2PlusTop
     
     val Rows3Definition get() = LucideIcons.All.Rows3Definition
     val Rows3: ImageVector @Composable get() = LucideIcons.All.Rows3
@@ -382,29 +529,95 @@ object LucideIconsLayout {
     val ShrinkDefinition get() = LucideIcons.All.ShrinkDefinition
     val Shrink: ImageVector @Composable get() = LucideIcons.All.Shrink
     
-    val SquareArrowRightEnterDefinition get() = LucideIcons.All.SquareArrowRightEnterDefinition
-    val SquareArrowRightEnter: ImageVector @Composable get() = LucideIcons.All.SquareArrowRightEnter
+    val SquareAxisHorizontalDefinition get() = LucideIcons.All.SquareAxisHorizontalDefinition
+    val SquareAxisHorizontal: ImageVector @Composable get() = LucideIcons.All.SquareAxisHorizontal
     
-    val SquareArrowRightExitDefinition get() = LucideIcons.All.SquareArrowRightExitDefinition
-    val SquareArrowRightExit: ImageVector @Composable get() = LucideIcons.All.SquareArrowRightExit
+    val SquareAxisVerticalDefinition get() = LucideIcons.All.SquareAxisVerticalDefinition
+    val SquareAxisVertical: ImageVector @Composable get() = LucideIcons.All.SquareAxisVertical
+    
+    val SquareChevronsUpDefinition get() = LucideIcons.All.SquareChevronsUpDefinition
+    val SquareChevronsUp: ImageVector @Composable get() = LucideIcons.All.SquareChevronsUp
+    
+    val SquareDashedPlusDefinition get() = LucideIcons.All.SquareDashedPlusDefinition
+    val SquareDashedPlus: ImageVector @Composable get() = LucideIcons.All.SquareDashedPlus
     
     val SquareDashedTopSolidDefinition get() = LucideIcons.All.SquareDashedTopSolidDefinition
     val SquareDashedTopSolid: ImageVector @Composable get() = LucideIcons.All.SquareDashedTopSolid
     
+    val SquareDashedXDefinition get() = LucideIcons.All.SquareDashedXDefinition
+    val SquareDashedX: ImageVector @Composable get() = LucideIcons.All.SquareDashedX
+    
+    val SquareDashedXCornerDefinition get() = LucideIcons.All.SquareDashedXCornerDefinition
+    val SquareDashedXCorner: ImageVector @Composable get() = LucideIcons.All.SquareDashedXCorner
+    
+    val SquareDimensionsDefinition get() = LucideIcons.All.SquareDimensionsDefinition
+    val SquareDimensions: ImageVector @Composable get() = LucideIcons.All.SquareDimensions
+    
+    val SquareKanbanPlusDefinition get() = LucideIcons.All.SquareKanbanPlusDefinition
+    val SquareKanbanPlus: ImageVector @Composable get() = LucideIcons.All.SquareKanbanPlus
+    
+    val SquareListDefinition get() = LucideIcons.All.SquareListDefinition
+    val SquareList: ImageVector @Composable get() = LucideIcons.All.SquareList
+    
     val SquareMenuDefinition get() = LucideIcons.All.SquareMenuDefinition
     val SquareMenu: ImageVector @Composable get() = LucideIcons.All.SquareMenu
+    
+    val SquarePaddingDefinition get() = LucideIcons.All.SquarePaddingDefinition
+    val SquarePadding: ImageVector @Composable get() = LucideIcons.All.SquarePadding
+    
+    val SquarePaddingBottomDefinition get() = LucideIcons.All.SquarePaddingBottomDefinition
+    val SquarePaddingBottom: ImageVector @Composable get() = LucideIcons.All.SquarePaddingBottom
+    
+    val SquarePaddingHorizontalDefinition get() = LucideIcons.All.SquarePaddingHorizontalDefinition
+    val SquarePaddingHorizontal: ImageVector @Composable get() = LucideIcons.All.SquarePaddingHorizontal
+    
+    val SquarePaddingLeftDefinition get() = LucideIcons.All.SquarePaddingLeftDefinition
+    val SquarePaddingLeft: ImageVector @Composable get() = LucideIcons.All.SquarePaddingLeft
+    
+    val SquarePaddingRightDefinition get() = LucideIcons.All.SquarePaddingRightDefinition
+    val SquarePaddingRight: ImageVector @Composable get() = LucideIcons.All.SquarePaddingRight
+    
+    val SquarePaddingTopDefinition get() = LucideIcons.All.SquarePaddingTopDefinition
+    val SquarePaddingTop: ImageVector @Composable get() = LucideIcons.All.SquarePaddingTop
+    
+    val SquarePaddingVerticalDefinition get() = LucideIcons.All.SquarePaddingVerticalDefinition
+    val SquarePaddingVertical: ImageVector @Composable get() = LucideIcons.All.SquarePaddingVertical
     
     val SquareRoundCornerDefinition get() = LucideIcons.All.SquareRoundCornerDefinition
     val SquareRoundCorner: ImageVector @Composable get() = LucideIcons.All.SquareRoundCorner
     
-    val SquareSplitHorizontalDefinition get() = LucideIcons.All.SquareSplitHorizontalDefinition
-    val SquareSplitHorizontal: ImageVector @Composable get() = LucideIcons.All.SquareSplitHorizontal
-    
-    val SquareSplitVerticalDefinition get() = LucideIcons.All.SquareSplitVerticalDefinition
-    val SquareSplitVertical: ImageVector @Composable get() = LucideIcons.All.SquareSplitVertical
-    
     val SquareSquareDefinition get() = LucideIcons.All.SquareSquareDefinition
     val SquareSquare: ImageVector @Composable get() = LucideIcons.All.SquareSquare
+    
+    val SquareTextDefinition get() = LucideIcons.All.SquareTextDefinition
+    val SquareText: ImageVector @Composable get() = LucideIcons.All.SquareText
+    
+    val SquareTextAlignBottomCenterDefinition get() = LucideIcons.All.SquareTextAlignBottomCenterDefinition
+    val SquareTextAlignBottomCenter: ImageVector @Composable get() = LucideIcons.All.SquareTextAlignBottomCenter
+    
+    val SquareTextAlignBottomLeftDefinition get() = LucideIcons.All.SquareTextAlignBottomLeftDefinition
+    val SquareTextAlignBottomLeft: ImageVector @Composable get() = LucideIcons.All.SquareTextAlignBottomLeft
+    
+    val SquareTextAlignBottomRightDefinition get() = LucideIcons.All.SquareTextAlignBottomRightDefinition
+    val SquareTextAlignBottomRight: ImageVector @Composable get() = LucideIcons.All.SquareTextAlignBottomRight
+    
+    val SquareTextAlignMiddleCenterDefinition get() = LucideIcons.All.SquareTextAlignMiddleCenterDefinition
+    val SquareTextAlignMiddleCenter: ImageVector @Composable get() = LucideIcons.All.SquareTextAlignMiddleCenter
+    
+    val SquareTextAlignMiddleLeftDefinition get() = LucideIcons.All.SquareTextAlignMiddleLeftDefinition
+    val SquareTextAlignMiddleLeft: ImageVector @Composable get() = LucideIcons.All.SquareTextAlignMiddleLeft
+    
+    val SquareTextAlignMiddleRightDefinition get() = LucideIcons.All.SquareTextAlignMiddleRightDefinition
+    val SquareTextAlignMiddleRight: ImageVector @Composable get() = LucideIcons.All.SquareTextAlignMiddleRight
+    
+    val SquareTextAlignTopCenterDefinition get() = LucideIcons.All.SquareTextAlignTopCenterDefinition
+    val SquareTextAlignTopCenter: ImageVector @Composable get() = LucideIcons.All.SquareTextAlignTopCenter
+    
+    val SquareTextAlignTopLeftDefinition get() = LucideIcons.All.SquareTextAlignTopLeftDefinition
+    val SquareTextAlignTopLeft: ImageVector @Composable get() = LucideIcons.All.SquareTextAlignTopLeft
+    
+    val SquareTextAlignTopRightDefinition get() = LucideIcons.All.SquareTextAlignTopRightDefinition
+    val SquareTextAlignTopRight: ImageVector @Composable get() = LucideIcons.All.SquareTextAlignTopRight
     
     val StretchHorizontalDefinition get() = LucideIcons.All.StretchHorizontalDefinition
     val StretchHorizontal: ImageVector @Composable get() = LucideIcons.All.StretchHorizontal
@@ -415,17 +628,17 @@ object LucideIconsLayout {
     val TextCursorInputDefinition get() = LucideIcons.All.TextCursorInputDefinition
     val TextCursorInput: ImageVector @Composable get() = LucideIcons.All.TextCursorInput
     
+    val TextMarginsDefinition get() = LucideIcons.All.TextMarginsDefinition
+    val TextMargins: ImageVector @Composable get() = LucideIcons.All.TextMargins
+    
     val ToggleLeftDefinition get() = LucideIcons.All.ToggleLeftDefinition
     val ToggleLeft: ImageVector @Composable get() = LucideIcons.All.ToggleLeft
     
     val ToggleRightDefinition get() = LucideIcons.All.ToggleRightDefinition
     val ToggleRight: ImageVector @Composable get() = LucideIcons.All.ToggleRight
     
-    val UnfoldHorizontalDefinition get() = LucideIcons.All.UnfoldHorizontalDefinition
-    val UnfoldHorizontal: ImageVector @Composable get() = LucideIcons.All.UnfoldHorizontal
-    
-    val UnfoldVerticalDefinition get() = LucideIcons.All.UnfoldVerticalDefinition
-    val UnfoldVertical: ImageVector @Composable get() = LucideIcons.All.UnfoldVertical
+    val UngroupDefinition get() = LucideIcons.All.UngroupDefinition
+    val Ungroup: ImageVector @Composable get() = LucideIcons.All.Ungroup
     
     val ZoomInDefinition get() = LucideIcons.All.ZoomInDefinition
     val ZoomIn: ImageVector @Composable get() = LucideIcons.All.ZoomIn

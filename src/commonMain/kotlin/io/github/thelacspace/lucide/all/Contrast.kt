@@ -16,7 +16,6 @@ private val _ActivityDefinition = LucideIconDefinition("Contrast") { strokeWidth
             lucidePath(strokeWidth) {
                 moveTo(12f, 18f)
                 arcToRelative(6f, 6f, 0f, false, false, 0f, -12f)
-                verticalLineToRelative(12f)
                 close()
             }
 }

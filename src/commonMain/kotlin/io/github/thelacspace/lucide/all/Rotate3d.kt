@@ -14,12 +14,12 @@ private val _ActivityDefinition = LucideIconDefinition("Rotate3d") { strokeWidth
                 lineToRelative(-1.86f, 3.814f)
             }
             lucidePath(strokeWidth) {
-                moveTo(16.47214f, 7.52786f)
-                arcTo(5f, 10f, 0f, true, false, 13f, 21.79796f)
+                moveTo(16.472f, 7.528f)
+                arcTo(5f, 10f, 0f, true, false, 13f, 21.798f)
             }
             lucidePath(strokeWidth) {
-                moveTo(21.79796f, 11f)
-                arcTo(10f, 5f, 0f, true, false, 19f, 15.57071f)
+                moveTo(21.798f, 11f)
+                arcTo(10f, 5f, 0f, true, false, 19f, 15.57f)
             }
 }
 

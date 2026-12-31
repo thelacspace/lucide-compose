@@ -16,7 +16,7 @@ data class LucideIconMetadata(
 }
 
 object LucideMetadata {
-    const val VERSION = "1.16.0"
+    const val VERSION = "1.98.0"
 
     val allIcons: List<LucideIconMetadata> by lazy {
         
@@ -55,6 +55,16 @@ object LucideMetadata {
         lucideMetadata16 +
         
         lucideMetadata17 +
+        
+        lucideMetadata18 +
+        
+        lucideMetadata19 +
+        
+        lucideMetadata20 +
+        
+        lucideMetadata21 +
+        
+        lucideMetadata22 +
         
         emptyList()
     }

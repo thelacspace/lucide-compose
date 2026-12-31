@@ -9,18 +9,28 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("MountainSnow") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveToRelative(8f, 3f)
-                lineToRelative(4f, 8f)
-                lineToRelative(5f, -5f)
-                lineToRelative(5f, 15f)
-                horizontalLineTo(2f)
-                lineTo(8f, 3f)
-                close()
+                moveToRelative(4.557f, 12.585f)
+                lineToRelative(3.161f, 3.1f)
+                arcToRelative(1f, 1f, 0f, false, false, 1.475f, -.082f)
+                lineToRelative(1.835f, -2.248f)
+                arcToRelative(1f, 1f, 0f, false, true, 1.49f, -.068f)
+                lineToRelative(1.407f, 1.438f)
+                arcToRelative(1f, 1f, 0f, false, false, 1.347f, .076f)
+                lineToRelative(3.821f, -3.114f)
             }
             lucidePath(strokeWidth) {
-                moveTo(4.14f, 15.08f)
-                curveToRelative(2.62f, -1.57f, 5.24f, -1.43f, 7.86f, .42f)
-                curveToRelative(2.74f, 1.94f, 5.49f, 2f, 8.23f, .19f)
+                moveTo(9.895f, 2.553f)
+                arcToRelative(1f, 1f, 0f, false, false, -1.777f, -.021f)
+                lineToRelative(-.06f, .135f)
+                lineToRelative(-6f, 17f)
+                arcTo(1f, 1f, 0f, false, false, 3.001f, 21f)
+                horizontalLineToRelative(18f)
+                arcToRelative(1f, 1f, 0f, false, false, .941f, -1.336f)
+                lineToRelative(-5f, -14f)
+                arcToRelative(1f, 1f, 0f, false, false, -1.717f, -.296f)
+                lineToRelative(-1.208f, 1.993f)
+                arcToRelative(1f, 1f, 0f, false, true, -1.752f, -.067f)
+                close()
             }
 }
 

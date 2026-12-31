@@ -30,7 +30,6 @@ private val _ActivityDefinition = LucideIconDefinition("Plug2") { strokeWidth ->
                 horizontalLineToRelative(12f)
                 verticalLineToRelative(3f)
                 arcToRelative(6f, 6f, 0f, true, true, -12f, 0f)
-                close()
             }
 }
 

@@ -14,7 +14,6 @@ private val _ActivityDefinition = LucideIconDefinition("Pill") { strokeWidth ->
                 arcToRelative(4.95f, 4.95f, 0f, true, false, -7f, -7f)
                 lineToRelative(-10f, 10f)
                 arcToRelative(4.95f, 4.95f, 0f, true, false, 7f, 7f)
-                close()
             }
             lucidePath(strokeWidth) {
                 moveToRelative(8.5f, 8.5f)

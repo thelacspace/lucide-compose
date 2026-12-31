@@ -33,18 +33,18 @@ private val _ActivityDefinition = LucideIconDefinition("HandFist") { strokeWidth
                 moveTo(13.888f, 9.662f)
                 arcTo(2f, 2f, 0f, false, false, 17f, 8f)
                 verticalLineTo(5f)
-                arcTo(2f, 2f, 0f, true, false, 13f, 5f)
+                arcToRelative(2f, 2f, 0f, true, false, -4f, 0f)
             }
             lucidePath(strokeWidth) {
                 moveTo(9f, 5f)
-                arcTo(2f, 2f, 0f, true, false, 5f, 5f)
-                verticalLineTo(10f)
+                arcToRelative(2f, 2f, 0f, true, false, -4f, 0f)
+                verticalLineToRelative(5f)
             }
             lucidePath(strokeWidth) {
                 moveTo(9f, 7f)
                 verticalLineTo(4f)
-                arcTo(2f, 2f, 0f, true, true, 13f, 4f)
-                verticalLineTo(7.268f)
+                arcToRelative(2f, 2f, 0f, true, true, 4f, 0f)
+                verticalLineToRelative(3.268f)
             }
 }
 

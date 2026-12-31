@@ -9,6 +9,11 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("DatabaseBackup") { strokeWidth ->
     lucidePath(strokeWidth) {
+                moveTo(3.0f, 5.0f)
+                arcToRelative(9.0f, 3.0f, 0f, true, false, 18.0f, 0f)
+                arcToRelative(9.0f, 3.0f, 0f, true, false, -18.0f, 0f)
+            }
+            lucidePath(strokeWidth) {
                 moveTo(3f, 12f)
                 arcToRelative(9f, 3f, 0f, false, false, 5f, 2.69f)
             }

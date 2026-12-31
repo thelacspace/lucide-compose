@@ -2,11 +2,11 @@
 
 [![Publish to Maven Central](https://github.com/thelacspace/lucide-compose/actions/workflows/publish.yml/badge.svg)](https://github.com/thelacspace/lucide-compose/actions/workflows/publish.yml)
 
-A Kotlin Multiplatform library providing [Lucide Icons](https://lucide.dev/) (v1.16.0) as `ImageVector`s for Jetpack Compose and Compose Multiplatform.
+A Kotlin Multiplatform library providing [Lucide Icons](https://lucide.dev/) (v1.98.0) as `ImageVector`s for Jetpack Compose and Compose Multiplatform.
 
 ## Features
 
-- **Up-to-date**: Includes icons from **Lucide v1.16.0**.
+- **Up-to-date**: Includes icons from **Lucide v1.98.0**.
 - **Multiplatform support**: Works on Android, iOS, and JVM (Desktop).
 - **Fully Customizable**: Adjust stroke width, color, and size globally or per icon.
 - **Categorized**: Icons are organized into categories for easier discovery.
@@ -21,7 +21,7 @@ Add the following to your `commonMain` dependencies in `build.gradle.kts`:
 ```kotlin
 sourceSets {
     commonMain.dependencies {
-        implementation("io.github.thelacspace:lucide-compose:1.16.0")
+        implementation("io.github.thelacspace:lucide-compose:1.98.0")
     }
 }
 ```
@@ -32,11 +32,11 @@ Add the dependency to your app's `build.gradle.kts`:
 
 ```kotlin
 dependencies {
-    implementation("io.github.thelacspace:lucide-compose:1.16.0")
+    implementation("io.github.thelacspace:lucide-compose:1.98.0")
 }
 ```
 
-*(Note: The version follows the format `[lucide-version]-[library-patch]`, e.g., `1.16.0`)*
+*(Note: The version follows the format `[lucide-version]-[library-patch]`, e.g., `1.98.0`)*
 
 ## Usage
 
@@ -119,6 +119,17 @@ Icons are grouped into various categories including:
 ### Generating Icons
 
 The icons are generated from SVG files and metadata provided by the [Lucide project](https://github.com/lucide-icons/lucide).
+The generated sources are committed to this repository.
+
+#### Automatic updates
+
+The [Update Lucide icons](https://github.com/thelacspace/lucide-compose/actions/workflows/update-lucide.yml) workflow runs every Monday.
+To update right away, open it and click **Run workflow** (leave the version empty for the latest one).
+It opens a pull request. Click **Approve workflows to run** on the PR, then merge it once the checks pass.
+
+The repository setting **Allow GitHub Actions to create and approve pull requests** must be enabled.
+
+#### Running locally
 
 1.  **Clone the Lucide repository**:
     ```bash
@@ -127,33 +138,24 @@ The icons are generated from SVG files and metadata provided by the [Lucide proj
 2.  **Configure the source directory**:
     Add `lucideIconsDir` to your `local.properties` pointing to the cloned repository:
     ```properties
-    lucideIconsDir=../lucide
+    lucideIconsDir=../lucide/icons
     ```
     Alternatively, you can pass it via command line:
     ```bash
-    ./gradlew generateLucide -PlucideIconsDir=../lucide
+    ./gradlew generateLucide -PlucideIconsDir=../lucide/icons
     ```
 3.  **Run Generation**:
     ```bash
     ./gradlew generateLucide
     ```
-    The generation task is also hooked into the build process and will run automatically before Kotlin compilation.
 
 ## Publishing
 
-To publish the library to a Maven repository:
+Merging a pull request into `main` publishes a new version when `v<version>` has no GitHub release yet.
+The workflow uploads to Maven Central. Finish the release by clicking **Publish** on the
+[deployments page](https://central.sonatype.com/publishing/deployments).
 
-1.  **Configure Credentials**: Add the following to your `local.properties` (or set as environment variables):
-    ```properties
-    ossrhUsername=your_username
-    ossrhPassword=your_password
-    signingKey=your_gpg_private_key
-    signingPassword=your_gpg_passphrase
-    ```
-2.  **Run Publish Task**:
-    ```bash
-    ./gradlew :lucide-compose:publish
-    ```
+To release a fix for the same Lucide version, set `libraryPostfix` in `build.gradle.kts` (for example `-1`).
 
 ## License
 

@@ -9,30 +9,30 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("CalendarMinus") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(16f, 19f)
+                moveTo(16f, 18f)
                 horizontalLineToRelative(6f)
             }
             lucidePath(strokeWidth) {
                 moveTo(16f, 2f)
-                verticalLineToRelative(4f)
+                verticalLineToRelative(3f)
             }
             lucidePath(strokeWidth) {
-                moveTo(21f, 15f)
-                verticalLineTo(6f)
+                moveTo(21f, 14f)
+                verticalLineTo(5f)
                 arcToRelative(2f, 2f, 0f, false, false, -2f, -2f)
                 horizontalLineTo(5f)
                 arcToRelative(2f, 2f, 0f, false, false, -2f, 2f)
                 verticalLineToRelative(14f)
                 arcToRelative(2f, 2f, 0f, false, false, 2f, 2f)
-                horizontalLineToRelative(8.5f)
+                horizontalLineToRelative(8.3f)
             }
             lucidePath(strokeWidth) {
-                moveTo(3f, 10f)
+                moveTo(3f, 9f)
                 horizontalLineToRelative(18f)
             }
             lucidePath(strokeWidth) {
                 moveTo(8f, 2f)
-                verticalLineToRelative(4f)
+                verticalLineToRelative(3f)
             }
 }
 

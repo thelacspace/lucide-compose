@@ -9,14 +9,19 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("Database") { strokeWidth ->
     lucidePath(strokeWidth) {
+                moveTo(3.0f, 5.0f)
+                arcToRelative(9.0f, 3.0f, 0f, true, false, 18.0f, 0f)
+                arcToRelative(9.0f, 3.0f, 0f, true, false, -18.0f, 0f)
+            }
+            lucidePath(strokeWidth) {
                 moveTo(3f, 5f)
-                verticalLineTo(19f)
-                arcTo(9f, 3f, 0f, false, false, 21f, 19f)
+                verticalLineToRelative(14f)
+                arcToRelative(9f, 3f, 0f, false, false, 18f, 0f)
                 verticalLineTo(5f)
             }
             lucidePath(strokeWidth) {
                 moveTo(3f, 12f)
-                arcTo(9f, 3f, 0f, false, false, 21f, 12f)
+                arcToRelative(9f, 3f, 0f, false, false, 18f, 0f)
             }
 }
 

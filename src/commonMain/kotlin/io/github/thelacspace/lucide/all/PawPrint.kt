@@ -28,7 +28,7 @@ private val _ActivityDefinition = LucideIconDefinition("PawPrint") { strokeWidth
                 arcToRelative(5f, 5f, 0f, false, true, 5f, 5f)
                 verticalLineToRelative(3.5f)
                 arcToRelative(3.5f, 3.5f, 0f, false, true, -6.84f, 1.045f)
-                quadTo(6.52f, 17.48f, 4.46f, 16.84f)
+                quadToRelative(-.64f, -2.065f, -2.7f, -2.705f)
                 arcTo(3.5f, 3.5f, 0f, false, true, 5.5f, 10f)
                 close()
             }

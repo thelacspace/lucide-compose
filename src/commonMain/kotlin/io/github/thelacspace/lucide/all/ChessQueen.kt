@@ -9,6 +9,22 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("ChessQueen") { strokeWidth ->
     lucidePath(strokeWidth) {
+                moveToRelative(10.68f, 5.499f)
+                lineToRelative(-.996f, 4.982f)
+                arcToRelative(.65f, .65f, 0f, false, true, -1.131f, .295f)
+                lineTo(5.885f, 7.663f)
+            }
+            lucidePath(strokeWidth) {
+                moveToRelative(13.32f, 5.5f)
+                lineToRelative(.995f, 4.98f)
+                arcToRelative(.65f, .65f, 0f, false, false, 1.131f, .296f)
+                lineToRelative(2.668f, -3.113f)
+            }
+            lucidePath(strokeWidth) {
+                moveTo(20.428f, 8.952f)
+                lineTo(17.5f, 18f)
+            }
+            lucidePath(strokeWidth) {
                 moveTo(4f, 20f)
                 arcToRelative(2f, 2f, 0f, false, true, 2f, -2f)
                 horizontalLineToRelative(12f)
@@ -20,24 +36,8 @@ private val _ActivityDefinition = LucideIconDefinition("ChessQueen") { strokeWid
                 close()
             }
             lucidePath(strokeWidth) {
-                moveToRelative(12.474f, 5.943f)
-                lineToRelative(1.567f, 5.34f)
-                arcToRelative(1f, 1f, 0f, false, false, 1.75f, .328f)
-                lineToRelative(2.616f, -3.402f)
-            }
-            lucidePath(strokeWidth) {
-                moveToRelative(20f, 9f)
-                lineToRelative(-3f, 9f)
-            }
-            lucidePath(strokeWidth) {
-                moveToRelative(5.594f, 8.209f)
-                lineToRelative(2.615f, 3.403f)
-                arcToRelative(1f, 1f, 0f, false, false, 1.75f, -.329f)
-                lineToRelative(1.567f, -5.34f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(7f, 18f)
-                lineTo(4f, 9f)
+                moveTo(6.5f, 18f)
+                lineTo(3.571f, 8.952f)
             }
             lucidePath(strokeWidth) {
                 moveTo(10.0f, 4.0f)

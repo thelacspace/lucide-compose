@@ -17,7 +17,6 @@ private val _ActivityDefinition = LucideIconDefinition("Footprints") { strokeWid
                 curveToRelative(0f, 3.11f, -2f, 5.66f, -2f, 8.68f)
                 verticalLineTo(16f)
                 arcToRelative(2f, 2f, 0f, true, true, -4f, 0f)
-                close()
             }
             lucidePath(strokeWidth) {
                 moveTo(20f, 20f)
@@ -28,7 +27,6 @@ private val _ActivityDefinition = LucideIconDefinition("Footprints") { strokeWid
                 curveToRelative(0f, 3.11f, 2f, 5.66f, 2f, 8.68f)
                 verticalLineTo(20f)
                 arcToRelative(2f, 2f, 0f, true, false, 4f, 0f)
-                close()
             }
             lucidePath(strokeWidth) {
                 moveTo(16f, 17f)

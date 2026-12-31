@@ -10,8 +10,8 @@ import io.github.thelacspace.lucide.lucidePath
 private val _ActivityDefinition = LucideIconDefinition("ZodiacOphiuchus") { strokeWidth ->
     lucidePath(strokeWidth) {
                 moveTo(3f, 10f)
-                arcTo(6.06f, 6.06f, 0f, false, true, 12f, 10f)
-                arcTo(6.06f, 6.06f, 0f, false, false, 21f, 10f)
+                arcToRelative(6.06f, 6.06f, 0f, false, true, 9f, 0f)
+                arcToRelative(6.06f, 6.06f, 0f, false, false, 9f, 0f)
             }
             lucidePath(strokeWidth) {
                 moveTo(6f, 3f)

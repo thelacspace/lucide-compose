@@ -19,20 +19,8 @@ object LucideIconsTransportation {
     val BaggageClaimDefinition get() = LucideIcons.All.BaggageClaimDefinition
     val BaggageClaim: ImageVector @Composable get() = LucideIcons.All.BaggageClaim
     
-    val BikeDefinition get() = LucideIcons.All.BikeDefinition
-    val Bike: ImageVector @Composable get() = LucideIcons.All.Bike
-    
-    val BriefcaseDefinition get() = LucideIcons.All.BriefcaseDefinition
-    val Briefcase: ImageVector @Composable get() = LucideIcons.All.Briefcase
-    
-    val BriefcaseBusinessDefinition get() = LucideIcons.All.BriefcaseBusinessDefinition
-    val BriefcaseBusiness: ImageVector @Composable get() = LucideIcons.All.BriefcaseBusiness
-    
-    val BriefcaseConveyorBeltDefinition get() = LucideIcons.All.BriefcaseConveyorBeltDefinition
-    val BriefcaseConveyorBelt: ImageVector @Composable get() = LucideIcons.All.BriefcaseConveyorBelt
-    
-    val BriefcaseMedicalDefinition get() = LucideIcons.All.BriefcaseMedicalDefinition
-    val BriefcaseMedical: ImageVector @Composable get() = LucideIcons.All.BriefcaseMedical
+    val BridgeDefinition get() = LucideIcons.All.BridgeDefinition
+    val Bridge: ImageVector @Composable get() = LucideIcons.All.Bridge
     
     val BusDefinition get() = LucideIcons.All.BusDefinition
     val Bus: ImageVector @Composable get() = LucideIcons.All.Bus
@@ -46,11 +34,20 @@ object LucideIconsTransportation {
     val CarDefinition get() = LucideIcons.All.CarDefinition
     val Car: ImageVector @Composable get() = LucideIcons.All.Car
     
+    val CarBatteryDefinition get() = LucideIcons.All.CarBatteryDefinition
+    val CarBattery: ImageVector @Composable get() = LucideIcons.All.CarBattery
+    
     val CarFrontDefinition get() = LucideIcons.All.CarFrontDefinition
     val CarFront: ImageVector @Composable get() = LucideIcons.All.CarFront
     
+    val CarPlugDefinition get() = LucideIcons.All.CarPlugDefinition
+    val CarPlug: ImageVector @Composable get() = LucideIcons.All.CarPlug
+    
     val CarTaxiFrontDefinition get() = LucideIcons.All.CarTaxiFrontDefinition
     val CarTaxiFront: ImageVector @Composable get() = LucideIcons.All.CarTaxiFront
+    
+    val CarZapDefinition get() = LucideIcons.All.CarZapDefinition
+    val CarZap: ImageVector @Composable get() = LucideIcons.All.CarZap
     
     val CaravanDefinition get() = LucideIcons.All.CaravanDefinition
     val Caravan: ImageVector @Composable get() = LucideIcons.All.Caravan
@@ -64,17 +61,29 @@ object LucideIconsTransportation {
     val CircleGaugeDefinition get() = LucideIcons.All.CircleGaugeDefinition
     val CircleGauge: ImageVector @Composable get() = LucideIcons.All.CircleGauge
     
-    val CircleParkingDefinition get() = LucideIcons.All.CircleParkingDefinition
-    val CircleParking: ImageVector @Composable get() = LucideIcons.All.CircleParking
+    val CircleLetterPDefinition get() = LucideIcons.All.CircleLetterPDefinition
+    val CircleLetterP: ImageVector @Composable get() = LucideIcons.All.CircleLetterP
     
-    val CircleParkingOffDefinition get() = LucideIcons.All.CircleParkingOffDefinition
-    val CircleParkingOff: ImageVector @Composable get() = LucideIcons.All.CircleParkingOff
+    val CircleLetterPOffDefinition get() = LucideIcons.All.CircleLetterPOffDefinition
+    val CircleLetterPOff: ImageVector @Composable get() = LucideIcons.All.CircleLetterPOff
+    
+    val ConstructionDefinition get() = LucideIcons.All.ConstructionDefinition
+    val Construction: ImageVector @Composable get() = LucideIcons.All.Construction
     
     val ContainerDefinition get() = LucideIcons.All.ContainerDefinition
     val Container: ImageVector @Composable get() = LucideIcons.All.Container
     
+    val DoorClosedPackageDefinition get() = LucideIcons.All.DoorClosedPackageDefinition
+    val DoorClosedPackage: ImageVector @Composable get() = LucideIcons.All.DoorClosedPackage
+    
     val DroneDefinition get() = LucideIcons.All.DroneDefinition
     val Drone: ImageVector @Composable get() = LucideIcons.All.Drone
+    
+    val ElevatorDefinition get() = LucideIcons.All.ElevatorDefinition
+    val Elevator: ImageVector @Composable get() = LucideIcons.All.Elevator
+    
+    val EngineDefinition get() = LucideIcons.All.EngineDefinition
+    val Engine: ImageVector @Composable get() = LucideIcons.All.Engine
     
     val EvChargerDefinition get() = LucideIcons.All.EvChargerDefinition
     val EvCharger: ImageVector @Composable get() = LucideIcons.All.EvCharger
@@ -88,17 +97,23 @@ object LucideIconsTransportation {
     val GaugeDefinition get() = LucideIcons.All.GaugeDefinition
     val Gauge: ImageVector @Composable get() = LucideIcons.All.Gauge
     
-    val HandbagDefinition get() = LucideIcons.All.HandbagDefinition
-    val Handbag: ImageVector @Composable get() = LucideIcons.All.Handbag
+    val HandTruckDefinition get() = LucideIcons.All.HandTruckDefinition
+    val HandTruck: ImageVector @Composable get() = LucideIcons.All.HandTruck
     
     val HelicopterDefinition get() = LucideIcons.All.HelicopterDefinition
     val Helicopter: ImageVector @Composable get() = LucideIcons.All.Helicopter
+    
+    val HotAirBalloonDefinition get() = LucideIcons.All.HotAirBalloonDefinition
+    val HotAirBalloon: ImageVector @Composable get() = LucideIcons.All.HotAirBalloon
     
     val KayakDefinition get() = LucideIcons.All.KayakDefinition
     val Kayak: ImageVector @Composable get() = LucideIcons.All.Kayak
     
     val LuggageDefinition get() = LucideIcons.All.LuggageDefinition
     val Luggage: ImageVector @Composable get() = LucideIcons.All.Luggage
+    
+    val MopedDefinition get() = LucideIcons.All.MopedDefinition
+    val Moped: ImageVector @Composable get() = LucideIcons.All.Moped
     
     val MotorbikeDefinition get() = LucideIcons.All.MotorbikeDefinition
     val Motorbike: ImageVector @Composable get() = LucideIcons.All.Motorbike
@@ -109,11 +124,32 @@ object LucideIconsTransportation {
     val ParkingMeterDefinition get() = LucideIcons.All.ParkingMeterDefinition
     val ParkingMeter: ImageVector @Composable get() = LucideIcons.All.ParkingMeter
     
+    val PersonCyclingDefinition get() = LucideIcons.All.PersonCyclingDefinition
+    val PersonCycling: ImageVector @Composable get() = LucideIcons.All.PersonCycling
+    
+    val PersonSittingDefinition get() = LucideIcons.All.PersonSittingDefinition
+    val PersonSitting: ImageVector @Composable get() = LucideIcons.All.PersonSitting
+    
+    val PersonWalkingDefinition get() = LucideIcons.All.PersonWalkingDefinition
+    val PersonWalking: ImageVector @Composable get() = LucideIcons.All.PersonWalking
+    
+    val PersonWalkingCaneDefinition get() = LucideIcons.All.PersonWalkingCaneDefinition
+    val PersonWalkingCane: ImageVector @Composable get() = LucideIcons.All.PersonWalkingCane
+    
+    val PersonWheelchairDefinition get() = LucideIcons.All.PersonWheelchairDefinition
+    val PersonWheelchair: ImageVector @Composable get() = LucideIcons.All.PersonWheelchair
+    
+    val PersonWheelchairMobilityDefinition get() = LucideIcons.All.PersonWheelchairMobilityDefinition
+    val PersonWheelchairMobility: ImageVector @Composable get() = LucideIcons.All.PersonWheelchairMobility
+    
     val PlaneDefinition get() = LucideIcons.All.PlaneDefinition
     val Plane: ImageVector @Composable get() = LucideIcons.All.Plane
     
     val PlaneLandingDefinition get() = LucideIcons.All.PlaneLandingDefinition
     val PlaneLanding: ImageVector @Composable get() = LucideIcons.All.PlaneLanding
+    
+    val PlaneOffDefinition get() = LucideIcons.All.PlaneOffDefinition
+    val PlaneOff: ImageVector @Composable get() = LucideIcons.All.PlaneOff
     
     val PlaneTakeoffDefinition get() = LucideIcons.All.PlaneTakeoffDefinition
     val PlaneTakeoff: ImageVector @Composable get() = LucideIcons.All.PlaneTakeoff
@@ -130,17 +166,23 @@ object LucideIconsTransportation {
     val ShipDefinition get() = LucideIcons.All.ShipDefinition
     val Ship: ImageVector @Composable get() = LucideIcons.All.Ship
     
+    val ShipCargoDefinition get() = LucideIcons.All.ShipCargoDefinition
+    val ShipCargo: ImageVector @Composable get() = LucideIcons.All.ShipCargo
+    
     val ShipWheelDefinition get() = LucideIcons.All.ShipWheelDefinition
     val ShipWheel: ImageVector @Composable get() = LucideIcons.All.ShipWheel
     
-    val SquareMDefinition get() = LucideIcons.All.SquareMDefinition
-    val SquareM: ImageVector @Composable get() = LucideIcons.All.SquareM
+    val SquareLetterMDefinition get() = LucideIcons.All.SquareLetterMDefinition
+    val SquareLetterM: ImageVector @Composable get() = LucideIcons.All.SquareLetterM
     
-    val SquareParkingDefinition get() = LucideIcons.All.SquareParkingDefinition
-    val SquareParking: ImageVector @Composable get() = LucideIcons.All.SquareParking
+    val SquareLetterPDefinition get() = LucideIcons.All.SquareLetterPDefinition
+    val SquareLetterP: ImageVector @Composable get() = LucideIcons.All.SquareLetterP
     
-    val SquareParkingOffDefinition get() = LucideIcons.All.SquareParkingOffDefinition
-    val SquareParkingOff: ImageVector @Composable get() = LucideIcons.All.SquareParkingOff
+    val SquareLetterPOffDefinition get() = LucideIcons.All.SquareLetterPOffDefinition
+    val SquareLetterPOff: ImageVector @Composable get() = LucideIcons.All.SquareLetterPOff
+    
+    val SteeringWheelDefinition get() = LucideIcons.All.SteeringWheelDefinition
+    val SteeringWheel: ImageVector @Composable get() = LucideIcons.All.SteeringWheel
     
     val TicketDefinition get() = LucideIcons.All.TicketDefinition
     val Ticket: ImageVector @Composable get() = LucideIcons.All.Ticket
@@ -178,11 +220,17 @@ object LucideIconsTransportation {
     val TrafficConeDefinition get() = LucideIcons.All.TrafficConeDefinition
     val TrafficCone: ImageVector @Composable get() = LucideIcons.All.TrafficCone
     
+    val TrailerDefinition get() = LucideIcons.All.TrailerDefinition
+    val Trailer: ImageVector @Composable get() = LucideIcons.All.Trailer
+    
     val TrainFrontDefinition get() = LucideIcons.All.TrainFrontDefinition
     val TrainFront: ImageVector @Composable get() = LucideIcons.All.TrainFront
     
     val TrainFrontTunnelDefinition get() = LucideIcons.All.TrainFrontTunnelDefinition
     val TrainFrontTunnel: ImageVector @Composable get() = LucideIcons.All.TrainFrontTunnel
+    
+    val TrainHighSpeedDefinition get() = LucideIcons.All.TrainHighSpeedDefinition
+    val TrainHighSpeed: ImageVector @Composable get() = LucideIcons.All.TrainHighSpeed
     
     val TrainTrackDefinition get() = LucideIcons.All.TrainTrackDefinition
     val TrainTrack: ImageVector @Composable get() = LucideIcons.All.TrainTrack

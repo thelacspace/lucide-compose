@@ -32,7 +32,6 @@ private val _ActivityDefinition = LucideIconDefinition("Plane") { strokeWidth ->
                 curveToRelative(.3f, .4f, .8f, .5f, 1.3f, .3f)
                 lineToRelative(.5f, -.2f)
                 curveToRelative(.4f, -.3f, .6f, -.7f, .5f, -1.2f)
-                close()
             }
 }
 

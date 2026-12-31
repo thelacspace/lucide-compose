@@ -15,7 +15,7 @@ private val _ActivityDefinition = LucideIconDefinition("Diamond") { strokeWidth 
                 arcToRelative(2.41f, 2.41f, 0f, false, false, 3.41f, 0f)
                 lineToRelative(7.59f, -7.59f)
                 arcToRelative(2.41f, 2.41f, 0f, false, false, 0f, -3.41f)
-                lineToRelative(-7.59f, -7.59f)
+                lineTo(13.7f, 2.71f)
                 arcToRelative(2.41f, 2.41f, 0f, false, false, -3.41f, 0f)
                 close()
             }

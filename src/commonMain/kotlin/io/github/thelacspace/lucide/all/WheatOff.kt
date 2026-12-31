@@ -24,7 +24,6 @@ private val _ActivityDefinition = LucideIconDefinition("WheatOff") { strokeWidth
                 lineTo(5f, 19f)
                 lineToRelative(-1.53f, -1.53f)
                 arcToRelative(3.5f, 3.5f, 0f, false, true, 0f, -4.94f)
-                close()
             }
             lucidePath(strokeWidth) {
                 moveToRelative(8f, 8f)
@@ -49,7 +48,6 @@ private val _ActivityDefinition = LucideIconDefinition("WheatOff") { strokeWidth
                 horizontalLineToRelative(-2f)
                 verticalLineTo(6f)
                 arcToRelative(4f, 4f, 0f, false, true, 4f, -4f)
-                close()
             }
             lucidePath(strokeWidth) {
                 moveTo(11.47f, 17.47f)
@@ -59,7 +57,6 @@ private val _ActivityDefinition = LucideIconDefinition("WheatOff") { strokeWidth
                 lineTo(5f, 19f)
                 lineToRelative(1.53f, -1.53f)
                 arcToRelative(3.5f, 3.5f, 0f, false, true, 4.94f, 0f)
-                close()
             }
             lucidePath(strokeWidth) {
                 moveToRelative(16f, 16f)
@@ -67,7 +64,7 @@ private val _ActivityDefinition = LucideIconDefinition("WheatOff") { strokeWidth
                 arcToRelative(3.5f, 3.5f, 0f, false, true, -4.94f, 0f)
                 lineTo(9f, 15f)
                 lineToRelative(1.53f, -1.53f)
-                arcToRelative(3.49f, 3.49f, 0f, false, true, 1.97f, -.98f)
+                arcToRelative(3.5f, 3.5f, 0f, false, true, 1.97f, -.98f)
             }
             lucidePath(strokeWidth) {
                 moveTo(18.74f, 13.09f)

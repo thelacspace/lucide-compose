@@ -46,6 +46,9 @@ object LucideIconsNotifications {
     val BellRingDefinition get() = LucideIcons.All.BellRingDefinition
     val BellRing: ImageVector @Composable get() = LucideIcons.All.BellRing
     
+    val CalendarDotDefinition get() = LucideIcons.All.CalendarDotDefinition
+    val CalendarDot: ImageVector @Composable get() = LucideIcons.All.CalendarDot
+    
     val CheckDefinition get() = LucideIcons.All.CheckDefinition
     val Check: ImageVector @Composable get() = LucideIcons.All.Check
     
@@ -55,17 +58,29 @@ object LucideIconsNotifications {
     val CheckLineDefinition get() = LucideIcons.All.CheckLineDefinition
     val CheckLine: ImageVector @Composable get() = LucideIcons.All.CheckLine
     
-    val CircleAlertDefinition get() = LucideIcons.All.CircleAlertDefinition
-    val CircleAlert: ImageVector @Composable get() = LucideIcons.All.CircleAlert
-    
     val CircleCheckDefinition get() = LucideIcons.All.CircleCheckDefinition
     val CircleCheck: ImageVector @Composable get() = LucideIcons.All.CircleCheck
     
     val CircleCheckBigDefinition get() = LucideIcons.All.CircleCheckBigDefinition
     val CircleCheckBig: ImageVector @Composable get() = LucideIcons.All.CircleCheckBig
     
+    val CircleDashedCheckDefinition get() = LucideIcons.All.CircleDashedCheckDefinition
+    val CircleDashedCheck: ImageVector @Composable get() = LucideIcons.All.CircleDashedCheck
+    
+    val CircleExclamationPointDefinition get() = LucideIcons.All.CircleExclamationPointDefinition
+    val CircleExclamationPoint: ImageVector @Composable get() = LucideIcons.All.CircleExclamationPoint
+    
+    val CircleFadingCheckDefinition get() = LucideIcons.All.CircleFadingCheckDefinition
+    val CircleFadingCheck: ImageVector @Composable get() = LucideIcons.All.CircleFadingCheck
+    
     val CircleQuestionMarkDefinition get() = LucideIcons.All.CircleQuestionMarkDefinition
     val CircleQuestionMark: ImageVector @Composable get() = LucideIcons.All.CircleQuestionMark
+    
+    val CircleXDefinition get() = LucideIcons.All.CircleXDefinition
+    val CircleX: ImageVector @Composable get() = LucideIcons.All.CircleX
+    
+    val CloudExclamationPointDefinition get() = LucideIcons.All.CloudExclamationPointDefinition
+    val CloudExclamationPoint: ImageVector @Composable get() = LucideIcons.All.CloudExclamationPoint
     
     val CopyCheckDefinition get() = LucideIcons.All.CopyCheckDefinition
     val CopyCheck: ImageVector @Composable get() = LucideIcons.All.CopyCheck
@@ -73,8 +88,14 @@ object LucideIconsNotifications {
     val CopyXDefinition get() = LucideIcons.All.CopyXDefinition
     val CopyX: ImageVector @Composable get() = LucideIcons.All.CopyX
     
+    val ExclamationMarkDefinition get() = LucideIcons.All.ExclamationMarkDefinition
+    val ExclamationMark: ImageVector @Composable get() = LucideIcons.All.ExclamationMark
+    
     val FileExclamationPointDefinition get() = LucideIcons.All.FileExclamationPointDefinition
     val FileExclamationPoint: ImageVector @Composable get() = LucideIcons.All.FileExclamationPoint
+    
+    val ImageExclamationPointDefinition get() = LucideIcons.All.ImageExclamationPointDefinition
+    val ImageExclamationPoint: ImageVector @Composable get() = LucideIcons.All.ImageExclamationPoint
     
     val InfoDefinition get() = LucideIcons.All.InfoDefinition
     val Info: ImageVector @Composable get() = LucideIcons.All.Info
@@ -82,32 +103,50 @@ object LucideIconsNotifications {
     val LaptopMinimalCheckDefinition get() = LucideIcons.All.LaptopMinimalCheckDefinition
     val LaptopMinimalCheck: ImageVector @Composable get() = LucideIcons.All.LaptopMinimalCheck
     
+    val MailClockDefinition get() = LucideIcons.All.MailClockDefinition
+    val MailClock: ImageVector @Composable get() = LucideIcons.All.MailClock
+    
+    val MailDotDefinition get() = LucideIcons.All.MailDotDefinition
+    val MailDot: ImageVector @Composable get() = LucideIcons.All.MailDot
+    
+    val MailExclamationPointDefinition get() = LucideIcons.All.MailExclamationPointDefinition
+    val MailExclamationPoint: ImageVector @Composable get() = LucideIcons.All.MailExclamationPoint
+    
     val MegaphoneDefinition get() = LucideIcons.All.MegaphoneDefinition
     val Megaphone: ImageVector @Composable get() = LucideIcons.All.Megaphone
     
     val MegaphoneOffDefinition get() = LucideIcons.All.MegaphoneOffDefinition
     val MegaphoneOff: ImageVector @Composable get() = LucideIcons.All.MegaphoneOff
     
-    val MessageCircleWarningDefinition get() = LucideIcons.All.MessageCircleWarningDefinition
-    val MessageCircleWarning: ImageVector @Composable get() = LucideIcons.All.MessageCircleWarning
+    val MessageCircleExclamationPointDefinition get() = LucideIcons.All.MessageCircleExclamationPointDefinition
+    val MessageCircleExclamationPoint: ImageVector @Composable get() = LucideIcons.All.MessageCircleExclamationPoint
     
     val MessageSquareDotDefinition get() = LucideIcons.All.MessageSquareDotDefinition
     val MessageSquareDot: ImageVector @Composable get() = LucideIcons.All.MessageSquareDot
     
-    val MessageSquareWarningDefinition get() = LucideIcons.All.MessageSquareWarningDefinition
-    val MessageSquareWarning: ImageVector @Composable get() = LucideIcons.All.MessageSquareWarning
+    val MessageSquareExclamationPointDefinition get() = LucideIcons.All.MessageSquareExclamationPointDefinition
+    val MessageSquareExclamationPoint: ImageVector @Composable get() = LucideIcons.All.MessageSquareExclamationPoint
     
-    val OctagonAlertDefinition get() = LucideIcons.All.OctagonAlertDefinition
-    val OctagonAlert: ImageVector @Composable get() = LucideIcons.All.OctagonAlert
+    val NotebookDotDefinition get() = LucideIcons.All.NotebookDotDefinition
+    val NotebookDot: ImageVector @Composable get() = LucideIcons.All.NotebookDot
+    
+    val OctagonExclamationPointDefinition get() = LucideIcons.All.OctagonExclamationPointDefinition
+    val OctagonExclamationPoint: ImageVector @Composable get() = LucideIcons.All.OctagonExclamationPoint
     
     val OctagonXDefinition get() = LucideIcons.All.OctagonXDefinition
     val OctagonX: ImageVector @Composable get() = LucideIcons.All.OctagonX
     
-    val ShieldAlertDefinition get() = LucideIcons.All.ShieldAlertDefinition
-    val ShieldAlert: ImageVector @Composable get() = LucideIcons.All.ShieldAlert
+    val QuestionMarkDefinition get() = LucideIcons.All.QuestionMarkDefinition
+    val QuestionMark: ImageVector @Composable get() = LucideIcons.All.QuestionMark
     
-    val SmilePlusDefinition get() = LucideIcons.All.SmilePlusDefinition
-    val SmilePlus: ImageVector @Composable get() = LucideIcons.All.SmilePlus
+    val ShieldExclamationPointDefinition get() = LucideIcons.All.ShieldExclamationPointDefinition
+    val ShieldExclamationPoint: ImageVector @Composable get() = LucideIcons.All.ShieldExclamationPoint
+    
+    val SirenDefinition get() = LucideIcons.All.SirenDefinition
+    val Siren: ImageVector @Composable get() = LucideIcons.All.Siren
+    
+    val SirenOffDefinition get() = LucideIcons.All.SirenOffDefinition
+    val SirenOff: ImageVector @Composable get() = LucideIcons.All.SirenOff
     
     val SquareCheckDefinition get() = LucideIcons.All.SquareCheckDefinition
     val SquareCheck: ImageVector @Composable get() = LucideIcons.All.SquareCheck
@@ -115,14 +154,23 @@ object LucideIconsNotifications {
     val SquareCheckBigDefinition get() = LucideIcons.All.SquareCheckBigDefinition
     val SquareCheckBig: ImageVector @Composable get() = LucideIcons.All.SquareCheckBig
     
+    val SquareExclamationPointDefinition get() = LucideIcons.All.SquareExclamationPointDefinition
+    val SquareExclamationPoint: ImageVector @Composable get() = LucideIcons.All.SquareExclamationPoint
+    
     val SquareXDefinition get() = LucideIcons.All.SquareXDefinition
     val SquareX: ImageVector @Composable get() = LucideIcons.All.SquareX
     
-    val TriangleAlertDefinition get() = LucideIcons.All.TriangleAlertDefinition
-    val TriangleAlert: ImageVector @Composable get() = LucideIcons.All.TriangleAlert
+    val TriangleExclamationPointDefinition get() = LucideIcons.All.TriangleExclamationPointDefinition
+    val TriangleExclamationPoint: ImageVector @Composable get() = LucideIcons.All.TriangleExclamationPoint
     
     val VibrateDefinition get() = LucideIcons.All.VibrateDefinition
     val Vibrate: ImageVector @Composable get() = LucideIcons.All.Vibrate
+    
+    val VibrateOffDefinition get() = LucideIcons.All.VibrateOffDefinition
+    val VibrateOff: ImageVector @Composable get() = LucideIcons.All.VibrateOff
+    
+    val WhistleDefinition get() = LucideIcons.All.WhistleDefinition
+    val Whistle: ImageVector @Composable get() = LucideIcons.All.Whistle
     
     val XDefinition get() = LucideIcons.All.XDefinition
     val X: ImageVector @Composable get() = LucideIcons.All.X

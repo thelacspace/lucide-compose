@@ -42,7 +42,7 @@ private val _ActivityDefinition = LucideIconDefinition("Biohazard") { strokeWidt
             }
             lucidePath(strokeWidth) {
                 moveTo(13.5f, 5.4f)
-                curveToRelative(-1f, -.2f, -2f, -.2f, -3f, 0f)
+                quadToRelative(-1.5f, -.3f, -3f, 0f)
             }
             lucidePath(strokeWidth) {
                 moveTo(17f, 16.4f)

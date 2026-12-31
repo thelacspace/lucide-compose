@@ -30,7 +30,7 @@ private val _ActivityDefinition = LucideIconDefinition("Milk") { strokeWidth ->
             }
             lucidePath(strokeWidth) {
                 moveTo(7f, 15f)
-                arcToRelative(6.472f, 6.472f, 0f, false, true, 5f, 0f)
+                arcToRelative(6.47f, 6.47f, 0f, false, true, 5f, 0f)
                 arcToRelative(6.47f, 6.47f, 0f, false, false, 5f, 0f)
             }
 }

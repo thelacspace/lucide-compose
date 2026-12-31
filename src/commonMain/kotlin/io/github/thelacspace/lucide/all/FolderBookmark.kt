@@ -10,9 +10,12 @@ import io.github.thelacspace.lucide.lucidePath
 private val _ActivityDefinition = LucideIconDefinition("FolderBookmark") { strokeWidth ->
     lucidePath(strokeWidth) {
                 moveTo(12f, 6f)
-                verticalLineToRelative(8f)
-                lineToRelative(3f, -3f)
-                lineToRelative(3f, 3f)
+                verticalLineToRelative(7.751f)
+                arcToRelative(.25f, .25f, 0f, false, false, .407f, .195f)
+                lineToRelative(2.28f, -1.834f)
+                arcToRelative(.5f, .5f, 0f, false, true, .627f, 0f)
+                lineToRelative(2.28f, 1.834f)
+                arcToRelative(.25f, .25f, 0f, false, false, .406f, -.195f)
                 verticalLineTo(6f)
             }
             lucidePath(strokeWidth) {

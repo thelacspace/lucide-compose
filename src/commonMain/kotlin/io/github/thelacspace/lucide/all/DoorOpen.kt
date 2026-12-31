@@ -9,32 +9,31 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("DoorOpen") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(11f, 20f)
+                moveTo(10f, 21f)
                 horizontalLineTo(2f)
             }
             lucidePath(strokeWidth) {
-                moveTo(11f, 4.562f)
-                verticalLineToRelative(16.157f)
-                arcToRelative(1f, 1f, 0f, false, false, 1.242f, .97f)
-                lineTo(19f, 20f)
-                verticalLineTo(5.562f)
-                arcToRelative(2f, 2f, 0f, false, false, -1.515f, -1.94f)
-                lineToRelative(-4f, -1f)
-                arcTo(2f, 2f, 0f, false, false, 11f, 4.561f)
-                close()
-            }
-            lucidePath(strokeWidth) {
-                moveTo(11f, 4f)
-                horizontalLineTo(8f)
+                moveTo(10f, 3f)
+                horizontalLineTo(7f)
                 arcToRelative(2f, 2f, 0f, false, false, -2f, 2f)
-                verticalLineToRelative(14f)
+                verticalLineToRelative(16f)
             }
             lucidePath(strokeWidth) {
                 moveTo(14f, 12f)
                 horizontalLineToRelative(.01f)
             }
             lucidePath(strokeWidth) {
-                moveTo(22f, 20f)
+                moveTo(19f, 21f)
+                verticalLineTo(5f)
+                arcToRelative(2f, 2f, 0f, false, false, -1.675f, -1.974f)
+                lineToRelative(-6.163f, -1.013f)
+                arcTo(1f, 1f, 0f, false, false, 10f, 3f)
+                verticalLineToRelative(18f)
+                arcToRelative(1f, 1f, 0f, false, false, 1.124f, .992f)
+                close()
+            }
+            lucidePath(strokeWidth) {
+                moveTo(22f, 21f)
                 horizontalLineToRelative(-3f)
             }
 }

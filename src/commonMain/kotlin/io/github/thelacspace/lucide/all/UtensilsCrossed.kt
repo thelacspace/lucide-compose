@@ -22,7 +22,6 @@ private val _ActivityDefinition = LucideIconDefinition("UtensilsCrossed") { stro
                 arcToRelative(4.2f, 4.2f, 0f, false, false, 0f, 6f)
                 lineToRelative(7.3f, 7.3f)
                 curveToRelative(.7f, .7f, 2f, .7f, 2.8f, 0f)
-                lineTo(15f, 15f)
                 close()
                 moveToRelative(0f, 0f)
                 lineToRelative(7f, 7f)

@@ -21,7 +21,7 @@ private val _ActivityDefinition = LucideIconDefinition("Flashlight") { strokeWid
                 arcTo(4f, 4f, 0f, false, false, 16f, 12f)
                 verticalLineToRelative(8f)
                 arcToRelative(2f, 2f, 0f, false, true, -2f, 2f)
-                horizontalLineTo(10f)
+                horizontalLineToRelative(-4f)
                 arcToRelative(2f, 2f, 0f, false, true, -2f, -2f)
                 verticalLineToRelative(-8f)
                 arcToRelative(4f, 4f, 0f, false, false, -.8f, -2.4f)

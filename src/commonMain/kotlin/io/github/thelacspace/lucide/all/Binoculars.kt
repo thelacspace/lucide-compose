@@ -35,7 +35,7 @@ private val _ActivityDefinition = LucideIconDefinition("Binoculars") { strokeWid
             }
             lucidePath(strokeWidth) {
                 moveTo(22f, 16f)
-                lineTo(2f, 16f)
+                horizontalLineTo(2f)
             }
             lucidePath(strokeWidth) {
                 moveTo(4f, 21f)

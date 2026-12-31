@@ -16,7 +16,6 @@ private val _ActivityDefinition = LucideIconDefinition("FlameKindling") { stroke
                 curveToRelative(0f, -.3f, 0f, -.6f, .1f, -.9f)
                 arcToRelative(2f, 2f, 0f, true, false, 3.3f, -2f)
                 curveTo(8f, 4.5f, 11f, 2f, 12f, 2f)
-                close()
             }
             lucidePath(strokeWidth) {
                 moveToRelative(5f, 22f)

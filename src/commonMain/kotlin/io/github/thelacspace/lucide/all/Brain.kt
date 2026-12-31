@@ -18,29 +18,29 @@ private val _ActivityDefinition = LucideIconDefinition("Brain") { strokeWidth ->
                 arcToRelative(4.17f, 4.17f, 0f, false, true, -3f, 4f)
             }
             lucidePath(strokeWidth) {
-                moveTo(17.598f, 6.5f)
+                moveTo(17.707f, 6.294f)
                 arcTo(3f, 3f, 0f, true, false, 12f, 5f)
-                arcToRelative(3f, 3f, 0f, true, false, -5.598f, 1.5f)
+                arcToRelative(3f, 3f, 0f, true, false, -5.707f, 1.294f)
             }
             lucidePath(strokeWidth) {
-                moveTo(17.997f, 5.125f)
+                moveTo(17.996f, 5.125f)
                 arcToRelative(4f, 4f, 0f, false, true, 2.526f, 5.77f)
             }
             lucidePath(strokeWidth) {
                 moveTo(18f, 18f)
-                arcToRelative(4f, 4f, 0f, false, false, 2f, -7.464f)
+                arcToRelative(4f, 4f, 0f, false, false, 2f, -7.465f)
             }
             lucidePath(strokeWidth) {
-                moveTo(19.967f, 17.483f)
-                arcTo(4f, 4f, 0f, true, true, 12f, 18f)
+                moveTo(19.967f, 17.482f)
+                arcToRelative(4f, 4f, 0f, true, true, -7.967f, .517f)
                 arcToRelative(4f, 4f, 0f, true, true, -7.967f, -.517f)
             }
             lucidePath(strokeWidth) {
                 moveTo(6f, 18f)
-                arcToRelative(4f, 4f, 0f, false, true, -2f, -7.464f)
+                arcToRelative(4f, 4f, 0f, false, true, -2f, -7.465f)
             }
             lucidePath(strokeWidth) {
-                moveTo(6.003f, 5.125f)
+                moveTo(6.004f, 5.125f)
                 arcToRelative(4f, 4f, 0f, false, false, -2.526f, 5.77f)
             }
 }

@@ -9,14 +9,14 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("MousePointer2") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(4.037f, 4.688f)
-                arcToRelative(.495f, .495f, 0f, false, true, .651f, -.651f)
-                lineToRelative(16f, 6.5f)
-                arcToRelative(.5f, .5f, 0f, false, true, -.063f, .947f)
-                lineToRelative(-6.124f, 1.58f)
-                arcToRelative(2f, 2f, 0f, false, false, -1.438f, 1.435f)
-                lineToRelative(-1.579f, 6.126f)
-                arcToRelative(.5f, .5f, 0f, false, true, -.947f, .063f)
+                moveTo(13.97f, 15.76f)
+                arcToRelative(3f, 3f, 0f, false, true, 1.8f, -1.8f)
+                lineToRelative(5.71f, -2.08f)
+                arcToRelative(1f, 1f, 0f, false, false, -.1f, -1.8f)
+                lineToRelative(-17f, -7f)
+                arcToRelative(1f, 1f, 0f, false, false, -1.3f, 1.3f)
+                lineToRelative(7f, 17f)
+                arcToRelative(1f, 1f, 0f, false, false, 1.86f, -.04f)
                 close()
             }
 }

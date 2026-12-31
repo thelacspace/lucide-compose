@@ -31,6 +31,12 @@ object LucideIconsTime {
     val CalendarArrowDownDefinition get() = LucideIcons.All.CalendarArrowDownDefinition
     val CalendarArrowDown: ImageVector @Composable get() = LucideIcons.All.CalendarArrowDown
     
+    val CalendarArrowLeftDefinition get() = LucideIcons.All.CalendarArrowLeftDefinition
+    val CalendarArrowLeft: ImageVector @Composable get() = LucideIcons.All.CalendarArrowLeft
+    
+    val CalendarArrowRightDefinition get() = LucideIcons.All.CalendarArrowRightDefinition
+    val CalendarArrowRight: ImageVector @Composable get() = LucideIcons.All.CalendarArrowRight
+    
     val CalendarArrowUpDefinition get() = LucideIcons.All.CalendarArrowUpDefinition
     val CalendarArrowUp: ImageVector @Composable get() = LucideIcons.All.CalendarArrowUp
     
@@ -40,14 +46,29 @@ object LucideIconsTime {
     val CalendarCheck2Definition get() = LucideIcons.All.CalendarCheck2Definition
     val CalendarCheck2: ImageVector @Composable get() = LucideIcons.All.CalendarCheck2
     
+    val CalendarChevronsLeftDefinition get() = LucideIcons.All.CalendarChevronsLeftDefinition
+    val CalendarChevronsLeft: ImageVector @Composable get() = LucideIcons.All.CalendarChevronsLeft
+    
+    val CalendarChevronsRightDefinition get() = LucideIcons.All.CalendarChevronsRightDefinition
+    val CalendarChevronsRight: ImageVector @Composable get() = LucideIcons.All.CalendarChevronsRight
+    
     val CalendarClockDefinition get() = LucideIcons.All.CalendarClockDefinition
     val CalendarClock: ImageVector @Composable get() = LucideIcons.All.CalendarClock
     
     val CalendarCogDefinition get() = LucideIcons.All.CalendarCogDefinition
     val CalendarCog: ImageVector @Composable get() = LucideIcons.All.CalendarCog
     
+    val CalendarDayFirstDefinition get() = LucideIcons.All.CalendarDayFirstDefinition
+    val CalendarDayFirst: ImageVector @Composable get() = LucideIcons.All.CalendarDayFirst
+    
+    val CalendarDayLastDefinition get() = LucideIcons.All.CalendarDayLastDefinition
+    val CalendarDayLast: ImageVector @Composable get() = LucideIcons.All.CalendarDayLast
+    
     val CalendarDaysDefinition get() = LucideIcons.All.CalendarDaysDefinition
     val CalendarDays: ImageVector @Composable get() = LucideIcons.All.CalendarDays
+    
+    val CalendarDotDefinition get() = LucideIcons.All.CalendarDotDefinition
+    val CalendarDot: ImageVector @Composable get() = LucideIcons.All.CalendarDot
     
     val CalendarFoldDefinition get() = LucideIcons.All.CalendarFoldDefinition
     val CalendarFold: ImageVector @Composable get() = LucideIcons.All.CalendarFold
@@ -73,6 +94,9 @@ object LucideIconsTime {
     val CalendarRangeDefinition get() = LucideIcons.All.CalendarRangeDefinition
     val CalendarRange: ImageVector @Composable get() = LucideIcons.All.CalendarRange
     
+    val CalendarRssDefinition get() = LucideIcons.All.CalendarRssDefinition
+    val CalendarRss: ImageVector @Composable get() = LucideIcons.All.CalendarRss
+    
     val CalendarSearchDefinition get() = LucideIcons.All.CalendarSearchDefinition
     val CalendarSearch: ImageVector @Composable get() = LucideIcons.All.CalendarSearch
     
@@ -87,6 +111,9 @@ object LucideIconsTime {
     
     val CalendarsDefinition get() = LucideIcons.All.CalendarsDefinition
     val Calendars: ImageVector @Composable get() = LucideIcons.All.Calendars
+    
+    val ChartGanttDefinition get() = LucideIcons.All.ChartGanttDefinition
+    val ChartGantt: ImageVector @Composable get() = LucideIcons.All.ChartGantt
     
     val ChartNoAxesGanttDefinition get() = LucideIcons.All.ChartNoAxesGanttDefinition
     val ChartNoAxesGantt: ImageVector @Composable get() = LucideIcons.All.ChartNoAxesGantt
@@ -133,11 +160,14 @@ object LucideIconsTime {
     val Clock9Definition get() = LucideIcons.All.Clock9Definition
     val Clock9: ImageVector @Composable get() = LucideIcons.All.Clock9
     
-    val ClockAlertDefinition get() = LucideIcons.All.ClockAlertDefinition
-    val ClockAlert: ImageVector @Composable get() = LucideIcons.All.ClockAlert
-    
     val ClockArrowDownDefinition get() = LucideIcons.All.ClockArrowDownDefinition
     val ClockArrowDown: ImageVector @Composable get() = LucideIcons.All.ClockArrowDown
+    
+    val ClockArrowLeftDefinition get() = LucideIcons.All.ClockArrowLeftDefinition
+    val ClockArrowLeft: ImageVector @Composable get() = LucideIcons.All.ClockArrowLeft
+    
+    val ClockArrowRightDefinition get() = LucideIcons.All.ClockArrowRightDefinition
+    val ClockArrowRight: ImageVector @Composable get() = LucideIcons.All.ClockArrowRight
     
     val ClockArrowUpDefinition get() = LucideIcons.All.ClockArrowUpDefinition
     val ClockArrowUp: ImageVector @Composable get() = LucideIcons.All.ClockArrowUp
@@ -145,11 +175,17 @@ object LucideIconsTime {
     val ClockCheckDefinition get() = LucideIcons.All.ClockCheckDefinition
     val ClockCheck: ImageVector @Composable get() = LucideIcons.All.ClockCheck
     
+    val ClockExclamationPointDefinition get() = LucideIcons.All.ClockExclamationPointDefinition
+    val ClockExclamationPoint: ImageVector @Composable get() = LucideIcons.All.ClockExclamationPoint
+    
     val ClockFadingDefinition get() = LucideIcons.All.ClockFadingDefinition
     val ClockFading: ImageVector @Composable get() = LucideIcons.All.ClockFading
     
     val ClockPlusDefinition get() = LucideIcons.All.ClockPlusDefinition
     val ClockPlus: ImageVector @Composable get() = LucideIcons.All.ClockPlus
+    
+    val ClockXDefinition get() = LucideIcons.All.ClockXDefinition
+    val ClockX: ImageVector @Composable get() = LucideIcons.All.ClockX
     
     val FileClockDefinition get() = LucideIcons.All.FileClockDefinition
     val FileClock: ImageVector @Composable get() = LucideIcons.All.FileClock
@@ -157,20 +193,41 @@ object LucideIconsTime {
     val FolderClockDefinition get() = LucideIcons.All.FolderClockDefinition
     val FolderClock: ImageVector @Composable get() = LucideIcons.All.FolderClock
     
-    val HistoryDefinition get() = LucideIcons.All.HistoryDefinition
-    val History: ImageVector @Composable get() = LucideIcons.All.History
+    val GlobeClockDefinition get() = LucideIcons.All.GlobeClockDefinition
+    val GlobeClock: ImageVector @Composable get() = LucideIcons.All.GlobeClock
     
     val HourglassDefinition get() = LucideIcons.All.HourglassDefinition
     val Hourglass: ImageVector @Composable get() = LucideIcons.All.Hourglass
     
+    val HourglassCogDefinition get() = LucideIcons.All.HourglassCogDefinition
+    val HourglassCog: ImageVector @Composable get() = LucideIcons.All.HourglassCog
+    
+    val ListClockDefinition get() = LucideIcons.All.ListClockDefinition
+    val ListClock: ImageVector @Composable get() = LucideIcons.All.ListClock
+    
+    val MailClockDefinition get() = LucideIcons.All.MailClockDefinition
+    val MailClock: ImageVector @Composable get() = LucideIcons.All.MailClock
+    
     val MetronomeDefinition get() = LucideIcons.All.MetronomeDefinition
     val Metronome: ImageVector @Composable get() = LucideIcons.All.Metronome
+    
+    val RotateCcwClockDefinition get() = LucideIcons.All.RotateCcwClockDefinition
+    val RotateCcwClock: ImageVector @Composable get() = LucideIcons.All.RotateCcwClock
+    
+    val RotateCwClockDefinition get() = LucideIcons.All.RotateCwClockDefinition
+    val RotateCwClock: ImageVector @Composable get() = LucideIcons.All.RotateCwClock
+    
+    val RotateCwFadingClockDefinition get() = LucideIcons.All.RotateCwFadingClockDefinition
+    val RotateCwFadingClock: ImageVector @Composable get() = LucideIcons.All.RotateCwFadingClock
     
     val SquareChartGanttDefinition get() = LucideIcons.All.SquareChartGanttDefinition
     val SquareChartGantt: ImageVector @Composable get() = LucideIcons.All.SquareChartGantt
     
     val SunriseDefinition get() = LucideIcons.All.SunriseDefinition
     val Sunrise: ImageVector @Composable get() = LucideIcons.All.Sunrise
+    
+    val SunsetDefinition get() = LucideIcons.All.SunsetDefinition
+    val Sunset: ImageVector @Composable get() = LucideIcons.All.Sunset
     
     val TimelineDefinition get() = LucideIcons.All.TimelineDefinition
     val Timeline: ImageVector @Composable get() = LucideIcons.All.Timeline
@@ -183,6 +240,12 @@ object LucideIconsTime {
     
     val TimerResetDefinition get() = LucideIcons.All.TimerResetDefinition
     val TimerReset: ImageVector @Composable get() = LucideIcons.All.TimerReset
+    
+    val UserClockDefinition get() = LucideIcons.All.UserClockDefinition
+    val UserClock: ImageVector @Composable get() = LucideIcons.All.UserClock
+    
+    val UserRoundClockDefinition get() = LucideIcons.All.UserRoundClockDefinition
+    val UserRoundClock: ImageVector @Composable get() = LucideIcons.All.UserRoundClock
     
     val WatchDefinition get() = LucideIcons.All.WatchDefinition
     val Watch: ImageVector @Composable get() = LucideIcons.All.Watch

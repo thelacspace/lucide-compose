@@ -28,9 +28,6 @@ object LucideIconsSustainability {
     val RecycleDefinition get() = LucideIcons.All.RecycleDefinition
     val Recycle: ImageVector @Composable get() = LucideIcons.All.Recycle
     
-    val RoseDefinition get() = LucideIcons.All.RoseDefinition
-    val Rose: ImageVector @Composable get() = LucideIcons.All.Rose
-    
     val SolarPanelDefinition get() = LucideIcons.All.SolarPanelDefinition
     val SolarPanel: ImageVector @Composable get() = LucideIcons.All.SolarPanel
     
@@ -40,11 +37,11 @@ object LucideIconsSustainability {
     val SunDefinition get() = LucideIcons.All.SunDefinition
     val Sun: ImageVector @Composable get() = LucideIcons.All.Sun
     
-    val TentDefinition get() = LucideIcons.All.TentDefinition
-    val Tent: ImageVector @Composable get() = LucideIcons.All.Tent
-    
     val TractorDefinition get() = LucideIcons.All.TractorDefinition
     val Tractor: ImageVector @Composable get() = LucideIcons.All.Tractor
+    
+    val TrashLeafDefinition get() = LucideIcons.All.TrashLeafDefinition
+    val TrashLeaf: ImageVector @Composable get() = LucideIcons.All.TrashLeaf
     
     val TreeDeciduousDefinition get() = LucideIcons.All.TreeDeciduousDefinition
     val TreeDeciduous: ImageVector @Composable get() = LucideIcons.All.TreeDeciduous
@@ -64,6 +61,9 @@ object LucideIconsSustainability {
     val VeganDefinition get() = LucideIcons.All.VeganDefinition
     val Vegan: ImageVector @Composable get() = LucideIcons.All.Vegan
     
+    val WarehousePlugDefinition get() = LucideIcons.All.WarehousePlugDefinition
+    val WarehousePlug: ImageVector @Composable get() = LucideIcons.All.WarehousePlug
+    
     val WavesArrowDownDefinition get() = LucideIcons.All.WavesArrowDownDefinition
     val WavesArrowDown: ImageVector @Composable get() = LucideIcons.All.WavesArrowDown
     
@@ -73,13 +73,13 @@ object LucideIconsSustainability {
     val WavesHorizontalDefinition get() = LucideIcons.All.WavesHorizontalDefinition
     val WavesHorizontal: ImageVector @Composable get() = LucideIcons.All.WavesHorizontal
     
-    val WavesVerticalDefinition get() = LucideIcons.All.WavesVerticalDefinition
-    val WavesVertical: ImageVector @Composable get() = LucideIcons.All.WavesVertical
-    
     val WindDefinition get() = LucideIcons.All.WindDefinition
     val Wind: ImageVector @Composable get() = LucideIcons.All.Wind
     
     val WindArrowDownDefinition get() = LucideIcons.All.WindArrowDownDefinition
     val WindArrowDown: ImageVector @Composable get() = LucideIcons.All.WindArrowDown
+    
+    val WindArrowUpDefinition get() = LucideIcons.All.WindArrowUpDefinition
+    val WindArrowUp: ImageVector @Composable get() = LucideIcons.All.WindArrowUp
     
 }

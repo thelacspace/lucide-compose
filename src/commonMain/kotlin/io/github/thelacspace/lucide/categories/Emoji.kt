@@ -7,38 +7,32 @@ import io.github.thelacspace.lucide.all.*
 
 object LucideIconsEmoji {
     
-    val AngryDefinition get() = LucideIcons.All.AngryDefinition
-    val Angry: ImageVector @Composable get() = LucideIcons.All.Angry
-    
-    val AnnoyedDefinition get() = LucideIcons.All.AnnoyedDefinition
-    val Annoyed: ImageVector @Composable get() = LucideIcons.All.Annoyed
-    
     val BalloonDefinition get() = LucideIcons.All.BalloonDefinition
     val Balloon: ImageVector @Composable get() = LucideIcons.All.Balloon
     
     val BicepsFlexedDefinition get() = LucideIcons.All.BicepsFlexedDefinition
     val BicepsFlexed: ImageVector @Composable get() = LucideIcons.All.BicepsFlexed
     
-    val ChessBishopDefinition get() = LucideIcons.All.ChessBishopDefinition
-    val ChessBishop: ImageVector @Composable get() = LucideIcons.All.ChessBishop
+    val FaceAngryDefinition get() = LucideIcons.All.FaceAngryDefinition
+    val FaceAngry: ImageVector @Composable get() = LucideIcons.All.FaceAngry
     
-    val ChessKingDefinition get() = LucideIcons.All.ChessKingDefinition
-    val ChessKing: ImageVector @Composable get() = LucideIcons.All.ChessKing
+    val FaceExpressionlessDefinition get() = LucideIcons.All.FaceExpressionlessDefinition
+    val FaceExpressionless: ImageVector @Composable get() = LucideIcons.All.FaceExpressionless
     
-    val ChessKnightDefinition get() = LucideIcons.All.ChessKnightDefinition
-    val ChessKnight: ImageVector @Composable get() = LucideIcons.All.ChessKnight
+    val FaceGrinningDefinition get() = LucideIcons.All.FaceGrinningDefinition
+    val FaceGrinning: ImageVector @Composable get() = LucideIcons.All.FaceGrinning
     
-    val ChessPawnDefinition get() = LucideIcons.All.ChessPawnDefinition
-    val ChessPawn: ImageVector @Composable get() = LucideIcons.All.ChessPawn
+    val FaceNeutralDefinition get() = LucideIcons.All.FaceNeutralDefinition
+    val FaceNeutral: ImageVector @Composable get() = LucideIcons.All.FaceNeutral
     
-    val ChessQueenDefinition get() = LucideIcons.All.ChessQueenDefinition
-    val ChessQueen: ImageVector @Composable get() = LucideIcons.All.ChessQueen
+    val FaceSlightlyFrowningDefinition get() = LucideIcons.All.FaceSlightlyFrowningDefinition
+    val FaceSlightlyFrowning: ImageVector @Composable get() = LucideIcons.All.FaceSlightlyFrowning
     
-    val ChessRookDefinition get() = LucideIcons.All.ChessRookDefinition
-    val ChessRook: ImageVector @Composable get() = LucideIcons.All.ChessRook
+    val FaceSlightlySmilingDefinition get() = LucideIcons.All.FaceSlightlySmilingDefinition
+    val FaceSlightlySmiling: ImageVector @Composable get() = LucideIcons.All.FaceSlightlySmiling
     
-    val FrownDefinition get() = LucideIcons.All.FrownDefinition
-    val Frown: ImageVector @Composable get() = LucideIcons.All.Frown
+    val FaceSlightlySmilingPlusDefinition get() = LucideIcons.All.FaceSlightlySmilingPlusDefinition
+    val FaceSlightlySmilingPlus: ImageVector @Composable get() = LucideIcons.All.FaceSlightlySmilingPlus
     
     val HandFistDefinition get() = LucideIcons.All.HandFistDefinition
     val HandFist: ImageVector @Composable get() = LucideIcons.All.HandFist
@@ -49,6 +43,9 @@ object LucideIconsEmoji {
     val HandMetalDefinition get() = LucideIcons.All.HandMetalDefinition
     val HandMetal: ImageVector @Composable get() = LucideIcons.All.HandMetal
     
+    val HandsFoldedDefinition get() = LucideIcons.All.HandsFoldedDefinition
+    val HandsFolded: ImageVector @Composable get() = LucideIcons.All.HandsFolded
+    
     val HeartDefinition get() = LucideIcons.All.HeartDefinition
     val Heart: ImageVector @Composable get() = LucideIcons.All.Heart
     
@@ -58,32 +55,29 @@ object LucideIconsEmoji {
     val HeartHandshakeDefinition get() = LucideIcons.All.HeartHandshakeDefinition
     val HeartHandshake: ImageVector @Composable get() = LucideIcons.All.HeartHandshake
     
-    val LaughDefinition get() = LucideIcons.All.LaughDefinition
-    val Laugh: ImageVector @Composable get() = LucideIcons.All.Laugh
-    
-    val LeafyGreenDefinition get() = LucideIcons.All.LeafyGreenDefinition
-    val LeafyGreen: ImageVector @Composable get() = LucideIcons.All.LeafyGreen
-    
-    val MehDefinition get() = LucideIcons.All.MehDefinition
-    val Meh: ImageVector @Composable get() = LucideIcons.All.Meh
-    
     val PartyPopperDefinition get() = LucideIcons.All.PartyPopperDefinition
     val PartyPopper: ImageVector @Composable get() = LucideIcons.All.PartyPopper
     
     val RibbonDefinition get() = LucideIcons.All.RibbonDefinition
     val Ribbon: ImageVector @Composable get() = LucideIcons.All.Ribbon
     
-    val SaladDefinition get() = LucideIcons.All.SaladDefinition
-    val Salad: ImageVector @Composable get() = LucideIcons.All.Salad
-    
-    val SmileDefinition get() = LucideIcons.All.SmileDefinition
-    val Smile: ImageVector @Composable get() = LucideIcons.All.Smile
-    
-    val SmilePlusDefinition get() = LucideIcons.All.SmilePlusDefinition
-    val SmilePlus: ImageVector @Composable get() = LucideIcons.All.SmilePlus
-    
     val StarDefinition get() = LucideIcons.All.StarDefinition
     val Star: ImageVector @Composable get() = LucideIcons.All.Star
+    
+    val StarCheckDefinition get() = LucideIcons.All.StarCheckDefinition
+    val StarCheck: ImageVector @Composable get() = LucideIcons.All.StarCheck
+    
+    val StarMinusDefinition get() = LucideIcons.All.StarMinusDefinition
+    val StarMinus: ImageVector @Composable get() = LucideIcons.All.StarMinus
+    
+    val StarPlusDefinition get() = LucideIcons.All.StarPlusDefinition
+    val StarPlus: ImageVector @Composable get() = LucideIcons.All.StarPlus
+    
+    val StarXDefinition get() = LucideIcons.All.StarXDefinition
+    val StarX: ImageVector @Composable get() = LucideIcons.All.StarX
+    
+    val StickerDefinition get() = LucideIcons.All.StickerDefinition
+    val Sticker: ImageVector @Composable get() = LucideIcons.All.Sticker
     
     val ThumbsDownDefinition get() = LucideIcons.All.ThumbsDownDefinition
     val ThumbsDown: ImageVector @Composable get() = LucideIcons.All.ThumbsDown

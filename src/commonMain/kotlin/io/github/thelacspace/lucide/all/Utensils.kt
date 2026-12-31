@@ -26,7 +26,6 @@ private val _ActivityDefinition = LucideIconDefinition("Utensils") { strokeWidth
                 arcToRelative(5f, 5f, 0f, false, false, -5f, 5f)
                 verticalLineToRelative(6f)
                 curveToRelative(0f, 1.1f, .9f, 2f, 2f, 2f)
-                horizontalLineToRelative(3f)
                 close()
                 moveToRelative(0f, 0f)
                 verticalLineToRelative(7f)

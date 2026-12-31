@@ -9,19 +9,19 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("CloudDownload") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(12f, 13f)
-                verticalLineToRelative(8f)
-                lineToRelative(-4f, -4f)
+                moveTo(12f, 21f)
+                verticalLineToRelative(-8f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(12f, 21f)
-                lineToRelative(4f, -4f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(4.393f, 15.269f)
-                arcTo(7f, 7f, 0f, true, true, 15.71f, 8f)
+                moveTo(5f, 16.748f)
+                arcTo(7f, 7f, 0f, true, true, 15.71f, 9f)
                 horizontalLineToRelative(1.79f)
-                arcToRelative(4.5f, 4.5f, 0f, false, true, 2.436f, 8.284f)
+                arcToRelative(4.5f, 4.5f, 0f, false, true, 1.5f, 8.742f)
+            }
+            lucidePath(strokeWidth) {
+                moveToRelative(9f, 18f)
+                lineToRelative(3f, 3f)
+                lineToRelative(3f, -3f)
             }
 }
 

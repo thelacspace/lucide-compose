@@ -12,7 +12,6 @@ private val _ActivityDefinition = LucideIconDefinition("Skull") { strokeWidth ->
                 moveToRelative(12.5f, 17f)
                 lineToRelative(-.5f, -1f)
                 lineToRelative(-.5f, 1f)
-                horizontalLineToRelative(1f)
                 close()
             }
             lucidePath(strokeWidth) {

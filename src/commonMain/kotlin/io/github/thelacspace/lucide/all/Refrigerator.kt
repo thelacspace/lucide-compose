@@ -17,7 +17,6 @@ private val _ActivityDefinition = LucideIconDefinition("Refrigerator") { strokeW
                 arcToRelative(2f, 2f, 0f, false, true, -2f, 2f)
                 horizontalLineTo(7f)
                 arcToRelative(2f, 2f, 0f, false, true, -2f, -2f)
-                verticalLineTo(6f)
                 close()
             }
             lucidePath(strokeWidth) {

@@ -108,10 +108,6 @@ kotlin {
     }
 }
 
-tasks.withType<org.jetbrains.kotlin.gradle.tasks.KotlinCompile>().configureEach {
-    dependsOn(generateLucide)
-}
-
 mavenPublishing {
     publishToMavenCentral()
 

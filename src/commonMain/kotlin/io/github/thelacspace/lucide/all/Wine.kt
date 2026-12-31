@@ -27,7 +27,6 @@ private val _ActivityDefinition = LucideIconDefinition("Wine") { strokeWidth ->
                 horizontalLineTo(9f)
                 curveToRelative(-1.5f, 4f, -2f, 6f, -2f, 8f)
                 arcToRelative(5f, 5f, 0f, false, false, 5f, 5f)
-                close()
             }
 }
 

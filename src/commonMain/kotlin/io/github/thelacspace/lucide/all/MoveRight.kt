@@ -9,13 +9,13 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("MoveRight") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(18f, 8f)
-                lineTo(22f, 12f)
-                lineTo(18f, 16f)
+                moveToRelative(18f, 8f)
+                lineToRelative(4f, 4f)
+                lineToRelative(-4f, 4f)
             }
             lucidePath(strokeWidth) {
                 moveTo(2f, 12f)
-                horizontalLineTo(22f)
+                horizontalLineToRelative(20f)
             }
 }
 

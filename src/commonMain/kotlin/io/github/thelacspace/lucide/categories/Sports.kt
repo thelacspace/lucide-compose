@@ -10,6 +10,33 @@ object LucideIconsSports {
     val AwardDefinition get() = LucideIcons.All.AwardDefinition
     val Award: ImageVector @Composable get() = LucideIcons.All.Award
     
+    val BallWaveDefinition get() = LucideIcons.All.BallWaveDefinition
+    val BallWave: ImageVector @Composable get() = LucideIcons.All.BallWave
+    
+    val BaseballDefinition get() = LucideIcons.All.BaseballDefinition
+    val Baseball: ImageVector @Composable get() = LucideIcons.All.Baseball
+    
+    val BasketballDefinition get() = LucideIcons.All.BasketballDefinition
+    val Basketball: ImageVector @Composable get() = LucideIcons.All.Basketball
+    
+    val BeachBallDefinition get() = LucideIcons.All.BeachBallDefinition
+    val BeachBall: ImageVector @Composable get() = LucideIcons.All.BeachBall
+    
+    val BicepsFlexedDefinition get() = LucideIcons.All.BicepsFlexedDefinition
+    val BicepsFlexed: ImageVector @Composable get() = LucideIcons.All.BicepsFlexed
+    
+    val BowArrowDefinition get() = LucideIcons.All.BowArrowDefinition
+    val BowArrow: ImageVector @Composable get() = LucideIcons.All.BowArrow
+    
+    val BowlingDefinition get() = LucideIcons.All.BowlingDefinition
+    val Bowling: ImageVector @Composable get() = LucideIcons.All.Bowling
+    
+    val BoxingGloveDefinition get() = LucideIcons.All.BoxingGloveDefinition
+    val BoxingGlove: ImageVector @Composable get() = LucideIcons.All.BoxingGlove
+    
+    val CapDefinition get() = LucideIcons.All.CapDefinition
+    val Cap: ImageVector @Composable get() = LucideIcons.All.Cap
+    
     val CircleGaugeDefinition get() = LucideIcons.All.CircleGaugeDefinition
     val CircleGauge: ImageVector @Composable get() = LucideIcons.All.CircleGauge
     
@@ -25,23 +52,77 @@ object LucideIconsSports {
     val FishingRodDefinition get() = LucideIcons.All.FishingRodDefinition
     val FishingRod: ImageVector @Composable get() = LucideIcons.All.FishingRod
     
-    val GaugeDefinition get() = LucideIcons.All.GaugeDefinition
-    val Gauge: ImageVector @Composable get() = LucideIcons.All.Gauge
+    val FootballDefinition get() = LucideIcons.All.FootballDefinition
+    val Football: ImageVector @Composable get() = LucideIcons.All.Football
+    
+    val FootballHelmetDefinition get() = LucideIcons.All.FootballHelmetDefinition
+    val FootballHelmet: ImageVector @Composable get() = LucideIcons.All.FootballHelmet
+    
+    val GolfBallDefinition get() = LucideIcons.All.GolfBallDefinition
+    val GolfBall: ImageVector @Composable get() = LucideIcons.All.GolfBall
     
     val HandFistDefinition get() = LucideIcons.All.HandFistDefinition
     val HandFist: ImageVector @Composable get() = LucideIcons.All.HandFist
     
-    val LandPlotDefinition get() = LucideIcons.All.LandPlotDefinition
-    val LandPlot: ImageVector @Composable get() = LucideIcons.All.LandPlot
+    val HikingStickDefinition get() = LucideIcons.All.HikingStickDefinition
+    val HikingStick: ImageVector @Composable get() = LucideIcons.All.HikingStick
+    
+    val HockeyStickDefinition get() = LucideIcons.All.HockeyStickDefinition
+    val HockeyStick: ImageVector @Composable get() = LucideIcons.All.HockeyStick
+    
+    val IceSkateDefinition get() = LucideIcons.All.IceSkateDefinition
+    val IceSkate: ImageVector @Composable get() = LucideIcons.All.IceSkate
+    
+    val JacketDefinition get() = LucideIcons.All.JacketDefinition
+    val Jacket: ImageVector @Composable get() = LucideIcons.All.Jacket
+    
+    val KayakDefinition get() = LucideIcons.All.KayakDefinition
+    val Kayak: ImageVector @Composable get() = LucideIcons.All.Kayak
     
     val MedalDefinition get() = LucideIcons.All.MedalDefinition
     val Medal: ImageVector @Composable get() = LucideIcons.All.Medal
+    
+    val MountainDefinition get() = LucideIcons.All.MountainDefinition
+    val Mountain: ImageVector @Composable get() = LucideIcons.All.Mountain
+    
+    val MountainSnowDefinition get() = LucideIcons.All.MountainSnowDefinition
+    val MountainSnow: ImageVector @Composable get() = LucideIcons.All.MountainSnow
+    
+    val PersonCyclingDefinition get() = LucideIcons.All.PersonCyclingDefinition
+    val PersonCycling: ImageVector @Composable get() = LucideIcons.All.PersonCycling
+    
+    val PersonRunningDefinition get() = LucideIcons.All.PersonRunningDefinition
+    val PersonRunning: ImageVector @Composable get() = LucideIcons.All.PersonRunning
+    
+    val PersonSwimmingDefinition get() = LucideIcons.All.PersonSwimmingDefinition
+    val PersonSwimming: ImageVector @Composable get() = LucideIcons.All.PersonSwimming
+    
+    val PersonWalkingDefinition get() = LucideIcons.All.PersonWalkingDefinition
+    val PersonWalking: ImageVector @Composable get() = LucideIcons.All.PersonWalking
+    
+    val PodiumDefinition get() = LucideIcons.All.PodiumDefinition
+    val Podium: ImageVector @Composable get() = LucideIcons.All.Podium
+    
+    val RugbyBallDefinition get() = LucideIcons.All.RugbyBallDefinition
+    val RugbyBall: ImageVector @Composable get() = LucideIcons.All.RugbyBall
+    
+    val ShuttlecockDefinition get() = LucideIcons.All.ShuttlecockDefinition
+    val Shuttlecock: ImageVector @Composable get() = LucideIcons.All.Shuttlecock
     
     val SportShoeDefinition get() = LucideIcons.All.SportShoeDefinition
     val SportShoe: ImageVector @Composable get() = LucideIcons.All.SportShoe
     
     val SquareStarDefinition get() = LucideIcons.All.SquareStarDefinition
     val SquareStar: ImageVector @Composable get() = LucideIcons.All.SquareStar
+    
+    val SteeringWheelDefinition get() = LucideIcons.All.SteeringWheelDefinition
+    val SteeringWheel: ImageVector @Composable get() = LucideIcons.All.SteeringWheel
+    
+    val TableTennisDefinition get() = LucideIcons.All.TableTennisDefinition
+    val TableTennis: ImageVector @Composable get() = LucideIcons.All.TableTennis
+    
+    val TennisBallDefinition get() = LucideIcons.All.TennisBallDefinition
+    val TennisBall: ImageVector @Composable get() = LucideIcons.All.TennisBall
     
     val TrophyDefinition get() = LucideIcons.All.TrophyDefinition
     val Trophy: ImageVector @Composable get() = LucideIcons.All.Trophy
@@ -51,5 +132,8 @@ object LucideIconsSports {
     
     val WavesLadderDefinition get() = LucideIcons.All.WavesLadderDefinition
     val WavesLadder: ImageVector @Composable get() = LucideIcons.All.WavesLadder
+    
+    val WhistleDefinition get() = LucideIcons.All.WhistleDefinition
+    val Whistle: ImageVector @Composable get() = LucideIcons.All.Whistle
     
 }

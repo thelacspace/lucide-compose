@@ -1,0 +1,131 @@
+name: Update Lucide icons
+
+on:
+  schedule:
+    - cron: '0 2 * * 1' # Every Monday, 09:00 in Vietnam
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Lucide version, e.g. 1.98.0 (empty = latest)'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-lucide
+  cancel-in-progress: false
+
+env:
+  GH_TOKEN: ${{ github.token }}
+  BRANCH: bot/update-lucide
+  ICONS_DIR: src/commonMain/kotlin/io/github/thelacspace/lucide
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Resolve version
+        id: version
+        env:
+          REQUESTED: ${{ inputs.version }}
+        run: |
+          current=$(grep '^lucide =' gradle/libs.versions.toml | cut -d '"' -f 2)
+          target=${REQUESTED#v}
+          if [ -z "$target" ]; then
+            target=$(gh api 'repos/lucide-icons/lucide/releases?per_page=100' --jq '.[].tag_name' \
+              | grep -E '^[0-9]+\.[0-9]+\.[0-9]+$' | sort -V | tail -n 1)
+          fi
+          [[ $target =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::Invalid version '$target'"; exit 1; }
+
+          # A scheduled run does nothing when main or an open PR already has this version.
+          update=true
+          if [ -z "$REQUESTED" ]; then
+            open=$(gh pr list --head "$BRANCH" --state open --json title --jq '.[0].title // ""')
+            if [ "$target" = "$current" ] || [ "$open" = "Update Lucide to $target" ]; then update=false; fi
+          fi
+
+          echo "current=$current" >> "$GITHUB_OUTPUT"
+          echo "target=$target" >> "$GITHUB_OUTPUT"
+          echo "update=$update" >> "$GITHUB_OUTPUT"
+          echo "Current: $current, target: $target, update: $update" >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/setup-java@v4
+        if: steps.version.outputs.update == 'true'
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+
+      - uses: gradle/actions/setup-gradle@v4
+        if: steps.version.outputs.update == 'true'
+
+      - name: Check out Lucide
+        if: steps.version.outputs.update == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: lucide-icons/lucide
+          ref: ${{ steps.version.outputs.target }}
+          path: lucide-upstream
+          sparse-checkout: |
+            icons
+            groups
+          persist-credentials: false
+
+      - name: Generate icons
+        if: steps.version.outputs.update == 'true'
+        env:
+          TARGET: ${{ steps.version.outputs.target }}
+        run: |
+          sed -i "s/^lucide = \".*\"/lucide = \"$TARGET\"/" gradle/libs.versions.toml
+          ./gradlew :generator:test generateLucide -PlucideIconsDir=lucide-upstream/icons
+
+      - name: Open or update pull request
+        if: steps.version.outputs.update == 'true'
+        env:
+          CURRENT: ${{ steps.version.outputs.current }}
+          TARGET: ${{ steps.version.outputs.target }}
+        run: |
+          count=$(find "$ICONS_DIR/all" -name '*.kt' | wc -l)
+          [ "$count" -ge 1500 ] || { echo "::error::Only $count icons generated"; exit 1; }
+
+          git add -A -- src gradle/libs.versions.toml README.md
+          if git diff --cached --quiet; then
+            echo "Nothing changed." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          names() {
+            git diff --cached --name-only --no-renames --diff-filter="$1" -- "$ICONS_DIR/all" \
+              | sed 's|.*/||; s|\.kt$||' | paste -sd ' ' -
+          }
+          added=$(names A)
+          removed=$(names D)
+          {
+            echo "Lucide $CURRENT → $TARGET ($count icons)."
+            echo
+            echo "**Added ($(echo $added | wc -w)):** ${added:-none}"
+            echo
+            echo "**Removed or renamed ($(echo $removed | wc -w)):** ${removed:-none}"
+            echo
+            echo "Click **Approve workflows to run** to start the tests. Merging this PR publishes to Maven Central."
+          } > "$RUNNER_TEMP/body.md"
+
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -C "$BRANCH"
+          git commit -m "Update Lucide to $TARGET"
+          git push --force origin "$BRANCH"
+
+          number=$(gh pr list --head "$BRANCH" --state open --json number --jq '.[0].number // ""')
+          if [ -n "$number" ]; then
+            gh pr edit "$number" --title "Update Lucide to $TARGET" --body-file "$RUNNER_TEMP/body.md"
+          elif ! gh pr create --base main --head "$BRANCH" --title "Update Lucide to $TARGET" --body-file "$RUNNER_TEMP/body.md"; then
+            echo "::error::Could not open the PR. Enable Settings → Actions → General → 'Allow GitHub Actions to create and approve pull requests'."
+            exit 1
+          fi
