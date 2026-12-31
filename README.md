@@ -5,7 +5,6 @@
 [![License](https://img.shields.io/github/license/thelacspace/lucide-compose)](LICENSE)
 
 [Lucide](https://lucide.dev/) icons as `ImageVector`s for Jetpack Compose and Compose Multiplatform.
-This release contains the Lucide v1.98.0 icons.
 
 - Android, desktop, iOS and web from one dependency
 - Stroke width and size can be changed at runtime
@@ -14,7 +13,7 @@ This release contains the Lucide v1.98.0 icons.
 
 ## Installation
 
-The library is on Maven Central:
+The library is on Maven Central. Replace `<version>` with the latest one, shown in the Maven Central badge above:
 
 ```kotlin
 repositories {
@@ -28,7 +27,7 @@ Compose Multiplatform:
 kotlin {
     sourceSets {
         commonMain.dependencies {
-            implementation("io.github.thelacspace:lucide-compose:1.98.0")
+            implementation("io.github.thelacspace:lucide-compose:<version>")
         }
     }
 }
@@ -38,7 +37,7 @@ Android only:
 
 ```kotlin
 dependencies {
-    implementation("io.github.thelacspace:lucide-compose:1.98.0")
+    implementation("io.github.thelacspace:lucide-compose:<version>")
 }
 ```
 
@@ -46,7 +45,7 @@ Version catalog (`gradle/libs.versions.toml`):
 
 ```toml
 [libraries]
-lucide-compose = "io.github.thelacspace:lucide-compose:1.98.0"
+lucide-compose = "io.github.thelacspace:lucide-compose:<version>"
 ```
 
 ## Supported platforms
@@ -134,8 +133,7 @@ val results = LucideMetadata.allIcons.filter { icon ->
 
 ## Versions
 
-The version is the Lucide version, followed by a patch number when the library itself is fixed,
-e.g., `1.98.0`. See the [releases](https://github.com/thelacspace/lucide-compose/releases) for what changed.
+The version is the Lucide version, followed by `-1`, `-2` and so on when the library itself is fixed. See the [releases](https://github.com/thelacspace/lucide-compose/releases) for what changed.
 
 ## Renamed icons
 
