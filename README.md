@@ -97,6 +97,16 @@ Use the `tint` of `Icon`:
 Icon(imageVector = LucideIcons.Animals.Dog, contentDescription = "Dog", tint = Color.Blue)
 ```
 
+To color every icon below a point in your UI, set it in the config:
+
+```kotlin
+CompositionLocalProvider(LocalLucideIconConfig provides LucideIconConfig(color = Color.Red)) {
+    Image(imageVector = LucideIcons.Animals.Dog, contentDescription = "Dog")
+}
+```
+
+A tint given where the icon is drawn wins, so with `Icon` this color only shows with `tint = Color.Unspecified`.
+
 ### Size and stroke width
 
 Set defaults for everything below a point in your UI:
