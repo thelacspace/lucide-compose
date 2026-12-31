@@ -91,6 +91,8 @@ jobs:
         run: |
           sed -i "s/^lucide = \".*\"/lucide = \"$TARGET\"/" gradle/libs.versions.toml
           ./gradlew :generator:test generateLucide -PlucideIconsDir=lucide-upstream/icons
+          # Compares every generated icon with its SVG, so no pull request is opened for a wrong one.
+          ./gradlew jvmTest -PlucideIconsDir=lucide-upstream/icons
 
       - name: Open or update pull request
         if: steps.version.outputs.update == 'true'

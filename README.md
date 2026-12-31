@@ -141,7 +141,12 @@ The [Update Lucide icons](https://github.com/thelacspace/lucide-compose/actions/
 To update right away, open it and click **Run workflow** (leave the version empty for the latest one).
 It opens a pull request. Click **Approve workflows to run** on the PR, then merge it once the checks pass.
 
-The workflow fails, and leaves `main` untouched, when Lucide's files contain something the generator does not know.
+The workflow fails, and leaves `main` untouched, when Lucide's files contain something the generator does not know,
+or when a generated icon does not look like its SVG. To run that comparison yourself:
+
+```bash
+./gradlew jvmTest -PlucideIconsDir=../lucide/icons
+```
 
 The repository setting **Allow GitHub Actions to create and approve pull requests** must be enabled.
 

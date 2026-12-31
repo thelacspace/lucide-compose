@@ -109,8 +109,19 @@ kotlin {
         }
         jvmTest.dependencies {
             implementation(kotlin("test"))
+            implementation(compose.desktop.currentOs)
         }
     }
+}
+
+tasks.named<Test>("jvmTest") {
+    // Lets IconRenderingTest compare the generated icons with Lucide's SVG files.
+    providers.gradleProperty("lucideIconsDir").orNull?.let {
+        val iconsDir = rootProject.file(it)
+        inputs.dir(iconsDir)
+        systemProperty("lucideIconsDir", iconsDir.absolutePath)
+    }
+    testLogging.showStandardStreams = true
 }
 
 mavenPublishing {
