@@ -40,8 +40,14 @@ jobs:
           current=$(grep '^lucide =' gradle/libs.versions.toml | cut -d '"' -f 2)
           target=${REQUESTED#v}
           if [ -z "$target" ]; then
-            target=$(gh api 'repos/lucide-icons/lucide/releases?per_page=100' --jq '.[].tag_name' \
-              | grep -E '^[0-9]+\.[0-9]+\.[0-9]+$' | sort -V | tail -n 1)
+            tags=$(gh api 'repos/lucide-icons/lucide/releases?per_page=100' \
+              --jq '.[] | select((.draft or .prerelease) | not) | .tag_name')
+            # A new tag format would otherwise look like "no new release" forever.
+            # Tags starting with @ belong to other Lucide packages.
+            newest=$(echo "$tags" | grep -v '^@' | head -n 1)
+            [[ $newest =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] \
+              || { echo "::error::Unexpected Lucide release tag '$newest'"; exit 1; }
+            target=$(echo "$tags" | grep -E '^[0-9]+\.[0-9]+\.[0-9]+$' | sort -V | tail -n 1)
           fi
           [[ $target =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::Invalid version '$target'"; exit 1; }
 
