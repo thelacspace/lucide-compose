@@ -30,34 +30,53 @@ jobs:
 
     steps:
     - uses: actions/checkout@v4
+      with:
+        fetch-depth: 2 # The PR merge commit and its parent on main
+    # The required checks have to report on every PR, so the jobs still run
+    # and only skip their work when nothing but Markdown changed.
+    - name: Look for changes outside Markdown
+      id: changes
+      env:
+        EVENT: ${{ github.event_name }}
+      run: |
+        build=true
+        if [ "$EVENT" = pull_request ]; then
+          files=$(git diff --name-only --no-renames HEAD^1 HEAD)
+          grep -qv '\.md$' <<< "$files" || build=false
+        fi
+        echo "build=$build" >> "$GITHUB_OUTPUT"
     - name: Validate Gradle Wrapper
+      if: steps.changes.outputs.build == 'true'
       uses: gradle/actions/wrapper-validation@v4
     - uses: actions/cache@v4
+      if: steps.changes.outputs.build == 'true'
       with:
         path: |
           ~/.konan
         key: ${{ runner.os }}-${{ hashFiles('**/.lock') }}
     - name: Set up JDK 17
+      if: steps.changes.outputs.build == 'true'
       uses: actions/setup-java@v4
       with:
         java-version: '17'
         distribution: 'temurin'
     - name: Build with Gradle
+      if: steps.changes.outputs.build == 'true'
       uses: gradle/gradle-build-action@ce999babab2de1c4b649dc15f0ee67e6246c994f
       with:
         arguments: ${{ matrix.target }}
 
     - name: Test icon generator
-      if: matrix.target == 'jvmTest'
+      if: matrix.target == 'jvmTest' && steps.changes.outputs.build == 'true'
       run: ./gradlew :generator:test
 
     - name: Find the Lucide version
-      if: matrix.target == 'jvmTest'
+      if: matrix.target == 'jvmTest' && steps.changes.outputs.build == 'true'
       id: lucide
       run: echo "version=$(grep '^lucide =' gradle/libs.versions.toml | cut -d '"' -f 2)" >> "$GITHUB_OUTPUT"
 
     - name: Check out Lucide
-      if: matrix.target == 'jvmTest'
+      if: matrix.target == 'jvmTest' && steps.changes.outputs.build == 'true'
       uses: actions/checkout@v4
       with:
         repository: lucide-icons/lucide
@@ -67,5 +86,5 @@ jobs:
         persist-credentials: false
 
     - name: Compare icons with their SVG
-      if: matrix.target == 'jvmTest'
+      if: matrix.target == 'jvmTest' && steps.changes.outputs.build == 'true'
       run: ./gradlew jvmTest -PlucideIconsDir=lucide-upstream/icons
