@@ -9,6 +9,7 @@ kotlinx-serialization = "1.11.0"
 ktlint = "14.2.0"
 handlebars = "4.5.1"
 maven-publish = "0.36.0"
+klibs-io-notifier = "0.0.1"
 
 [libraries]
 compose-runtime = { module = "org.jetbrains.compose.runtime:runtime", version.ref = "composeMultiplatform" }
@@ -23,3 +24,4 @@ composeMultiplatform = { id = "org.jetbrains.compose", version.ref = "composeMul
 composeCompiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
 vanniktech-mavenPublish = { id = "com.vanniktech.maven.publish", version.ref = "maven-publish" }
+klibsIoNotifier = { id = "org.jetbrains.kotlin.klibs-io-notifier", version.ref = "klibs-io-notifier" }
