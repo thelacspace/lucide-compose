@@ -11,13 +11,13 @@ private val _ActivityDefinition = LucideIconDefinition("PanelTopDashed") { strok
     lucidePath(strokeWidth) {
                 moveTo(5.0f, 3.0f)
                 horizontalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
             lucidePath(strokeWidth) {
@@ -43,3 +43,12 @@ public val LucideIcons.All.PanelTopDashedDefinition: LucideIconDefinition
 
 public val LucideIcons.All.PanelTopDashed: ImageVector
     @Composable get() = PanelTopDashedDefinition.asImageVector()
+
+
+@Deprecated("Renamed to PanelTopDashed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelTopDashedDefinition", "io.github.thelacspace.lucide.all.PanelTopDashedDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.PanelTopInactiveDefinition: LucideIconDefinition
+    get() = PanelTopDashedDefinition
+
+@Deprecated("Renamed to PanelTopDashed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelTopDashed", "io.github.thelacspace.lucide.all.PanelTopDashed"), DeprecationLevel.WARNING)
+public val LucideIcons.All.PanelTopInactive: ImageVector
+    @Composable get() = PanelTopDashed

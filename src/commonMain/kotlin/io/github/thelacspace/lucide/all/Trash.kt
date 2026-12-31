@@ -9,6 +9,14 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("Trash") { strokeWidth ->
     lucidePath(strokeWidth) {
+                moveTo(10f, 11f)
+                verticalLineToRelative(6f)
+            }
+            lucidePath(strokeWidth) {
+                moveTo(14f, 11f)
+                verticalLineToRelative(6f)
+            }
+            lucidePath(strokeWidth) {
                 moveTo(19f, 6f)
                 verticalLineToRelative(14f)
                 arcToRelative(2f, 2f, 0f, false, true, -2f, 2f)
@@ -35,3 +43,12 @@ public val LucideIcons.All.TrashDefinition: LucideIconDefinition
 
 public val LucideIcons.All.Trash: ImageVector
     @Composable get() = TrashDefinition.asImageVector()
+
+
+@Deprecated("Renamed to Trash. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TrashDefinition", "io.github.thelacspace.lucide.all.TrashDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Trash2Definition: LucideIconDefinition
+    get() = TrashDefinition
+
+@Deprecated("Renamed to Trash. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Trash", "io.github.thelacspace.lucide.all.Trash"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Trash2: ImageVector
+    @Composable get() = Trash

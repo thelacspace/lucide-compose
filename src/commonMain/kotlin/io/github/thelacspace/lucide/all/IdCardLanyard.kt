@@ -26,8 +26,8 @@ private val _ActivityDefinition = LucideIconDefinition("IdCardLanyard") { stroke
                 horizontalLineToRelative(3f)
             }
             lucidePath(strokeWidth) {
-                moveTo(16.899f, 22f)
-                arcTo(5f, 5f, 0f, false, false, 7.1f, 22f)
+                moveTo(16f, 22f)
+                arcToRelative(4f, 4f, 0f, false, false, -8f, 0f)
             }
             lucidePath(strokeWidth) {
                 moveToRelative(9f, 2f)

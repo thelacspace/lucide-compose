@@ -10,19 +10,19 @@ import io.github.thelacspace.lucide.lucidePath
 private val _ActivityDefinition = LucideIconDefinition("KeyboardOff") { strokeWidth ->
     lucidePath(strokeWidth) {
                 moveTo(20f, 4f)
-                arcTo(2f, 2f, 0f, false, true, 22f, 6f)
+                arcToRelative(2f, 2f, 0f, false, true, 2f, 2f)
             }
             lucidePath(strokeWidth) {
                 moveTo(22f, 6f)
-                lineTo(22f, 16.41f)
+                verticalLineToRelative(10.41f)
             }
             lucidePath(strokeWidth) {
                 moveTo(7f, 16f)
-                lineTo(16f, 16f)
+                horizontalLineToRelative(9f)
             }
             lucidePath(strokeWidth) {
                 moveTo(9.69f, 4f)
-                lineTo(20f, 4f)
+                horizontalLineTo(20f)
             }
             lucidePath(strokeWidth) {
                 moveTo(14f, 8f)

@@ -37,3 +37,12 @@ public val LucideIcons.All.TextInitialDefinition: LucideIconDefinition
 
 public val LucideIcons.All.TextInitial: ImageVector
     @Composable get() = TextInitialDefinition.asImageVector()
+
+
+@Deprecated("Renamed to TextInitial. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TextInitialDefinition", "io.github.thelacspace.lucide.all.TextInitialDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.LetterTextDefinition: LucideIconDefinition
+    get() = TextInitialDefinition
+
+@Deprecated("Renamed to TextInitial. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TextInitial", "io.github.thelacspace.lucide.all.TextInitial"), DeprecationLevel.WARNING)
+public val LucideIcons.All.LetterText: ImageVector
+    @Composable get() = TextInitial

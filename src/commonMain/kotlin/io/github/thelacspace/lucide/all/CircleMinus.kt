@@ -24,3 +24,12 @@ public val LucideIcons.All.CircleMinusDefinition: LucideIconDefinition
 
 public val LucideIcons.All.CircleMinus: ImageVector
     @Composable get() = CircleMinusDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CircleMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleMinusDefinition", "io.github.thelacspace.lucide.all.CircleMinusDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.MinusCircleDefinition: LucideIconDefinition
+    get() = CircleMinusDefinition
+
+@Deprecated("Renamed to CircleMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleMinus", "io.github.thelacspace.lucide.all.CircleMinus"), DeprecationLevel.WARNING)
+public val LucideIcons.All.MinusCircle: ImageVector
+    @Composable get() = CircleMinus

@@ -23,11 +23,11 @@ private val _ActivityDefinition = LucideIconDefinition("Captions") { strokeWidth
             lucidePath(strokeWidth) {
                 moveTo(7f, 15f)
                 horizontalLineToRelative(4f)
-                moveTo(15f, 15f)
+                moveToRelative(4f, 0f)
                 horizontalLineToRelative(2f)
                 moveTo(7f, 11f)
                 horizontalLineToRelative(2f)
-                moveTo(13f, 11f)
+                moveToRelative(4f, 0f)
                 horizontalLineToRelative(4f)
             }
 }
@@ -37,3 +37,12 @@ public val LucideIcons.All.CaptionsDefinition: LucideIconDefinition
 
 public val LucideIcons.All.Captions: ImageVector
     @Composable get() = CaptionsDefinition.asImageVector()
+
+
+@Deprecated("Renamed to Captions. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CaptionsDefinition", "io.github.thelacspace.lucide.all.CaptionsDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.SubtitlesDefinition: LucideIconDefinition
+    get() = CaptionsDefinition
+
+@Deprecated("Renamed to Captions. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Captions", "io.github.thelacspace.lucide.all.Captions"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Subtitles: ImageVector
+    @Composable get() = Captions

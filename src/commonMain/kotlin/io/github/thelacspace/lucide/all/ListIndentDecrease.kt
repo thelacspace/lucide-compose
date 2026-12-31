@@ -32,3 +32,21 @@ public val LucideIcons.All.ListIndentDecreaseDefinition: LucideIconDefinition
 
 public val LucideIcons.All.ListIndentDecrease: ImageVector
     @Composable get() = ListIndentDecreaseDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ListIndentDecrease. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ListIndentDecreaseDefinition", "io.github.thelacspace.lucide.all.ListIndentDecreaseDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.IndentDecreaseDefinition: LucideIconDefinition
+    get() = ListIndentDecreaseDefinition
+
+@Deprecated("Renamed to ListIndentDecrease. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ListIndentDecrease", "io.github.thelacspace.lucide.all.ListIndentDecrease"), DeprecationLevel.WARNING)
+public val LucideIcons.All.IndentDecrease: ImageVector
+    @Composable get() = ListIndentDecrease
+
+
+@Deprecated("Renamed to ListIndentDecrease. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ListIndentDecreaseDefinition", "io.github.thelacspace.lucide.all.ListIndentDecreaseDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.OutdentDefinition: LucideIconDefinition
+    get() = ListIndentDecreaseDefinition
+
+@Deprecated("Renamed to ListIndentDecrease. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ListIndentDecrease", "io.github.thelacspace.lucide.all.ListIndentDecrease"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Outdent: ImageVector
+    @Composable get() = ListIndentDecrease

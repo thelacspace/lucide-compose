@@ -11,20 +11,20 @@ private val _ActivityDefinition = LucideIconDefinition("ClockArrowUp") { strokeW
     lucidePath(strokeWidth) {
                 moveTo(12f, 6f)
                 verticalLineToRelative(6f)
-                lineToRelative(1.56f, .78f)
+                lineToRelative(2.229f, 1.114f)
             }
             lucidePath(strokeWidth) {
-                moveTo(13.227f, 21.925f)
-                arcToRelative(10f, 10f, 0f, true, true, 8.767f, -9.588f)
+                moveTo(18f, 15f)
+                verticalLineToRelative(6f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(14f, 18f)
-                lineToRelative(4f, -4f)
-                lineToRelative(4f, 4f)
+                moveToRelative(21f, 18f)
+                lineToRelative(-3f, -3f)
+                lineToRelative(-3f, 3f)
             }
             lucidePath(strokeWidth) {
-                moveTo(18f, 22f)
-                verticalLineToRelative(-8f)
+                moveTo(21.92f, 13.265f)
+                arcToRelative(10f, 10f, 0f, true, false, -8.073f, 8.565f)
             }
 }
 

@@ -18,7 +18,6 @@ private val _ActivityDefinition = LucideIconDefinition("BadgeRussianRuble") { st
                 arcToRelative(4f, 4f, 0f, false, true, -6.75f, 0f)
                 arcToRelative(4f, 4f, 0f, false, true, -4.78f, -4.77f)
                 arcToRelative(4f, 4f, 0f, false, true, 0f, -6.76f)
-                close()
             }
             lucidePath(strokeWidth) {
                 moveTo(9f, 16f)

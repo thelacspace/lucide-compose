@@ -11,13 +11,13 @@ private val _ActivityDefinition = LucideIconDefinition("SquareAsterisk") { strok
     lucidePath(strokeWidth) {
                 moveTo(5.0f, 3.0f)
                 horizontalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
             lucidePath(strokeWidth) {
@@ -39,3 +39,12 @@ public val LucideIcons.All.SquareAsteriskDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareAsterisk: ImageVector
     @Composable get() = SquareAsteriskDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareAsterisk. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAsteriskDefinition", "io.github.thelacspace.lucide.all.SquareAsteriskDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.AsteriskSquareDefinition: LucideIconDefinition
+    get() = SquareAsteriskDefinition
+
+@Deprecated("Renamed to SquareAsterisk. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAsterisk", "io.github.thelacspace.lucide.all.SquareAsterisk"), DeprecationLevel.WARNING)
+public val LucideIcons.All.AsteriskSquare: ImageVector
+    @Composable get() = SquareAsterisk

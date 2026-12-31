@@ -13,16 +13,14 @@ private val _ActivityDefinition = LucideIconDefinition("GitBranchPlus") { stroke
                 verticalLineToRelative(12f)
             }
             lucidePath(strokeWidth) {
-                moveTo(18f, 9f)
-                arcToRelative(3f, 3f, 0f, true, false, 0f, -6f)
-                arcToRelative(3f, 3f, 0f, false, false, 0f, 6f)
-                close()
+                moveTo(15.0f, 6.0f)
+                arcToRelative(3.0f, 3.0f, 0f, true, false, 6.0f, 0f)
+                arcToRelative(3.0f, 3.0f, 0f, true, false, -6.0f, 0f)
             }
             lucidePath(strokeWidth) {
-                moveTo(6f, 21f)
-                arcToRelative(3f, 3f, 0f, true, false, 0f, -6f)
-                arcToRelative(3f, 3f, 0f, false, false, 0f, 6f)
-                close()
+                moveTo(3.0f, 18.0f)
+                arcToRelative(3.0f, 3.0f, 0f, true, false, 6.0f, 0f)
+                arcToRelative(3.0f, 3.0f, 0f, true, false, -6.0f, 0f)
             }
             lucidePath(strokeWidth) {
                 moveTo(15f, 6f)

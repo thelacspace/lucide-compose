@@ -32,3 +32,12 @@ public val LucideIcons.All.LockOpenDefinition: LucideIconDefinition
 
 public val LucideIcons.All.LockOpen: ImageVector
     @Composable get() = LockOpenDefinition.asImageVector()
+
+
+@Deprecated("Renamed to LockOpen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LockOpenDefinition", "io.github.thelacspace.lucide.all.LockOpenDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.UnlockDefinition: LucideIconDefinition
+    get() = LockOpenDefinition
+
+@Deprecated("Renamed to LockOpen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LockOpen", "io.github.thelacspace.lucide.all.LockOpen"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Unlock: ImageVector
+    @Composable get() = LockOpen

@@ -14,9 +14,8 @@ private val _ActivityDefinition = LucideIconDefinition("Droplet") { strokeWidth 
                 curveToRelative(0f, -2f, -1f, -3.9f, -3f, -5.5f)
                 reflectiveCurveToRelative(-3.5f, -4f, -4f, -6.5f)
                 curveToRelative(-.5f, 2.5f, -2f, 4.9f, -4f, 6.5f)
-                curveTo(6f, 11.1f, 5f, 13f, 5f, 15f)
+                reflectiveCurveTo(5f, 13f, 5f, 15f)
                 arcToRelative(7f, 7f, 0f, false, false, 7f, 7f)
-                close()
             }
 }
 

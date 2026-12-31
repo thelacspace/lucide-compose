@@ -24,3 +24,12 @@ public val LucideIcons.All.CircleCheckBigDefinition: LucideIconDefinition
 
 public val LucideIcons.All.CircleCheckBig: ImageVector
     @Composable get() = CircleCheckBigDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CircleCheckBig. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleCheckBigDefinition", "io.github.thelacspace.lucide.all.CircleCheckBigDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.CheckCircleDefinition: LucideIconDefinition
+    get() = CircleCheckBigDefinition
+
+@Deprecated("Renamed to CircleCheckBig. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleCheckBig", "io.github.thelacspace.lucide.all.CircleCheckBig"), DeprecationLevel.WARNING)
+public val LucideIcons.All.CheckCircle: ImageVector
+    @Composable get() = CircleCheckBig

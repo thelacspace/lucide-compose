@@ -18,9 +18,8 @@ private val _ActivityDefinition = LucideIconDefinition("Cat") { strokeWidth ->
                 reflectiveCurveToRelative(-9f, -3f, -9f, -7.56f)
                 curveToRelative(0f, -1.25f, .5f, -2.4f, 1f, -3.44f)
                 curveToRelative(0f, 0f, -1.89f, -6.42f, -.5f, -7f)
-                curveToRelative(1.39f, -.58f, 4.72f, .23f, 6.5f, 2.23f)
-                arcTo(9.04f, 9.04f, 0f, false, true, 12f, 5f)
-                close()
+                reflectiveCurveToRelative(4.72f, .23f, 6.5f, 2.23f)
+                arcTo(9f, 9f, 0f, false, true, 12f, 5f)
             }
             lucidePath(strokeWidth) {
                 moveTo(8f, 14f)
@@ -34,7 +33,6 @@ private val _ActivityDefinition = LucideIconDefinition("Cat") { strokeWidth ->
                 moveTo(11.25f, 16.25f)
                 horizontalLineToRelative(1.5f)
                 lineTo(12f, 17f)
-                lineToRelative(-.75f, -.75f)
                 close()
             }
 }

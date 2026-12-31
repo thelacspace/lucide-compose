@@ -9,17 +9,18 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("TurkishLira") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(15f, 4f)
-                lineTo(5f, 9f)
+                moveToRelative(14f, 10f)
+                lineToRelative(-8f, 4f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(15f, 8.5f)
-                lineToRelative(-10f, 5f)
+                moveTo(14f, 5f)
+                lineTo(6f, 9f)
             }
             lucidePath(strokeWidth) {
                 moveTo(18f, 12f)
-                arcToRelative(9f, 9f, 0f, false, true, -9f, 9f)
-                verticalLineTo(3f)
+                arcToRelative(8f, 8f, 0f, false, true, -7.003f, 7.937f)
+                curveToRelative(-.547f, .07f, -.997f, -.385f, -.997f, -.937f)
+                verticalLineTo(4f)
             }
 }
 

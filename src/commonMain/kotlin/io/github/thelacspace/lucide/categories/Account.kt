@@ -19,11 +19,14 @@ object LucideIconsAccount {
     val BadgeDefinition get() = LucideIcons.All.BadgeDefinition
     val Badge: ImageVector @Composable get() = LucideIcons.All.Badge
     
-    val BadgeAlertDefinition get() = LucideIcons.All.BadgeAlertDefinition
-    val BadgeAlert: ImageVector @Composable get() = LucideIcons.All.BadgeAlert
+    val BadgeExclamationPointDefinition get() = LucideIcons.All.BadgeExclamationPointDefinition
+    val BadgeExclamationPoint: ImageVector @Composable get() = LucideIcons.All.BadgeExclamationPoint
     
     val BadgeInfoDefinition get() = LucideIcons.All.BadgeInfoDefinition
     val BadgeInfo: ImageVector @Composable get() = LucideIcons.All.BadgeInfo
+    
+    val BadgeOffDefinition get() = LucideIcons.All.BadgeOffDefinition
+    val BadgeOff: ImageVector @Composable get() = LucideIcons.All.BadgeOff
     
     val BanDefinition get() = LucideIcons.All.BanDefinition
     val Ban: ImageVector @Composable get() = LucideIcons.All.Ban
@@ -58,14 +61,17 @@ object LucideIconsAccount {
     val BookmarkXDefinition get() = LucideIcons.All.BookmarkXDefinition
     val BookmarkX: ImageVector @Composable get() = LucideIcons.All.BookmarkX
     
+    val BriefcasePlusDefinition get() = LucideIcons.All.BriefcasePlusDefinition
+    val BriefcasePlus: ImageVector @Composable get() = LucideIcons.All.BriefcasePlus
+    
     val BuildingDefinition get() = LucideIcons.All.BuildingDefinition
     val Building: ImageVector @Composable get() = LucideIcons.All.Building
     
-    val Building2Definition get() = LucideIcons.All.Building2Definition
-    val Building2: ImageVector @Composable get() = LucideIcons.All.Building2
+    val BuildingComplexDefinition get() = LucideIcons.All.BuildingComplexDefinition
+    val BuildingComplex: ImageVector @Composable get() = LucideIcons.All.BuildingComplex
     
-    val CakeDefinition get() = LucideIcons.All.CakeDefinition
-    val Cake: ImageVector @Composable get() = LucideIcons.All.Cake
+    val BuildingComplexPlusDefinition get() = LucideIcons.All.BuildingComplexPlusDefinition
+    val BuildingComplexPlus: ImageVector @Composable get() = LucideIcons.All.BuildingComplexPlus
     
     val CircleUserDefinition get() = LucideIcons.All.CircleUserDefinition
     val CircleUser: ImageVector @Composable get() = LucideIcons.All.CircleUser
@@ -88,6 +94,18 @@ object LucideIconsAccount {
     val CreditCardDefinition get() = LucideIcons.All.CreditCardDefinition
     val CreditCard: ImageVector @Composable get() = LucideIcons.All.CreditCard
     
+    val CreditCardCheckDefinition get() = LucideIcons.All.CreditCardCheckDefinition
+    val CreditCardCheck: ImageVector @Composable get() = LucideIcons.All.CreditCardCheck
+    
+    val CreditCardMinusDefinition get() = LucideIcons.All.CreditCardMinusDefinition
+    val CreditCardMinus: ImageVector @Composable get() = LucideIcons.All.CreditCardMinus
+    
+    val CreditCardPlusDefinition get() = LucideIcons.All.CreditCardPlusDefinition
+    val CreditCardPlus: ImageVector @Composable get() = LucideIcons.All.CreditCardPlus
+    
+    val CreditCardXDefinition get() = LucideIcons.All.CreditCardXDefinition
+    val CreditCardX: ImageVector @Composable get() = LucideIcons.All.CreditCardX
+    
     val FileUserDefinition get() = LucideIcons.All.FileUserDefinition
     val FileUser: ImageVector @Composable get() = LucideIcons.All.FileUser
     
@@ -100,38 +118,26 @@ object LucideIconsAccount {
     val FlagOffDefinition get() = LucideIcons.All.FlagOffDefinition
     val FlagOff: ImageVector @Composable get() = LucideIcons.All.FlagOff
     
-    val FrownDefinition get() = LucideIcons.All.FrownDefinition
-    val Frown: ImageVector @Composable get() = LucideIcons.All.Frown
+    val FolderUserDefinition get() = LucideIcons.All.FolderUserDefinition
+    val FolderUser: ImageVector @Composable get() = LucideIcons.All.FolderUser
     
-    val GiftDefinition get() = LucideIcons.All.GiftDefinition
-    val Gift: ImageVector @Composable get() = LucideIcons.All.Gift
-    
-    val HandCoinsDefinition get() = LucideIcons.All.HandCoinsDefinition
-    val HandCoins: ImageVector @Composable get() = LucideIcons.All.HandCoins
-    
-    val HandshakeDefinition get() = LucideIcons.All.HandshakeDefinition
-    val Handshake: ImageVector @Composable get() = LucideIcons.All.Handshake
+    val FolderUsersDefinition get() = LucideIcons.All.FolderUsersDefinition
+    val FolderUsers: ImageVector @Composable get() = LucideIcons.All.FolderUsers
     
     val HatGlassesDefinition get() = LucideIcons.All.HatGlassesDefinition
     val HatGlasses: ImageVector @Composable get() = LucideIcons.All.HatGlasses
     
-    val HeartHandshakeDefinition get() = LucideIcons.All.HeartHandshakeDefinition
-    val HeartHandshake: ImageVector @Composable get() = LucideIcons.All.HeartHandshake
+    val HouseArrowLeftDefinition get() = LucideIcons.All.HouseArrowLeftDefinition
+    val HouseArrowLeft: ImageVector @Composable get() = LucideIcons.All.HouseArrowLeft
     
-    val HeartMinusDefinition get() = LucideIcons.All.HeartMinusDefinition
-    val HeartMinus: ImageVector @Composable get() = LucideIcons.All.HeartMinus
-    
-    val HeartPlusDefinition get() = LucideIcons.All.HeartPlusDefinition
-    val HeartPlus: ImageVector @Composable get() = LucideIcons.All.HeartPlus
+    val HouseArrowRightDefinition get() = LucideIcons.All.HouseArrowRightDefinition
+    val HouseArrowRight: ImageVector @Composable get() = LucideIcons.All.HouseArrowRight
     
     val IdCardDefinition get() = LucideIcons.All.IdCardDefinition
     val IdCard: ImageVector @Composable get() = LucideIcons.All.IdCard
     
     val IdCardLanyardDefinition get() = LucideIcons.All.IdCardLanyardDefinition
     val IdCardLanyard: ImageVector @Composable get() = LucideIcons.All.IdCardLanyard
-    
-    val InboxDefinition get() = LucideIcons.All.InboxDefinition
-    val Inbox: ImageVector @Composable get() = LucideIcons.All.Inbox
     
     val KeyDefinition get() = LucideIcons.All.KeyDefinition
     val Key: ImageVector @Composable get() = LucideIcons.All.Key
@@ -142,77 +148,14 @@ object LucideIconsAccount {
     val KeySquareDefinition get() = LucideIcons.All.KeySquareDefinition
     val KeySquare: ImageVector @Composable get() = LucideIcons.All.KeySquare
     
-    val LinkDefinition get() = LucideIcons.All.LinkDefinition
-    val Link: ImageVector @Composable get() = LucideIcons.All.Link
-    
-    val Link2Definition get() = LucideIcons.All.Link2Definition
-    val Link2: ImageVector @Composable get() = LucideIcons.All.Link2
-    
     val LogInDefinition get() = LucideIcons.All.LogInDefinition
     val LogIn: ImageVector @Composable get() = LucideIcons.All.LogIn
     
     val LogOutDefinition get() = LucideIcons.All.LogOutDefinition
     val LogOut: ImageVector @Composable get() = LucideIcons.All.LogOut
     
-    val MailDefinition get() = LucideIcons.All.MailDefinition
-    val Mail: ImageVector @Composable get() = LucideIcons.All.Mail
-    
-    val MapPinDefinition get() = LucideIcons.All.MapPinDefinition
-    val MapPin: ImageVector @Composable get() = LucideIcons.All.MapPin
-    
-    val MapPinCheckDefinition get() = LucideIcons.All.MapPinCheckDefinition
-    val MapPinCheck: ImageVector @Composable get() = LucideIcons.All.MapPinCheck
-    
-    val MapPinCheckInsideDefinition get() = LucideIcons.All.MapPinCheckInsideDefinition
-    val MapPinCheckInside: ImageVector @Composable get() = LucideIcons.All.MapPinCheckInside
-    
-    val MapPinHouseDefinition get() = LucideIcons.All.MapPinHouseDefinition
-    val MapPinHouse: ImageVector @Composable get() = LucideIcons.All.MapPinHouse
-    
-    val MapPinMinusDefinition get() = LucideIcons.All.MapPinMinusDefinition
-    val MapPinMinus: ImageVector @Composable get() = LucideIcons.All.MapPinMinus
-    
-    val MapPinMinusInsideDefinition get() = LucideIcons.All.MapPinMinusInsideDefinition
-    val MapPinMinusInside: ImageVector @Composable get() = LucideIcons.All.MapPinMinusInside
-    
-    val MapPinPenDefinition get() = LucideIcons.All.MapPinPenDefinition
-    val MapPinPen: ImageVector @Composable get() = LucideIcons.All.MapPinPen
-    
-    val MapPinPlusDefinition get() = LucideIcons.All.MapPinPlusDefinition
-    val MapPinPlus: ImageVector @Composable get() = LucideIcons.All.MapPinPlus
-    
-    val MapPinPlusInsideDefinition get() = LucideIcons.All.MapPinPlusInsideDefinition
-    val MapPinPlusInside: ImageVector @Composable get() = LucideIcons.All.MapPinPlusInside
-    
-    val MapPinSearchDefinition get() = LucideIcons.All.MapPinSearchDefinition
-    val MapPinSearch: ImageVector @Composable get() = LucideIcons.All.MapPinSearch
-    
-    val MapPinXDefinition get() = LucideIcons.All.MapPinXDefinition
-    val MapPinX: ImageVector @Composable get() = LucideIcons.All.MapPinX
-    
-    val MapPinXInsideDefinition get() = LucideIcons.All.MapPinXInsideDefinition
-    val MapPinXInside: ImageVector @Composable get() = LucideIcons.All.MapPinXInside
-    
-    val MapPinnedDefinition get() = LucideIcons.All.MapPinnedDefinition
-    val MapPinned: ImageVector @Composable get() = LucideIcons.All.MapPinned
-    
-    val MenuDefinition get() = LucideIcons.All.MenuDefinition
-    val Menu: ImageVector @Composable get() = LucideIcons.All.Menu
-    
-    val MessageCircleCheckDefinition get() = LucideIcons.All.MessageCircleCheckDefinition
-    val MessageCircleCheck: ImageVector @Composable get() = LucideIcons.All.MessageCircleCheck
-    
-    val MessageCircleXDefinition get() = LucideIcons.All.MessageCircleXDefinition
-    val MessageCircleX: ImageVector @Composable get() = LucideIcons.All.MessageCircleX
-    
-    val MessageSquareCheckDefinition get() = LucideIcons.All.MessageSquareCheckDefinition
-    val MessageSquareCheck: ImageVector @Composable get() = LucideIcons.All.MessageSquareCheck
-    
     val NotebookTabsDefinition get() = LucideIcons.All.NotebookTabsDefinition
     val NotebookTabs: ImageVector @Composable get() = LucideIcons.All.NotebookTabs
-    
-    val PinDefinition get() = LucideIcons.All.PinDefinition
-    val Pin: ImageVector @Composable get() = LucideIcons.All.Pin
     
     val RotateCcwKeyDefinition get() = LucideIcons.All.RotateCcwKeyDefinition
     val RotateCcwKey: ImageVector @Composable get() = LucideIcons.All.RotateCcwKey
@@ -232,17 +175,11 @@ object LucideIconsAccount {
     val Settings2Definition get() = LucideIcons.All.Settings2Definition
     val Settings2: ImageVector @Composable get() = LucideIcons.All.Settings2
     
-    val ShareDefinition get() = LucideIcons.All.ShareDefinition
-    val Share: ImageVector @Composable get() = LucideIcons.All.Share
-    
-    val Share2Definition get() = LucideIcons.All.Share2Definition
-    val Share2: ImageVector @Composable get() = LucideIcons.All.Share2
-    
     val ShieldDefinition get() = LucideIcons.All.ShieldDefinition
     val Shield: ImageVector @Composable get() = LucideIcons.All.Shield
     
-    val ShieldAlertDefinition get() = LucideIcons.All.ShieldAlertDefinition
-    val ShieldAlert: ImageVector @Composable get() = LucideIcons.All.ShieldAlert
+    val ShieldArrowRightEnterDefinition get() = LucideIcons.All.ShieldArrowRightEnterDefinition
+    val ShieldArrowRightEnter: ImageVector @Composable get() = LucideIcons.All.ShieldArrowRightEnter
     
     val ShieldBanDefinition get() = LucideIcons.All.ShieldBanDefinition
     val ShieldBan: ImageVector @Composable get() = LucideIcons.All.ShieldBan
@@ -259,8 +196,17 @@ object LucideIconsAccount {
     val ShieldEllipsisDefinition get() = LucideIcons.All.ShieldEllipsisDefinition
     val ShieldEllipsis: ImageVector @Composable get() = LucideIcons.All.ShieldEllipsis
     
+    val ShieldExclamationPointDefinition get() = LucideIcons.All.ShieldExclamationPointDefinition
+    val ShieldExclamationPoint: ImageVector @Composable get() = LucideIcons.All.ShieldExclamationPoint
+    
     val ShieldHalfDefinition get() = LucideIcons.All.ShieldHalfDefinition
     val ShieldHalf: ImageVector @Composable get() = LucideIcons.All.ShieldHalf
+    
+    val ShieldKeyholeDefinition get() = LucideIcons.All.ShieldKeyholeDefinition
+    val ShieldKeyhole: ImageVector @Composable get() = LucideIcons.All.ShieldKeyhole
+    
+    val ShieldLockDefinition get() = LucideIcons.All.ShieldLockDefinition
+    val ShieldLock: ImageVector @Composable get() = LucideIcons.All.ShieldLock
     
     val ShieldMinusDefinition get() = LucideIcons.All.ShieldMinusDefinition
     val ShieldMinus: ImageVector @Composable get() = LucideIcons.All.ShieldMinus
@@ -286,8 +232,14 @@ object LucideIconsAccount {
     val SlidersVerticalDefinition get() = LucideIcons.All.SlidersVerticalDefinition
     val SlidersVertical: ImageVector @Composable get() = LucideIcons.All.SlidersVertical
     
-    val SmileDefinition get() = LucideIcons.All.SmileDefinition
-    val Smile: ImageVector @Composable get() = LucideIcons.All.Smile
+    val SmartphoneUserRoundDefinition get() = LucideIcons.All.SmartphoneUserRoundDefinition
+    val SmartphoneUserRound: ImageVector @Composable get() = LucideIcons.All.SmartphoneUserRound
+    
+    val SquareArrowRightEnterDefinition get() = LucideIcons.All.SquareArrowRightEnterDefinition
+    val SquareArrowRightEnter: ImageVector @Composable get() = LucideIcons.All.SquareArrowRightEnter
+    
+    val SquareArrowRightExitDefinition get() = LucideIcons.All.SquareArrowRightExitDefinition
+    val SquareArrowRightExit: ImageVector @Composable get() = LucideIcons.All.SquareArrowRightExit
     
     val SquareUserDefinition get() = LucideIcons.All.SquareUserDefinition
     val SquareUser: ImageVector @Composable get() = LucideIcons.All.SquareUser
@@ -295,32 +247,23 @@ object LucideIconsAccount {
     val SquareUserRoundDefinition get() = LucideIcons.All.SquareUserRoundDefinition
     val SquareUserRound: ImageVector @Composable get() = LucideIcons.All.SquareUserRound
     
-    val StarDefinition get() = LucideIcons.All.StarDefinition
-    val Star: ImageVector @Composable get() = LucideIcons.All.Star
-    
     val TagDefinition get() = LucideIcons.All.TagDefinition
     val Tag: ImageVector @Composable get() = LucideIcons.All.Tag
+    
+    val TagCogDefinition get() = LucideIcons.All.TagCogDefinition
+    val TagCog: ImageVector @Composable get() = LucideIcons.All.TagCog
+    
+    val TagPlusDefinition get() = LucideIcons.All.TagPlusDefinition
+    val TagPlus: ImageVector @Composable get() = LucideIcons.All.TagPlus
+    
+    val TagXDefinition get() = LucideIcons.All.TagXDefinition
+    val TagX: ImageVector @Composable get() = LucideIcons.All.TagX
     
     val TagsDefinition get() = LucideIcons.All.TagsDefinition
     val Tags: ImageVector @Composable get() = LucideIcons.All.Tags
     
-    val ThumbsDownDefinition get() = LucideIcons.All.ThumbsDownDefinition
-    val ThumbsDown: ImageVector @Composable get() = LucideIcons.All.ThumbsDown
-    
-    val ThumbsUpDefinition get() = LucideIcons.All.ThumbsUpDefinition
-    val ThumbsUp: ImageVector @Composable get() = LucideIcons.All.ThumbsUp
-    
     val TicketDefinition get() = LucideIcons.All.TicketDefinition
     val Ticket: ImageVector @Composable get() = LucideIcons.All.Ticket
-    
-    val TicketsDefinition get() = LucideIcons.All.TicketsDefinition
-    val Tickets: ImageVector @Composable get() = LucideIcons.All.Tickets
-    
-    val ToggleLeftDefinition get() = LucideIcons.All.ToggleLeftDefinition
-    val ToggleLeft: ImageVector @Composable get() = LucideIcons.All.ToggleLeft
-    
-    val ToggleRightDefinition get() = LucideIcons.All.ToggleRightDefinition
-    val ToggleRight: ImageVector @Composable get() = LucideIcons.All.ToggleRight
     
     val UserDefinition get() = LucideIcons.All.UserDefinition
     val User: ImageVector @Composable get() = LucideIcons.All.User
@@ -328,8 +271,17 @@ object LucideIconsAccount {
     val UserCheckDefinition get() = LucideIcons.All.UserCheckDefinition
     val UserCheck: ImageVector @Composable get() = LucideIcons.All.UserCheck
     
+    val UserClockDefinition get() = LucideIcons.All.UserClockDefinition
+    val UserClock: ImageVector @Composable get() = LucideIcons.All.UserClock
+    
     val UserCogDefinition get() = LucideIcons.All.UserCogDefinition
     val UserCog: ImageVector @Composable get() = LucideIcons.All.UserCog
+    
+    val UserExclamationPointDefinition get() = LucideIcons.All.UserExclamationPointDefinition
+    val UserExclamationPoint: ImageVector @Composable get() = LucideIcons.All.UserExclamationPoint
+    
+    val UserGroupDefinition get() = LucideIcons.All.UserGroupDefinition
+    val UserGroup: ImageVector @Composable get() = LucideIcons.All.UserGroup
     
     val UserKeyDefinition get() = LucideIcons.All.UserKeyDefinition
     val UserKey: ImageVector @Composable get() = LucideIcons.All.UserKey
@@ -346,14 +298,29 @@ object LucideIconsAccount {
     val UserPlusDefinition get() = LucideIcons.All.UserPlusDefinition
     val UserPlus: ImageVector @Composable get() = LucideIcons.All.UserPlus
     
+    val UserQuestionMarkDefinition get() = LucideIcons.All.UserQuestionMarkDefinition
+    val UserQuestionMark: ImageVector @Composable get() = LucideIcons.All.UserQuestionMark
+    
     val UserRoundDefinition get() = LucideIcons.All.UserRoundDefinition
     val UserRound: ImageVector @Composable get() = LucideIcons.All.UserRound
+    
+    val UserRoundArrowLeftDefinition get() = LucideIcons.All.UserRoundArrowLeftDefinition
+    val UserRoundArrowLeft: ImageVector @Composable get() = LucideIcons.All.UserRoundArrowLeft
     
     val UserRoundCheckDefinition get() = LucideIcons.All.UserRoundCheckDefinition
     val UserRoundCheck: ImageVector @Composable get() = LucideIcons.All.UserRoundCheck
     
+    val UserRoundClockDefinition get() = LucideIcons.All.UserRoundClockDefinition
+    val UserRoundClock: ImageVector @Composable get() = LucideIcons.All.UserRoundClock
+    
     val UserRoundCogDefinition get() = LucideIcons.All.UserRoundCogDefinition
     val UserRoundCog: ImageVector @Composable get() = LucideIcons.All.UserRoundCog
+    
+    val UserRoundExclamationPointDefinition get() = LucideIcons.All.UserRoundExclamationPointDefinition
+    val UserRoundExclamationPoint: ImageVector @Composable get() = LucideIcons.All.UserRoundExclamationPoint
+    
+    val UserRoundGroupDefinition get() = LucideIcons.All.UserRoundGroupDefinition
+    val UserRoundGroup: ImageVector @Composable get() = LucideIcons.All.UserRoundGroup
     
     val UserRoundKeyDefinition get() = LucideIcons.All.UserRoundKeyDefinition
     val UserRoundKey: ImageVector @Composable get() = LucideIcons.All.UserRoundKey
@@ -367,14 +334,29 @@ object LucideIconsAccount {
     val UserRoundPlusDefinition get() = LucideIcons.All.UserRoundPlusDefinition
     val UserRoundPlus: ImageVector @Composable get() = LucideIcons.All.UserRoundPlus
     
+    val UserRoundQuestionMarkDefinition get() = LucideIcons.All.UserRoundQuestionMarkDefinition
+    val UserRoundQuestionMark: ImageVector @Composable get() = LucideIcons.All.UserRoundQuestionMark
+    
     val UserRoundSearchDefinition get() = LucideIcons.All.UserRoundSearchDefinition
     val UserRoundSearch: ImageVector @Composable get() = LucideIcons.All.UserRoundSearch
+    
+    val UserRoundShieldDefinition get() = LucideIcons.All.UserRoundShieldDefinition
+    val UserRoundShield: ImageVector @Composable get() = LucideIcons.All.UserRoundShield
+    
+    val UserRoundStarDefinition get() = LucideIcons.All.UserRoundStarDefinition
+    val UserRoundStar: ImageVector @Composable get() = LucideIcons.All.UserRoundStar
+    
+    val UserRoundStethoscopeDefinition get() = LucideIcons.All.UserRoundStethoscopeDefinition
+    val UserRoundStethoscope: ImageVector @Composable get() = LucideIcons.All.UserRoundStethoscope
     
     val UserRoundXDefinition get() = LucideIcons.All.UserRoundXDefinition
     val UserRoundX: ImageVector @Composable get() = LucideIcons.All.UserRoundX
     
     val UserSearchDefinition get() = LucideIcons.All.UserSearchDefinition
     val UserSearch: ImageVector @Composable get() = LucideIcons.All.UserSearch
+    
+    val UserShieldDefinition get() = LucideIcons.All.UserShieldDefinition
+    val UserShield: ImageVector @Composable get() = LucideIcons.All.UserShield
     
     val UserStarDefinition get() = LucideIcons.All.UserStarDefinition
     val UserStar: ImageVector @Composable get() = LucideIcons.All.UserStar
@@ -385,17 +367,23 @@ object LucideIconsAccount {
     val UsersDefinition get() = LucideIcons.All.UsersDefinition
     val Users: ImageVector @Composable get() = LucideIcons.All.Users
     
+    val UsersCollaborationDefinition get() = LucideIcons.All.UsersCollaborationDefinition
+    val UsersCollaboration: ImageVector @Composable get() = LucideIcons.All.UsersCollaboration
+    
+    val UsersPlusDefinition get() = LucideIcons.All.UsersPlusDefinition
+    val UsersPlus: ImageVector @Composable get() = LucideIcons.All.UsersPlus
+    
     val UsersRoundDefinition get() = LucideIcons.All.UsersRoundDefinition
     val UsersRound: ImageVector @Composable get() = LucideIcons.All.UsersRound
     
+    val UsersRoundCollaborationDefinition get() = LucideIcons.All.UsersRoundCollaborationDefinition
+    val UsersRoundCollaboration: ImageVector @Composable get() = LucideIcons.All.UsersRoundCollaboration
+    
+    val UsersRoundPlusDefinition get() = LucideIcons.All.UsersRoundPlusDefinition
+    val UsersRoundPlus: ImageVector @Composable get() = LucideIcons.All.UsersRoundPlus
+    
     val VenetianMaskDefinition get() = LucideIcons.All.VenetianMaskDefinition
     val VenetianMask: ImageVector @Composable get() = LucideIcons.All.VenetianMask
-    
-    val VibrateDefinition get() = LucideIcons.All.VibrateDefinition
-    val Vibrate: ImageVector @Composable get() = LucideIcons.All.Vibrate
-    
-    val VibrateOffDefinition get() = LucideIcons.All.VibrateOffDefinition
-    val VibrateOff: ImageVector @Composable get() = LucideIcons.All.VibrateOff
     
     val WalletDefinition get() = LucideIcons.All.WalletDefinition
     val Wallet: ImageVector @Composable get() = LucideIcons.All.Wallet
@@ -406,19 +394,111 @@ object LucideIconsAccount {
     val WalletMinimalDefinition get() = LucideIcons.All.WalletMinimalDefinition
     val WalletMinimal: ImageVector @Composable get() = LucideIcons.All.WalletMinimal
     
-    val WallpaperDefinition get() = LucideIcons.All.WallpaperDefinition
-    val Wallpaper: ImageVector @Composable get() = LucideIcons.All.Wallpaper
-    
-    val WaypointsDefinition get() = LucideIcons.All.WaypointsDefinition
-    val Waypoints: ImageVector @Composable get() = LucideIcons.All.Waypoints
-    
-    val WebhookDefinition get() = LucideIcons.All.WebhookDefinition
-    val Webhook: ImageVector @Composable get() = LucideIcons.All.Webhook
-    
-    val WebhookOffDefinition get() = LucideIcons.All.WebhookOffDefinition
-    val WebhookOff: ImageVector @Composable get() = LucideIcons.All.WebhookOff
-    
     val WrenchDefinition get() = LucideIcons.All.WrenchDefinition
     val Wrench: ImageVector @Composable get() = LucideIcons.All.Wrench
+    
+    val WrenchOffDefinition get() = LucideIcons.All.WrenchOffDefinition
+    val WrenchOff: ImageVector @Composable get() = LucideIcons.All.WrenchOff
+    
+    
+    @Deprecated("Renamed to BadgeExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeExclamationPointDefinition"), DeprecationLevel.WARNING)
+    val BadgeAlertDefinition get() = LucideIcons.All.BadgeExclamationPointDefinition
+    @Deprecated("Renamed to BadgeExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeExclamationPoint"), DeprecationLevel.WARNING)
+    val BadgeAlert: ImageVector @Composable get() = LucideIcons.All.BadgeExclamationPoint
+    
+    @Deprecated("Renamed to BuildingComplex. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BuildingComplexDefinition"), DeprecationLevel.WARNING)
+    val Building2Definition get() = LucideIcons.All.BuildingComplexDefinition
+    @Deprecated("Renamed to BuildingComplex. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BuildingComplex"), DeprecationLevel.WARNING)
+    val Building2: ImageVector @Composable get() = LucideIcons.All.BuildingComplex
+    
+    @Deprecated("Renamed to ContactRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ContactRoundDefinition"), DeprecationLevel.WARNING)
+    val Contact2Definition get() = LucideIcons.All.ContactRoundDefinition
+    @Deprecated("Renamed to ContactRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ContactRound"), DeprecationLevel.WARNING)
+    val Contact2: ImageVector @Composable get() = LucideIcons.All.ContactRound
+    
+    @Deprecated("Renamed to FingerprintPattern. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FingerprintPatternDefinition"), DeprecationLevel.WARNING)
+    val FingerprintDefinition get() = LucideIcons.All.FingerprintPatternDefinition
+    @Deprecated("Renamed to FingerprintPattern. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FingerprintPattern"), DeprecationLevel.WARNING)
+    val Fingerprint: ImageVector @Composable get() = LucideIcons.All.FingerprintPattern
+    
+    @Deprecated("Renamed to ShieldExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldExclamationPointDefinition"), DeprecationLevel.WARNING)
+    val ShieldAlertDefinition get() = LucideIcons.All.ShieldExclamationPointDefinition
+    @Deprecated("Renamed to ShieldExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldExclamationPoint"), DeprecationLevel.WARNING)
+    val ShieldAlert: ImageVector @Composable get() = LucideIcons.All.ShieldExclamationPoint
+    
+    @Deprecated("Renamed to ShieldX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldXDefinition"), DeprecationLevel.WARNING)
+    val ShieldCloseDefinition get() = LucideIcons.All.ShieldXDefinition
+    @Deprecated("Renamed to ShieldX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldX"), DeprecationLevel.WARNING)
+    val ShieldClose: ImageVector @Composable get() = LucideIcons.All.ShieldX
+    
+    @Deprecated("Renamed to ShieldQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldQuestionMarkDefinition"), DeprecationLevel.WARNING)
+    val ShieldQuestionDefinition get() = LucideIcons.All.ShieldQuestionMarkDefinition
+    @Deprecated("Renamed to ShieldQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldQuestionMark"), DeprecationLevel.WARNING)
+    val ShieldQuestion: ImageVector @Composable get() = LucideIcons.All.ShieldQuestionMark
+    
+    @Deprecated("Renamed to SlidersVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SlidersVerticalDefinition"), DeprecationLevel.WARNING)
+    val SlidersDefinition get() = LucideIcons.All.SlidersVerticalDefinition
+    @Deprecated("Renamed to SlidersVertical. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SlidersVertical"), DeprecationLevel.WARNING)
+    val Sliders: ImageVector @Composable get() = LucideIcons.All.SlidersVertical
+    
+    @Deprecated("Renamed to UserRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundDefinition"), DeprecationLevel.WARNING)
+    val User2Definition get() = LucideIcons.All.UserRoundDefinition
+    @Deprecated("Renamed to UserRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRound"), DeprecationLevel.WARNING)
+    val User2: ImageVector @Composable get() = LucideIcons.All.UserRound
+    
+    @Deprecated("Renamed to UserRoundCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundCheckDefinition"), DeprecationLevel.WARNING)
+    val UserCheck2Definition get() = LucideIcons.All.UserRoundCheckDefinition
+    @Deprecated("Renamed to UserRoundCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundCheck"), DeprecationLevel.WARNING)
+    val UserCheck2: ImageVector @Composable get() = LucideIcons.All.UserRoundCheck
+    
+    @Deprecated("Renamed to CircleUser. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleUserDefinition"), DeprecationLevel.WARNING)
+    val UserCircleDefinition get() = LucideIcons.All.CircleUserDefinition
+    @Deprecated("Renamed to CircleUser. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleUser"), DeprecationLevel.WARNING)
+    val UserCircle: ImageVector @Composable get() = LucideIcons.All.CircleUser
+    
+    @Deprecated("Renamed to CircleUserRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleUserRoundDefinition"), DeprecationLevel.WARNING)
+    val UserCircle2Definition get() = LucideIcons.All.CircleUserRoundDefinition
+    @Deprecated("Renamed to CircleUserRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleUserRound"), DeprecationLevel.WARNING)
+    val UserCircle2: ImageVector @Composable get() = LucideIcons.All.CircleUserRound
+    
+    @Deprecated("Renamed to UserRoundCog. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundCogDefinition"), DeprecationLevel.WARNING)
+    val UserCog2Definition get() = LucideIcons.All.UserRoundCogDefinition
+    @Deprecated("Renamed to UserRoundCog. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundCog"), DeprecationLevel.WARNING)
+    val UserCog2: ImageVector @Composable get() = LucideIcons.All.UserRoundCog
+    
+    @Deprecated("Renamed to UserRoundMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundMinusDefinition"), DeprecationLevel.WARNING)
+    val UserMinus2Definition get() = LucideIcons.All.UserRoundMinusDefinition
+    @Deprecated("Renamed to UserRoundMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundMinus"), DeprecationLevel.WARNING)
+    val UserMinus2: ImageVector @Composable get() = LucideIcons.All.UserRoundMinus
+    
+    @Deprecated("Renamed to UserRoundPlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundPlusDefinition"), DeprecationLevel.WARNING)
+    val UserPlus2Definition get() = LucideIcons.All.UserRoundPlusDefinition
+    @Deprecated("Renamed to UserRoundPlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundPlus"), DeprecationLevel.WARNING)
+    val UserPlus2: ImageVector @Composable get() = LucideIcons.All.UserRoundPlus
+    
+    @Deprecated("Renamed to SquareUser. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareUserDefinition"), DeprecationLevel.WARNING)
+    val UserSquareDefinition get() = LucideIcons.All.SquareUserDefinition
+    @Deprecated("Renamed to SquareUser. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareUser"), DeprecationLevel.WARNING)
+    val UserSquare: ImageVector @Composable get() = LucideIcons.All.SquareUser
+    
+    @Deprecated("Renamed to SquareUserRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareUserRoundDefinition"), DeprecationLevel.WARNING)
+    val UserSquare2Definition get() = LucideIcons.All.SquareUserRoundDefinition
+    @Deprecated("Renamed to SquareUserRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareUserRound"), DeprecationLevel.WARNING)
+    val UserSquare2: ImageVector @Composable get() = LucideIcons.All.SquareUserRound
+    
+    @Deprecated("Renamed to UserRoundX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundXDefinition"), DeprecationLevel.WARNING)
+    val UserX2Definition get() = LucideIcons.All.UserRoundXDefinition
+    @Deprecated("Renamed to UserRoundX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundX"), DeprecationLevel.WARNING)
+    val UserX2: ImageVector @Composable get() = LucideIcons.All.UserRoundX
+    
+    @Deprecated("Renamed to UsersRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UsersRoundDefinition"), DeprecationLevel.WARNING)
+    val Users2Definition get() = LucideIcons.All.UsersRoundDefinition
+    @Deprecated("Renamed to UsersRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UsersRound"), DeprecationLevel.WARNING)
+    val Users2: ImageVector @Composable get() = LucideIcons.All.UsersRound
+    
+    @Deprecated("Renamed to WalletMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("WalletMinimalDefinition"), DeprecationLevel.WARNING)
+    val Wallet2Definition get() = LucideIcons.All.WalletMinimalDefinition
+    @Deprecated("Renamed to WalletMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("WalletMinimal"), DeprecationLevel.WARNING)
+    val Wallet2: ImageVector @Composable get() = LucideIcons.All.WalletMinimal
     
 }

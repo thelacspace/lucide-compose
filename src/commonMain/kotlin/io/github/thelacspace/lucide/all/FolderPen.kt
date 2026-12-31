@@ -40,3 +40,12 @@ public val LucideIcons.All.FolderPenDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FolderPen: ImageVector
     @Composable get() = FolderPenDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FolderPen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FolderPenDefinition", "io.github.thelacspace.lucide.all.FolderPenDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.FolderEditDefinition: LucideIconDefinition
+    get() = FolderPenDefinition
+
+@Deprecated("Renamed to FolderPen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FolderPen", "io.github.thelacspace.lucide.all.FolderPen"), DeprecationLevel.WARNING)
+public val LucideIcons.All.FolderEdit: ImageVector
+    @Composable get() = FolderPen

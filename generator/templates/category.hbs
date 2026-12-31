@@ -10,4 +10,10 @@ object LucideIcons{{className}} {
     val {{this}}Definition get() = LucideIcons.All.{{this}}Definition
     val {{this}}: ImageVector @Composable get() = LucideIcons.All.{{this}}
     {{/each}}
+    {{#each aliases}}
+    @Deprecated("{{{message}}}", ReplaceWith("{{newName}}Definition"), DeprecationLevel.{{level}})
+    val {{oldName}}Definition get() = LucideIcons.All.{{newName}}Definition
+    @Deprecated("{{{message}}}", ReplaceWith("{{newName}}"), DeprecationLevel.{{level}})
+    val {{oldName}}: ImageVector @Composable get() = LucideIcons.All.{{newName}}
+    {{/each}}
 }

@@ -19,3 +19,12 @@ public val LucideIcons.All.LoaderCircleDefinition: LucideIconDefinition
 
 public val LucideIcons.All.LoaderCircle: ImageVector
     @Composable get() = LoaderCircleDefinition.asImageVector()
+
+
+@Deprecated("Renamed to LoaderCircle. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LoaderCircleDefinition", "io.github.thelacspace.lucide.all.LoaderCircleDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Loader2Definition: LucideIconDefinition
+    get() = LoaderCircleDefinition
+
+@Deprecated("Renamed to LoaderCircle. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LoaderCircle", "io.github.thelacspace.lucide.all.LoaderCircle"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Loader2: ImageVector
+    @Composable get() = LoaderCircle

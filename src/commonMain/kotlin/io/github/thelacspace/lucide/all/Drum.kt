@@ -17,6 +17,11 @@ private val _ActivityDefinition = LucideIconDefinition("Drum") { strokeWidth ->
                 lineToRelative(-8f, 8f)
             }
             lucidePath(strokeWidth) {
+                moveTo(2.0f, 9.0f)
+                arcToRelative(10.0f, 5.0f, 0f, true, false, 20.0f, 0f)
+                arcToRelative(10.0f, 5.0f, 0f, true, false, -20.0f, 0f)
+            }
+            lucidePath(strokeWidth) {
                 moveTo(7f, 13.4f)
                 verticalLineToRelative(7.9f)
             }

@@ -37,3 +37,12 @@ public val LucideIcons.All.BracesDefinition: LucideIconDefinition
 
 public val LucideIcons.All.Braces: ImageVector
     @Composable get() = BracesDefinition.asImageVector()
+
+
+@Deprecated("Renamed to Braces. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BracesDefinition", "io.github.thelacspace.lucide.all.BracesDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.CurlyBracesDefinition: LucideIconDefinition
+    get() = BracesDefinition
+
+@Deprecated("Renamed to Braces. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Braces", "io.github.thelacspace.lucide.all.Braces"), DeprecationLevel.WARNING)
+public val LucideIcons.All.CurlyBraces: ImageVector
+    @Composable get() = Braces

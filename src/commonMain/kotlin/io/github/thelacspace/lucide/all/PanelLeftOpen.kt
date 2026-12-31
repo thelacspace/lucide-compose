@@ -11,13 +11,13 @@ private val _ActivityDefinition = LucideIconDefinition("PanelLeftOpen") { stroke
     lucidePath(strokeWidth) {
                 moveTo(5.0f, 3.0f)
                 horizontalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
             lucidePath(strokeWidth) {
@@ -36,3 +36,12 @@ public val LucideIcons.All.PanelLeftOpenDefinition: LucideIconDefinition
 
 public val LucideIcons.All.PanelLeftOpen: ImageVector
     @Composable get() = PanelLeftOpenDefinition.asImageVector()
+
+
+@Deprecated("Renamed to PanelLeftOpen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelLeftOpenDefinition", "io.github.thelacspace.lucide.all.PanelLeftOpenDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.SidebarOpenDefinition: LucideIconDefinition
+    get() = PanelLeftOpenDefinition
+
+@Deprecated("Renamed to PanelLeftOpen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelLeftOpen", "io.github.thelacspace.lucide.all.PanelLeftOpen"), DeprecationLevel.WARNING)
+public val LucideIcons.All.SidebarOpen: ImageVector
+    @Composable get() = PanelLeftOpen

@@ -25,10 +25,11 @@ tasks.register<JavaExec>("generate") {
     val sourceDir = localProperties.getProperty("lucideIconsDir")
         ?: project.findProperty("lucideIconsDir") as String?
 
-    val sourceFile = if (sourceDir != null) {
-        rootProject.file(sourceDir)
-    } else {
-        project.file("test-data/svg")
+    val sourceFile = sourceDir?.let { rootProject.file(it) }
+    doFirst {
+        requireNotNull(sourceFile) {
+            "Set lucideIconsDir to Lucide's icons folder, e.g. -PlucideIconsDir=../lucide/icons"
+        }
     }
 
     val lucideVersion = libs.versions.lucide.get()
@@ -38,9 +39,10 @@ tasks.register<JavaExec>("generate") {
     val templateDir = project.file("templates")
 
     args(
-        sourceFile.absolutePath,
+        sourceFile?.absolutePath.orEmpty(),
         lucideVersion,
         outputDir.absolutePath,
-        templateDir.absolutePath
+        templateDir.absolutePath,
+        project.file("aliases.json").absolutePath
     )
 }

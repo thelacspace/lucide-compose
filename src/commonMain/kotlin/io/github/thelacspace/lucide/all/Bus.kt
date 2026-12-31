@@ -25,7 +25,7 @@ private val _ActivityDefinition = LucideIconDefinition("Bus") { strokeWidth ->
                 horizontalLineToRelative(3f)
                 reflectiveCurveToRelative(.5f, -1.7f, .8f, -2.8f)
                 curveToRelative(.1f, -.4f, .2f, -.8f, .2f, -1.2f)
-                curveToRelative(0f, -.4f, -.1f, -.8f, -.2f, -1.2f)
+                reflectiveCurveToRelative(-.1f, -.8f, -.2f, -1.2f)
                 lineToRelative(-1.4f, -5f)
                 curveTo(20.1f, 6.8f, 19.1f, 6f, 18f, 6f)
                 horizontalLineTo(4f)

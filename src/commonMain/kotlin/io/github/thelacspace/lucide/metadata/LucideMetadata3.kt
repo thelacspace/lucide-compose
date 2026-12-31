@@ -3,207 +3,208 @@ package io.github.thelacspace.lucide.metadata
 import io.github.thelacspace.lucide.all.*
 import io.github.thelacspace.lucide.LucideIconMetadata
 import io.github.thelacspace.lucide.LucideIcons
+import io.github.thelacspace.lucide.LucideIconDefinition
 
 internal val lucideMetadata3 = listOf(
     
-    LucideIconMetadata("CctvOff", listOf("camera", "surveillance", "recording", "film", "videotape", "crime", "watching"), listOf("security", "devices", "communication", "connectivity", "photography"), LucideIcons.All.CctvOffDefinition),
+    LucideIconMetadata("CableCar", listOf("ski lift", "winter holiday", "alpine", "resort", "mountains"), listOf("transportation", "travel"), LucideIcons.All.CableCarDefinition),
     
-    LucideIconMetadata("Cctv", listOf("camera", "surveillance", "recording", "film", "videotape", "crime", "watching"), listOf("security", "devices", "communication", "connectivity", "photography"), LucideIcons.All.CctvDefinition),
+    LucideIconMetadata("Cable", listOf("cord", "wire", "connector", "connection", "link", "signal", "console", "computer", "equipment", "electricity", "energy", "electronics", "recharging", "charger", "power", "supply", "disconnected", "unplugged", "plugs", "interface", "input", "output", "audio video", "av", "rca", "scart", "tv", "television", "optical"), listOf("connectivity", "devices", "multimedia"), LucideIcons.All.CableDefinition),
     
-    LucideIconMetadata("ChartArea", listOf("statistics", "analytics", "diagram", "graph", "area"), listOf("charts"), LucideIcons.All.ChartAreaDefinition),
+    LucideIconMetadata("CakeSlice", listOf("birthday", "birthdate", "celebration", "party", "surprise", "gateaux", "dessert", "fondant", "icing sugar", "sweet", "baking", "candles", "wish"), listOf("food-beverage", "social"), LucideIcons.All.CakeSliceDefinition),
     
-    LucideIconMetadata("ChartBarBig", listOf("statistics", "analytics", "diagram", "graph"), listOf("charts"), LucideIcons.All.ChartBarBigDefinition),
+    LucideIconMetadata("Cake", listOf("birthday", "birthdate", "celebration", "party", "surprise", "gateaux", "dessert", "fondant", "icing sugar", "sweet", "baking", "candles", "wish"), listOf("food-beverage", "social"), LucideIcons.All.CakeDefinition),
     
-    LucideIconMetadata("ChartBarDecreasing", listOf("statistics", "analytics", "diagram", "graph", "trending down"), listOf("charts"), LucideIcons.All.ChartBarDecreasingDefinition),
+    LucideIconMetadata("Calculator", listOf("count", "calculating machine", "budget"), listOf("math", "devices", "education"), LucideIcons.All.CalculatorDefinition),
     
-    LucideIconMetadata("ChartBarIncreasing", listOf("statistics", "analytics", "diagram", "graph", "trending up"), listOf("charts"), LucideIcons.All.ChartBarIncreasingDefinition),
+    LucideIconMetadata("Calendar1", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "digit", "number", "numeral", "numeric", "numerical", "single", "singular", "once", "1", "first", "today"), listOf("time"), LucideIcons.All.Calendar1Definition),
     
-    LucideIconMetadata("ChartBarStacked", listOf("statistics", "analytics", "diagram", "graph", "multivariate", "categorical", "comparison"), listOf("charts"), LucideIcons.All.ChartBarStackedDefinition),
+    LucideIconMetadata("CalendarArrowDown", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "direction", "movement", "vertical", "downward", "downwards", "south", "descend", "page down", "sort", "order", "arrange", "reorder", "ascending", "descending", "increasing", "decreasing", "rising", "falling", "ordering", "arrangement", "sequence", "ranking", "filter"), listOf("time"), LucideIcons.All.CalendarArrowDownDefinition),
     
-    LucideIconMetadata("ChartBar", listOf("statistics", "analytics", "diagram", "graph"), listOf("charts"), LucideIcons.All.ChartBarDefinition),
+    LucideIconMetadata("CalendarArrowLeft", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "direction", "movement", "horizontal", "leftward", "leftwards", "west", "navigation", "preceding", "back", "backward", "backwards", "prior", "previous page", "arrow", "previous", "past", "earlier", "reschedule", "postpone", "schedule", "timeline", "date picker"), listOf("time"), LucideIcons.All.CalendarArrowLeftDefinition),
     
-    LucideIconMetadata("ChartCandlestick", listOf("trading", "trader", "financial", "markets", "portfolio", "assets", "prices", "value", "valuation", "commodities", "currencies", "currency", "stocks", "exchange", "hedge fund", "statistics", "analytics", "diagram", "graph"), listOf("charts", "finance"), LucideIcons.All.ChartCandlestickDefinition),
+    LucideIconMetadata("CalendarArrowRight", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "direction", "movement", "horizontal", "rightward", "rightwards", "east", "navigation", "following", "forward", "forwards", "subsequent", "next page", "arrow", "next", "future", "upcoming", "later", "reschedule", "postpone", "defer", "schedule", "timeline", "appointment"), listOf("time"), LucideIcons.All.CalendarArrowRightDefinition),
     
-    LucideIconMetadata("ChartColumnBig", listOf("statistics", "analytics", "diagram", "graph"), listOf("charts"), LucideIcons.All.ChartColumnBigDefinition),
+    LucideIconMetadata("CalendarArrowUp", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "direction", "movement", "vertical", "upward", "upwards", "north", "ascend", "page up", "sort", "order", "arrange", "reorder", "ascending", "descending", "increasing", "decreasing", "rising", "falling", "ordering", "arrangement", "sequence", "ranking", "filter"), listOf("time"), LucideIcons.All.CalendarArrowUpDefinition),
     
-    LucideIconMetadata("ChartColumnDecreasing", listOf("statistics", "analytics", "diagram", "graph", "trending down"), listOf("charts"), LucideIcons.All.ChartColumnDecreasingDefinition),
+    LucideIconMetadata("CalendarCheck2", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "checkmark", "done", "completed", "finished", "successful", "confirmed", "verified", "validated", "approved", "accepted", "correct", "valid", "ticked", "task", "todo", "selected", "okay", "ok", "enabled", "subscribe", "schedule", "today"), listOf("time"), LucideIcons.All.CalendarCheck2Definition),
     
-    LucideIconMetadata("ChartColumnIncreasing", listOf("statistics", "analytics", "diagram", "graph", "trending up"), listOf("charts"), LucideIcons.All.ChartColumnIncreasingDefinition),
+    LucideIconMetadata("CalendarCheck", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "checkmark", "done", "completed", "finished", "successful", "confirmed", "verified", "validated", "approved", "accepted", "correct", "valid", "ticked", "task", "todo", "selected", "okay", "ok", "enabled", "subscribe", "schedule", "today"), listOf("time"), LucideIcons.All.CalendarCheckDefinition),
     
-    LucideIconMetadata("ChartColumnStacked", listOf("statistics", "analytics", "diagram", "graph", "multivariate", "categorical", "comparison"), listOf("charts"), LucideIcons.All.ChartColumnStackedDefinition),
+    LucideIconMetadata("CalendarChevronsLeft", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "direction", "movement", "horizontal", "leftward", "leftwards", "west", "navigation", "initial", "beginning", "home", "first page", "earliest", "preceding", "back", "backward", "backwards", "prior", "arrow", "symbol", "pointer", "indicator", "menu", "events"), listOf("time"), LucideIcons.All.CalendarChevronsLeftDefinition),
     
-    LucideIconMetadata("ChartColumn", listOf("statistics", "analytics", "diagram", "graph"), listOf("charts"), LucideIcons.All.ChartColumnDefinition),
+    LucideIconMetadata("CalendarChevronsRight", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "direction", "movement", "horizontal", "rightward", "rightwards", "east", "navigation", "final", "ending", "end", "last page", "latest", "following", "forward", "forwards", "subsequent", "arrow", "symbol", "pointer", "indicator", "menu", "events"), listOf("time"), LucideIcons.All.CalendarChevronsRightDefinition),
     
-    LucideIconMetadata("ChartGantt", listOf("diagram", "graph", "timeline", "planning"), listOf("charts"), LucideIcons.All.ChartGanttDefinition),
+    LucideIconMetadata("CalendarClock", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "clock", "time", "hour", "minute", "second", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history"), listOf("time"), LucideIcons.All.CalendarClockDefinition),
     
-    LucideIconMetadata("ChartLine", listOf("statistics", "analytics", "diagram", "graph"), listOf("charts"), LucideIcons.All.ChartLineDefinition),
+    LucideIconMetadata("CalendarCog", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "cog", "cogwheel", "gear", "pinion", "sprocket", "settings", "configuration", "preferences", "options", "customization", "controls", "control panel", "edit", "tools", "events"), listOf("time"), LucideIcons.All.CalendarCogDefinition),
     
-    LucideIconMetadata("ChartNetwork", listOf("statistics", "analytics", "diagram", "graph", "topology", "cluster", "web", "nodes", "connections", "edges"), listOf("charts"), LucideIcons.All.ChartNetworkDefinition),
+    LucideIconMetadata("CalendarDayFirst", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "start", "beginning", "week", "weekday", "monday", "sunday", "schedule", "range", "period"), listOf("time"), LucideIcons.All.CalendarDayFirstDefinition),
     
-    LucideIconMetadata("ChartNoAxesColumnDecreasing", listOf("statistics", "analytics", "diagram", "graph", "trending down"), listOf("charts"), LucideIcons.All.ChartNoAxesColumnDecreasingDefinition),
+    LucideIconMetadata("CalendarDayLast", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "end", "final", "week", "weekday", "saturday", "sunday", "deadline", "schedule", "range", "period", "last day", "month end", "billing cycle"), listOf("time"), LucideIcons.All.CalendarDayLastDefinition),
     
-    LucideIconMetadata("ChartNoAxesColumnIncreasing", listOf("statistics", "analytics", "diagram", "graph", "trending up"), listOf("charts"), LucideIcons.All.ChartNoAxesColumnIncreasingDefinition),
+    LucideIconMetadata("CalendarDays", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "week", "weekly"), listOf("time"), LucideIcons.All.CalendarDaysDefinition),
     
-    LucideIconMetadata("ChartNoAxesColumn", listOf("statistics", "analytics", "diagram", "graph"), listOf("charts"), LucideIcons.All.ChartNoAxesColumnDefinition),
+    LucideIconMetadata("CalendarDot", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "notification", "indicator", "badge", "pill", "bullet", "spot", "marker", "new", "status", "online", "active", "unread", "current", "reminder", "upcoming", "appointment", "invitation", "schedule", "agenda"), listOf("time", "notifications"), LucideIcons.All.CalendarDotDefinition),
     
-    LucideIconMetadata("ChartNoAxesCombined", listOf("statistics", "analytics", "diagram", "graph", "trending up"), listOf("charts"), LucideIcons.All.ChartNoAxesCombinedDefinition),
+    LucideIconMetadata("CalendarFold", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "ics"), listOf("time", "files"), LucideIcons.All.CalendarFoldDefinition),
     
-    LucideIconMetadata("ChartNoAxesGantt", listOf("projects", "manage", "overview", "roadmap", "plan", "intentions", "timeline", "deadline", "date", "event", "range", "period", "productivity", "work", "agile", "code", "coding"), listOf("charts", "time", "development", "design"), LucideIcons.All.ChartNoAxesGanttDefinition),
+    LucideIconMetadata("CalendarHeart", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "favorite", "favourite", "like", "love", "save", "wishlist", "reaction", "health", "subscribe", "valentines day"), listOf("time"), LucideIcons.All.CalendarHeartDefinition),
     
-    LucideIconMetadata("ChartPie", listOf("statistics", "analytics", "diagram", "presentation"), listOf("charts", "files"), LucideIcons.All.ChartPieDefinition),
+    LucideIconMetadata("CalendarMinus2", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "minus", "remove", "delete", "cancel", "erase", "subtract", "reduce", "clear", "exclude", "-"), listOf("time"), LucideIcons.All.CalendarMinus2Definition),
     
-    LucideIconMetadata("ChartScatter", listOf("statistics", "analytics", "diagram", "graph"), listOf("charts"), LucideIcons.All.ChartScatterDefinition),
+    LucideIconMetadata("CalendarMinus", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "minus", "remove", "delete", "cancel", "erase", "subtract", "reduce", "clear", "exclude", "-"), listOf("time"), LucideIcons.All.CalendarMinusDefinition),
     
-    LucideIconMetadata("ChartSpline", listOf("statistics", "analytics", "diagram", "graph", "curve", "continuous", "smooth", "polynomial", "quadratic", "function", "interpolation"), listOf("charts"), LucideIcons.All.ChartSplineDefinition),
+    LucideIconMetadata("CalendarOff", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "minus", "remove", "delete", "cancel", "erase", "subtract", "reduce", "clear", "exclude", "-", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line"), listOf("time"), LucideIcons.All.CalendarOffDefinition),
     
-    LucideIconMetadata("CheckCheck", listOf("done", "received", "double", "todo", "tick", "complete", "task"), listOf("notifications"), LucideIcons.All.CheckCheckDefinition),
+    LucideIconMetadata("CalendarPlus2", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "plus", "add", "new", "create", "+", "increase", "increment", "extra", "insert", "addition", "added", "subscribe"), listOf("time"), LucideIcons.All.CalendarPlus2Definition),
     
-    LucideIconMetadata("CheckLine", listOf("done", "todo", "tick", "complete", "task"), listOf("notifications"), LucideIcons.All.CheckLineDefinition),
+    LucideIconMetadata("CalendarPlus", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "plus", "add", "new", "create", "+", "increase", "increment", "extra", "insert", "addition", "added", "subscribe"), listOf("time"), LucideIcons.All.CalendarPlusDefinition),
     
-    LucideIconMetadata("Check", listOf("done", "todo", "tick", "complete", "task"), listOf("notifications"), LucideIcons.All.CheckDefinition),
+    LucideIconMetadata("CalendarRange", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "range", "period", "week", "weekly"), listOf("time"), LucideIcons.All.CalendarRangeDefinition),
     
-    LucideIconMetadata("ChefHat", listOf("cooking", "food", "kitchen", "restaurant"), listOf("food-beverage"), LucideIcons.All.ChefHatDefinition),
+    LucideIconMetadata("CalendarRss", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "feed", "subscribe", "subscription", "publish", "publishing", "schedule", "events", "ics", "broadcast", "syndication", "updates", "notifications", "upcoming", "agenda", "public", "live", "follow", "following", "digest", "channels"), listOf("time", "social", "communication"), LucideIcons.All.CalendarRssDefinition),
     
-    LucideIconMetadata("Cherry", listOf("fruit", "food"), listOf("food-beverage"), LucideIcons.All.CherryDefinition),
+    LucideIconMetadata("CalendarSearch", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "search", "magnifier", "scan", "scanning", "browsing", "finding", "find", "lookup", "query", "locate", "explore", "discover", "browse", "inspect", "examine", "investigate", "magnifying glass", "lens", "zoom", "inspection", "visual search", "loupe", "events"), listOf("time"), LucideIcons.All.CalendarSearchDefinition),
     
-    LucideIconMetadata("ChessBishop", listOf("mitre", "miter", "piece", "board game", "religion"), listOf("gaming", "emoji"), LucideIcons.All.ChessBishopDefinition),
+    LucideIconMetadata("CalendarSync", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "synchronize", "synchronise", "refresh", "reload", "update", "reconnect", "retry", "renew", "rerun", "repeat", "cycle", "transfer", "backup", "subscribe", "recurring", "schedule", "reminder", "automatic", "auto"), listOf("time", "arrows"), LucideIcons.All.CalendarSyncDefinition),
     
-    LucideIconMetadata("ChessKing", listOf("ruler", "crown", "piece", "board game", "stalemate"), listOf("gaming", "emoji"), LucideIcons.All.ChessKingDefinition),
+    LucideIconMetadata("CalendarX2", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "x", "remove", "delete", "cancel", "clear", "close", "discard", "dismiss", "erase", "abort", "reject", "canceled", "cancelled", "cancellation", "cross", "times", "ex", "×", "deny", "decline", "refuse", "disabled", "failed", "unavailable", "error", "busy"), listOf("time"), LucideIcons.All.CalendarX2Definition),
     
-    LucideIconMetadata("ChessKnight", listOf("piece", "horse", "board game"), listOf("gaming", "emoji"), LucideIcons.All.ChessKnightDefinition),
+    LucideIconMetadata("CalendarX", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate", "x", "remove", "delete", "cancel", "clear", "close", "discard", "dismiss", "erase", "abort", "reject", "canceled", "cancelled", "cancellation", "cross", "times", "ex", "×", "deny", "decline", "refuse", "disabled", "failed", "unavailable", "error", "busy"), listOf("time"), LucideIcons.All.CalendarXDefinition),
     
-    LucideIconMetadata("ChessPawn", listOf("piece", "board game"), listOf("gaming", "emoji"), LucideIcons.All.ChessPawnDefinition),
+    LucideIconMetadata("Calendar", listOf("day", "date", "month", "year", "timestamp", "event", "birthday", "birthdate"), listOf("time"), LucideIcons.All.CalendarDefinition),
     
-    LucideIconMetadata("ChessQueen", listOf("ruler", "crown", "piece", "board game", "stalemate"), listOf("gaming", "emoji"), LucideIcons.All.ChessQueenDefinition),
+    LucideIconMetadata("Calendars", listOf("date", "month", "year", "event", "dates", "months", "years", "events"), listOf("time"), LucideIcons.All.CalendarsDefinition),
     
-    LucideIconMetadata("ChessRook", listOf("castle", "piece", "board game"), listOf("gaming", "emoji"), LucideIcons.All.ChessRookDefinition),
+    LucideIconMetadata("CamcorderOff", listOf("camera", "video", "recording", "capture", "footage", "film", "movie", "lens", "equipment", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line"), listOf("photography", "devices", "multimedia"), LucideIcons.All.CamcorderOffDefinition),
     
-    LucideIconMetadata("ChevronDown", listOf("backwards", "reverse", "slow", "dropdown"), listOf("arrows", "gaming"), LucideIcons.All.ChevronDownDefinition),
+    LucideIconMetadata("Camcorder", listOf("camera", "video", "recording", "capture", "footage", "film", "movie", "lens", "equipment"), listOf("photography", "devices", "multimedia"), LucideIcons.All.CamcorderDefinition),
     
-    LucideIconMetadata("ChevronFirst", listOf("previous", "music"), listOf("arrows", "multimedia"), LucideIcons.All.ChevronFirstDefinition),
+    LucideIconMetadata("CameraOff", listOf("photography", "lens", "focus", "capture", "shot", "visual", "image", "device", "equipment", "photo", "webcam", "video", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line"), listOf("photography", "devices", "communication"), LucideIcons.All.CameraOffDefinition),
     
-    LucideIconMetadata("ChevronLast", listOf("skip", "next", "music"), listOf("arrows", "multimedia"), LucideIcons.All.ChevronLastDefinition),
+    LucideIconMetadata("Camera", listOf("photography", "lens", "focus", "capture", "shot", "visual", "image", "device", "equipment", "photo", "webcam", "video"), listOf("photography", "devices", "communication"), LucideIcons.All.CameraDefinition),
     
-    LucideIconMetadata("ChevronLeft", listOf("back", "previous", "less than", "fewer", "menu", "<"), listOf("arrows"), LucideIcons.All.ChevronLeftDefinition),
+    LucideIconMetadata("CanSoda", listOf("beverage", "drink", "food", "soda", "tin", "beer", "alcohol", "waste"), listOf("food-beverage"), LucideIcons.All.CanSodaDefinition),
     
-    LucideIconMetadata("ChevronRight", listOf("forward", "next", "more than", "greater", "menu", "code", "coding", "command line", "terminal", "prompt", "shell", ">"), listOf("arrows", "math", "development"), LucideIcons.All.ChevronRightDefinition),
+    LucideIconMetadata("Can", listOf("food", "storage", "groceries", "tin", "metal", "recyclable", "container", "pantry", "grocery", "preserved"), listOf("food-beverage"), LucideIcons.All.CanDefinition),
     
-    LucideIconMetadata("ChevronUp", listOf("caret", "keyboard", "mac", "control", "ctrl", "superscript", "exponential", "power", "ahead", "fast", "^", "dropdown"), listOf("arrows", "math", "gaming"), LucideIcons.All.ChevronUpDefinition),
+    LucideIconMetadata("CandyCane", listOf("sugar", "food", "sweet", "christmas", "xmas"), listOf("food-beverage"), LucideIcons.All.CandyCaneDefinition),
     
-    LucideIconMetadata("ChevronsDownUp", listOf("collapse", "fold", "vertical"), listOf("arrows"), LucideIcons.All.ChevronsDownUpDefinition),
+    LucideIconMetadata("CandyOff", listOf("sugar", "food", "sweet", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "sugar free", "allergy", "intolerance", "diet"), listOf("food-beverage"), LucideIcons.All.CandyOffDefinition),
     
-    LucideIconMetadata("ChevronsDown", listOf("backwards", "reverse", "slower"), listOf("arrows", "gaming"), LucideIcons.All.ChevronsDownDefinition),
+    LucideIconMetadata("Candy", listOf("sugar", "food", "sweet"), listOf("food-beverage"), LucideIcons.All.CandyDefinition),
     
-    LucideIconMetadata("ChevronsLeftRightEllipsis", listOf("internet", "network", "connection", "cable", "lan", "port", "router", "switch", "hub", "modem", "web", "online", "networking", "communication", "socket", "plug", "slot", "controller", "connector", "interface", "console", "signal", "data", "input", "output"), listOf("communication", "devices", "multimedia", "gaming"), LucideIcons.All.ChevronsLeftRightEllipsisDefinition),
+    LucideIconMetadata("CannabisOff", listOf("cannabis", "weed", "leaf", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line"), listOf("nature"), LucideIcons.All.CannabisOffDefinition),
     
-    LucideIconMetadata("ChevronsLeftRight", listOf("expand", "horizontal", "unfold"), listOf("arrows"), LucideIcons.All.ChevronsLeftRightDefinition),
+    LucideIconMetadata("Cannabis", listOf("cannabis", "weed", "leaf"), listOf("nature"), LucideIcons.All.CannabisDefinition),
     
-    LucideIconMetadata("ChevronsLeft", listOf("turn", "corner"), listOf("arrows", "gaming"), LucideIcons.All.ChevronsLeftDefinition),
+    LucideIconMetadata("Cap", listOf("hat", "baseball", "baseball cap", "snapback", "trucker hat", "visor", "peak", "brim", "headwear", "headgear", "sports", "merchandise", "apparel", "fashion", "accessory", "casual", "shopping", "store", "clothing", "clothes"), listOf("shopping", "sports"), LucideIcons.All.CapDefinition),
     
-    LucideIconMetadata("ChevronsRightLeft", listOf("collapse", "fold", "horizontal"), listOf("arrows"), LucideIcons.All.ChevronsRightLeftDefinition),
+    LucideIconMetadata("CaptionsOff", listOf("text", "typography", "typesetting", "formatting", "writing", "lines", "paragraph", "closed captions", "subtitles", "subhead", "transcription", "transcribe", "dialogue", "accessibility", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line"), listOf("multimedia", "accessibility"), LucideIcons.All.CaptionsOffDefinition),
     
-    LucideIconMetadata("ChevronsRight", listOf("turn", "corner"), listOf("arrows", "gaming"), LucideIcons.All.ChevronsRightDefinition),
+    LucideIconMetadata("Captions", listOf("text", "typography", "typesetting", "formatting", "writing", "lines", "paragraph", "closed captions", "subtitles", "subhead", "transcription", "transcribe", "dialogue", "accessibility"), listOf("multimedia", "accessibility"), LucideIcons.All.CaptionsDefinition),
     
-    LucideIconMetadata("ChevronsUpDown", listOf("expand", "unfold", "vertical"), listOf("arrows"), LucideIcons.All.ChevronsUpDownDefinition),
+    LucideIconMetadata("CarBattery", listOf("battery", "automobile", "power cell", "electric", "power", "electricity", "energy", "accumulator", "charge", "transport", "vehicle", "car"), listOf("transportation", "devices"), LucideIcons.All.CarBatteryDefinition),
     
-    LucideIconMetadata("ChevronsUp", listOf("forward", "ahead", "faster", "speed", "boost"), listOf("arrows", "gaming"), LucideIcons.All.ChevronsUpDefinition),
+    LucideIconMetadata("CarFront", listOf("vehicle", "drive", "trip", "journey"), listOf("transportation"), LucideIcons.All.CarFrontDefinition),
     
-    LucideIconMetadata("Church", listOf("temple", "building"), listOf("buildings", "navigation"), LucideIcons.All.ChurchDefinition),
+    LucideIconMetadata("CarPlug", listOf("vehicle", "drive", "trip", "journey", "electric", "ev", "hybrid", "charging", "charge", "charger", "cable", "connector", "power", "electricity", "energy"), listOf("transportation"), LucideIcons.All.CarPlugDefinition),
     
-    LucideIconMetadata("CigaretteOff", listOf("smoking", "no-smoking"), listOf("travel", "transportation", "medical"), LucideIcons.All.CigaretteOffDefinition),
+    LucideIconMetadata("CarTaxiFront", listOf("vehicle", "drive", "trip", "journey", "cab"), listOf("transportation"), LucideIcons.All.CarTaxiFrontDefinition),
     
-    LucideIconMetadata("Cigarette", listOf("smoking"), listOf("travel", "transportation", "medical"), LucideIcons.All.CigaretteDefinition),
+    LucideIconMetadata("CarZap", listOf("vehicle", "drive", "trip", "journey", "electric", "ev", "hybrid", "charging", "charge", "battery", "power", "electricity", "energy", "sustainability"), listOf("transportation"), LucideIcons.All.CarZapDefinition),
     
-    LucideIconMetadata("CircleAlert", listOf("warning", "alert", "danger", "exclamation mark"), listOf("notifications"), LucideIcons.All.CircleAlertDefinition),
+    LucideIconMetadata("Car", listOf("vehicle", "drive", "trip", "journey"), listOf("transportation"), LucideIcons.All.CarDefinition),
     
-    LucideIconMetadata("CircleArrowDown", listOf("backwards", "reverse", "direction", "south", "sign", "button"), listOf("arrows", "gaming"), LucideIcons.All.CircleArrowDownDefinition),
+    LucideIconMetadata("Caravan", listOf("trailer", "tow", "camping", "campsite", "mobile home", "holiday", "nomadic", "wilderness", "outdoors"), listOf("transportation", "travel", "nature"), LucideIcons.All.CaravanDefinition),
     
-    LucideIconMetadata("CircleArrowLeft", listOf("previous", "back", "direction", "west", "sign", "turn", "button", "<-"), listOf("arrows", "gaming"), LucideIcons.All.CircleArrowLeftDefinition),
+    LucideIconMetadata("CardSim", listOf("cellphone", "smartphone", "mobile", "network", "cellular", "service", "provider", "signal", "coverage", "disk", "data", "format", "storage", "flash", "digital", "contacts", "phone book", "contractual", "circuit board", "chip"), listOf("connectivity", "communication", "devices"), LucideIcons.All.CardSimDefinition),
     
-    LucideIconMetadata("CircleArrowOutDownLeft", listOf("outwards", "direction", "south-west", "diagonal"), listOf("arrows"), LucideIcons.All.CircleArrowOutDownLeftDefinition),
+    LucideIconMetadata("CaretsFromAxisDashedHorizontal", listOf("dashed", "dotted", "broken line", "triangle", "expand", "unfold", "reflect", "flip", "mirror", "alignment"), listOf("arrows", "design", "photography"), LucideIcons.All.CaretsFromAxisDashedHorizontalDefinition),
     
-    LucideIconMetadata("CircleArrowOutDownRight", listOf("outwards", "direction", "south-east", "diagonal"), listOf("arrows"), LucideIcons.All.CircleArrowOutDownRightDefinition),
+    LucideIconMetadata("CaretsFromAxisDashedVertical", listOf("dashed", "dotted", "broken line", "triangle", "expand", "unfold", "reflect", "flip", "mirror", "alignment"), listOf("arrows", "design", "photography"), LucideIcons.All.CaretsFromAxisDashedVerticalDefinition),
     
-    LucideIconMetadata("CircleArrowOutUpLeft", listOf("outwards", "direction", "north-west", "diagonal", "keyboard", "button", "escape"), listOf("arrows", "development"), LucideIcons.All.CircleArrowOutUpLeftDefinition),
+    LucideIconMetadata("CaretsFromAxisHorizontal", listOf("triangle", "expand", "unfold", "reflect", "flip", "mirror", "alignment"), listOf("arrows", "design", "photography"), LucideIcons.All.CaretsFromAxisHorizontalDefinition),
     
-    LucideIconMetadata("CircleArrowOutUpRight", listOf("outwards", "direction", "north-east", "diagonal"), listOf("arrows"), LucideIcons.All.CircleArrowOutUpRightDefinition),
+    LucideIconMetadata("CaretsFromAxisVertical", listOf("triangle", "expand", "unfold", "reflect", "flip", "mirror", "alignment"), listOf("arrows", "design", "photography"), LucideIcons.All.CaretsFromAxisVerticalDefinition),
     
-    LucideIconMetadata("CircleArrowRight", listOf("next", "forward", "direction", "east", "sign", "turn", "button", "->"), listOf("arrows", "gaming"), LucideIcons.All.CircleArrowRightDefinition),
+    LucideIconMetadata("CaretsToAxisDashedHorizontal", listOf("dashed", "dotted", "broken line", "collapse", "fold", "reflect", "flip", "mirror", "alignment"), listOf("design", "photography"), LucideIcons.All.CaretsToAxisDashedHorizontalDefinition),
     
-    LucideIconMetadata("CircleArrowUp", listOf("forward", "direction", "north", "sign", "button"), listOf("arrows", "gaming"), LucideIcons.All.CircleArrowUpDefinition),
+    LucideIconMetadata("CaretsToAxisDashedVertical", listOf("dashed", "dotted", "broken line", "collapse", "fold", "reflect", "flip", "mirror", "alignment"), listOf("design", "photography"), LucideIcons.All.CaretsToAxisDashedVerticalDefinition),
     
-    LucideIconMetadata("CircleCheckBig", listOf("done", "todo", "tick", "complete", "task"), listOf("notifications"), LucideIcons.All.CircleCheckBigDefinition),
+    LucideIconMetadata("CaretsToAxisHorizontal", listOf("triangle", "collapse", "fold", "reflect", "flip", "mirror", "alignment"), listOf("arrows", "design", "photography"), LucideIcons.All.CaretsToAxisHorizontalDefinition),
     
-    LucideIconMetadata("CircleCheck", listOf("done", "todo", "tick", "complete", "task"), listOf("notifications"), LucideIcons.All.CircleCheckDefinition),
+    LucideIconMetadata("CaretsToAxisVertical", listOf("triangle", "collapse", "fold", "reflect", "flip", "mirror", "alignment"), listOf("arrows", "design", "photography"), LucideIcons.All.CaretsToAxisVerticalDefinition),
     
-    LucideIconMetadata("CircleChevronDown", listOf("back", "menu"), listOf("arrows"), LucideIcons.All.CircleChevronDownDefinition),
+    LucideIconMetadata("Carrot", listOf("orange", "healthy", "nature", "fresh", "root", "produce", "organic", "nutrition", "vegetable", "food", "eat"), listOf("food-beverage"), LucideIcons.All.CarrotDefinition),
     
-    LucideIconMetadata("CircleChevronLeft", listOf("back", "previous", "less than", "fewer", "menu", "<"), listOf("arrows"), LucideIcons.All.CircleChevronLeftDefinition),
+    LucideIconMetadata("CartonOff", listOf("milk", "dairy", "beverage", "drink", "diet", "lactose", "liquid", "liter", "litre", "pint", "pints", "pasteurized", "skim", "skimmed", "container", "packaging", "grocery", "juice", "cream", "cow", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "lactose free", "non dairy", "allergy", "intolerance", "vegan"), listOf("food-beverage"), LucideIcons.All.CartonOffDefinition),
     
-    LucideIconMetadata("CircleChevronRight", listOf("back", "more than", "greater", "menu", ">"), listOf("arrows"), LucideIcons.All.CircleChevronRightDefinition),
+    LucideIconMetadata("Carton", listOf("milk", "dairy", "beverage", "drink", "diet", "lactose", "liquid", "liter", "litre", "pint", "pints", "pasteurized", "skim", "skimmed", "container", "packaging", "grocery", "juice", "cream", "cow"), listOf("food-beverage"), LucideIcons.All.CartonDefinition),
     
-    LucideIconMetadata("CircleChevronUp", listOf("caret", "ahead", "menu", "^"), listOf("arrows"), LucideIcons.All.CircleChevronUpDefinition),
+    LucideIconMetadata("CaseLower", listOf("alphabet", "character", "text", "font", "typography", "letters", "characters"), listOf("text", "development"), LucideIcons.All.CaseLowerDefinition),
     
-    LucideIconMetadata("CircleDashed", listOf("pending", "dot", "progress", "issue", "draft", "code", "coding", "version control"), listOf("development", "shapes"), LucideIcons.All.CircleDashedDefinition),
+    LucideIconMetadata("CaseSensitive", listOf("alphabet", "character", "text", "font", "typography", "letters", "characters"), listOf("text"), LucideIcons.All.CaseSensitiveDefinition),
     
-    LucideIconMetadata("CircleDivide", listOf("calculate", "math", "÷", "/"), listOf("math"), LucideIcons.All.CircleDivideDefinition),
+    LucideIconMetadata("CaseUpper", listOf("alphabet", "character", "text", "font", "typography", "letters", "characters"), listOf("text", "development"), LucideIcons.All.CaseUpperDefinition),
     
-    LucideIconMetadata("CircleDollarSign", listOf("monetization", "marketing", "currency", "money", "payment"), listOf("finance"), LucideIcons.All.CircleDollarSignDefinition),
+    LucideIconMetadata("CassetteTape", listOf("audio", "music", "recording", "play"), listOf("devices", "multimedia"), LucideIcons.All.CassetteTapeDefinition),
     
-    LucideIconMetadata("CircleDotDashed", listOf("pending", "dot", "progress", "issue", "draft", "code", "coding", "version control"), listOf("development", "shapes"), LucideIcons.All.CircleDotDashedDefinition),
+    LucideIconMetadata("Cast", listOf("stream", "streaming", "screen", "display", "wireless", "broadcast", "transmit", "media", "receiver", "remote display", "screen sharing", "media streaming"), listOf("devices", "connectivity"), LucideIcons.All.CastDefinition),
     
-    LucideIconMetadata("CircleDot", listOf("pending", "dot", "progress", "issue", "code", "coding", "version control", "choices", "multiple choice", "choose"), listOf("development", "shapes"), LucideIcons.All.CircleDotDefinition),
+    LucideIconMetadata("Castle", listOf("fortress", "stronghold", "palace", "chateau", "building"), listOf("buildings", "gaming", "navigation"), LucideIcons.All.CastleDefinition),
     
-    LucideIconMetadata("CircleEllipsis", listOf("ellipsis", "et cetera", "etc", "loader", "loading", "progress", "pending", "throbber", "menu", "options", "operator", "code", "spread", "rest", "more", "further", "extra", "overflow", "dots", "…", "..."), listOf("layout", "development"), LucideIcons.All.CircleEllipsisDefinition),
+    LucideIconMetadata("Cat", listOf("animal", "pet", "kitten", "feline"), listOf("animals"), LucideIcons.All.CatDefinition),
     
-    LucideIconMetadata("CircleEqual", listOf("calculate", "shape", "="), listOf("math"), LucideIcons.All.CircleEqualDefinition),
+    LucideIconMetadata("CctvOff", listOf("camera", "surveillance", "recording", "film", "videotape", "crime", "watching", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line"), listOf("security", "devices", "photography"), LucideIcons.All.CctvOffDefinition),
     
-    LucideIconMetadata("CircleFadingArrowUp", listOf("north", "up", "upgrade", "improve", "circle", "button"), listOf("arrows", "development"), LucideIcons.All.CircleFadingArrowUpDefinition),
+    LucideIconMetadata("Cctv", listOf("camera", "surveillance", "recording", "film", "videotape", "crime", "watching"), listOf("security", "devices", "photography"), LucideIcons.All.CctvDefinition),
     
-    LucideIconMetadata("CircleFadingPlus", listOf("stories", "social media", "instagram", "facebook", "meta", "snapchat", "sharing", "content"), listOf("communication", "social"), LucideIcons.All.CircleFadingPlusDefinition),
+    LucideIconMetadata("Certificate", listOf("award", "ribbon", "medal", "achievement", "pinned", "badge", "recognition", "laurel", "commendation", "diploma", "official", "proof", "fact", "verified", "license", "warrant", "authorization", "legal", "ownership", "credential", "ssl", "tls", "security", "trust", "cybersecurity", "authority", "graduation", "study"), listOf("security", "files"), LucideIcons.All.CertificateDefinition),
     
-    LucideIconMetadata("CircleGauge", listOf("dashboard", "dial", "meter", "speed", "pressure", "measure", "level"), listOf("transportation", "sports", "science"), LucideIcons.All.CircleGaugeDefinition),
+    LucideIconMetadata("ChartArea", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights"), listOf("charts"), LucideIcons.All.ChartAreaDefinition),
     
-    LucideIconMetadata("CircleMinus", listOf("subtract", "remove", "decrease", "reduce", "calculate", "line", "operator", "code", "coding", "minimum", "downgrade", "-"), listOf("math"), LucideIcons.All.CircleMinusDefinition),
+    LucideIconMetadata("ChartBarBig", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights", "categorical", "comparison"), listOf("charts"), LucideIcons.All.ChartBarBigDefinition),
     
-    LucideIconMetadata("CircleOff", listOf("diameter", "zero", "Ø", "nothing", "null", "void", "cancel", "ban", "no", "stop", "forbidden", "prohibited", "error", "incorrect", "mistake", "wrong", "failure"), listOf("shapes"), LucideIcons.All.CircleOffDefinition),
+    LucideIconMetadata("ChartBarDecreasing", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights", "categorical", "comparison", "trending down"), listOf("charts"), LucideIcons.All.ChartBarDecreasingDefinition),
     
-    LucideIconMetadata("CircleParkingOff", listOf("parking lot", "car park", "no parking"), listOf("transportation", "navigation"), LucideIcons.All.CircleParkingOffDefinition),
+    LucideIconMetadata("ChartBarIncreasing", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights", "categorical", "comparison", "trending up"), listOf("charts"), LucideIcons.All.ChartBarIncreasingDefinition),
     
-    LucideIconMetadata("CircleParking", listOf("parking lot", "car park"), listOf("transportation", "navigation"), LucideIcons.All.CircleParkingDefinition),
+    LucideIconMetadata("ChartBarStacked", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights", "categorical", "comparison", "multivariate"), listOf("charts"), LucideIcons.All.ChartBarStackedDefinition),
     
-    LucideIconMetadata("CirclePause", listOf("music", "audio", "stop"), listOf("multimedia"), LucideIcons.All.CirclePauseDefinition),
+    LucideIconMetadata("ChartBar", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights", "categorical", "comparison"), listOf("charts"), LucideIcons.All.ChartBarDefinition),
     
-    LucideIconMetadata("CirclePercent", listOf("verified", "unverified", "sale", "discount", "offer", "marketing", "sticker", "price tag"), listOf("social", "finance", "shopping", "math"), LucideIcons.All.CirclePercentDefinition),
+    LucideIconMetadata("ChartBellCurve", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights", "distribution", "normal distribution", "gaussian", "probability", "frequency", "density", "symmetric", "standard deviation"), listOf("charts", "math"), LucideIcons.All.ChartBellCurveDefinition),
     
-    LucideIconMetadata("CirclePile", listOf("off", "zero", "record", "shape", "circle-pile", "circle", "pile", "stack", "layer", "structure", "form", "group", "collection", "stock", "inventory", "materials", "warehouse"), listOf("shapes"), LucideIcons.All.CirclePileDefinition),
+    LucideIconMetadata("ChartCandlestick", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights", "trading", "trader", "financial", "markets", "portfolio", "assets", "prices", "value", "valuation", "commodities", "currencies", "currency", "stocks", "exchange", "hedge fund"), listOf("charts", "finance"), LucideIcons.All.ChartCandlestickDefinition),
     
-    LucideIconMetadata("CirclePlay", listOf("music", "start", "run"), listOf("multimedia"), LucideIcons.All.CirclePlayDefinition),
+    LucideIconMetadata("ChartColumnBig", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights", "categorical", "comparison"), listOf("charts"), LucideIcons.All.ChartColumnBigDefinition),
     
-    LucideIconMetadata("CirclePlus", listOf("add", "new", "increase", "increment", "positive", "calculate", "crosshair", "aim", "target", "scope", "sight", "reticule", "maximum", "upgrade", "extra", "operator", "join", "concatenate", "code", "coding", "+"), listOf("math", "development", "cursors", "gaming"), LucideIcons.All.CirclePlusDefinition),
+    LucideIconMetadata("ChartColumnDecreasing", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights", "categorical", "comparison", "trending down"), listOf("charts"), LucideIcons.All.ChartColumnDecreasingDefinition),
     
-    LucideIconMetadata("CirclePoundSterling", listOf("monetization", "coin", "penny", "marketing", "currency", "money", "payment", "british", "gbp", "£"), listOf("finance"), LucideIcons.All.CirclePoundSterlingDefinition),
+    LucideIconMetadata("ChartColumnIncreasing", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights", "categorical", "comparison", "trending up"), listOf("charts"), LucideIcons.All.ChartColumnIncreasingDefinition),
     
-    LucideIconMetadata("CirclePower", listOf("on", "off", "device", "switch", "toggle", "binary", "boolean", "reboot", "restart", "button", "keyboard", "troubleshoot"), listOf("connectivity"), LucideIcons.All.CirclePowerDefinition),
+    LucideIconMetadata("ChartColumnStacked", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights", "categorical", "comparison", "multivariate"), listOf("charts"), LucideIcons.All.ChartColumnStackedDefinition),
     
-    LucideIconMetadata("CircleQuestionMark", listOf("question mark"), listOf("accessibility", "text", "notifications"), LucideIcons.All.CircleQuestionMarkDefinition),
+    LucideIconMetadata("ChartColumn", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights", "categorical", "comparison"), listOf("charts"), LucideIcons.All.ChartColumnDefinition),
     
-    LucideIconMetadata("CircleSlash2", listOf("diameter", "zero", "ø", "nothing", "null", "void", "ban", "math", "divide", "division", "half", "split", "/", "average", "avg", "mean", "median", "normal"), listOf("shapes", "math", "development"), LucideIcons.All.CircleSlash2Definition),
+    LucideIconMetadata("ChartGantt", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights", "timeline", "planning", "projects", "manage", "overview", "roadmap", "plan", "deadline", "date", "event", "range", "period", "productivity", "work", "agile"), listOf("charts", "time"), LucideIcons.All.ChartGanttDefinition),
     
-    LucideIconMetadata("CircleSlash", listOf("diameter", "zero", "Ø", "nothing", "null", "void", "cancel", "ban", "no", "stop", "forbidden", "prohibited", "error", "incorrect", "mistake", "wrong", "failure", "divide", "division", "or", "/"), listOf("development", "math"), LucideIcons.All.CircleSlashDefinition),
+    LucideIconMetadata("ChartLine", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights"), listOf("charts"), LucideIcons.All.ChartLineDefinition),
     
-    LucideIconMetadata("CircleSmall", listOf("shape", "bullet", "gender", "genderless"), listOf("shapes", "medical"), LucideIcons.All.CircleSmallDefinition),
+    LucideIconMetadata("ChartNetwork", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights", "network", "nodes", "edges", "links", "connections", "relationships", "structure", "topology", "cluster", "web"), listOf("charts"), LucideIcons.All.ChartNetworkDefinition),
     
-    LucideIconMetadata("CircleStar", listOf("badge", "medal", "honour", "decoration", "order", "pin", "laurel", "trophy", "medallion", "insignia", "bronze", "silver", "gold"), listOf("sports", "gaming"), LucideIcons.All.CircleStarDefinition),
+    LucideIconMetadata("ChartNoAxesColumnDecreasing", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights", "categorical", "comparison", "trending down"), listOf("charts"), LucideIcons.All.ChartNoAxesColumnDecreasingDefinition),
     
-    LucideIconMetadata("CircleStop", listOf("media", "music"), listOf("multimedia"), LucideIcons.All.CircleStopDefinition),
+    LucideIconMetadata("ChartNoAxesColumnIncreasing", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights", "categorical", "comparison", "trending up"), listOf("charts"), LucideIcons.All.ChartNoAxesColumnIncreasingDefinition),
     
-    LucideIconMetadata("CircleUserRound", listOf("person", "account", "contact"), listOf("account"), LucideIcons.All.CircleUserRoundDefinition),
+    LucideIconMetadata("ChartNoAxesColumn", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights", "categorical", "comparison"), listOf("charts"), LucideIcons.All.ChartNoAxesColumnDefinition),
     
-    LucideIconMetadata("CircleUser", listOf("person", "account", "contact"), listOf("account"), LucideIcons.All.CircleUserDefinition),
+    LucideIconMetadata("ChartNoAxesCombined", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights", "trending up"), listOf("charts"), LucideIcons.All.ChartNoAxesCombinedDefinition),
     
-    LucideIconMetadata("CircleX", listOf("cancel", "close", "delete", "remove", "times", "clear", "error", "incorrect", "wrong", "mistake", "failure", "linter", "multiply", "multiplication"), listOf("math", "development"), LucideIcons.All.CircleXDefinition),
+    LucideIconMetadata("ChartNoAxesGantt", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights", "timeline", "planning", "projects", "manage", "overview", "roadmap", "plan", "deadline", "date", "event", "range", "period", "productivity", "work", "agile", "intentions", "code", "coding"), listOf("charts", "time", "development"), LucideIcons.All.ChartNoAxesGanttDefinition),
     
-    LucideIconMetadata("Circle", listOf("off", "zero", "record", "shape"), listOf("shapes"), LucideIcons.All.CircleDefinition)
+    LucideIconMetadata("ChartPie", listOf("diagram", "graph", "visualization", "data", "analytics", "analysis", "statistics", "presentation", "reporting", "data visualisation", "visualisation", "analyze", "kpi", "metrics", "insights"), listOf("charts"), LucideIcons.All.ChartPieDefinition)
     
 )

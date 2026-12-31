@@ -36,3 +36,12 @@ public val LucideIcons.All.SquareMousePointerDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareMousePointer: ImageVector
     @Composable get() = SquareMousePointerDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareMousePointer. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareMousePointerDefinition", "io.github.thelacspace.lucide.all.SquareMousePointerDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.InspectDefinition: LucideIconDefinition
+    get() = SquareMousePointerDefinition
+
+@Deprecated("Renamed to SquareMousePointer. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareMousePointer", "io.github.thelacspace.lucide.all.SquareMousePointer"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Inspect: ImageVector
+    @Composable get() = SquareMousePointer

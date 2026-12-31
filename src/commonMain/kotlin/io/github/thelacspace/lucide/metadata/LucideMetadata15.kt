@@ -3,207 +3,208 @@ package io.github.thelacspace.lucide.metadata
 import io.github.thelacspace.lucide.all.*
 import io.github.thelacspace.lucide.LucideIconMetadata
 import io.github.thelacspace.lucide.LucideIcons
+import io.github.thelacspace.lucide.LucideIconDefinition
 
 internal val lucideMetadata15 = listOf(
     
-    LucideIconMetadata("Table", listOf("spreadsheet", "grid"), listOf("text", "files"), LucideIcons.All.TableDefinition),
+    LucideIconMetadata("Pipette", listOf("eye dropper", "color picker", "lab", "chemistry"), listOf("design", "science"), LucideIcons.All.PipetteDefinition),
     
-    LucideIconMetadata("TabletSmartphone", listOf("responsive", "screens", "browser", "testing", "mobile"), listOf("devices", "design", "development", "tools"), LucideIcons.All.TabletSmartphoneDefinition),
+    LucideIconMetadata("Pizza", listOf("pie", "quiche", "food"), listOf("food-beverage"), LucideIcons.All.PizzaDefinition),
     
-    LucideIconMetadata("Tablet", listOf("device"), listOf("devices"), LucideIcons.All.TabletDefinition),
+    LucideIconMetadata("PlaneLanding", listOf("plane", "trip", "airplane", "arrival", "landing"), listOf("transportation", "travel"), LucideIcons.All.PlaneLandingDefinition),
     
-    LucideIconMetadata("Tablets", listOf("medicine", "medication", "drug", "prescription", "pills", "pharmacy"), listOf("medical"), LucideIcons.All.TabletsDefinition),
+    LucideIconMetadata("PlaneOff", listOf("plane", "trip", "airplane"), listOf("transportation", "travel", "navigation"), LucideIcons.All.PlaneOffDefinition),
     
-    LucideIconMetadata("Tag", listOf("label", "badge", "ticket", "mark"), listOf("account"), LucideIcons.All.TagDefinition),
+    LucideIconMetadata("PlaneTakeoff", listOf("plane", "trip", "airplane", "departure", "takeoff"), listOf("transportation", "travel"), LucideIcons.All.PlaneTakeoffDefinition),
     
-    LucideIconMetadata("Tags", listOf("labels", "badges", "tickets", "marks", "copy", "multiple"), listOf("account"), LucideIcons.All.TagsDefinition),
+    LucideIconMetadata("Plane", listOf("plane", "trip", "airplane"), listOf("transportation", "travel", "navigation"), LucideIcons.All.PlaneDefinition),
     
-    LucideIconMetadata("Tally1", listOf("count", "score", "enumerate", "days", "one", "1", "first", "bar", "prison", "cell", "sentence"), listOf("math", "gaming"), LucideIcons.All.Tally1Definition),
+    LucideIconMetadata("PlantPot", listOf("plant", "leaf", "nature", "pot", "houseplant", "gardening", "planter", "decor", "indoor"), listOf("home", "nature"), LucideIcons.All.PlantPotDefinition),
     
-    LucideIconMetadata("Tally2", listOf("count", "score", "enumerate", "days", "two", "2", "second", "double", "bars", "prison", "cell", "sentence"), listOf("math", "gaming"), LucideIcons.All.Tally2Definition),
+    LucideIconMetadata("PlayOff", listOf("start", "run", "running", "execute", "launch", "resume", "preview", "begin", "continue", "proceed", "activate", "trigger", "initiate", "music", "audio", "video", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line"), listOf("multimedia"), LucideIcons.All.PlayOffDefinition),
     
-    LucideIconMetadata("Tally3", listOf("count", "score", "enumerate", "days", "three", "3", "third", "triple", "bars", "prison", "cell", "sentence"), listOf("math", "gaming"), LucideIcons.All.Tally3Definition),
+    LucideIconMetadata("Play", listOf("start", "run", "running", "execute", "launch", "resume", "preview", "begin", "continue", "proceed", "activate", "trigger", "initiate", "music", "audio", "video"), listOf("multimedia"), LucideIcons.All.PlayDefinition),
     
-    LucideIconMetadata("Tally4", listOf("count", "score", "enumerate", "days", "4", "fourth", "quadruple", "bars", "prison", "cell", "sentence"), listOf("math", "gaming"), LucideIcons.All.Tally4Definition),
+    LucideIconMetadata("PlayingCard", listOf("deck", "draw", "deal", "shuffle", "chance", "random", "selection", "tabletop", "flashcard", "study", "learning", "prompt", "icebreaker", "conversation", "collectible", "trading", "poker", "casino", "game", "gambling", "suit"), listOf("gaming"), LucideIcons.All.PlayingCardDefinition),
     
-    LucideIconMetadata("Tally5", listOf("count", "score", "enumerate", "days", "five", "5", "fifth", "bars", "prison", "cell", "sentence", "slash", "/"), listOf("math", "gaming"), LucideIcons.All.Tally5Definition),
+    LucideIconMetadata("PlayingCardsFan", listOf("deck", "stack", "shuffle", "deal", "draw", "hand", "tabletop", "planning poker", "scrum", "agile", "estimation", "estimate", "flashcards", "study", "learning", "collectible", "collection", "trading", "poker", "casino", "game", "gambling", "suit", "fan", "spread", "dealt", "prompt", "icebreaker", "conversation"), listOf("gaming", "social"), LucideIcons.All.PlayingCardsFanDefinition),
     
-    LucideIconMetadata("Tangent", listOf("tangential", "shape", "circle", "geometry", "trigonometry", "bezier curve"), listOf("shapes", "math", "design", "tools"), LucideIcons.All.TangentDefinition),
+    LucideIconMetadata("PlayingCards", listOf("deck", "stack", "shuffle", "deal", "draw", "hand", "tabletop", "planning poker", "scrum", "agile", "estimation", "estimate", "flashcards", "study", "learning", "collectible", "collection", "trading", "poker", "casino", "game", "gambling", "suit"), listOf("gaming"), LucideIcons.All.PlayingCardsDefinition),
     
-    LucideIconMetadata("Target", listOf("logo", "bullseye", "deadline", "projects", "overview", "work", "productivity"), listOf("gaming"), LucideIcons.All.TargetDefinition),
+    LucideIconMetadata("Plug2", listOf("electricity", "energy", "electronics", "socket", "outlet", "power", "voltage", "current", "charger"), listOf("devices", "connectivity"), LucideIcons.All.Plug2Definition),
     
-    LucideIconMetadata("Telescope", listOf("astronomy", "space", "discovery", "exploration", "explore", "vision", "perspective", "focus", "stargazing", "observe", "view"), listOf("science", "development", "tools"), LucideIcons.All.TelescopeDefinition),
+    LucideIconMetadata("PlugZap", listOf("electricity", "energy", "electronics", "socket", "outlet", "power", "voltage", "current", "charger", "flash", "camera", "lightning", "quick", "thunder", "thunderbolt", "charge", "charging", "battery", "connect"), listOf("devices"), LucideIcons.All.PlugZapDefinition),
     
-    LucideIconMetadata("TentTree", listOf("camping", "campsite", "holiday", "retreat", "nomadic", "wilderness", "outdoors"), listOf("travel", "nature"), LucideIcons.All.TentTreeDefinition),
+    LucideIconMetadata("Plug", listOf("electricity", "energy", "electronics", "socket", "outlet", "power", "voltage", "current", "charger"), listOf("devices", "connectivity"), LucideIcons.All.PlugDefinition),
     
-    LucideIconMetadata("Tent", listOf("tipi", "teepee", "wigwam", "lodge", "camping", "campsite", "holiday", "retreat", "nomadic", "native american", "indian", "wilderness", "outdoors"), listOf("travel", "nature", "sustainability"), LucideIcons.All.TentDefinition),
+    LucideIconMetadata("Plus", listOf("plus", "add", "new", "create", "+", "increase", "increment", "extra", "insert", "addition", "added", "positive", "calculate", "toolbar", "crosshair", "aim", "target", "scope", "sight", "reticule", "maximum", "upgrade"), listOf("math", "development", "cursors"), LucideIcons.All.PlusDefinition),
     
-    LucideIconMetadata("Terminal", listOf("code", "command line", "prompt", "shell"), listOf("development"), LucideIcons.All.TerminalDefinition),
+    LucideIconMetadata("PocketKnife", listOf("swiss army knife", "penknife", "multi-tool", "multitask", "blade", "cutter", "gadget", "corkscrew"), listOf("tools"), LucideIcons.All.PocketKnifeDefinition),
     
-    LucideIconMetadata("TestTubeDiagonal", listOf("tube", "vial", "phial", "flask", "ampoule", "ampule", "lab", "chemistry", "experiment", "test"), listOf("science"), LucideIcons.All.TestTubeDiagonalDefinition),
+    LucideIconMetadata("Podium", listOf("digit", "number", "numeral", "numeric", "numerical", "award", "stage", "winner", "celebration", "performance", "medal", "success", "achievement", "highlight", "ranking", "winning", "place", "placing", "leaderboard", "first", "second", "third", "gold", "silver", "bronze"), listOf("sports", "gaming"), LucideIcons.All.PodiumDefinition),
     
-    LucideIconMetadata("TestTube", listOf("tube", "vial", "phial", "flask", "ampoule", "ampule", "lab", "chemistry", "experiment", "test"), listOf("science"), LucideIcons.All.TestTubeDefinition),
+    LucideIconMetadata("PointerOff", listOf("mouse", "hand", "finger", "point", "pointing", "index finger", "tap", "touch", "click", "select", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line"), listOf("cursors"), LucideIcons.All.PointerOffDefinition),
     
-    LucideIconMetadata("TestTubes", listOf("tubes", "vials", "phials", "flasks", "ampoules", "ampules", "lab", "chemistry", "experiment", "test"), listOf("science"), LucideIcons.All.TestTubesDefinition),
+    LucideIconMetadata("Pointer", listOf("mouse", "hand", "finger", "point", "pointing", "index finger", "tap", "touch", "click", "select"), listOf("cursors"), LucideIcons.All.PointerDefinition),
     
-    LucideIconMetadata("TextAlignCenter", listOf("text", "alignment", "center"), listOf("text"), LucideIcons.All.TextAlignCenterDefinition),
+    LucideIconMetadata("Popcorn", listOf("cinema", "movies", "films", "salted", "sweet", "sugar", "candy", "snack"), listOf("food-beverage", "multimedia"), LucideIcons.All.PopcornDefinition),
     
-    LucideIconMetadata("TextAlignEnd", listOf("text", "alignment", "right"), listOf("text"), LucideIcons.All.TextAlignEndDefinition),
+    LucideIconMetadata("Popsicle", listOf("ice lolly", "ice cream", "sweet", "food"), listOf("food-beverage"), LucideIcons.All.PopsicleDefinition),
     
-    LucideIconMetadata("TextAlignJustify", listOf("text", "alignment", "justified", "menu", "list"), listOf("text"), LucideIcons.All.TextAlignJustifyDefinition),
+    LucideIconMetadata("PoundSterling", listOf("currency", "money", "cash", "banknote", "funds", "finance", "payment", "balance", "transaction", "bill", "invoice", "receipt", "fee", "subscription", "price", "cost", "amount", "revenue", "income", "expense", "banking", "exchange", "financial", "economy", "pricing", "prices", "monetization"), listOf("finance"), LucideIcons.All.PoundSterlingDefinition),
     
-    LucideIconMetadata("TextAlignStart", listOf("text", "alignment", "left", "list"), listOf("text"), LucideIcons.All.TextAlignStartDefinition),
+    LucideIconMetadata("PowerOff", listOf("on", "off", "device", "switch", "toggle", "binary", "boolean", "reboot", "restart", "button", "keyboard", "troubleshoot", "quit", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line"), listOf("devices"), LucideIcons.All.PowerOffDefinition),
     
-    LucideIconMetadata("TextCursorInput", listOf("select"), listOf("text", "layout"), LucideIcons.All.TextCursorInputDefinition),
+    LucideIconMetadata("Power", listOf("on", "off", "device", "switch", "toggle", "binary", "boolean", "reboot", "restart", "button", "keyboard", "troubleshoot", "quit"), listOf("devices"), LucideIcons.All.PowerDefinition),
     
-    LucideIconMetadata("TextCursor", listOf("select", "caret", "type", "typing", "write", "writing", "edit", "insert", "input", "textarea"), listOf("text", "cursors"), LucideIcons.All.TextCursorDefinition),
+    LucideIconMetadata("Presentation", listOf("screen", "whiteboard", "marker pens", "markers", "blackboard", "chalk", "easel", "school", "learning", "lesson", "office", "meeting", "project", "planning", "ppt", "pptx", "powerpoint", "slides"), listOf("multimedia", "communication", "design", "education"), LucideIcons.All.PresentationDefinition),
     
-    LucideIconMetadata("TextInitial", listOf("drop cap", "text", "format", "typography", "letter", "font size"), listOf("text"), LucideIcons.All.TextInitialDefinition),
+    LucideIconMetadata("Printer3d", listOf("model", "hardware", "technology", "device", "factory", "manufacturing", "art", "extruder", "stl", "obj", "step", "additive", "fabrication", "rapid prototype", "layer", "filament", "nozzle", "maker", "machine"), listOf("devices", "tools"), LucideIcons.All.Printer3dDefinition),
     
-    LucideIconMetadata("TextQuote", listOf("blockquote", "quotation", "indent", "reply", "response"), listOf("text"), LucideIcons.All.TextQuoteDefinition),
+    LucideIconMetadata("PrinterCheck", listOf("fax", "office", "device", "checkmark", "done", "completed", "finished", "successful", "confirmed", "verified", "validated", "approved", "accepted", "correct", "valid", "ticked", "task", "todo", "selected", "okay", "ok", "enabled", "printed"), listOf("devices"), LucideIcons.All.PrinterCheckDefinition),
     
-    LucideIconMetadata("TextSearch", listOf("find", "data", "copy", "txt", "pdf", "document", "scan", "magnifier", "magnifying glass", "lens"), listOf("text"), LucideIcons.All.TextSearchDefinition),
+    LucideIconMetadata("PrinterX", listOf("fax", "office", "device", "x", "remove", "delete", "cancel", "clear", "close", "discard", "dismiss", "erase", "abort", "reject", "canceled", "cancelled", "cancellation", "cross", "times", "ex", "×", "deny", "decline", "refuse", "disabled", "failed", "unavailable", "error"), listOf("devices"), LucideIcons.All.PrinterXDefinition),
     
-    LucideIconMetadata("TextWrap", listOf("words", "lines", "break", "paragraph"), listOf("text", "arrows"), LucideIcons.All.TextWrapDefinition),
+    LucideIconMetadata("Printer", listOf("fax", "office", "device"), listOf("devices"), LucideIcons.All.PrinterDefinition),
     
-    LucideIconMetadata("Theater", listOf("theater", "theatre", "entertainment", "podium", "stage", "musical"), listOf("buildings", "social"), LucideIcons.All.TheaterDefinition),
+    LucideIconMetadata("Projector", listOf("cinema", "film", "movie", "home video", "presentation", "slideshow", "office", "meeting", "project", "planning"), listOf("multimedia", "devices", "communication"), LucideIcons.All.ProjectorDefinition),
     
-    LucideIconMetadata("ThermometerSnowflake", listOf("temperature", "celsius", "fahrenheit", "weather", "cold", "freeze", "freezing"), listOf("weather"), LucideIcons.All.ThermometerSnowflakeDefinition),
+    LucideIconMetadata("Proportions", listOf("screens", "sizes", "rotate", "rotation", "adjust", "aspect ratio", "16:9", "widescreen", "4:3", "resolution", "responsive", "mobile", "desktop", "dimensions", "monitor", "orientation", "portrait", "landscape"), listOf("layout", "design", "photography", "devices"), LucideIcons.All.ProportionsDefinition),
     
-    LucideIconMetadata("ThermometerSun", listOf("temperature", "celsius", "fahrenheit", "weather", "warm", "hot"), listOf("weather"), LucideIcons.All.ThermometerSunDefinition),
+    LucideIconMetadata("Puzzle", listOf("component", "module", "part", "piece"), listOf("development", "gaming"), LucideIcons.All.PuzzleDefinition),
     
-    LucideIconMetadata("Thermometer", listOf("temperature", "celsius", "fahrenheit", "weather"), listOf("weather"), LucideIcons.All.ThermometerDefinition),
+    LucideIconMetadata("Pyramid", listOf("prism", "triangle", "triangular", "hierarchy", "structure", "geometry", "ancient", "egyptian", "landmark", "tourism"), listOf("shapes", "math", "travel"), LucideIcons.All.PyramidDefinition),
     
-    LucideIconMetadata("ThumbsDown", listOf("dislike", "bad", "emotion"), listOf("account", "social", "emoji"), LucideIcons.All.ThumbsDownDefinition),
+    LucideIconMetadata("QrCode", listOf("barcode", "scan", "link", "url", "information", "digital"), listOf("development", "social"), LucideIcons.All.QrCodeDefinition),
     
-    LucideIconMetadata("ThumbsUp", listOf("like", "good", "emotion"), listOf("account", "social", "emoji"), LucideIcons.All.ThumbsUpDefinition),
+    LucideIconMetadata("QuestionMark", listOf("help", "assistance", "support", "guide", "tutorial", "manual", "faq", "hint", "query", "unknown", "unidentified", "unspecified", "uncertain", "unsure", "doubt", "undetermined", "missing", "to be determined", "mystery", "question", "question mark", "?", "quiz", "inquiry", "enquiry", "ask", "punctuation", "symbol"), listOf("text", "notifications"), LucideIcons.All.QuestionMarkDefinition),
     
-    LucideIconMetadata("TicketCheck", listOf("entry", "pass", "voucher", "event", "concert", "show", "booked", "purchased", "receipt", "redeemed", "validated", "verified", "certified", "checked", "used"), listOf("transportation"), LucideIcons.All.TicketCheckDefinition),
+    LucideIconMetadata("Quote", listOf("quotation"), listOf("text"), LucideIcons.All.QuoteDefinition),
     
-    LucideIconMetadata("TicketMinus", listOf("entry", "pass", "voucher", "event", "concert", "show", "remove", "cancel", "unbook", "subtract", "decrease", "-"), listOf("transportation"), LucideIcons.All.TicketMinusDefinition),
+    LucideIconMetadata("Rabbit", listOf("animal", "rodent", "pet", "pest", "bunny", "hare", "fast", "speed", "hop"), listOf("animals"), LucideIcons.All.RabbitDefinition),
     
-    LucideIconMetadata("TicketPercent", listOf("discount", "reduced", "offer", "voucher", "entry", "pass", "event", "concert", "show", "book", "purchase", "%"), listOf("transportation", "shopping"), LucideIcons.All.TicketPercentDefinition),
+    LucideIconMetadata("Radar", listOf("scan", "sonar", "detect", "find", "locate"), listOf("navigation", "security", "communication"), LucideIcons.All.RadarDefinition),
     
-    LucideIconMetadata("TicketPlus", listOf("entry", "pass", "voucher", "event", "concert", "show", "book", "purchase", "add", "+"), listOf("transportation"), LucideIcons.All.TicketPlusDefinition),
+    LucideIconMetadata("Radiation", listOf("radioactive", "nuclear", "fallout", "waste", "atomic", "physics", "particle", "element", "molecule"), listOf("science"), LucideIcons.All.RadiationDefinition),
     
-    LucideIconMetadata("TicketSlash", listOf("entry", "pass", "voucher", "event", "concert", "show", "redeemed", "used", "marked", "checked", "verified", "spoiled", "invalidated", "void", "denied", "refused", "banned", "barred", "forbidden", "prohibited", "cancelled", "cancellation", "refunded", "delete", "remove", "clear", "error"), listOf("transportation"), LucideIcons.All.TicketSlashDefinition),
+    LucideIconMetadata("Radical", listOf("calculate", "formula", "math", "operator", "root", "square", "symbol"), listOf("development", "math"), LucideIcons.All.RadicalDefinition),
     
-    LucideIconMetadata("TicketX", listOf("entry", "pass", "voucher", "event", "concert", "show", "cancelled", "cancellation", "refunded", "used", "void", "invalidated", "spoiled", "denied", "refused", "banned", "barred", "forbidden", "prohibited", "delete", "remove", "clear", "error", "x"), listOf("transportation"), LucideIcons.All.TicketXDefinition),
+    LucideIconMetadata("RadioOff", listOf("signal", "broadcast", "connectivity", "live", "frequency", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line"), listOf("devices", "multimedia", "connectivity"), LucideIcons.All.RadioOffDefinition),
     
-    LucideIconMetadata("Ticket", listOf("entry", "pass", "voucher", "event", "concert", "show", "perforated", "dashed"), listOf("account", "transportation"), LucideIcons.All.TicketDefinition),
+    LucideIconMetadata("RadioReceiver", listOf("device", "music", "connect"), listOf("devices", "multimedia"), LucideIcons.All.RadioReceiverDefinition),
     
-    LucideIconMetadata("TicketsPlane", listOf("plane", "trip", "airplane", "flight", "travel", "fly", "takeoff", "vacation", "passenger", "pass", "check-in", "airport"), listOf("transportation", "travel"), LucideIcons.All.TicketsPlaneDefinition),
+    LucideIconMetadata("RadioTower", listOf("signal", "broadcast", "connectivity", "live", "frequency"), listOf("devices", "multimedia", "connectivity"), LucideIcons.All.RadioTowerDefinition),
     
-    LucideIconMetadata("Tickets", listOf("trip", "travel", "pass", "entry", "voucher", "event", "concert", "show", "perforated", "dashed"), listOf("travel", "account", "transportation"), LucideIcons.All.TicketsDefinition),
+    LucideIconMetadata("Radio", listOf("signal", "broadcast", "connectivity", "live", "frequency"), listOf("devices", "multimedia", "connectivity"), LucideIcons.All.RadioDefinition),
     
-    LucideIconMetadata("Timeline", listOf("tags", "history"), listOf("time"), LucideIcons.All.TimelineDefinition),
+    LucideIconMetadata("Radius", listOf("shape", "circle", "geometry", "trigonometry", "radii", "calculate", "measure", "size"), listOf("shapes", "math", "design", "tools"), LucideIcons.All.RadiusDefinition),
     
-    LucideIconMetadata("TimerOff", listOf("time", "timer", "stopwatch"), listOf("time"), LucideIcons.All.TimerOffDefinition),
+    LucideIconMetadata("Rainbow", listOf("colors", "colours", "spectrum", "light", "prism", "arc", "clear", "sunshine"), listOf("weather"), LucideIcons.All.RainbowDefinition),
     
-    LucideIconMetadata("TimerReset", listOf("time", "timer", "stopwatch"), listOf("time"), LucideIcons.All.TimerResetDefinition),
+    LucideIconMetadata("Rat", listOf("mouse", "mice", "gerbil", "rodent", "pet", "pest", "plague", "disease"), listOf("animals"), LucideIcons.All.RatDefinition),
     
-    LucideIconMetadata("Timer", listOf("time", "timer", "stopwatch"), listOf("time"), LucideIcons.All.TimerDefinition),
+    LucideIconMetadata("Ratio", listOf("screens", "sizes", "rotate", "rotation", "adjust", "aspect ratio", "proportions", "16:9", "widescreen", "4:3", "resolution", "responsive", "mobile", "desktop", "dimensions", "monitor", "orientation", "portrait", "landscape"), listOf("layout", "design", "photography"), LucideIcons.All.RatioDefinition),
     
-    LucideIconMetadata("ToggleLeft", listOf("on", "off", "switch", "boolean"), listOf("layout", "account", "development"), LucideIcons.All.ToggleLeftDefinition),
+    LucideIconMetadata("ReceiptCent", listOf("bill", "voucher", "slip", "check", "counterfoil", "currency", "dollar", "usd", "\$", "cashier", "cents", "¢"), listOf("finance", "shopping"), LucideIcons.All.ReceiptCentDefinition),
     
-    LucideIconMetadata("ToggleRight", listOf("on", "off", "switch", "boolean"), listOf("layout", "account", "development"), LucideIcons.All.ToggleRightDefinition),
+    LucideIconMetadata("ReceiptEuro", listOf("bill", "voucher", "slip", "check", "counterfoil", "currency", "dollar", "usd", "\$", "cashier", "€"), listOf("finance", "shopping"), LucideIcons.All.ReceiptEuroDefinition),
     
-    LucideIconMetadata("Toilet", listOf("toilet", "potty", "bathroom", "washroom"), listOf("devices", "home"), LucideIcons.All.ToiletDefinition),
+    LucideIconMetadata("ReceiptIndianRupee", listOf("bill", "voucher", "slip", "check", "counterfoil", "currency", "dollar", "usd", "\$", "cashier", "inr", "₹"), listOf("finance", "shopping"), LucideIcons.All.ReceiptIndianRupeeDefinition),
     
-    LucideIconMetadata("ToolCase", listOf("tools", "maintenance", "repair"), listOf("tools", "development", "home"), LucideIcons.All.ToolCaseDefinition),
+    LucideIconMetadata("ReceiptJapaneseYen", listOf("bill", "voucher", "slip", "check", "counterfoil", "currency", "dollar", "usd", "\$", "cashier", "jpy", "¥"), listOf("finance", "shopping"), LucideIcons.All.ReceiptJapaneseYenDefinition),
     
-    LucideIconMetadata("Toolbox", listOf("toolkit", "tools", "trunk", "chest", "box", "storage", "utility", "utilities", "container", "kit", "set", "repair", "fix", "service", "maintenance", "mechanic", "workshop", "construction", "hardware", "equipment", "gear", "handyman", "engineering", "craft", "diy"), listOf("tools", "home"), LucideIcons.All.ToolboxDefinition),
+    LucideIconMetadata("ReceiptPoundSterling", listOf("bill", "voucher", "slip", "check", "counterfoil", "currency", "dollar", "usd", "\$", "cashier", "money", "cash", "banknote", "funds", "finance", "payment", "balance", "transaction", "invoice", "receipt", "fee", "subscription", "price", "cost", "amount", "revenue", "income", "expense", "banking", "exchange", "financial", "economy", "pricing", "prices", "monetization", "british", "gbp", "£"), listOf("finance", "shopping"), LucideIcons.All.ReceiptPoundSterlingDefinition),
     
-    LucideIconMetadata("Tornado", listOf("weather", "wind", "storm", "hurricane"), listOf("weather"), LucideIcons.All.TornadoDefinition),
+    LucideIconMetadata("ReceiptRussianRuble", listOf("bill", "voucher", "slip", "check", "counterfoil", "currency", "dollar", "usd", "\$", "cashier", "rub", "₽"), listOf("finance", "shopping"), LucideIcons.All.ReceiptRussianRubleDefinition),
     
-    LucideIconMetadata("Torus", listOf("donut", "doughnut", "ring", "hollow", "3d", "fast food", "junk food", "snack", "treat", "sweet", "sugar", "dessert"), listOf("shapes", "design", "tools", "food-beverage"), LucideIcons.All.TorusDefinition),
+    LucideIconMetadata("ReceiptSwissFranc", listOf("bill", "voucher", "slip", "check", "counterfoil", "currency", "dollar", "usd", "\$", "cashier", "chf", "₣"), listOf("finance", "shopping"), LucideIcons.All.ReceiptSwissFrancDefinition),
     
-    LucideIconMetadata("TouchpadOff", listOf("trackpad", "cursor"), listOf("devices"), LucideIcons.All.TouchpadOffDefinition),
+    LucideIconMetadata("ReceiptText", listOf("bill", "voucher", "slip", "check", "counterfoil", "currency", "dollar", "usd", "\$", "cashier", "text", "typography", "typesetting", "formatting", "writing", "lines", "paragraph", "details", "small print", "terms", "conditions", "contract"), listOf("finance", "shopping"), LucideIcons.All.ReceiptTextDefinition),
     
-    LucideIconMetadata("Touchpad", listOf("trackpad", "cursor"), listOf("devices"), LucideIcons.All.TouchpadDefinition),
+    LucideIconMetadata("ReceiptTurkishLira", listOf("bill", "voucher", "slip", "check", "counterfoil", "currency", "dollar", "usd", "\$", "cashier", "try", "₺"), listOf("finance", "shopping"), LucideIcons.All.ReceiptTurkishLiraDefinition),
     
-    LucideIconMetadata("TowelRack", listOf("flannel", "bathroom", "toiletries", "sanitation", "clean", "fresh", "dry", "laundry", "laundrette", "hospitality", "housekeeping", "room service", "spa break", "health club", "amenities", "hanging"), listOf("home", "travel"), LucideIcons.All.TowelRackDefinition),
+    LucideIconMetadata("Receipt", listOf("bill", "voucher", "slip", "check", "counterfoil", "currency", "dollar", "usd", "\$", "cashier"), listOf("finance", "shopping"), LucideIcons.All.ReceiptDefinition),
     
-    LucideIconMetadata("TowerControl", listOf("airport", "travel", "tower", "transportation", "lighthouse"), listOf("travel", "transportation"), LucideIcons.All.TowerControlDefinition),
+    LucideIconMetadata("RectangleCircle", listOf("compose", "keyboard", "key", "button"), listOf("development", "text"), LucideIcons.All.RectangleCircleDefinition),
     
-    LucideIconMetadata("ToyBrick", listOf("lego", "block", "addon", "plugin", "integration"), listOf("gaming", "development"), LucideIcons.All.ToyBrickDefinition),
+    LucideIconMetadata("RectangleEllipsis", listOf("login", "password", "authenticate", "2fa", "field", "fill", "ellipsis", "et cetera", "etc", "loader", "loading", "progress", "pending", "throbber", "menu", "options", "operator", "code", "spread", "rest", "more", "further", "extra", "overflow", "dots", "…", "..."), listOf("text", "development"), LucideIcons.All.RectangleEllipsisDefinition),
     
-    LucideIconMetadata("Tractor", listOf("farming", "farmer", "ranch", "harvest", "equipment", "vehicle"), listOf("transportation", "sustainability", "food-beverage"), LucideIcons.All.TractorDefinition),
+    LucideIconMetadata("RectangleGoggles", listOf("vr", "virtual", "augmented", "reality", "headset", "goggles"), listOf("devices", "gaming", "multimedia"), LucideIcons.All.RectangleGogglesDefinition),
     
-    LucideIconMetadata("TrafficCone", listOf("roadworks", "tarmac", "safety", "block"), listOf("transportation"), LucideIcons.All.TrafficConeDefinition),
+    LucideIconMetadata("RectangleHorizontalPlay", listOf("music", "video", "start", "movie"), listOf("arrows", "multimedia"), LucideIcons.All.RectangleHorizontalPlayDefinition),
     
-    LucideIconMetadata("TrainFrontTunnel", listOf("railway", "metro", "subway", "underground", "speed", "bullet", "fast", "track", "line"), listOf("transportation", "navigation"), LucideIcons.All.TrainFrontTunnelDefinition),
+    LucideIconMetadata("RectangleHorizontalPlus", listOf("rectangle", "aspect ratio", "16:9", "horizontal", "shape", "widget", "card", "panel", "banner", "block", "frame", "artboard", "slide", "landscape", "plus", "add", "new", "create", "+", "increase", "increment", "extra", "insert", "addition", "added", "positive", "button"), listOf("math", "tools", "development", "text"), LucideIcons.All.RectangleHorizontalPlusDefinition),
     
-    LucideIconMetadata("TrainFront", listOf("railway", "metro", "subway", "underground", "high-speed", "bullet", "fast", "track", "line"), listOf("transportation"), LucideIcons.All.TrainFrontDefinition),
+    LucideIconMetadata("RectangleHorizontal", listOf("rectangle", "aspect ratio", "16:9", "horizontal", "shape", "widget", "card", "panel", "banner", "block", "frame", "artboard", "slide", "landscape"), listOf("shapes", "design"), LucideIcons.All.RectangleHorizontalDefinition),
     
-    LucideIconMetadata("TrainTrack", listOf("railway", "line"), listOf("transportation", "navigation"), LucideIcons.All.TrainTrackDefinition),
+    LucideIconMetadata("RectangleVerticalArrowDown", listOf("import", "export", "save", "pull", "install", "installation", "rectangle", "aspect ratio", "9:16", "vertical", "shape", "direction", "movement", "downward", "downwards", "south", "descend", "page down", "smartphone", "cellphone", "mobile", "iphone", "app", "file", "application"), listOf("connectivity", "devices"), LucideIcons.All.RectangleVerticalArrowDownDefinition),
     
-    LucideIconMetadata("TramFront", listOf("railway", "metro", "subway", "underground", "track", "line", "tourism"), listOf("transportation"), LucideIcons.All.TramFrontDefinition),
+    LucideIconMetadata("RectangleVertical", listOf("rectangle", "aspect ratio", "9:16", "vertical", "shape"), listOf("shapes", "design"), LucideIcons.All.RectangleVerticalDefinition),
     
-    LucideIconMetadata("Transgender", listOf("gender", "inclusive"), listOf("medical", "accessibility"), LucideIcons.All.TransgenderDefinition),
+    LucideIconMetadata("Recycle", listOf("sustainability", "salvage", "arrows"), listOf("sustainability"), LucideIcons.All.RecycleDefinition),
     
-    LucideIconMetadata("Trash2", listOf("garbage", "delete", "remove", "bin"), listOf("files", "mail"), LucideIcons.All.Trash2Definition),
+    LucideIconMetadata("Redo2", listOf("undo", "rerun", "history"), listOf("text", "arrows"), LucideIcons.All.Redo2Definition),
     
-    LucideIconMetadata("Trash", listOf("empty", "deletion", "cleanup", "junk", "clear", "garbage", "delete", "remove", "bin", "waste", "recycle", "discard", "binoculars", "rubbish"), listOf("files", "mail"), LucideIcons.All.TrashDefinition),
+    LucideIconMetadata("RedoDot", listOf("undo", "rerun", "history", "redo", "step", "over", "forward"), listOf("text", "arrows"), LucideIcons.All.RedoDotDefinition),
     
-    LucideIconMetadata("TreeDeciduous", listOf("tree", "forest", "park", "nature"), listOf("nature", "sustainability"), LucideIcons.All.TreeDeciduousDefinition),
+    LucideIconMetadata("Redo", listOf("undo", "rerun", "history"), listOf("text", "arrows"), LucideIcons.All.RedoDefinition),
     
-    LucideIconMetadata("TreePalm", listOf("vacation", "leisure", "island"), listOf("nature", "sustainability"), LucideIcons.All.TreePalmDefinition),
+    LucideIconMetadata("RefreshCcwDot", listOf("synchronize", "synchronise", "refresh", "reload", "update", "reconnect", "retry", "renew", "rerun", "repeat", "cycle", "arrows", "rotate", "circular", "issue", "code", "coding", "version control"), listOf("arrows", "development"), LucideIcons.All.RefreshCcwDotDefinition),
     
-    LucideIconMetadata("TreePine", listOf("tree", "pine", "forest", "park", "nature"), listOf("nature", "sustainability"), LucideIcons.All.TreePineDefinition),
+    LucideIconMetadata("RefreshCcw", listOf("synchronize", "synchronise", "refresh", "reload", "update", "reconnect", "retry", "renew", "rerun", "repeat", "cycle", "arrows", "rotate", "circular"), listOf("arrows"), LucideIcons.All.RefreshCcwDefinition),
     
-    LucideIconMetadata("Trees", listOf("tree", "forest", "park", "nature"), listOf("nature", "sustainability"), LucideIcons.All.TreesDefinition),
+    LucideIconMetadata("RefreshCwOff", listOf("synchronize", "synchronise", "refresh", "reload", "update", "reconnect", "retry", "renew", "rerun", "repeat", "cycle", "rotate", "arrows", "circular", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "no", "stop", "error", "disconnect", "ignore"), listOf("arrows"), LucideIcons.All.RefreshCwOffDefinition),
     
-    LucideIconMetadata("TrendingDown", listOf("statistics"), listOf("charts", "arrows"), LucideIcons.All.TrendingDownDefinition),
+    LucideIconMetadata("RefreshCw", listOf("synchronize", "synchronise", "refresh", "reload", "update", "reconnect", "retry", "renew", "rerun", "repeat", "cycle", "rotate", "arrows", "circular"), listOf("arrows"), LucideIcons.All.RefreshCwDefinition),
     
-    LucideIconMetadata("TrendingUpDown", listOf("arrows", "estimated", "indeterminate", "data fluctuation", "uncertain", "forecast", "variable", "prediction", "dynamic", "volatile"), listOf("charts", "arrows"), LucideIcons.All.TrendingUpDownDefinition),
+    LucideIconMetadata("Refrigerator", listOf("fridge", "freezer", "cooler", "icebox", "chiller", "cold storage"), listOf("food-beverage", "home"), LucideIcons.All.RefrigeratorDefinition),
     
-    LucideIconMetadata("TrendingUp", listOf("statistics"), listOf("charts", "arrows"), LucideIcons.All.TrendingUpDefinition),
+    LucideIconMetadata("Regex", listOf("search", "text", "code"), listOf("text", "development"), LucideIcons.All.RegexDefinition),
     
-    LucideIconMetadata("TriangleAlert", listOf("warning", "alert", "danger", "exclamation mark", "linter"), listOf("notifications", "shapes", "development"), LucideIcons.All.TriangleAlertDefinition),
+    LucideIconMetadata("RemoveFormatting", listOf("alphabet", "character", "text", "font", "typography", "minus", "remove", "delete", "cancel", "erase", "subtract", "reduce", "clear", "exclude", "-", "format", "x", "times"), listOf("text"), LucideIcons.All.RemoveFormattingDefinition),
     
-    LucideIconMetadata("TriangleDashed", listOf("equilateral", "delta", "shape", "pyramid", "hierarchy", "dashed"), listOf("shapes"), LucideIcons.All.TriangleDashedDefinition),
+    LucideIconMetadata("Repeat1", listOf("digit", "number", "numeral", "numeric", "numerical", "replay"), listOf("multimedia", "arrows"), LucideIcons.All.Repeat1Definition),
     
-    LucideIconMetadata("TriangleRight", listOf("volume", "controls", "controller", "tv remote", "geometry", "delta", "ramp", "slope", "incline", "increase"), listOf("shapes", "math"), LucideIcons.All.TriangleRightDefinition),
+    LucideIconMetadata("Repeat2", listOf("loop", "arrows", "retweet", "repost", "share", "repeat"), listOf("arrows", "multimedia", "social"), LucideIcons.All.Repeat2Definition),
     
-    LucideIconMetadata("Triangle", listOf("equilateral", "delta", "shape", "pyramid", "hierarchy"), listOf("shapes"), LucideIcons.All.TriangleDefinition),
+    LucideIconMetadata("RepeatOff", listOf("loop", "arrows", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "recurring", "again"), listOf("arrows", "multimedia"), LucideIcons.All.RepeatOffDefinition),
     
-    LucideIconMetadata("Trophy", listOf("prize", "sports", "winner", "achievement", "award", "champion", "celebration", "victory"), listOf("sports", "gaming"), LucideIcons.All.TrophyDefinition),
+    LucideIconMetadata("Repeat", listOf("loop", "arrows"), listOf("arrows", "multimedia"), LucideIcons.All.RepeatDefinition),
     
-    LucideIconMetadata("TruckElectric", listOf("delivery", "van", "shipping", "haulage", "lorry", "electric"), listOf("transportation"), LucideIcons.All.TruckElectricDefinition),
+    LucideIconMetadata("ReplaceAll", listOf("search", "substitute", "swap", "change"), listOf("text"), LucideIcons.All.ReplaceAllDefinition),
     
-    LucideIconMetadata("Truck", listOf("delivery", "van", "shipping", "haulage", "lorry"), listOf("transportation"), LucideIcons.All.TruckDefinition),
+    LucideIconMetadata("Replace", listOf("search", "substitute", "swap", "change"), listOf("text"), LucideIcons.All.ReplaceDefinition),
     
-    LucideIconMetadata("TurkishLira", listOf("currency", "money", "payment"), listOf("finance"), LucideIcons.All.TurkishLiraDefinition),
+    LucideIconMetadata("ReplyAll", listOf("email"), listOf("mail"), LucideIcons.All.ReplyAllDefinition),
     
-    LucideIconMetadata("Turntable", listOf("record player", "gramophone", "stereo", "phonograph", "vinyl", "lp", "disc", "platter", "cut", "music", "analog", "retro", "dj deck", "disc jockey", "scratch", "spinning"), listOf("multimedia", "home"), LucideIcons.All.TurntableDefinition),
+    LucideIconMetadata("Reply", listOf("email"), listOf("mail"), LucideIcons.All.ReplyDefinition),
     
-    LucideIconMetadata("Turtle", listOf("animal", "pet", "tortoise", "slow", "speed"), listOf("animals"), LucideIcons.All.TurtleDefinition),
+    LucideIconMetadata("Rewind", listOf("music"), listOf("arrows", "multimedia"), LucideIcons.All.RewindDefinition),
     
-    LucideIconMetadata("TvMinimalPlay", listOf("flatscreen", "television", "stream", "display", "widescreen", "high-definition", "hd", "1080p", "4k", "8k", "smart", "digital", "video", "movie", "live", "ott", "running", "start", "film", "home cinema", "entertainment", "showtime", "channels", "catchup"), listOf("devices", "multimedia"), LucideIcons.All.TvMinimalPlayDefinition),
+    LucideIconMetadata("Ribbon", listOf("awareness", "strip", "band", "tape", "strap", "cordon"), listOf("social", "medical", "emoji"), LucideIcons.All.RibbonDefinition),
     
-    LucideIconMetadata("TvMinimal", listOf("flatscreen", "television", "stream", "display", "widescreen", "high-definition", "hd", "1080p", "4k", "8k", "smart", "digital", "video", "home cinema", "entertainment", "showtime", "channels", "catchup"), listOf("devices", "multimedia"), LucideIcons.All.TvMinimalDefinition),
+    LucideIconMetadata("Road", listOf("road", "street", "highway", "route", "path", "transport", "traffic", "drive", "map"), listOf("transportation", "navigation"), LucideIcons.All.RoadDefinition),
     
-    LucideIconMetadata("Tv", listOf("television", "stream", "display", "widescreen", "high-definition", "hd", "1080p", "4k", "8k", "smart", "digital", "video", "entertainment", "showtime", "channels", "terrestrial", "satellite", "cable", "broadcast", "live", "frequency", "tune", "scan", "aerial", "receiver", "transmission", "signal", "connection", "connectivity"), listOf("devices", "multimedia", "communication"), LucideIcons.All.TvDefinition),
+    LucideIconMetadata("RobotArm", listOf("mechanical", "automation", "factory", "manufacture", "technology", "cyborg", "industrial", "hardware", "machinery"), listOf("science", "tools"), LucideIcons.All.RobotArmDefinition),
     
-    LucideIconMetadata("TypeOutline", listOf("text", "font", "typography", "silhouette", "profile", "contour", "stroke", "line"), listOf("text"), LucideIcons.All.TypeOutlineDefinition),
+    LucideIconMetadata("RobotVacuum", listOf("appliance", "cleaning", "household", "housekeeping", "tool", "maintenance", "sweeping", "hygiene", "chores", "automation", "smart home", "device", "floor", "dust", "debris", "navigation", "sensor"), listOf("devices", "home"), LucideIcons.All.RobotVacuumDefinition),
     
-    LucideIconMetadata("Type", listOf("text", "font", "typography"), listOf("text"), LucideIcons.All.TypeDefinition),
+    LucideIconMetadata("Rocket", listOf("release", "boost", "launch", "space", "version", "deploy", "deployment"), listOf("gaming", "development"), LucideIcons.All.RocketDefinition),
     
-    LucideIconMetadata("UmbrellaOff", listOf("rain", "weather", "uncovered", "uninsured", "antivirus", "unprotected", "risky"), listOf("weather"), LucideIcons.All.UmbrellaOffDefinition),
+    LucideIconMetadata("RockingChair", listOf("chair", "furniture", "seat", "comfort", "relax"), listOf("home"), LucideIcons.All.RockingChairDefinition),
     
-    LucideIconMetadata("Umbrella", listOf("rain", "weather"), listOf("weather"), LucideIcons.All.UmbrellaDefinition),
+    LucideIconMetadata("RollerCoaster", listOf("attraction", "entertainment", "amusement park", "theme park", "funfair"), listOf("navigation", "travel"), LucideIcons.All.RollerCoasterDefinition),
     
-    LucideIconMetadata("Underline", listOf("text", "format"), listOf("text"), LucideIcons.All.UnderlineDefinition),
+    LucideIconMetadata("Rose", listOf("roses", "thorns", "petals", "plant", "stem", "leaves", "spring", "bloom", "blossom", "gardening", "botanical", "flora", "florist", "bouquet", "bunch", "gift", "date", "romance", "romantic", "valentines day", "special occasion"), listOf("nature", "social"), LucideIcons.All.RoseDefinition),
     
-    LucideIconMetadata("Undo2", listOf("redo", "rerun", "history", "back", "return", "reverse", "revert", "direction", "u-turn"), listOf("text", "arrows"), LucideIcons.All.Undo2Definition),
+    LucideIconMetadata("Rotate3d", listOf("gizmo", "transform", "orientation", "orbit", "axis"), listOf("design"), LucideIcons.All.Rotate3dDefinition),
     
-    LucideIconMetadata("UndoDot", listOf("redo", "history", "step", "back"), listOf("text", "arrows"), LucideIcons.All.UndoDotDefinition),
+    LucideIconMetadata("RotateCcwClock", listOf("arrow", "left", "counter-clockwise", "restart", "reload", "rerun", "refresh", "backup", "undo", "replay", "redo", "retry", "rewind", "reverse", "clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "timeline", "version", "time machine", "ccw", "changelog", "release notes"), listOf("arrows", "time"), LucideIcons.All.RotateCcwClockDefinition),
     
-    LucideIconMetadata("Undo", listOf("redo", "rerun", "history"), listOf("text", "arrows"), LucideIcons.All.UndoDefinition),
+    LucideIconMetadata("RotateCcwKey", listOf("arrow", "left", "counter-clockwise", "restart", "reload", "rerun", "refresh", "backup", "undo", "replay", "redo", "retry", "rewind", "reverse", "key", "password", "security", "secure", "keychain", "key ring", "access", "credentials", "unlocked", "permission", "authentication", "authorization", "passkey", "secret", "token", "API key", "encryption", "protection", "protected", "privacy", "private", "public", "license", "ownership", "change"), listOf("security", "account"), LucideIcons.All.RotateCcwKeyDefinition),
     
-    LucideIconMetadata("UnfoldHorizontal", listOf("arrow", "collapse", "fold", "vertical", "dashed"), listOf("arrows", "layout"), LucideIcons.All.UnfoldHorizontalDefinition),
+    LucideIconMetadata("RotateCcwSquare", listOf("arrow", "left", "counter-clockwise", "restart", "reload", "rerun", "refresh", "backup", "undo", "replay", "redo", "retry", "rewind", "reverse", "rotate", "image", "90", "45", "degrees", "°"), listOf("arrows", "design", "photography"), LucideIcons.All.RotateCcwSquareDefinition),
     
-    LucideIconMetadata("UnfoldVertical", listOf("arrow", "expand", "vertical", "dashed"), listOf("arrows", "layout"), LucideIcons.All.UnfoldVerticalDefinition)
+    LucideIconMetadata("RotateCcw", listOf("arrow", "left", "counter-clockwise", "restart", "reload", "rerun", "refresh", "backup", "undo", "replay", "redo", "retry", "rewind", "reverse"), listOf("arrows", "design", "photography"), LucideIcons.All.RotateCcwDefinition)
     
 )

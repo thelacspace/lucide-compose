@@ -22,9 +22,9 @@ private val _ActivityDefinition = LucideIconDefinition("ShieldQuestionMark") { s
                 close()
             }
             lucidePath(strokeWidth) {
-                moveTo(9.1f, 9f)
-                arcToRelative(3f, 3f, 0f, false, true, 5.82f, 1f)
-                curveToRelative(0f, 2f, -3f, 3f, -3f, 3f)
+                moveTo(9f, 9.5f)
+                arcToRelative(3f, 2.5f, 0f, false, true, 6f, 0f)
+                curveToRelative(0f, 2f, -2f, 2f, -3f, 3.5f)
             }
             lucidePath(strokeWidth) {
                 moveTo(12f, 17f)
@@ -37,3 +37,12 @@ public val LucideIcons.All.ShieldQuestionMarkDefinition: LucideIconDefinition
 
 public val LucideIcons.All.ShieldQuestionMark: ImageVector
     @Composable get() = ShieldQuestionMarkDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ShieldQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldQuestionMarkDefinition", "io.github.thelacspace.lucide.all.ShieldQuestionMarkDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ShieldQuestionDefinition: LucideIconDefinition
+    get() = ShieldQuestionMarkDefinition
+
+@Deprecated("Renamed to ShieldQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ShieldQuestionMark", "io.github.thelacspace.lucide.all.ShieldQuestionMark"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ShieldQuestion: ImageVector
+    @Composable get() = ShieldQuestionMark

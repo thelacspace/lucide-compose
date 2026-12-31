@@ -11,13 +11,13 @@ private val _ActivityDefinition = LucideIconDefinition("TramFront") { strokeWidt
     lucidePath(strokeWidth) {
                 moveTo(6.0f, 3.0f)
                 horizontalLineToRelative(12.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(16.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(12.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-12.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-16.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-12.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
             lucidePath(strokeWidth) {
@@ -51,3 +51,12 @@ public val LucideIcons.All.TramFrontDefinition: LucideIconDefinition
 
 public val LucideIcons.All.TramFront: ImageVector
     @Composable get() = TramFrontDefinition.asImageVector()
+
+
+@Deprecated("Renamed to TramFront. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TramFrontDefinition", "io.github.thelacspace.lucide.all.TramFrontDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.TrainDefinition: LucideIconDefinition
+    get() = TramFrontDefinition
+
+@Deprecated("Renamed to TramFront. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TramFront", "io.github.thelacspace.lucide.all.TramFront"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Train: ImageVector
+    @Composable get() = TramFront

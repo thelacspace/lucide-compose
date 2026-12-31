@@ -14,9 +14,9 @@ private val _ActivityDefinition = LucideIconDefinition("CircleCheck") { strokeWi
                 arcToRelative(10.0f, 10.0f, 0f, true, false, -20.0f, 0f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(9f, 12f)
-                lineToRelative(2f, 2f)
-                lineToRelative(4f, -4f)
+                moveToRelative(16f, 9f)
+                lineToRelative(-5.5f, 5.5f)
+                lineTo(8f, 12f)
             }
 }
 
@@ -25,3 +25,12 @@ public val LucideIcons.All.CircleCheckDefinition: LucideIconDefinition
 
 public val LucideIcons.All.CircleCheck: ImageVector
     @Composable get() = CircleCheckDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CircleCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleCheckDefinition", "io.github.thelacspace.lucide.all.CircleCheckDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.CheckCircle2Definition: LucideIconDefinition
+    get() = CircleCheckDefinition
+
+@Deprecated("Renamed to CircleCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleCheck", "io.github.thelacspace.lucide.all.CircleCheck"), DeprecationLevel.WARNING)
+public val LucideIcons.All.CheckCircle2: ImageVector
+    @Composable get() = CircleCheck

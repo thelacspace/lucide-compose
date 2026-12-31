@@ -27,15 +27,15 @@ private val _ActivityDefinition = LucideIconDefinition("ArrowUp10") { strokeWidt
                 horizontalLineToRelative(4f)
             }
             lucidePath(strokeWidth) {
-                moveTo(15.0f, 14.0f)
-                horizontalLineToRelative(4.0f)
-                arcToRelative(0.0f, 2.0f, 0f, false, true, 0.0f, 2.0f)
+                moveTo(17.0f, 14.0f)
+                horizontalLineToRelative(0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
                 verticalLineToRelative(2.0f)
-                arcToRelative(0.0f, 2.0f, 0f, false, true, -0.0f, 2.0f)
-                horizontalLineToRelative(-4.0f)
-                arcToRelative(0.0f, 2.0f, 0f, false, true, -0.0f, -2.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
+                horizontalLineToRelative(-0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
                 verticalLineToRelative(-2.0f)
-                arcToRelative(0.0f, 2.0f, 0f, false, true, 0.0f, -2.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
 }

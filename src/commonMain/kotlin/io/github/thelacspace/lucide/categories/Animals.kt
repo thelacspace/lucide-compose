@@ -25,14 +25,32 @@ object LucideIconsAnimals {
     val BugPlayDefinition get() = LucideIcons.All.BugPlayDefinition
     val BugPlay: ImageVector @Composable get() = LucideIcons.All.BugPlay
     
+    val BugStopDefinition get() = LucideIcons.All.BugStopDefinition
+    val BugStop: ImageVector @Composable get() = LucideIcons.All.BugStop
+    
+    val BugXDefinition get() = LucideIcons.All.BugXDefinition
+    val BugX: ImageVector @Composable get() = LucideIcons.All.BugX
+    
     val CatDefinition get() = LucideIcons.All.CatDefinition
     val Cat: ImageVector @Composable get() = LucideIcons.All.Cat
     
     val DogDefinition get() = LucideIcons.All.DogDefinition
     val Dog: ImageVector @Composable get() = LucideIcons.All.Dog
     
+    val DoghouseDefinition get() = LucideIcons.All.DoghouseDefinition
+    val Doghouse: ImageVector @Composable get() = LucideIcons.All.Doghouse
+    
+    val DuckDefinition get() = LucideIcons.All.DuckDefinition
+    val Duck: ImageVector @Composable get() = LucideIcons.All.Duck
+    
     val EggDefinition get() = LucideIcons.All.EggDefinition
     val Egg: ImageVector @Composable get() = LucideIcons.All.Egg
+    
+    val EggCrackDefinition get() = LucideIcons.All.EggCrackDefinition
+    val EggCrack: ImageVector @Composable get() = LucideIcons.All.EggCrack
+    
+    val FeatherDefinition get() = LucideIcons.All.FeatherDefinition
+    val Feather: ImageVector @Composable get() = LucideIcons.All.Feather
     
     val FishDefinition get() = LucideIcons.All.FishDefinition
     val Fish: ImageVector @Composable get() = LucideIcons.All.Fish
@@ -64,6 +82,9 @@ object LucideIconsAnimals {
     val ShrimpDefinition get() = LucideIcons.All.ShrimpDefinition
     val Shrimp: ImageVector @Composable get() = LucideIcons.All.Shrimp
     
+    val ShrimpOffDefinition get() = LucideIcons.All.ShrimpOffDefinition
+    val ShrimpOff: ImageVector @Composable get() = LucideIcons.All.ShrimpOff
+    
     val SnailDefinition get() = LucideIcons.All.SnailDefinition
     val Snail: ImageVector @Composable get() = LucideIcons.All.Snail
     
@@ -75,5 +96,6 @@ object LucideIconsAnimals {
     
     val WormDefinition get() = LucideIcons.All.WormDefinition
     val Worm: ImageVector @Composable get() = LucideIcons.All.Worm
+    
     
 }

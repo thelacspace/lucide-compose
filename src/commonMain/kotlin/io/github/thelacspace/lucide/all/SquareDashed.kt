@@ -63,3 +63,12 @@ public val LucideIcons.All.SquareDashedDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareDashed: ImageVector
     @Composable get() = SquareDashedDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareDashed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareDashedDefinition", "io.github.thelacspace.lucide.all.SquareDashedDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.BoxSelectDefinition: LucideIconDefinition
+    get() = SquareDashedDefinition
+
+@Deprecated("Renamed to SquareDashed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareDashed", "io.github.thelacspace.lucide.all.SquareDashed"), DeprecationLevel.WARNING)
+public val LucideIcons.All.BoxSelect: ImageVector
+    @Composable get() = SquareDashed

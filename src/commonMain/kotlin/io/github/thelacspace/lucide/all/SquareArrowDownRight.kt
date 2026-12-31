@@ -9,25 +9,25 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("SquareArrowDownRight") { strokeWidth ->
     lucidePath(strokeWidth) {
+                moveTo(15f, 15f)
+                lineTo(9f, 9f)
+            }
+            lucidePath(strokeWidth) {
+                moveTo(9f, 15f)
+                horizontalLineToRelative(6f)
+                verticalLineTo(9f)
+            }
+            lucidePath(strokeWidth) {
                 moveTo(5.0f, 3.0f)
                 horizontalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
-            }
-            lucidePath(strokeWidth) {
-                moveToRelative(8f, 8f)
-                lineToRelative(8f, 8f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(16f, 8f)
-                verticalLineToRelative(8f)
-                horizontalLineTo(8f)
             }
 }
 
@@ -36,3 +36,12 @@ public val LucideIcons.All.SquareArrowDownRightDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareArrowDownRight: ImageVector
     @Composable get() = SquareArrowDownRightDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareArrowDownRight. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareArrowDownRightDefinition", "io.github.thelacspace.lucide.all.SquareArrowDownRightDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ArrowDownRightSquareDefinition: LucideIconDefinition
+    get() = SquareArrowDownRightDefinition
+
+@Deprecated("Renamed to SquareArrowDownRight. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareArrowDownRight", "io.github.thelacspace.lucide.all.SquareArrowDownRight"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ArrowDownRightSquare: ImageVector
+    @Composable get() = SquareArrowDownRight

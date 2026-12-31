@@ -22,7 +22,6 @@ private val _ActivityDefinition = LucideIconDefinition("UtensilsCrossed") { stro
                 arcToRelative(4.2f, 4.2f, 0f, false, false, 0f, 6f)
                 lineToRelative(7.3f, 7.3f)
                 curveToRelative(.7f, .7f, 2f, .7f, 2.8f, 0f)
-                lineTo(15f, 15f)
                 close()
                 moveToRelative(0f, 0f)
                 lineToRelative(7f, 7f)
@@ -42,3 +41,12 @@ public val LucideIcons.All.UtensilsCrossedDefinition: LucideIconDefinition
 
 public val LucideIcons.All.UtensilsCrossed: ImageVector
     @Composable get() = UtensilsCrossedDefinition.asImageVector()
+
+
+@Deprecated("Renamed to UtensilsCrossed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UtensilsCrossedDefinition", "io.github.thelacspace.lucide.all.UtensilsCrossedDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ForkKnifeCrossedDefinition: LucideIconDefinition
+    get() = UtensilsCrossedDefinition
+
+@Deprecated("Renamed to UtensilsCrossed. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UtensilsCrossed", "io.github.thelacspace.lucide.all.UtensilsCrossed"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ForkKnifeCrossed: ImageVector
+    @Composable get() = UtensilsCrossed

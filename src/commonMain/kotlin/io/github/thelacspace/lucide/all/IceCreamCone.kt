@@ -31,3 +31,12 @@ public val LucideIcons.All.IceCreamConeDefinition: LucideIconDefinition
 
 public val LucideIcons.All.IceCreamCone: ImageVector
     @Composable get() = IceCreamConeDefinition.asImageVector()
+
+
+@Deprecated("Renamed to IceCreamCone. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("IceCreamConeDefinition", "io.github.thelacspace.lucide.all.IceCreamConeDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.IceCreamDefinition: LucideIconDefinition
+    get() = IceCreamConeDefinition
+
+@Deprecated("Renamed to IceCreamCone. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("IceCreamCone", "io.github.thelacspace.lucide.all.IceCreamCone"), DeprecationLevel.WARNING)
+public val LucideIcons.All.IceCream: ImageVector
+    @Composable get() = IceCreamCone

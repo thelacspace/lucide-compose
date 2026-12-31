@@ -18,16 +18,15 @@ private val _ActivityDefinition = LucideIconDefinition("BadgeQuestionMark") { st
                 arcToRelative(4f, 4f, 0f, false, true, -6.75f, 0f)
                 arcToRelative(4f, 4f, 0f, false, true, -4.78f, -4.77f)
                 arcToRelative(4f, 4f, 0f, false, true, 0f, -6.76f)
-                close()
             }
             lucidePath(strokeWidth) {
-                moveTo(9.09f, 9f)
-                arcToRelative(3f, 3f, 0f, false, true, 5.83f, 1f)
-                curveToRelative(0f, 2f, -3f, 3f, -3f, 3f)
+                moveTo(9f, 9.5f)
+                arcToRelative(3f, 2.5f, 0f, false, true, 6f, 0f)
+                curveToRelative(0f, 2f, -2f, 2f, -3f, 3.5f)
             }
             lucidePath(strokeWidth) {
                 moveTo(12f, 17f)
-                lineTo(12.01f, 17f)
+                horizontalLineToRelative(.01f)
             }
 }
 
@@ -36,3 +35,12 @@ public val LucideIcons.All.BadgeQuestionMarkDefinition: LucideIconDefinition
 
 public val LucideIcons.All.BadgeQuestionMark: ImageVector
     @Composable get() = BadgeQuestionMarkDefinition.asImageVector()
+
+
+@Deprecated("Renamed to BadgeQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeQuestionMarkDefinition", "io.github.thelacspace.lucide.all.BadgeQuestionMarkDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.BadgeHelpDefinition: LucideIconDefinition
+    get() = BadgeQuestionMarkDefinition
+
+@Deprecated("Renamed to BadgeQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeQuestionMark", "io.github.thelacspace.lucide.all.BadgeQuestionMark"), DeprecationLevel.WARNING)
+public val LucideIcons.All.BadgeHelp: ImageVector
+    @Composable get() = BadgeQuestionMark

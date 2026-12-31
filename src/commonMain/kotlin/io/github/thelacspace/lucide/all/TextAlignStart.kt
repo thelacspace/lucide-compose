@@ -27,3 +27,21 @@ public val LucideIcons.All.TextAlignStartDefinition: LucideIconDefinition
 
 public val LucideIcons.All.TextAlignStart: ImageVector
     @Composable get() = TextAlignStartDefinition.asImageVector()
+
+
+@Deprecated("Renamed to TextAlignStart. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TextAlignStartDefinition", "io.github.thelacspace.lucide.all.TextAlignStartDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.AlignLeftDefinition: LucideIconDefinition
+    get() = TextAlignStartDefinition
+
+@Deprecated("Renamed to TextAlignStart. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TextAlignStart", "io.github.thelacspace.lucide.all.TextAlignStart"), DeprecationLevel.WARNING)
+public val LucideIcons.All.AlignLeft: ImageVector
+    @Composable get() = TextAlignStart
+
+
+@Deprecated("Renamed to TextAlignStart. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TextAlignStartDefinition", "io.github.thelacspace.lucide.all.TextAlignStartDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.TextDefinition: LucideIconDefinition
+    get() = TextAlignStartDefinition
+
+@Deprecated("Renamed to TextAlignStart. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TextAlignStart", "io.github.thelacspace.lucide.all.TextAlignStart"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Text: ImageVector
+    @Composable get() = TextAlignStart

@@ -9,9 +9,8 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("HardDriveUpload") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveToRelative(16f, 6f)
-                lineToRelative(-4f, -4f)
-                lineToRelative(-4f, 4f)
+                moveTo(10f, 18f)
+                horizontalLineToRelative(.01f)
             }
             lucidePath(strokeWidth) {
                 moveTo(12f, 2f)
@@ -20,13 +19,13 @@ private val _ActivityDefinition = LucideIconDefinition("HardDriveUpload") { stro
             lucidePath(strokeWidth) {
                 moveTo(4.0f, 14.0f)
                 horizontalLineToRelative(16.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(8.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(4.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-16.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-8.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-4.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
             lucidePath(strokeWidth) {
@@ -34,8 +33,9 @@ private val _ActivityDefinition = LucideIconDefinition("HardDriveUpload") { stro
                 horizontalLineToRelative(.01f)
             }
             lucidePath(strokeWidth) {
-                moveTo(10f, 18f)
-                horizontalLineToRelative(.01f)
+                moveToRelative(15f, 5f)
+                lineToRelative(-3f, -3f)
+                lineToRelative(-3f, 3f)
             }
 }
 

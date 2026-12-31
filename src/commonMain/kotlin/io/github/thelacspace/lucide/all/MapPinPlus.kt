@@ -10,7 +10,7 @@ import io.github.thelacspace.lucide.lucidePath
 private val _ActivityDefinition = LucideIconDefinition("MapPinPlus") { strokeWidth ->
     lucidePath(strokeWidth) {
                 moveTo(19.914f, 11.105f)
-                arcTo(7.298f, 7.298f, 0f, false, false, 20f, 10f)
+                arcTo(7f, 7f, 0f, false, false, 20f, 10f)
                 arcToRelative(8f, 8f, 0f, false, false, -16f, 0f)
                 curveToRelative(0f, 4.993f, 5.539f, 10.193f, 7.399f, 11.799f)
                 arcToRelative(1f, 1f, 0f, false, false, 1.202f, 0f)

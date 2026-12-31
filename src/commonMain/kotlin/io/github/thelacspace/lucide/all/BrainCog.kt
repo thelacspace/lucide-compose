@@ -21,8 +21,8 @@ private val _ActivityDefinition = LucideIconDefinition("BrainCog") { strokeWidth
                 lineToRelative(.382f, .924f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(13.531f, 8.305f)
-                lineToRelative(-.383f, .923f)
+                moveToRelative(13.53f, 8.305f)
+                lineToRelative(-.382f, .923f)
             }
             lucidePath(strokeWidth) {
                 moveToRelative(14.772f, 10.852f)
@@ -33,33 +33,36 @@ private val _ActivityDefinition = LucideIconDefinition("BrainCog") { strokeWidth
                 lineToRelative(.923f, .383f)
             }
             lucidePath(strokeWidth) {
-                moveTo(17.598f, 6.5f)
-                arcTo(3f, 3f, 0f, true, false, 12f, 5f)
-                arcToRelative(3f, 3f, 0f, false, false, -5.63f, -1.446f)
-                arcToRelative(3f, 3f, 0f, false, false, -.368f, 1.571f)
-                arcToRelative(4f, 4f, 0f, false, false, -2.525f, 5.771f)
+                moveTo(17.997f, 5.125f)
+                arcToRelative(4f, 4f, 0f, false, true, 2.526f, 5.77f)
             }
             lucidePath(strokeWidth) {
-                moveTo(17.998f, 5.125f)
-                arcToRelative(4f, 4f, 0f, false, true, 2.525f, 5.771f)
+                moveTo(18f, 18f)
+                arcToRelative(4f, 4f, 0f, false, false, 2f, -7.464f)
             }
             lucidePath(strokeWidth) {
-                moveTo(19.505f, 10.294f)
-                arcToRelative(4f, 4f, 0f, false, true, -1.5f, 7.706f)
+                moveTo(4.033f, 17.483f)
+                arcTo(4f, 4f, 0f, false, false, 11.46f, 20f)
+                curveToRelative(.184f, -.31f, .896f, -.31f, 1.076f, 0f)
+                arcToRelative(4f, 4f, 0f, false, false, 7.43f, -2.517f)
             }
             lucidePath(strokeWidth) {
-                moveTo(4.032f, 17.483f)
-                arcTo(4f, 4f, 0f, false, false, 11.464f, 20f)
-                curveToRelative(.18f, -.311f, .892f, -.311f, 1.072f, 0f)
-                arcToRelative(4f, 4f, 0f, false, false, 7.432f, -2.516f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(4.5f, 10.291f)
-                arcTo(4f, 4f, 0f, false, false, 6f, 18f)
+                moveTo(6f, 18f)
+                arcToRelative(4f, 4f, 0f, false, true, -2f, -7.464f)
             }
             lucidePath(strokeWidth) {
                 moveTo(6.002f, 5.125f)
-                arcToRelative(3f, 3f, 0f, false, false, .4f, 1.375f)
+                arcToRelative(4f, 4f, 0f, false, false, -2.525f, 5.77f)
+            }
+            lucidePath(strokeWidth) {
+                moveTo(6.293f, 6.294f)
+                arcToRelative(3f, 3f, 0f, false, true, -.287f, -1.098f)
+                lineToRelative(-.004f, -.07f)
+                arcToRelative(3f, 3f, 0f, false, true, 5.968f, -.543f)
+                curveToRelative(.05f, .02f, .057f, .01f, .059f, 0f)
+                arcToRelative(3f, 3f, 0f, false, true, 5.968f, .542f)
+                lineToRelative(-.004f, .071f)
+                arcToRelative(3f, 3f, 0f, false, true, -.287f, 1.098f)
             }
             lucidePath(strokeWidth) {
                 moveToRelative(9.228f, 10.852f)

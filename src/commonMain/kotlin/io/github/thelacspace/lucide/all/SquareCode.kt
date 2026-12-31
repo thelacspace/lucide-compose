@@ -21,13 +21,13 @@ private val _ActivityDefinition = LucideIconDefinition("SquareCode") { strokeWid
             lucidePath(strokeWidth) {
                 moveTo(5.0f, 3.0f)
                 horizontalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
 }
@@ -37,3 +37,12 @@ public val LucideIcons.All.SquareCodeDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareCode: ImageVector
     @Composable get() = SquareCodeDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareCode. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareCodeDefinition", "io.github.thelacspace.lucide.all.SquareCodeDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.CodeSquareDefinition: LucideIconDefinition
+    get() = SquareCodeDefinition
+
+@Deprecated("Renamed to SquareCode. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareCode", "io.github.thelacspace.lucide.all.SquareCode"), DeprecationLevel.WARNING)
+public val LucideIcons.All.CodeSquare: ImageVector
+    @Composable get() = SquareCode

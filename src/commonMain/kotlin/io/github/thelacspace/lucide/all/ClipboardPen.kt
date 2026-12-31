@@ -36,13 +36,13 @@ private val _ActivityDefinition = LucideIconDefinition("ClipboardPen") { strokeW
             lucidePath(strokeWidth) {
                 moveTo(9.0f, 2.0f)
                 horizontalLineToRelative(6.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, 1.0f, 0.0f)
-                verticalLineToRelative(4.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, -1.0f, 0.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, 1.0f, 1.0f)
+                verticalLineToRelative(2.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, -1.0f, 1.0f)
                 horizontalLineToRelative(-6.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, -1.0f, -0.0f)
-                verticalLineToRelative(-4.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, 1.0f, -0.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, -1.0f, -1.0f)
+                verticalLineToRelative(-2.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, 1.0f, -1.0f)
                 close()
             }
 }
@@ -52,3 +52,12 @@ public val LucideIcons.All.ClipboardPenDefinition: LucideIconDefinition
 
 public val LucideIcons.All.ClipboardPen: ImageVector
     @Composable get() = ClipboardPenDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ClipboardPen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ClipboardPenDefinition", "io.github.thelacspace.lucide.all.ClipboardPenDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ClipboardEditDefinition: LucideIconDefinition
+    get() = ClipboardPenDefinition
+
+@Deprecated("Renamed to ClipboardPen. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ClipboardPen", "io.github.thelacspace.lucide.all.ClipboardPen"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ClipboardEdit: ImageVector
+    @Composable get() = ClipboardPen

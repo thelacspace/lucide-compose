@@ -16,13 +16,13 @@ private val _ActivityDefinition = LucideIconDefinition("CircleStop") { strokeWid
             lucidePath(strokeWidth) {
                 moveTo(10.0f, 9.0f)
                 horizontalLineToRelative(4.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, 1.0f, 0.0f)
-                verticalLineToRelative(6.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, -1.0f, 0.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, 1.0f, 1.0f)
+                verticalLineToRelative(4.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, -1.0f, 1.0f)
                 horizontalLineToRelative(-4.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, -1.0f, -0.0f)
-                verticalLineToRelative(-6.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, 1.0f, -0.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, -1.0f, -1.0f)
+                verticalLineToRelative(-4.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, 1.0f, -1.0f)
                 close()
             }
 }
@@ -32,3 +32,12 @@ public val LucideIcons.All.CircleStopDefinition: LucideIconDefinition
 
 public val LucideIcons.All.CircleStop: ImageVector
     @Composable get() = CircleStopDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CircleStop. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleStopDefinition", "io.github.thelacspace.lucide.all.CircleStopDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.StopCircleDefinition: LucideIconDefinition
+    get() = CircleStopDefinition
+
+@Deprecated("Renamed to CircleStop. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleStop", "io.github.thelacspace.lucide.all.CircleStop"), DeprecationLevel.WARNING)
+public val LucideIcons.All.StopCircle: ImageVector
+    @Composable get() = CircleStop

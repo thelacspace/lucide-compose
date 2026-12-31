@@ -39,13 +39,11 @@ private val _ActivityDefinition = LucideIconDefinition("Flower2") { strokeWidth 
                 moveTo(12f, 22f)
                 curveToRelative(4.2f, 0f, 7f, -1.667f, 7f, -5f)
                 curveToRelative(-4.2f, 0f, -7f, 1.667f, -7f, 5f)
-                close()
             }
             lucidePath(strokeWidth) {
                 moveTo(12f, 22f)
                 curveToRelative(-4.2f, 0f, -7f, -1.667f, -7f, -5f)
                 curveToRelative(4.2f, 0f, 7f, 1.667f, 7f, 5f)
-                close()
             }
 }
 

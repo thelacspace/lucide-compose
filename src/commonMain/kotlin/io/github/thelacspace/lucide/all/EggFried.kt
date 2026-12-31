@@ -23,7 +23,6 @@ private val _ActivityDefinition = LucideIconDefinition("EggFried") { strokeWidth
                 reflectiveCurveToRelative(-7f, -2f, -7f, -5.5f)
                 curveToRelative(0f, -3f, 1.5f, -3f, 1.5f, -5f)
                 curveTo(3.5f, 10f, 3f, 9f, 3f, 8f)
-                close()
             }
 }
 

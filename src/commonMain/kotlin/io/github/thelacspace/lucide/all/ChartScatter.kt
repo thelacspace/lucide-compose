@@ -46,3 +46,12 @@ public val LucideIcons.All.ChartScatterDefinition: LucideIconDefinition
 
 public val LucideIcons.All.ChartScatter: ImageVector
     @Composable get() = ChartScatterDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ChartScatter. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartScatterDefinition", "io.github.thelacspace.lucide.all.ChartScatterDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ScatterChartDefinition: LucideIconDefinition
+    get() = ChartScatterDefinition
+
+@Deprecated("Renamed to ChartScatter. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartScatter", "io.github.thelacspace.lucide.all.ChartScatter"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ScatterChart: ImageVector
+    @Composable get() = ChartScatter

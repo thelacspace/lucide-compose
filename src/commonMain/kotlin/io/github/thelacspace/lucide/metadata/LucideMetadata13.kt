@@ -3,207 +3,208 @@ package io.github.thelacspace.lucide.metadata
 import io.github.thelacspace.lucide.all.*
 import io.github.thelacspace.lucide.LucideIconMetadata
 import io.github.thelacspace.lucide.LucideIcons
+import io.github.thelacspace.lucide.LucideIconDefinition
 
 internal val lucideMetadata13 = listOf(
     
-    LucideIconMetadata("ServerOff", listOf("cloud", "storage"), listOf("development", "devices"), LucideIcons.All.ServerOffDefinition),
+    LucideIconMetadata("MessagesCircle", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubbles", "copy", "multiple", "discussion", "interview", "debate", "group", "group chat", "threads", "unread", "bubble", "messaging"), listOf("social", "communication"), LucideIcons.All.MessagesCircleDefinition),
     
-    LucideIconMetadata("Server", listOf("cloud", "storage"), listOf("development", "devices"), LucideIcons.All.ServerDefinition),
+    LucideIconMetadata("MessagesSquare", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubbles", "copy", "multiple", "discussion", "interview", "debate"), listOf("social", "communication"), LucideIcons.All.MessagesSquareDefinition),
     
-    LucideIconMetadata("Settings2", listOf("cog", "edit", "gear", "preferences", "slider"), listOf("account"), LucideIcons.All.Settings2Definition),
+    LucideIconMetadata("Metronome", listOf("metronome", "tempo", "rhythm", "beat", "bpm", "music", "audio", "sound", "practice", "timing", "timer", "time", "pulse", "sync", "cadence", "control", "playback", "studio", "tool"), listOf("multimedia", "time"), LucideIcons.All.MetronomeDefinition),
     
-    LucideIconMetadata("Settings", listOf("cog", "edit", "gear", "preferences"), listOf("account"), LucideIcons.All.SettingsDefinition),
+    LucideIconMetadata("MicAudioLines", listOf("record", "sound", "listen", "radio", "podcast", "microphone", "audio", "waveform", "sound waves", "talk", "voice", "speech", "stream", "recording", "transcription", "dictation", "voice assistant", "noise cancellation", "sound processing"), listOf("devices", "communication", "multimedia"), LucideIcons.All.MicAudioLinesDefinition),
     
-    LucideIconMetadata("Shapes", listOf("triangle", "equilateral", "square", "circle", "classification", "different", "collection", "toy", "blocks", "learning"), listOf("shapes", "gaming"), LucideIcons.All.ShapesDefinition),
+    LucideIconMetadata("MicOff", listOf("record", "sound", "listen", "radio", "podcast", "microphone", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "mute"), listOf("devices", "communication", "multimedia"), LucideIcons.All.MicOffDefinition),
     
-    LucideIconMetadata("Share2", listOf("network", "connections"), listOf("account", "social"), LucideIcons.All.Share2Definition),
+    LucideIconMetadata("MicSignal", listOf("record", "sound", "listen", "radio", "podcast", "microphone", "audio", "broadcast", "signal", "wireless", "airwaves", "talk", "voice", "speech", "stream", "live", "voice chat", "push to talk", "transmission"), listOf("devices", "communication", "multimedia", "connectivity"), LucideIcons.All.MicSignalDefinition),
     
-    LucideIconMetadata("Share", listOf("network", "connections"), listOf("account", "social"), LucideIcons.All.ShareDefinition),
+    LucideIconMetadata("MicVocal", listOf("record", "sound", "listen", "radio", "podcast", "microphone", "lyrics", "voice", "music", "karaoke", "singing"), listOf("devices", "multimedia"), LucideIcons.All.MicVocalDefinition),
     
-    LucideIconMetadata("Sheet", listOf("spreadsheets", "table", "excel"), listOf("text", "files"), LucideIcons.All.SheetDefinition),
+    LucideIconMetadata("Mic", listOf("record", "sound", "listen", "radio", "podcast", "microphone"), listOf("devices", "communication", "multimedia"), LucideIcons.All.MicDefinition),
     
-    LucideIconMetadata("Shell", listOf("beach", "sand", "holiday", "sealife", "fossil", "ammonite", "biology", "ocean", "terminal", "command line", "session", "bash", "zsh", "roll", "wrap", "chewing gum", "bubble gum", "sweet", "sugar", "hosepipe", "carpet", "string", "spiral", "spinner", "hypnotise", "hypnosis"), listOf("animals", "development", "nature", "science", "travel", "food-beverage", "home"), LucideIcons.All.ShellDefinition),
+    LucideIconMetadata("Microchip", listOf("processor", "cores", "technology", "computer", "chip", "integrated circuit", "memory", "ram", "specs", "gpu", "gigahertz", "ghz"), listOf("devices"), LucideIcons.All.MicrochipDefinition),
     
-    LucideIconMetadata("ShelvingUnit", listOf("ledge", "rack", "storage", "inventory", "furniture", "sill", "shelves", "shelf", "organize", "display", "store", "arrange", "unit", "cabinet", "fixture", "retail", "warehouse"), listOf("home"), LucideIcons.All.ShelvingUnitDefinition),
+    LucideIconMetadata("Microscope", listOf("medical", "education", "science", "imaging", "research"), listOf("science", "medical"), LucideIcons.All.MicroscopeDefinition),
     
-    LucideIconMetadata("ShieldAlert", listOf("unshielded", "cybersecurity", "insecure", "unsecured", "safety", "unsafe", "protection", "unprotected", "guardian", "unguarded", "unarmored", "unarmoured", "defenseless", "defenceless", "undefended", "defender", "blocked", "stopped", "intercepted", "interception", "saved", "thwarted", "threat", "prevention", "unprevented", "antivirus", "vigilance", "vigilant", "detection", "detected", "scanned", "found", "exploit", "vulnerability", "vulnerable", "weakness", "infection", "infected", "comprimised", "data leak", "audited", "admin", "verification", "unverified", "uncertified", "warning", "emergency", "attention", "urgent", "alarm", "crest", "bravery", "strength", "tough", "attacked", "damaged", "injured", "hit", "expired", "disabled", "inactive", "error", "exclamation mark", "!"), listOf("account", "security", "development", "notifications", "gaming"), LucideIcons.All.ShieldAlertDefinition),
+    LucideIconMetadata("Microwave", listOf("oven", "cooker", "toaster oven", "bake"), listOf("food-beverage", "home"), LucideIcons.All.MicrowaveDefinition),
     
-    LucideIconMetadata("ShieldBan", listOf("unshielded", "cybersecurity", "insecure", "unsecured", "safety", "unsafe", "protection", "unprotected", "guardian", "unguarded", "unarmored", "unarmoured", "defenseless", "defenceless", "undefended", "defender", "blocked", "stopped", "intercepted", "interception", "saved", "thwarted", "threat", "prevention", "unprevented", "antivirus", "vigilance", "vigilant", "detection", "detected", "scanned", "found", "exploit", "vulnerability", "vulnerable", "weakness", "infection", "infected", "comprimised", "data leak", "audited", "admin", "verification", "unverified", "uncertified", "cancel", "error", "crest", "bravery", "attacked", "damaged", "injured", "hit", "expired", "eliminated", "disabled", "inactive", "/"), listOf("account", "security", "development", "gaming"), LucideIcons.All.ShieldBanDefinition),
+    LucideIconMetadata("MidiPort", listOf("musical instrument digital interface", "port", "connector", "socket", "jack", "din", "5-pin", "audio", "music", "synthesizer", "keyboard", "controller", "interface", "input", "output", "io"), listOf("multimedia", "connectivity", "devices"), LucideIcons.All.MidiPortDefinition),
     
-    LucideIconMetadata("ShieldCheck", listOf("cybersecurity", "secured", "safety", "protection", "protected", "guardian", "guarded", "armored", "armoured", "defense", "defence", "defended", "blocked", "threat", "prevention", "prevented", "antivirus", "vigilance", "vigilant", "active", "activated", "enabled", "detection", "scanned", "found", "strength", "strong", "tough", "invincible", "invincibility", "invulnerable", "undamaged", "audited", "admin", "verification", "verified", "certification", "certified", "tested", "passed", "qualified", "cleared", "cleaned", "disinfected", "uninfected", "task", "completed", "todo", "done", "ticked", "checked", "crest", "bravery"), listOf("account", "security", "development", "gaming"), LucideIcons.All.ShieldCheckDefinition),
+    LucideIconMetadata("Milestone", listOf("signpost", "direction", "right", "east", "forward", "version control", "waypoint"), listOf("arrows", "navigation", "development"), LucideIcons.All.MilestoneDefinition),
     
-    LucideIconMetadata("ShieldCogCorner", listOf("cybersecurity", "secure", "safety", "protection", "guardian", "armored", "armoured", "defense", "defence", "defender", "block", "threat", "prevention", "antivirus", "vigilance", "vigilant", "detection", "scan", "find", "strength", "strong", "tough", "invincible", "invincibility", "invulnerable", "undamaged", "audit", "admin", "verification", "crest", "shieldcog", "bravery", "knight", "foot soldier", "infantry", "trooper", "pawn", "battle", "war", "military", "army", "cadet", "scout"), listOf("account", "security", "development", "gaming", "shapes"), LucideIcons.All.ShieldCogCornerDefinition),
+    LucideIconMetadata("MilkOff", listOf("lactose", "bottle", "beverage", "drink", "water", "diet", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "lactose free", "allergy", "intolerance"), listOf("food-beverage"), LucideIcons.All.MilkOffDefinition),
     
-    LucideIconMetadata("ShieldCog", listOf("cybersecurity", "secure", "safety", "protection", "guardian", "armored", "armoured", "defense", "defence", "defender", "block", "threat", "prevention", "antivirus", "vigilance", "vigilant", "detection", "scan", "find", "strength", "strong", "tough", "invincible", "invincibility", "invulnerable", "undamaged", "audit", "admin", "verification", "crest", "bravery", "knight", "foot soldier", "infantry", "trooper", "pawn", "battle", "war", "military", "army", "cadet", "scout"), listOf("account", "security", "development", "gaming", "shapes"), LucideIcons.All.ShieldCogDefinition),
+    LucideIconMetadata("Milk", listOf("lactose", "bottle", "beverage", "drink", "water", "diet"), listOf("food-beverage"), LucideIcons.All.MilkDefinition),
     
-    LucideIconMetadata("ShieldEllipsis", listOf("cybersecurity", "securing", "protecting", "guarding", "armoring", "armouring", "defending", "blocking", "preventing", "antivirus", "detecting", "scanning", "finding", "auditing", "admin", "verifying", "crest", "upgrading", "loader", "loading", "throbber", "progress", "dots", "more", "etc", "...", "…"), listOf("account", "security", "development", "gaming"), LucideIcons.All.ShieldEllipsisDefinition),
+    LucideIconMetadata("Minimize2", listOf("collapse", "fold", "exit fullscreen", "close", "shrink", "arrows"), listOf("layout", "design", "arrows"), LucideIcons.All.Minimize2Definition),
     
-    LucideIconMetadata("ShieldHalf", listOf("cybersecurity", "secure", "safety", "protection", "guardian", "armored", "armoured", "defense", "defence", "defender", "block", "threat", "prevention", "antivirus", "vigilance", "vigilant", "detection", "scan", "strength", "strong", "tough", "invincible", "invincibility", "invulnerable", "undamaged", "audit", "admin", "verification", "crest", "logo", "sigil", "flag", "team", "faction", "fraternity", "university", "college", "academy", "school", "education", "uniform", "bravery", "knight", "foot soldier", "infantry", "trooper", "pawn", "battle", "war", "military", "ranking", "army", "cadet", "scout"), listOf("account", "security", "development", "gaming"), LucideIcons.All.ShieldHalfDefinition),
+    LucideIconMetadata("Minimize", listOf("collapse", "fold", "exit fullscreen", "close", "shrink"), listOf("layout", "design"), LucideIcons.All.MinimizeDefinition),
     
-    LucideIconMetadata("ShieldMinus", listOf("unshield", "cybersecurity", "unsecure", "unguard", "unblock", "antivirus", "clean", "clear", "disinfect", "patch", "fix", "stop", "cancel", "remove", "relax", "admin", "crest", "bravery", "weakened", "damaged", "hit", "unarm", "disable", "deactivate", "decommission", "downgraded", "minimum", "-"), listOf("account", "security", "development", "gaming"), LucideIcons.All.ShieldMinusDefinition),
+    LucideIconMetadata("Minus", listOf("minus", "remove", "delete", "cancel", "erase", "subtract", "reduce", "clear", "exclude", "-", "decrease", "decrement", "negative", "calculate", "line", "divider", "separator", "horizontal rule", "hr", "html", "markup", "markdown", "---", "toolbar", "operator", "code", "coding", "minimum", "downgrade"), listOf("math", "development", "text"), LucideIcons.All.MinusDefinition),
     
-    LucideIconMetadata("ShieldOff", listOf("unshielded", "cybersecurity", "insecure", "unsecured", "safety", "unsafe", "protection", "unprotected", "guardian", "unguarded", "unarmored", "unarmoured", "defenseless", "defenceless", "undefended", "defender", "interception", "threat", "prevention", "unprevented", "antivirus", "detection", "undetected", "exploit", "vulnerability", "vulnerable", "weakness", "infected", "infection", "comprimised", "data leak", "unaudited", "admin", "verification", "unverified", "inactive", "cancelled", "error", "crest", "bravery", "damaged", "injured", "hit", "expired", "eliminated"), listOf("account", "security", "development", "gaming"), LucideIcons.All.ShieldOffDefinition),
+    LucideIconMetadata("MirrorRectangular", listOf("reflection", "optics", "glass", "surface", "image", "physics", "science", "bathroom", "decor", "cosmetic", "shiny", "periscope", "vanity"), listOf("science", "home"), LucideIcons.All.MirrorRectangularDefinition),
     
-    LucideIconMetadata("ShieldPlus", listOf("cybersecurity", "secure", "safety", "protection", "guardian", "armored", "armoured", "defense", "defence", "defender", "block", "threat", "prevention", "antivirus", "vigilance", "vigilant", "detection", "scan", "strength", "strong", "tough", "invincible", "invincibility", "invulnerable", "undamaged", "extra", "added", "professional", "enterprise", "full", "maximum", "upgraded", "ultra", "activate", "enable", "audit", "admin", "verification", "crest", "medic", "+"), listOf("account", "security", "development", "gaming", "medical"), LucideIcons.All.ShieldPlusDefinition),
+    LucideIconMetadata("MirrorRound", listOf("reflection", "optics", "glass", "surface", "image", "physics", "science", "bathroom", "vanity", "makeup", "decor", "cosmetic", "shiny", "periscope"), listOf("science", "home"), LucideIcons.All.MirrorRoundDefinition),
     
-    LucideIconMetadata("ShieldQuestionMark", listOf("unshielded", "cybersecurity", "insecure", "unsecured", "safety", "unsafe", "protection", "unprotected", "guardian", "unguarded", "unarmored", "unarmoured", "defenseless", "defenceless", "undefended", "defender", "threat", "prevention", "unprevented", "antivirus", "vigilance", "vigilant", "detection", "undetected", "scan", "find", "exploit", "vulnerability", "vulnerable", "weakness", "infection", "comprimised", "data leak", "audit", "admin", "verification", "unverified", "uncertified", "uncertain", "unknown", "inactive", "crest", "question mark", "?"), listOf("account", "security", "development", "gaming"), LucideIcons.All.ShieldQuestionMarkDefinition),
+    LucideIconMetadata("MonitorActivity", listOf("tv", "computer", "desktop", "screen", "display", "external display", "screen sharing", "virtual machine", "vm", "pulse", "action", "motion", "movement", "exercise", "fitness", "healthcare", "heart rate monitor", "vital signs", "vitals", "emergency room", "er", "intensive care", "hospital", "defibrillator", "earthquake", "seismic", "magnitude", "richter scale", "aftershock", "tremor", "shockwave", "audio", "waveform", "synthesizer", "synthesiser", "music", "heartbeat", "health", "performance", "diagnostics", "metrics", "telemetry", "network", "observability", "uptime", "server", "infrastructure", "resource usage", "system status", "real-time", "monitoring", "dashboard"), listOf("connectivity", "devices"), LucideIcons.All.MonitorActivityDefinition),
     
-    LucideIconMetadata("ShieldUser", listOf("shield", "user", "admin", "protection", "protected", "safety", "guard"), listOf("account", "security", "development"), LucideIcons.All.ShieldUserDefinition),
+    LucideIconMetadata("MonitorCheck", listOf("tv", "computer", "desktop", "screen", "display", "external display", "screen sharing", "virtual machine", "vm", "checkmark", "done", "completed", "finished", "successful", "confirmed", "verified", "validated", "approved", "accepted", "correct", "valid", "ticked", "task", "todo", "selected", "okay", "ok", "enabled", "connected", "running", "active"), listOf("devices"), LucideIcons.All.MonitorCheckDefinition),
     
-    LucideIconMetadata("ShieldX", listOf("unshielded", "cybersecurity", "insecure", "unsecured", "safety", "unsafe", "protection", "unprotected", "guardian", "unguarded", "unarmored", "unarmoured", "defenseless", "defenceless", "undefended", "defender", "blocked", "stopped", "intercepted", "interception", "saved", "thwarted", "threat", "prevention", "prevented", "antivirus", "vigilance", "vigilant", "detection", "detected", "scanned", "found", "exploit", "vulnerability", "vulnerable", "weakness", "infection", "infected", "comprimised", "data leak", "audited", "admin", "verification", "unverified", "inactive", "cancel", "error", "wrong", "false", "crest", "bravery", "attacked", "damaged", "injured", "hit", "dead", "deceased", "expired", "eliminated", "exterminated"), listOf("account", "security", "development", "gaming"), LucideIcons.All.ShieldXDefinition),
+    LucideIconMetadata("MonitorCloud", listOf("tv", "computer", "desktop", "screen", "display", "external display", "screen sharing", "virtual machine", "vm", "virtual desktop", "vdi", "computing", "remote work", "monitoring", "infrastructure", "software as a service", "saas", "workstation", "environment"), listOf("devices", "development"), LucideIcons.All.MonitorCloudDefinition),
     
-    LucideIconMetadata("Shield", listOf("cybersecurity", "secure", "safety", "protection", "guardian", "armored", "armoured", "defense", "defence", "defender", "block", "threat", "prevention", "antivirus", "vigilance", "vigilant", "detection", "scan", "find", "strength", "strong", "tough", "invincible", "invincibility", "invulnerable", "undamaged", "audit", "admin", "verification", "crest", "bravery", "knight", "foot soldier", "infantry", "trooper", "pawn", "battle", "war", "military", "army", "cadet", "scout"), listOf("account", "security", "development", "gaming", "shapes"), LucideIcons.All.ShieldDefinition),
+    LucideIconMetadata("MonitorCog", listOf("tv", "computer", "desktop", "screen", "display", "external display", "screen sharing", "virtual machine", "vm", "cog", "cogwheel", "gear", "pinion", "sprocket", "settings", "configuration", "preferences", "options", "customization", "controls", "control panel", "edit", "tools", "executable", "system", "network", "computing"), listOf("devices"), LucideIcons.All.MonitorCogDefinition),
     
-    LucideIconMetadata("ShipWheel", listOf("steering", "rudder", "boat", "knots", "nautical mile", "maritime", "sailing", "yacht", "cruise", "ocean liner", "tanker", "vessel", "navy", "trip"), listOf("transportation", "navigation", "travel"), LucideIcons.All.ShipWheelDefinition),
+    LucideIconMetadata("MonitorDot", listOf("tv", "computer", "desktop", "screen", "display", "external display", "screen sharing", "virtual machine", "vm", "notification", "indicator", "badge", "pill", "bullet", "spot", "marker", "new", "status", "online", "active", "unread", "current", "running"), listOf("devices"), LucideIcons.All.MonitorDotDefinition),
     
-    LucideIconMetadata("Ship", listOf("boat", "knots", "nautical mile", "maritime", "sailing", "yacht", "cruise", "ocean liner", "tanker", "vessel", "navy", "trip", "releases"), listOf("transportation", "navigation", "travel"), LucideIcons.All.ShipDefinition),
+    LucideIconMetadata("MonitorDown", listOf("tv", "computer", "desktop", "screen", "display", "external display", "screen sharing", "virtual machine", "vm", "direction", "movement", "vertical", "downward", "downwards", "south", "descend", "page down", "download", "remote", "cast"), listOf("devices"), LucideIcons.All.MonitorDownDefinition),
     
-    LucideIconMetadata("Shirt", listOf("t-shirt", "shopping", "store", "clothing", "clothes"), listOf("shopping"), LucideIcons.All.ShirtDefinition),
+    LucideIconMetadata("MonitorOff", listOf("tv", "computer", "desktop", "screen", "display", "external display", "screen sharing", "virtual machine", "vm", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "offline", "disconnected", "power"), listOf("devices"), LucideIcons.All.MonitorOffDefinition),
     
-    LucideIconMetadata("ShoppingBag", listOf("ecommerce", "cart", "purchase", "store"), listOf("shopping"), LucideIcons.All.ShoppingBagDefinition),
+    LucideIconMetadata("MonitorPause", listOf("tv", "computer", "desktop", "screen", "display", "external display", "screen sharing", "virtual machine", "vm", "suspend", "hold", "halt", "wait", "freeze", "stop", "break", "interruption", "video", "movie", "film", "hibernate", "boot"), listOf("devices", "multimedia"), LucideIcons.All.MonitorPauseDefinition),
     
-    LucideIconMetadata("ShoppingBasket", listOf("cart", "e-commerce", "store", "purchase", "products", "items", "ingredients"), listOf("shopping"), LucideIcons.All.ShoppingBasketDefinition),
+    LucideIconMetadata("MonitorPc", listOf("tv", "computer", "desktop", "screen", "display", "external display", "screen sharing", "virtual machine", "vm", "personal computer", "chassis", "workstation", "tower", "hardware", "setup", "gaming"), listOf("devices", "development", "gaming"), LucideIcons.All.MonitorPcDefinition),
     
-    LucideIconMetadata("ShoppingCart", listOf("trolley", "cart", "basket", "e-commerce", "store", "purchase", "products", "items", "ingredients"), listOf("shopping"), LucideIcons.All.ShoppingCartDefinition),
+    LucideIconMetadata("MonitorPlay", listOf("tv", "computer", "desktop", "screen", "display", "external display", "screen sharing", "virtual machine", "vm", "start", "run", "running", "execute", "launch", "resume", "preview", "begin", "continue", "proceed", "activate", "trigger", "initiate", "video", "movie", "film", "boot"), listOf("devices", "multimedia"), LucideIcons.All.MonitorPlayDefinition),
     
-    LucideIconMetadata("Shovel", listOf("dig", "spade", "treasure"), listOf("nature", "tools", "gaming"), LucideIcons.All.ShovelDefinition),
+    LucideIconMetadata("MonitorSmartphone", listOf("tv", "computer", "desktop", "screen", "display", "external display", "screen sharing", "virtual machine", "vm", "phone", "cellphone", "device", "mobile", "touchscreen", "portable", "responsive", "screens", "sync", "cast"), listOf("devices"), LucideIcons.All.MonitorSmartphoneDefinition),
     
-    LucideIconMetadata("ShowerHead", listOf("shower", "bath", "bathroom", "amenities", "services"), listOf("home", "travel"), LucideIcons.All.ShowerHeadDefinition),
+    LucideIconMetadata("MonitorSpeaker", listOf("tv", "computer", "desktop", "screen", "display", "external display", "screen sharing", "virtual machine", "vm", "connect", "cast", "audio", "sound", "volume", "presentation"), listOf("devices", "connectivity"), LucideIcons.All.MonitorSpeakerDefinition),
     
-    LucideIconMetadata("Shredder", listOf("file", "paper", "tear", "cut", "delete", "destroy", "remove", "erase", "document", "destruction", "secure", "security", "confidential", "data", "trash", "dispose", "disposal", "information", "waste", "permanent"), listOf("mail", "files"), LucideIcons.All.ShredderDefinition),
+    LucideIconMetadata("MonitorStop", listOf("tv", "computer", "desktop", "screen", "display", "external display", "screen sharing", "virtual machine", "vm", "halt", "end", "terminate", "finish", "cancel", "abort", "discontinue", "interrupt", "break", "cease", "video", "movie", "film", "shutdown"), listOf("devices", "multimedia"), LucideIcons.All.MonitorStopDefinition),
     
-    LucideIconMetadata("Shrimp", listOf("seafood", "shellfish", "crustacean", "prawn", "scallop", "whelk", "arthropod", "littleneck", "quahog", "cherrystone"), listOf("animals"), LucideIcons.All.ShrimpDefinition),
+    LucideIconMetadata("MonitorUp", listOf("tv", "computer", "desktop", "screen", "display", "external display", "screen sharing", "virtual machine", "vm", "direction", "movement", "vertical", "upward", "upwards", "north", "ascend", "page up", "upload", "connect", "remote", "cast"), listOf("devices"), LucideIcons.All.MonitorUpDefinition),
     
-    LucideIconMetadata("Shrink", listOf("scale", "fullscreen"), listOf("layout", "arrows"), LucideIcons.All.ShrinkDefinition),
+    LucideIconMetadata("MonitorX", listOf("tv", "computer", "desktop", "screen", "display", "external display", "screen sharing", "virtual machine", "vm", "x", "remove", "delete", "cancel", "clear", "close", "discard", "dismiss", "erase", "abort", "reject", "canceled", "cancelled", "cancellation", "cross", "times", "ex", "×", "deny", "decline", "refuse", "disabled", "failed", "unavailable", "error", "disconnected", "stop", "suspend"), listOf("devices"), LucideIcons.All.MonitorXDefinition),
     
-    LucideIconMetadata("Shrub", listOf("forest", "undergrowth", "park", "nature"), listOf("nature"), LucideIcons.All.ShrubDefinition),
+    LucideIconMetadata("Monitor", listOf("tv", "computer", "desktop", "screen", "display", "external display", "screen sharing", "virtual machine", "vm"), listOf("devices"), LucideIcons.All.MonitorDefinition),
     
-    LucideIconMetadata("Shuffle", listOf("music", "random", "reorder"), listOf("multimedia", "arrows"), LucideIcons.All.ShuffleDefinition),
+    LucideIconMetadata("MoonStar", listOf("dark", "night", "star"), listOf("accessibility", "weather"), LucideIcons.All.MoonStarDefinition),
     
-    LucideIconMetadata("Sigma", listOf("sum", "calculate", "formula", "math", "enumeration", "enumerate"), listOf("text", "math", "science"), LucideIcons.All.SigmaDefinition),
+    LucideIconMetadata("Moon", listOf("dark", "night"), listOf("accessibility", "weather"), LucideIcons.All.MoonDefinition),
     
-    LucideIconMetadata("SignalHigh", listOf("connection", "wireless", "gsm", "phone", "2g", "3g", "4g", "5g"), listOf("connectivity"), LucideIcons.All.SignalHighDefinition),
+    LucideIconMetadata("MopSparkles", listOf("cleaning", "sweeping", "scrubbing", "housekeeping", "hygiene", "sanitation", "chores", "swab", "tidy", "floor", "janitor", "maintenance", "wash", "wipe", "spotless", "pristine", "disinfect", "sparkle", "magic", "ai", "stars", "glitter", "shimmer", "twinkle", "shine", "shiny", "enchantment", "polish", "sanitize", "artificial intelligence", "smart", "assistant", "automation", "generate", "enhancement"), listOf("home", "tools"), LucideIcons.All.MopSparklesDefinition),
     
-    LucideIconMetadata("SignalLow", listOf("connection", "wireless", "gsm", "phone", "2g", "3g", "4g", "5g"), listOf("connectivity"), LucideIcons.All.SignalLowDefinition),
+    LucideIconMetadata("Mop", listOf("cleaning", "sweeping", "scrubbing", "housekeeping", "hygiene", "sanitation", "chores", "swab", "tidy", "floor", "janitor", "maintenance", "wash", "wipe", "spotless", "pristine", "disinfect"), listOf("home", "tools"), LucideIcons.All.MopDefinition),
     
-    LucideIconMetadata("SignalMedium", listOf("connection", "wireless", "gsm", "phone", "2g", "3g", "4g", "5g"), listOf("connectivity"), LucideIcons.All.SignalMediumDefinition),
+    LucideIconMetadata("Moped", listOf("scooter", "two-wheeler", "commute", "urban", "city", "courier", "motorbike", "moto", "motorcycle", "transport", "vehicle", "drive", "ride", "race", "racing", "trip", "journey", "delivery", "off-road", "dirt bike", "trail", "enduro"), listOf("transportation"), LucideIcons.All.MopedDefinition),
     
-    LucideIconMetadata("SignalZero", listOf("connection", "wireless", "gsm", "phone", "2g", "3g", "4g", "5g", "lost"), listOf("connectivity"), LucideIcons.All.SignalZeroDefinition),
+    LucideIconMetadata("Mosque", listOf("mosque", "masjid", "islam", "muslim", "ramadan", "eid", "prayer", "worship", "building", "minaret", "dome", "architecture", "faith", "religion", "holy", "sacred", "landmark", "community", "spiritual", "tourism", "map", "heritage"), listOf("buildings", "navigation", "travel"), LucideIcons.All.MosqueDefinition),
     
-    LucideIconMetadata("Signal", listOf("connection", "wireless", "gsm", "phone", "2g", "3g", "4g", "5g"), listOf("connectivity"), LucideIcons.All.SignalDefinition),
+    LucideIconMetadata("Motorbike", listOf("moto", "motorcycle", "transport", "vehicle", "drive", "ride", "trip", "race", "racing", "journey", "delivery"), listOf("transportation"), LucideIcons.All.MotorbikeDefinition),
     
-    LucideIconMetadata("Signature", listOf("text", "format", "input", "contract", "autograph", "handwriting", "sign", "cursive", "ink", "scribble", "authorize", "personal", "agreement", "legal", "document", "identity", "authentic", "approval", "verification", "unique"), listOf("text"), LucideIcons.All.SignatureDefinition),
+    LucideIconMetadata("MoundShovel", listOf("dig", "spade", "treasure", "sand", "pile", "grain", "desert", "nature", "dirt pile", "sand pile", "dirt", "soil", "earth", "gravel", "heap", "stockpile", "aggregate", "excavation", "earthworks", "mine", "mining", "quarry", "sand mine", "frac sand", "construction", "construction site", "landscaping", "beach"), listOf("tools", "nature"), LucideIcons.All.MoundShovelDefinition),
     
-    LucideIconMetadata("SignpostBig", listOf("bidirectional", "left", "right", "east", "west"), listOf("arrows", "navigation", "development", "gaming"), LucideIcons.All.SignpostBigDefinition),
+    LucideIconMetadata("MountainSnow", listOf("climb", "hike", "rock", "peak", "summit", "terrain", "elevation", "altitude", "landscape", "outdoors", "wilderness", "hiking", "trekking", "mountaineering", "alpine", "ridge", "cliff", "winter", "ice", "glacier", "ski", "skiing", "snowboarding", "resort", "cold"), listOf("nature", "travel", "sports"), LucideIcons.All.MountainSnowDefinition),
     
-    LucideIconMetadata("Signpost", listOf("navigation", "direction", "arrow", "wayfinding", "guide", "location", "pointer", "route", "indicator", "marker", "bidirectional", "left", "right", "east", "west"), listOf("arrows", "navigation", "development", "gaming"), LucideIcons.All.SignpostDefinition),
+    LucideIconMetadata("Mountain", listOf("climb", "hike", "rock", "peak", "summit", "terrain", "elevation", "altitude", "landscape", "outdoors", "wilderness", "hiking", "trekking", "mountaineering", "alpine", "ridge", "cliff"), listOf("nature", "travel", "sports"), LucideIcons.All.MountainDefinition),
     
-    LucideIconMetadata("Siren", listOf("police", "ambulance", "emergency", "security", "alert", "alarm", "light"), listOf("medical"), LucideIcons.All.SirenDefinition),
+    LucideIconMetadata("MouseLeft", listOf("device", "scroll", "click", "position", "placement", "left", "left edge", "leftmost", "left side", "horizontal", "inline", "x", "x-axis"), listOf("devices"), LucideIcons.All.MouseLeftDefinition),
     
-    LucideIconMetadata("SkipBack", listOf("arrow", "previous", "music"), listOf("multimedia", "arrows"), LucideIcons.All.SkipBackDefinition),
+    LucideIconMetadata("MouseOff", listOf("device", "scroll", "click", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line"), listOf("devices"), LucideIcons.All.MouseOffDefinition),
     
-    LucideIconMetadata("SkipForward", listOf("arrow", "skip", "next", "music"), listOf("multimedia", "arrows"), LucideIcons.All.SkipForwardDefinition),
+    LucideIconMetadata("MousePointer2Off", listOf("click", "select", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "pointer", "mouse", "cursor", "arrow", "navigation", "selection", "no-click", "interaction"), listOf("cursors"), LucideIcons.All.MousePointer2OffDefinition),
     
-    LucideIconMetadata("Skull", listOf("death", "danger", "bone"), listOf("gaming"), LucideIcons.All.SkullDefinition),
+    LucideIconMetadata("MousePointer2", listOf("click", "select"), listOf("cursors"), LucideIcons.All.MousePointer2Definition),
     
-    LucideIconMetadata("Slash", listOf("divide", "division", "or", "/"), listOf("development", "math"), LucideIcons.All.SlashDefinition),
+    LucideIconMetadata("MousePointerBan", listOf("wait", "busy", "loading", "blocked", "frozen", "freeze"), listOf("cursors"), LucideIcons.All.MousePointerBanDefinition),
     
-    LucideIconMetadata("Slice", listOf("cutter", "scalpel", "knife"), listOf("design"), LucideIcons.All.SliceDefinition),
+    LucideIconMetadata("MousePointerClick", listOf("click", "select"), listOf("cursors"), LucideIcons.All.MousePointerClickDefinition),
     
-    LucideIconMetadata("SlidersHorizontal", listOf("settings", "filters", "controls"), listOf("account"), LucideIcons.All.SlidersHorizontalDefinition),
+    LucideIconMetadata("MousePointer", listOf("click", "select"), listOf("cursors"), LucideIcons.All.MousePointerDefinition),
     
-    LucideIconMetadata("SlidersVertical", listOf("settings", "controls"), listOf("account"), LucideIcons.All.SlidersVerticalDefinition),
+    LucideIconMetadata("MouseRight", listOf("device", "scroll", "click", "position", "placement", "right", "right edge", "rightmost", "right side", "horizontal", "inline", "x", "x-axis"), listOf("devices"), LucideIcons.All.MouseRightDefinition),
     
-    LucideIconMetadata("SmartphoneCharging", listOf("phone", "cellphone", "device", "power", "screen"), listOf("connectivity", "devices"), LucideIcons.All.SmartphoneChargingDefinition),
+    LucideIconMetadata("Mouse", listOf("device", "scroll", "click"), listOf("devices"), LucideIcons.All.MouseDefinition),
     
-    LucideIconMetadata("SmartphoneNfc", listOf("contactless", "payment", "near-field communication", "screen"), listOf("communication", "finance", "devices"), LucideIcons.All.SmartphoneNfcDefinition),
+    LucideIconMetadata("MouthOff", listOf("speech", "voice", "talk", "speaking", "taste", "tasting", "flavor", "palate", "tongue", "gustatory", "oral", "dental", "expression", "communication", "accessibility", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "mute", "silence", "speechless", "taste loss", "flavor loss", "ageusia", "tasteless"), listOf("medical", "accessibility", "communication"), LucideIcons.All.MouthOffDefinition),
     
-    LucideIconMetadata("Smartphone", listOf("phone", "cellphone", "device", "screen"), listOf("connectivity", "devices"), LucideIcons.All.SmartphoneDefinition),
+    LucideIconMetadata("Mouth", listOf("speech", "voice", "talk", "speaking", "taste", "tasting", "flavor", "palate", "tongue", "gustatory", "oral", "dental", "expression", "communication", "accessibility"), listOf("medical", "accessibility", "communication"), LucideIcons.All.MouthDefinition),
     
-    LucideIconMetadata("SmilePlus", listOf("emoji", "face", "happy", "good", "emotion", "react", "reaction", "add"), listOf("emoji", "social", "notifications", "communication"), LucideIcons.All.SmilePlusDefinition),
+    LucideIconMetadata("Move3d", listOf("arrows", "axis", "gizmo", "coordinates", "transform", "translate"), listOf("design"), LucideIcons.All.Move3dDefinition),
     
-    LucideIconMetadata("Smile", listOf("emoji", "face", "happy", "good", "emotion"), listOf("emoji", "account"), LucideIcons.All.SmileDefinition),
+    LucideIconMetadata("MoveDiagonal2", listOf("double", "arrow"), listOf("arrows", "cursors"), LucideIcons.All.MoveDiagonal2Definition),
     
-    LucideIconMetadata("Snail", listOf("animal", "insect", "slow", "speed", "delicacy", "spiral"), listOf("animals", "food-beverage"), LucideIcons.All.SnailDefinition),
+    LucideIconMetadata("MoveDiagonal", listOf("double", "arrow"), listOf("arrows", "cursors"), LucideIcons.All.MoveDiagonalDefinition),
     
-    LucideIconMetadata("Snowflake", listOf("cold", "weather", "freeze", "snow", "winter"), listOf("weather", "seasons"), LucideIcons.All.SnowflakeDefinition),
+    LucideIconMetadata("MoveDownLeft", listOf("arrows", "direction", "movement", "diagonal", "southwest", "south-west", "south west"), listOf("arrows", "cursors"), LucideIcons.All.MoveDownLeftDefinition),
     
-    LucideIconMetadata("SoapDispenserDroplet", listOf("wash", "bath", "water", "liquid", "fluid", "wet", "moisture", "damp", "bead", "globule"), listOf("home", "travel"), LucideIcons.All.SoapDispenserDropletDefinition),
+    LucideIconMetadata("MoveDownRight", listOf("arrows", "direction", "movement", "diagonal", "southeast", "south-east", "south east"), listOf("arrows", "cursors"), LucideIcons.All.MoveDownRightDefinition),
     
-    LucideIconMetadata("Sofa", listOf("armchair", "furniture", "leisure", "lounge", "loveseat", "couch"), listOf("home"), LucideIcons.All.SofaDefinition),
+    LucideIconMetadata("MoveDown", listOf("arrows", "direction", "movement", "vertical", "downward", "downwards", "south", "descend", "page down"), listOf("arrows"), LucideIcons.All.MoveDownDefinition),
     
-    LucideIconMetadata("SolarPanel", listOf("solar panel", "solar", "panel", "sun", "energy", "electricity", "light"), listOf("home", "science", "sustainability", "weather"), LucideIcons.All.SolarPanelDefinition),
+    LucideIconMetadata("MoveHorizontal", listOf("double", "arrow"), listOf("arrows", "cursors"), LucideIcons.All.MoveHorizontalDefinition),
     
-    LucideIconMetadata("Soup", listOf("food", "dish", "restaurant", "course", "meal", "bowl", "starter"), listOf("food-beverage"), LucideIcons.All.SoupDefinition),
+    LucideIconMetadata("MoveLeft", listOf("arrows", "direction", "movement", "horizontal", "leftward", "leftwards", "west", "back"), listOf("arrows"), LucideIcons.All.MoveLeftDefinition),
     
-    LucideIconMetadata("Space", listOf("text", "selection", "letters", "characters", "font", "typography"), listOf("text"), LucideIcons.All.SpaceDefinition),
+    LucideIconMetadata("MoveRight", listOf("arrows", "direction", "movement", "horizontal", "rightward", "rightwards", "east", "trend flat"), listOf("arrows"), LucideIcons.All.MoveRightDefinition),
     
-    LucideIconMetadata("Spade", listOf("shape", "suit", "playing", "cards"), listOf("shapes", "gaming"), LucideIcons.All.SpadeDefinition),
+    LucideIconMetadata("MoveUpLeft", listOf("arrows", "direction", "movement", "diagonal", "northwest", "north-west", "north west"), listOf("arrows", "cursors"), LucideIcons.All.MoveUpLeftDefinition),
     
-    LucideIconMetadata("Sparkle", listOf("star", "effect", "filter", "night", "magic", "shiny", "glitter", "twinkle", "celebration"), listOf("shapes"), LucideIcons.All.SparkleDefinition),
+    LucideIconMetadata("MoveUpRight", listOf("arrows", "direction", "movement", "diagonal", "northeast", "north-east", "north east"), listOf("arrows", "cursors"), LucideIcons.All.MoveUpRightDefinition),
     
-    LucideIconMetadata("Sparkles", listOf("stars", "effect", "filter", "night", "magic"), listOf("cursors", "multimedia", "gaming", "weather"), LucideIcons.All.SparklesDefinition),
+    LucideIconMetadata("MoveUp", listOf("arrows", "direction", "movement", "vertical", "upward", "upwards", "north", "ascend", "page up"), listOf("arrows"), LucideIcons.All.MoveUpDefinition),
     
-    LucideIconMetadata("Speaker", listOf("sound", "audio", "music", "tweeter", "subwoofer", "bass", "production", "producer", "dj"), listOf("multimedia", "devices"), LucideIcons.All.SpeakerDefinition),
+    LucideIconMetadata("MoveVertical", listOf("double", "arrow"), listOf("arrows", "cursors"), LucideIcons.All.MoveVerticalDefinition),
     
-    LucideIconMetadata("Speech", listOf("disability", "disabled", "dda", "human", "accessibility", "people", "sound"), listOf("accessibility", "communication"), LucideIcons.All.SpeechDefinition),
+    LucideIconMetadata("Move", listOf("arrows"), listOf("arrows", "cursors"), LucideIcons.All.MoveDefinition),
     
-    LucideIconMetadata("SpellCheck2", listOf("spelling", "error", "mistake", "oversight", "typo", "correction", "code", "linter", "a"), listOf("text", "development"), LucideIcons.All.SpellCheck2Definition),
+    LucideIconMetadata("NavigationOff", listOf("location", "travel", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line"), listOf("navigation"), LucideIcons.All.NavigationOffDefinition),
     
-    LucideIconMetadata("SpellCheck", listOf("spelling", "error", "mistake", "oversight", "typo", "correction", "code", "linter", "a"), listOf("text", "development"), LucideIcons.All.SpellCheckDefinition),
+    LucideIconMetadata("NavigationVerticalOff", listOf("location", "travel", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line"), listOf("navigation"), LucideIcons.All.NavigationVerticalOffDefinition),
     
-    LucideIconMetadata("SplinePointer", listOf("path", "tool", "curve", "node", "click", "pointer", "target", "vector"), listOf("arrows", "cursors", "design", "tools"), LucideIcons.All.SplinePointerDefinition),
+    LucideIconMetadata("NavigationVertical", listOf("location", "travel"), listOf("navigation"), LucideIcons.All.NavigationVerticalDefinition),
     
-    LucideIconMetadata("Spline", listOf("path", "pen", "tool", "shape", "curve", "draw"), listOf("design"), LucideIcons.All.SplineDefinition),
+    LucideIconMetadata("Navigation", listOf("location", "travel"), listOf("navigation"), LucideIcons.All.NavigationDefinition),
     
-    LucideIconMetadata("Split", listOf("break", "disband", "divide", "separate", "branch", "disunite"), listOf("development", "arrows"), LucideIcons.All.SplitDefinition),
+    LucideIconMetadata("NepaliRupee", listOf("currency", "money", "cash", "banknote", "funds", "finance", "payment", "balance", "transaction", "bill", "invoice", "receipt", "fee", "subscription", "price", "cost", "amount", "revenue", "income", "expense", "banking", "exchange", "financial", "economy", "pricing", "prices", "monetization", "nepal", "rupee", "npr"), listOf("finance"), LucideIcons.All.NepaliRupeeDefinition),
     
-    LucideIconMetadata("Spool", listOf("bobbin", "spindle", "yarn", "thread", "string", "sewing", "needlework"), listOf("communication", "tools", "social"), LucideIcons.All.SpoolDefinition),
+    LucideIconMetadata("Network", listOf("network", "nodes", "edges", "links", "connections", "relationships", "structure", "topology", "tree"), listOf("development", "connectivity"), LucideIcons.All.NetworkDefinition),
     
-    LucideIconMetadata("SportShoe", listOf("footwear", "sports", "running", "athletic", "shoe", "sneaker", "training", "exercise", "fitness"), listOf("sports"), LucideIcons.All.SportShoeDefinition),
+    LucideIconMetadata("Newspaper", listOf("text", "typography", "typesetting", "formatting", "writing", "lines", "paragraph", "news", "feed", "home", "magazine", "article", "headline"), listOf("multimedia", "communication"), LucideIcons.All.NewspaperDefinition),
     
-    LucideIconMetadata("Spotlight", listOf("winner", "soapbox", "stage", "entertainment", "drama", "podium", "actor", "actress", "singer", "light", "beam", "play", "theatre", "show", "focus", "concert", "performance", "lens", "leaderboard", "followspot", "best", "highlight"), listOf("devices", "photography", "multimedia", "communication"), LucideIcons.All.SpotlightDefinition),
+    LucideIconMetadata("Nfc", listOf("contactless", "payment", "near-field communication"), listOf("finance", "devices", "connectivity"), LucideIcons.All.NfcDefinition),
     
-    LucideIconMetadata("SprayCan", listOf("paint", "color", "graffiti", "decoration", "aerosol", "deodorant", "shaving foam", "air freshener"), listOf("design", "tools"), LucideIcons.All.SprayCanDefinition),
+    LucideIconMetadata("NigerianNaira", listOf("currency", "money", "cash", "banknote", "funds", "finance", "payment", "balance", "transaction", "bill", "invoice", "receipt", "fee", "subscription", "price", "cost", "amount", "revenue", "income", "expense", "banking", "exchange", "financial", "economy", "pricing", "prices", "monetization", "nigeria", "nigerian", "ngn"), listOf("finance"), LucideIcons.All.NigerianNairaDefinition),
     
-    LucideIconMetadata("Sprout", listOf("eco", "green", "growth", "leaf", "nature", "plant", "seed", "spring", "sustainability"), listOf("nature", "gaming", "sustainability"), LucideIcons.All.SproutDefinition),
+    LucideIconMetadata("NonBinary", listOf("gender", "nonbinary", "enby"), listOf("medical", "people"), LucideIcons.All.NonBinaryDefinition),
     
-    LucideIconMetadata("SquareActivity", listOf("pulse", "action", "motion", "movement", "exercise", "fitness", "healthcare", "heart rate monitor", "vital signs", "vitals", "emergency room", "er", "intensive care", "hospital", "defibrillator", "earthquake", "siesmic", "magnitude", "richter scale", "aftershock", "tremor", "shockwave", "audio", "waveform", "synthesizer", "synthesiser", "music"), listOf("medical", "social", "science", "multimedia"), LucideIcons.All.SquareActivityDefinition),
+    LucideIconMetadata("NotebookDot", listOf("notepad", "notes", "stationery", "sketchbook", "moleskine", "closure", "strap", "band", "elastic", "organizer", "organiser", "planner", "diary", "journal", "writing", "written", "writer", "reading", "high school", "university", "college", "academy", "student", "study", "homework", "research", "notification", "indicator", "badge", "pill", "bullet", "spot", "marker", "new", "status", "online", "active", "unread", "current", "document", "file", "page", "paper", "record", "entry", "notebook", "note"), listOf("text", "notifications"), LucideIcons.All.NotebookDotDefinition),
     
-    LucideIconMetadata("SquareArrowDownLeft", listOf("direction", "south-west", "diagonal", "sign", "turn", "keyboard", "button"), listOf("arrows", "gaming"), LucideIcons.All.SquareArrowDownLeftDefinition),
+    LucideIconMetadata("NotebookPen", listOf("notepad", "notes", "stationery", "sketchbook", "moleskine", "closure", "strap", "band", "elastic", "organizer", "organiser", "planner", "diary", "journal", "writing", "written", "writer", "reading", "high school", "university", "college", "academy", "student", "study", "homework", "research", "edit", "modify", "update", "revise", "amend", "create", "change", "write", "pencil", "compose", "draft", "author", "annotate", "comment", "note", "draw", "sketch", "doodle", "rename", "customize", "noted", "eraser", "rubber"), listOf("text", "education"), LucideIcons.All.NotebookPenDefinition),
     
-    LucideIconMetadata("SquareArrowDownRight", listOf("direction", "south-east", "diagonal", "sign", "turn", "keyboard", "button"), listOf("arrows", "gaming"), LucideIcons.All.SquareArrowDownRightDefinition),
+    LucideIconMetadata("NotebookTabs", listOf("notepad", "notes", "stationery", "sketchbook", "moleskine", "closure", "strap", "band", "elastic", "organizer", "organiser", "planner", "diary", "journal", "writing", "written", "writer", "reading", "high school", "university", "college", "academy", "student", "study", "homework", "research", "people", "family", "friends", "acquaintances", "contacts", "details", "addresses", "phone numbers", "directory", "listing", "networking", "alphabetical", "a-z"), listOf("account", "communication", "social"), LucideIcons.All.NotebookTabsDefinition),
     
-    LucideIconMetadata("SquareArrowDown", listOf("backwards", "reverse", "direction", "south", "sign", "keyboard", "button"), listOf("arrows", "gaming"), LucideIcons.All.SquareArrowDownDefinition),
+    LucideIconMetadata("NotebookText", listOf("notepad", "notes", "stationery", "sketchbook", "moleskine", "closure", "strap", "band", "elastic", "organizer", "organiser", "planner", "diary", "journal", "writing", "written", "writer", "reading", "high school", "university", "college", "academy", "student", "study", "homework", "research", "text", "typography", "typesetting", "formatting", "lines", "paragraph", "pages", "paper", "write", "opened", "docs", "wiki", "knowledge base"), listOf("text"), LucideIcons.All.NotebookTextDefinition),
     
-    LucideIconMetadata("SquareArrowLeft", listOf("previous", "back", "direction", "west", "sign", "keyboard", "button", "<-"), listOf("arrows"), LucideIcons.All.SquareArrowLeftDefinition),
+    LucideIconMetadata("Notebook", listOf("notepad", "notes", "stationery", "sketchbook", "moleskine", "closure", "strap", "band", "elastic", "organizer", "organiser", "planner", "diary", "journal", "writing", "written", "writer", "reading", "high school", "university", "college", "academy", "student", "study", "homework", "research"), listOf("text", "design", "education"), LucideIcons.All.NotebookDefinition),
     
-    LucideIconMetadata("SquareArrowOutDownLeft", listOf("outwards", "direction", "south-west", "diagonal"), listOf("arrows"), LucideIcons.All.SquareArrowOutDownLeftDefinition),
+    LucideIconMetadata("NotepadTextDashed", listOf("text", "typography", "typesetting", "formatting", "writing", "lines", "paragraph", "notebook", "notes", "pages", "paper", "stationery", "sketchbook", "organizer", "organiser", "planner", "diary", "journal", "write", "written", "reading", "high school", "university", "college", "academy", "student", "study", "homework", "research", "opened", "dashed", "dotted", "broken line", "draft", "template"), listOf("text", "education"), LucideIcons.All.NotepadTextDashedDefinition),
     
-    LucideIconMetadata("SquareArrowOutDownRight", listOf("outwards", "direction", "south-east", "diagonal"), listOf("arrows"), LucideIcons.All.SquareArrowOutDownRightDefinition),
+    LucideIconMetadata("NotepadText", listOf("text", "typography", "typesetting", "formatting", "writing", "lines", "paragraph", "notebook", "notes", "pages", "paper", "stationery", "sketchbook", "organizer", "organiser", "planner", "diary", "journal", "write", "written", "reading", "high school", "university", "college", "academy", "student", "study", "homework", "research", "opened"), listOf("text", "education"), LucideIcons.All.NotepadTextDefinition),
     
-    LucideIconMetadata("SquareArrowOutUpLeft", listOf("outwards", "direction", "north-west", "diagonal"), listOf("arrows"), LucideIcons.All.SquareArrowOutUpLeftDefinition),
+    LucideIconMetadata("Numbers", listOf("digit", "number", "numeral", "numeric", "numerical", "123", "digits", "counting", "quantity", "math", "sequence", "integer"), listOf("letters-digits", "text", "math"), LucideIcons.All.NumbersDefinition),
     
-    LucideIconMetadata("SquareArrowOutUpRight", listOf("outwards", "direction", "north-east", "diagonal", "share", "open", "external", "link"), listOf("arrows", "social"), LucideIcons.All.SquareArrowOutUpRightDefinition),
+    LucideIconMetadata("NutOff", listOf("hazelnut", "acorn", "food", "diet", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "allergy", "intolerance"), listOf("food-beverage"), LucideIcons.All.NutOffDefinition),
     
-    LucideIconMetadata("SquareArrowRightEnter", listOf("left", "in", "inside", "input", "insert", "source", "import", "place", "->"), listOf("arrows", "shapes", "layout", "multimedia"), LucideIcons.All.SquareArrowRightEnterDefinition),
+    LucideIconMetadata("Nut", listOf("hazelnut", "acorn", "food", "diet"), listOf("food-beverage"), LucideIcons.All.NutDefinition),
     
-    LucideIconMetadata("SquareArrowRightExit", listOf("out", "outside", "output", "export", "->"), listOf("arrows", "shapes", "layout", "multimedia"), LucideIcons.All.SquareArrowRightExitDefinition),
+    LucideIconMetadata("OctagonExclamationPoint", listOf("alert", "warning", "danger", "caution", "notice", "error", "risk", "concern", "hazard", "exclamation mark", "exclamation point", "!", "critical", "urgent", "severity", "punctuation", "symbol"), listOf("shapes", "notifications"), LucideIcons.All.OctagonExclamationPointDefinition),
     
-    LucideIconMetadata("SquareArrowRight", listOf("next", "forward", "direction", "west", "sign", "keyboard", "button", "->"), listOf("arrows"), LucideIcons.All.SquareArrowRightDefinition),
+    LucideIconMetadata("OctagonMinus", listOf("minus", "remove", "delete", "cancel", "erase", "subtract", "reduce", "clear", "exclude", "-", "stop", "forbidden", "decrease", "traffic", "halt", "restricted"), listOf("transportation"), LucideIcons.All.OctagonMinusDefinition),
     
-    LucideIconMetadata("SquareArrowUpLeft", listOf("direction", "north-west", "diagonal", "sign", "keyboard", "button"), listOf("arrows"), LucideIcons.All.SquareArrowUpLeftDefinition),
+    LucideIconMetadata("OctagonPause", listOf("suspend", "hold", "halt", "wait", "freeze", "stop", "break", "interruption", "music", "audio"), listOf("shapes", "multimedia"), LucideIcons.All.OctagonPauseDefinition),
     
-    LucideIconMetadata("SquareArrowUpRight", listOf("direction", "north-east", "diagonal", "sign", "keyboard", "button", "share"), listOf("arrows", "social"), LucideIcons.All.SquareArrowUpRightDefinition),
+    LucideIconMetadata("OctagonX", listOf("x", "remove", "delete", "cancel", "clear", "close", "discard", "dismiss", "erase", "abort", "reject", "canceled", "cancelled", "cancellation", "cross", "times", "ex", "×", "deny", "decline", "refuse", "disabled", "failed", "unavailable", "error", "stop", "alert", "warning", "math"), listOf("notifications"), LucideIcons.All.OctagonXDefinition),
     
-    LucideIconMetadata("SquareArrowUp", listOf("forward", "direction", "north", "sign", "keyboard", "button"), listOf("arrows"), LucideIcons.All.SquareArrowUpDefinition),
+    LucideIconMetadata("Octagon", listOf("stop", "shape"), listOf("shapes"), LucideIcons.All.OctagonDefinition),
     
-    LucideIconMetadata("SquareAsterisk", listOf("password", "secret", "access", "key", "multiply", "multiplication", "glob pattern", "wildcard", "*"), listOf("text", "security", "math", "development"), LucideIcons.All.SquareAsteriskDefinition),
+    LucideIconMetadata("Omega", listOf("alphabet", "character", "text", "font", "typography", "greek", "symbol", "mathematics", "education", "physics", "engineering", "ohms", "electrical resistance", "angular frequency", "dynamical systems", "astronomy", "constellations", "philosophy"), listOf("letters-digits", "math", "text", "science"), LucideIcons.All.OmegaDefinition),
     
-    LucideIconMetadata("SquareBottomDashedScissors", listOf("cut", "snippet", "chop", "stationery", "crafts"), listOf("text", "design", "tools", "files", "development"), LucideIcons.All.SquareBottomDashedScissorsDefinition),
+    LucideIconMetadata("Opacity", listOf("opacity", "opaque", "transparency", "visibility", "fade", "lens", "glass", "blur", "filter", "clear", "mask", "cover", "gradient"), listOf("design", "photography"), LucideIcons.All.OpacityDefinition),
     
-    LucideIconMetadata("SquareCenterlineDashedHorizontal", listOf("reflect", "mirror", "alignment", "dashed"), listOf("design", "photography"), LucideIcons.All.SquareCenterlineDashedHorizontalDefinition),
+    LucideIconMetadata("Option", listOf("keyboard", "key", "mac", "alt", "button"), listOf("development"), LucideIcons.All.OptionDefinition),
     
-    LucideIconMetadata("SquareCenterlineDashedVertical", listOf("reflect", "mirror", "alignment", "dashed"), listOf("design", "photography"), LucideIcons.All.SquareCenterlineDashedVerticalDefinition)
+    LucideIconMetadata("Orbit", listOf("planet", "space", "physics", "satellites", "moons"), listOf("science"), LucideIcons.All.OrbitDefinition)
     
 )

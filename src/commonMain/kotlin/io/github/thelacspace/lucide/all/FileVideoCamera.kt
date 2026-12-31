@@ -36,13 +36,13 @@ private val _ActivityDefinition = LucideIconDefinition("FileVideoCamera") { stro
             lucidePath(strokeWidth) {
                 moveTo(4.0f, 16.0f)
                 horizontalLineToRelative(5.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, 1.0f, 0.0f)
-                verticalLineToRelative(6.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, -1.0f, 0.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, 1.0f, 1.0f)
+                verticalLineToRelative(4.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, -1.0f, 1.0f)
                 horizontalLineToRelative(-5.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, -1.0f, -0.0f)
-                verticalLineToRelative(-6.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, 1.0f, -0.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, -1.0f, -1.0f)
+                verticalLineToRelative(-4.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, 1.0f, -1.0f)
                 close()
             }
 }
@@ -52,3 +52,12 @@ public val LucideIcons.All.FileVideoCameraDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FileVideoCamera: ImageVector
     @Composable get() = FileVideoCameraDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FileVideoCamera. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileVideoCameraDefinition", "io.github.thelacspace.lucide.all.FileVideoCameraDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.FileVideo2Definition: LucideIconDefinition
+    get() = FileVideoCameraDefinition
+
+@Deprecated("Renamed to FileVideoCamera. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileVideoCamera", "io.github.thelacspace.lucide.all.FileVideoCamera"), DeprecationLevel.WARNING)
+public val LucideIcons.All.FileVideo2: ImageVector
+    @Composable get() = FileVideoCamera

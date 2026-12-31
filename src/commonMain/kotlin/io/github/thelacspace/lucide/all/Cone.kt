@@ -14,6 +14,11 @@ private val _ActivityDefinition = LucideIconDefinition("Cone") { strokeWidth ->
                 arcToRelative(1f, 1f, 0f, false, false, -1.8f, 0f)
                 lineToRelative(-8f, 15.98f)
             }
+            lucidePath(strokeWidth) {
+                moveTo(3.0f, 19.0f)
+                arcToRelative(9.0f, 3.0f, 0f, true, false, 18.0f, 0f)
+                arcToRelative(9.0f, 3.0f, 0f, true, false, -18.0f, 0f)
+            }
 }
 
 public val LucideIcons.All.ConeDefinition: LucideIconDefinition

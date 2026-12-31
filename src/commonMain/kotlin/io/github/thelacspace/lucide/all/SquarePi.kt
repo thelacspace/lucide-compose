@@ -11,13 +11,13 @@ private val _ActivityDefinition = LucideIconDefinition("SquarePi") { strokeWidth
     lucidePath(strokeWidth) {
                 moveTo(5.0f, 3.0f)
                 horizontalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
             lucidePath(strokeWidth) {
@@ -40,3 +40,12 @@ public val LucideIcons.All.SquarePiDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquarePi: ImageVector
     @Composable get() = SquarePiDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquarePi. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePiDefinition", "io.github.thelacspace.lucide.all.SquarePiDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.PiSquareDefinition: LucideIconDefinition
+    get() = SquarePiDefinition
+
+@Deprecated("Renamed to SquarePi. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePi", "io.github.thelacspace.lucide.all.SquarePi"), DeprecationLevel.WARNING)
+public val LucideIcons.All.PiSquare: ImageVector
+    @Composable get() = SquarePi

@@ -19,7 +19,6 @@ private val _ActivityDefinition = LucideIconDefinition("Atom") { strokeWidth ->
                 curveToRelative(-4.54f, -4.52f, -9.87f, -6.54f, -11.9f, -4.5f)
                 curveToRelative(-2.04f, 2.03f, -.02f, 7.36f, 4.5f, 11.9f)
                 curveToRelative(4.54f, 4.52f, 9.87f, 6.54f, 11.9f, 4.5f)
-                close()
             }
             lucidePath(strokeWidth) {
                 moveTo(15.7f, 15.7f)
@@ -27,7 +26,6 @@ private val _ActivityDefinition = LucideIconDefinition("Atom") { strokeWidth ->
                 curveToRelative(-2.03f, -2.04f, -7.36f, -.02f, -11.9f, 4.5f)
                 curveToRelative(-4.52f, 4.54f, -6.54f, 9.87f, -4.5f, 11.9f)
                 curveToRelative(2.03f, 2.04f, 7.36f, .02f, 11.9f, -4.5f)
-                close()
             }
 }
 

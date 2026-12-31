@@ -22,7 +22,6 @@ private val _ActivityDefinition = LucideIconDefinition("ServerOff") { strokeWidt
                 curveTo(2f, 2f, 2f, 2.5f, 2f, 5f)
                 verticalLineToRelative(3f)
                 arcToRelative(2f, 2f, 0f, false, false, 2f, 2f)
-                horizontalLineToRelative(6f)
                 close()
             }
             lucidePath(strokeWidth) {
@@ -40,7 +39,6 @@ private val _ActivityDefinition = LucideIconDefinition("ServerOff") { strokeWidt
                 lineToRelative(1f, -.5f)
                 lineToRelative(.5f, .5f)
                 lineToRelative(-8f, -8f)
-                horizontalLineTo(4f)
                 close()
             }
             lucidePath(strokeWidth) {

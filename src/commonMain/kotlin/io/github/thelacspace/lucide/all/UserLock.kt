@@ -28,13 +28,13 @@ private val _ActivityDefinition = LucideIconDefinition("UserLock") { strokeWidth
             lucidePath(strokeWidth) {
                 moveTo(13.899f, 16.0f)
                 horizontalLineToRelative(6.202f)
-                arcToRelative(0.899f, 0.0f, 0f, false, true, 0.899f, 0.0f)
-                verticalLineToRelative(5.0f)
-                arcToRelative(0.899f, 0.0f, 0f, false, true, -0.899f, 0.0f)
+                arcToRelative(0.899f, 0.899f, 0f, false, true, 0.899f, 0.899f)
+                verticalLineToRelative(3.2020001f)
+                arcToRelative(0.899f, 0.899f, 0f, false, true, -0.899f, 0.899f)
                 horizontalLineToRelative(-6.202f)
-                arcToRelative(0.899f, 0.0f, 0f, false, true, -0.899f, -0.0f)
-                verticalLineToRelative(-5.0f)
-                arcToRelative(0.899f, 0.0f, 0f, false, true, 0.899f, -0.0f)
+                arcToRelative(0.899f, 0.899f, 0f, false, true, -0.899f, -0.899f)
+                verticalLineToRelative(-3.2020001f)
+                arcToRelative(0.899f, 0.899f, 0f, false, true, 0.899f, -0.899f)
                 close()
             }
 }

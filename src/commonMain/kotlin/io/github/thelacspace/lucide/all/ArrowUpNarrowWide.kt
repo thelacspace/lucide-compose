@@ -36,3 +36,12 @@ public val LucideIcons.All.ArrowUpNarrowWideDefinition: LucideIconDefinition
 
 public val LucideIcons.All.ArrowUpNarrowWide: ImageVector
     @Composable get() = ArrowUpNarrowWideDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ArrowUpNarrowWide. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowUpNarrowWideDefinition", "io.github.thelacspace.lucide.all.ArrowUpNarrowWideDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.SortAscDefinition: LucideIconDefinition
+    get() = ArrowUpNarrowWideDefinition
+
+@Deprecated("Renamed to ArrowUpNarrowWide. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowUpNarrowWide", "io.github.thelacspace.lucide.all.ArrowUpNarrowWide"), DeprecationLevel.WARNING)
+public val LucideIcons.All.SortAsc: ImageVector
+    @Composable get() = ArrowUpNarrowWide

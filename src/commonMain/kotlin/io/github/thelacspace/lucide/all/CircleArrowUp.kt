@@ -29,3 +29,12 @@ public val LucideIcons.All.CircleArrowUpDefinition: LucideIconDefinition
 
 public val LucideIcons.All.CircleArrowUp: ImageVector
     @Composable get() = CircleArrowUpDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CircleArrowUp. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleArrowUpDefinition", "io.github.thelacspace.lucide.all.CircleArrowUpDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ArrowUpCircleDefinition: LucideIconDefinition
+    get() = CircleArrowUpDefinition
+
+@Deprecated("Renamed to CircleArrowUp. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleArrowUp", "io.github.thelacspace.lucide.all.CircleArrowUp"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ArrowUpCircle: ImageVector
+    @Composable get() = CircleArrowUp

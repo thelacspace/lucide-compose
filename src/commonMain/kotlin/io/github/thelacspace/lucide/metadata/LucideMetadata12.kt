@@ -3,207 +3,208 @@ package io.github.thelacspace.lucide.metadata
 import io.github.thelacspace.lucide.all.*
 import io.github.thelacspace.lucide.LucideIconMetadata
 import io.github.thelacspace.lucide.LucideIcons
+import io.github.thelacspace.lucide.LucideIconDefinition
 
 internal val lucideMetadata12 = listOf(
     
-    LucideIconMetadata("ReceiptCent", listOf("bill", "voucher", "slip", "check", "counterfoil", "currency", "cents", "dollar", "usd", "$", "¢"), listOf("finance", "travel"), LucideIcons.All.ReceiptCentDefinition),
+    LucideIconMetadata("LoaderPinwheel", listOf("loading", "wait", "busy", "progress", "spinner", "spinning", "throbber", "beach ball", "frozen", "freeze"), listOf("cursors"), LucideIcons.All.LoaderPinwheelDefinition),
     
-    LucideIconMetadata("ReceiptEuro", listOf("bill", "voucher", "slip", "check", "counterfoil", "currency", "€"), listOf("finance", "travel"), LucideIcons.All.ReceiptEuroDefinition),
+    LucideIconMetadata("Loader", listOf("loading", "wait", "busy", "progress", "spinner", "spinning", "throbber"), listOf("cursors"), LucideIcons.All.LoaderDefinition),
     
-    LucideIconMetadata("ReceiptIndianRupee", listOf("bill", "voucher", "slip", "check", "counterfoil", "currency", "inr", "₹"), listOf("finance", "travel"), LucideIcons.All.ReceiptIndianRupeeDefinition),
+    LucideIconMetadata("LocateFixed", listOf("map", "gps", "location", "cross"), listOf("navigation"), LucideIcons.All.LocateFixedDefinition),
     
-    LucideIconMetadata("ReceiptJapaneseYen", listOf("bill", "voucher", "slip", "check", "counterfoil", "currency", "jpy", "¥"), listOf("finance", "travel"), LucideIcons.All.ReceiptJapaneseYenDefinition),
+    LucideIconMetadata("LocateOff", listOf("map", "gps", "location", "cross", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line"), listOf("navigation"), LucideIcons.All.LocateOffDefinition),
     
-    LucideIconMetadata("ReceiptPoundSterling", listOf("bill", "voucher", "slip", "check", "counterfoil", "british", "currency", "gbp", "£"), listOf("finance", "travel"), LucideIcons.All.ReceiptPoundSterlingDefinition),
+    LucideIconMetadata("Locate", listOf("map", "gps", "location", "cross"), listOf("navigation"), LucideIcons.All.LocateDefinition),
     
-    LucideIconMetadata("ReceiptRussianRuble", listOf("bill", "voucher", "slip", "check", "counterfoil", "currency", "rub", "₽"), listOf("finance", "travel"), LucideIcons.All.ReceiptRussianRubleDefinition),
+    LucideIconMetadata("LockKeyholeOpen", listOf("lock", "padlock", "private", "privacy", "protection", "password", "secure", "security", "safety", "protected", "restricted", "encrypted", "authorization", "read-only", "blocked", "locked", "admin"), listOf("security"), LucideIcons.All.LockKeyholeOpenDefinition),
     
-    LucideIconMetadata("ReceiptSwissFranc", listOf("bill", "voucher", "slip", "check", "counterfoil", "currency", "chf", "₣"), listOf("finance", "travel"), LucideIcons.All.ReceiptSwissFrancDefinition),
+    LucideIconMetadata("LockKeyhole", listOf("lock", "padlock", "private", "privacy", "protection", "password", "secure", "security", "safety", "protected", "restricted", "encrypted", "authorization", "read-only", "blocked", "locked", "admin"), listOf("security"), LucideIcons.All.LockKeyholeDefinition),
     
-    LucideIconMetadata("ReceiptText", listOf("bill", "voucher", "slip", "check", "counterfoil", "details", "small print", "terms", "conditions", "contract"), listOf("finance", "travel"), LucideIcons.All.ReceiptTextDefinition),
+    LucideIconMetadata("LockOpen", listOf("lock", "padlock", "private", "privacy", "protection", "password", "secure", "security", "safety", "protected", "restricted", "encrypted", "authorization", "read-only", "blocked", "locked", "admin"), listOf("security"), LucideIcons.All.LockOpenDefinition),
     
-    LucideIconMetadata("ReceiptTurkishLira", listOf("bill", "voucher", "slip", "check", "counterfoil", "currency", "try", "₺"), listOf("finance", "travel"), LucideIcons.All.ReceiptTurkishLiraDefinition),
+    LucideIconMetadata("Lock", listOf("lock", "padlock", "private", "privacy", "protection", "password", "secure", "security", "safety", "protected", "restricted", "encrypted", "authorization", "read-only", "blocked", "locked", "admin"), listOf("security"), LucideIcons.All.LockDefinition),
     
-    LucideIconMetadata("Receipt", listOf("bill", "voucher", "slip", "check", "counterfoil", "currency", "dollar", "usd", "$"), listOf("finance", "travel"), LucideIcons.All.ReceiptDefinition),
+    LucideIconMetadata("LogIn", listOf("sign in", "sign-in", "signin", "login", "arrow", "enter", "auth", "authentication", "authenticate", "credentials"), listOf("arrows", "account"), LucideIcons.All.LogInDefinition),
     
-    LucideIconMetadata("RectangleCircle", listOf("compose", "keyboard", "key", "button"), listOf("development", "text"), LucideIcons.All.RectangleCircleDefinition),
+    LucideIconMetadata("LogOut", listOf("sign out", "sign-out", "signout", "logout", "arrow", "exit", "auth", "quit"), listOf("arrows", "account"), LucideIcons.All.LogOutDefinition),
     
-    LucideIconMetadata("RectangleEllipsis", listOf("login", "password", "authenticate", "2fa", "field", "fill", "ellipsis", "et cetera", "etc", "loader", "loading", "progress", "pending", "throbber", "menu", "options", "operator", "code", "spread", "rest", "more", "further", "extra", "overflow", "dots", "…", "..."), listOf("text", "development"), LucideIcons.All.RectangleEllipsisDefinition),
+    LucideIconMetadata("Logs", listOf("text", "typography", "typesetting", "formatting", "writing", "lines", "paragraph", "options", "list", "menu", "order", "queue", "tasks", "logs"), listOf("text", "development"), LucideIcons.All.LogsDefinition),
     
-    LucideIconMetadata("RectangleGoggles", listOf("vr", "virtual", "augmented", "reality", "headset", "goggles"), listOf("devices", "gaming", "multimedia", "connectivity"), LucideIcons.All.RectangleGogglesDefinition),
+    LucideIconMetadata("Lollipop", listOf("lolly", "candy", "sugar", "food", "sweet", "dessert", "spiral"), listOf("food-beverage"), LucideIcons.All.LollipopDefinition),
     
-    LucideIconMetadata("RectangleHorizontal", listOf("rectangle", "aspect ratio", "16:9", "horizontal", "shape"), listOf("shapes", "design"), LucideIcons.All.RectangleHorizontalDefinition),
+    LucideIconMetadata("Luggage", listOf("baggage", "luggage", "travel", "suitcase"), listOf("travel", "transportation"), LucideIcons.All.LuggageDefinition),
     
-    LucideIconMetadata("RectangleVertical", listOf("rectangle", "aspect ratio", "9:16", "vertical", "shape"), listOf("shapes", "design"), LucideIcons.All.RectangleVerticalDefinition),
+    LucideIconMetadata("Magnet", listOf("horseshoe", "lock", "science", "snap"), listOf("design", "science"), LucideIcons.All.MagnetDefinition),
     
-    LucideIconMetadata("Recycle", listOf("sustainability", "salvage", "arrows"), listOf("sustainability"), LucideIcons.All.RecycleDefinition),
+    LucideIconMetadata("MailBadge", listOf("email", "message", "letter", "unread", "certified", "registered", "seal", "stamp", "verified", "envelope", "rosette", "signed", "official", "delivery"), listOf("mail", "communication", "security"), LucideIcons.All.MailBadgeDefinition),
     
-    LucideIconMetadata("Redo2", listOf("undo", "rerun", "history"), listOf("text", "arrows"), LucideIcons.All.Redo2Definition),
+    LucideIconMetadata("MailCheck", listOf("email", "message", "letter", "unread", "checkmark", "done", "completed", "finished", "successful", "confirmed", "verified", "validated", "approved", "accepted", "correct", "valid", "ticked", "task", "todo", "selected", "okay", "ok", "enabled", "subscribe", "delivered", "read"), listOf("mail"), LucideIcons.All.MailCheckDefinition),
     
-    LucideIconMetadata("RedoDot", listOf("redo", "history", "step", "over", "forward"), listOf("text", "arrows"), LucideIcons.All.RedoDotDefinition),
+    LucideIconMetadata("MailClock", listOf("email", "message", "letter", "unread", "clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "scheduled", "send later", "delivery", "reminder", "outgoing"), listOf("mail", "time", "notifications", "communication"), LucideIcons.All.MailClockDefinition),
     
-    LucideIconMetadata("Redo", listOf("undo", "rerun", "history"), listOf("text", "arrows"), LucideIcons.All.RedoDefinition),
+    LucideIconMetadata("MailDot", listOf("email", "message", "letter", "unread", "notification", "indicator", "badge", "pill", "bullet", "spot", "marker", "new", "status", "online", "active", "current", "mail", "envelope", "communication", "post", "send", "address"), listOf("mail", "notifications"), LucideIcons.All.MailDotDefinition),
     
-    LucideIconMetadata("RefreshCcwDot", listOf("arrows", "rotate", "reload", "synchronise", "synchronize", "circular", "cycle", "issue", "code", "coding", "version control"), listOf("arrows", "development"), LucideIcons.All.RefreshCcwDotDefinition),
+    LucideIconMetadata("MailExclamationPoint", listOf("email", "message", "letter", "unread", "alert", "warning", "danger", "caution", "notice", "error", "risk", "concern", "hazard", "exclamation mark", "exclamation point", "!", "critical", "urgent", "severity", "punctuation", "symbol", "delivery error"), listOf("mail", "notifications"), LucideIcons.All.MailExclamationPointDefinition),
     
-    LucideIconMetadata("RefreshCcw", listOf("arrows", "rotate", "reload", "rerun", "synchronise", "synchronize", "circular", "cycle"), listOf("arrows"), LucideIcons.All.RefreshCcwDefinition),
+    LucideIconMetadata("MailMinus", listOf("email", "message", "letter", "unread", "minus", "remove", "delete", "cancel", "erase", "subtract", "reduce", "clear", "exclude", "-"), listOf("mail"), LucideIcons.All.MailMinusDefinition),
     
-    LucideIconMetadata("RefreshCwOff", listOf("rotate", "reload", "rerun", "synchronise", "synchronize", "arrows", "circular", "cycle", "cancel", "no", "stop", "error", "disconnect", "ignore"), listOf("arrows"), LucideIcons.All.RefreshCwOffDefinition),
+    LucideIconMetadata("MailOpen", listOf("email", "message", "letter", "unread", "read"), listOf("mail"), LucideIcons.All.MailOpenDefinition),
     
-    LucideIconMetadata("RefreshCw", listOf("rotate", "reload", "rerun", "synchronise", "synchronize", "arrows", "circular", "cycle"), listOf("arrows"), LucideIcons.All.RefreshCwDefinition),
+    LucideIconMetadata("MailPen", listOf("email", "message", "letter", "unread", "edit", "modify", "update", "revise", "amend", "create", "change", "write", "writer", "writing", "pencil", "compose", "draft", "author", "annotate", "comment", "note", "draw", "sketch", "doodle", "rename", "customize", "reply"), listOf("mail"), LucideIcons.All.MailPenDefinition),
     
-    LucideIconMetadata("Refrigerator", listOf("frigerator", "fridge", "freezer", "cooler", "icebox", "chiller", "cold storage"), listOf("food-beverage", "home"), LucideIcons.All.RefrigeratorDefinition),
+    LucideIconMetadata("MailPlus", listOf("email", "message", "letter", "unread", "plus", "add", "new", "create", "+", "increase", "increment", "extra", "insert", "addition", "added", "compose", "invite", "invitation"), listOf("mail"), LucideIcons.All.MailPlusDefinition),
     
-    LucideIconMetadata("Regex", listOf("search", "text", "code"), listOf("text", "development"), LucideIcons.All.RegexDefinition),
+    LucideIconMetadata("MailQuestionMark", listOf("email", "message", "letter", "unread", "help", "assistance", "support", "guide", "tutorial", "manual", "faq", "hint", "query", "unknown", "unidentified", "unspecified", "uncertain", "unsure", "doubt", "undetermined", "missing", "to be determined", "mystery", "question", "question mark", "?", "quiz", "inquiry", "enquiry", "ask", "punctuation", "symbol", "delivery", "undelivered"), listOf("mail"), LucideIcons.All.MailQuestionMarkDefinition),
     
-    LucideIconMetadata("RemoveFormatting", listOf("text", "font", "typography", "format", "x", "remove", "delete", "times", "clear"), listOf("text"), LucideIcons.All.RemoveFormattingDefinition),
+    LucideIconMetadata("MailSearch", listOf("email", "message", "letter", "unread", "search", "magnifier", "scan", "scanning", "browsing", "finding", "find", "lookup", "query", "locate", "explore", "discover", "browse", "inspect", "examine", "investigate", "magnifying glass", "lens", "zoom", "inspection", "visual search", "loupe"), listOf("mail"), LucideIcons.All.MailSearchDefinition),
     
-    LucideIconMetadata("Repeat1", listOf("replay"), listOf("multimedia"), LucideIcons.All.Repeat1Definition),
+    LucideIconMetadata("MailSend", listOf("email", "message", "letter", "unread", "send", "resend", "retry", "invite", "invitation", "outgoing", "outbox", "submit", "delivery", "dispatch"), listOf("mail", "communication"), LucideIcons.All.MailSendDefinition),
     
-    LucideIconMetadata("Repeat2", listOf("arrows", "retweet", "repost", "share", "repeat", "loop"), listOf("arrows", "social", "multimedia"), LucideIcons.All.Repeat2Definition),
+    LucideIconMetadata("MailX", listOf("email", "message", "letter", "unread", "x", "remove", "delete", "cancel", "clear", "close", "discard", "dismiss", "erase", "abort", "reject", "canceled", "cancelled", "cancellation", "cross", "times", "ex", "×", "deny", "decline", "refuse", "disabled", "failed", "unavailable", "error"), listOf("mail"), LucideIcons.All.MailXDefinition),
     
-    LucideIconMetadata("RepeatOff", listOf("loop", "arrows", "recurring", "again"), listOf("arrows", "multimedia"), LucideIcons.All.RepeatOffDefinition),
+    LucideIconMetadata("Mail", listOf("email", "message", "letter", "unread"), listOf("mail"), LucideIcons.All.MailDefinition),
     
-    LucideIconMetadata("Repeat", listOf("loop", "arrows"), listOf("arrows", "multimedia"), LucideIcons.All.RepeatDefinition),
+    LucideIconMetadata("Mailbox", listOf("emails", "messages", "letters", "mailing list", "newsletter"), listOf("mail"), LucideIcons.All.MailboxDefinition),
     
-    LucideIconMetadata("ReplaceAll", listOf("search", "substitute", "swap", "change"), listOf("text"), LucideIcons.All.ReplaceAllDefinition),
+    LucideIconMetadata("Mails", listOf("emails", "messages", "letters", "multiple", "mailing list", "newsletter", "copy"), listOf("mail"), LucideIcons.All.MailsDefinition),
     
-    LucideIconMetadata("Replace", listOf("search", "substitute", "swap", "change"), listOf("text"), LucideIcons.All.ReplaceDefinition),
+    LucideIconMetadata("Mango", listOf("fruit", "food", "tropical", "summer", "exotic", "healthy", "ripe", "yellow", "juice", "smoothie", "snack", "produce"), listOf("food-beverage"), LucideIcons.All.MangoDefinition),
     
-    LucideIconMetadata("ReplyAll", listOf("email"), listOf("mail"), LucideIcons.All.ReplyAllDefinition),
+    LucideIconMetadata("MapMinus", listOf("location", "navigation", "travel", "minus", "remove", "delete", "cancel", "erase", "subtract", "reduce", "clear", "exclude", "-", "drop"), listOf("navigation", "travel"), LucideIcons.All.MapMinusDefinition),
     
-    LucideIconMetadata("Reply", listOf("email"), listOf("mail"), LucideIcons.All.ReplyDefinition),
+    LucideIconMetadata("MapPinCheckInside", listOf("location", "waypoint", "marker", "drop", "checkmark", "done", "completed", "finished", "successful", "confirmed", "verified", "validated", "approved", "accepted", "correct", "valid", "ticked", "task", "todo", "selected", "okay", "ok", "enabled", "added"), listOf("navigation", "travel"), LucideIcons.All.MapPinCheckInsideDefinition),
     
-    LucideIconMetadata("Rewind", listOf("music"), listOf("arrows", "multimedia"), LucideIcons.All.RewindDefinition),
+    LucideIconMetadata("MapPinCheck", listOf("location", "waypoint", "marker", "drop", "checkmark", "done", "completed", "finished", "successful", "confirmed", "verified", "validated", "approved", "accepted", "correct", "valid", "ticked", "task", "todo", "selected", "okay", "ok", "enabled", "added"), listOf("navigation", "travel"), LucideIcons.All.MapPinCheckDefinition),
     
-    LucideIconMetadata("Ribbon", listOf("awareness", "strip", "band", "tape", "strap", "cordon"), listOf("social", "medical", "emoji"), LucideIcons.All.RibbonDefinition),
+    LucideIconMetadata("MapPinHouse", listOf("location", "waypoint", "marker", "drop", "home", "living", "building", "residence", "architecture", "address", "poi", "real estate", "property", "navigation", "destination", "geolocation", "place", "landmark"), listOf("navigation", "travel"), LucideIcons.All.MapPinHouseDefinition),
     
-    LucideIconMetadata("Road", listOf("road", "street", "highway", "route", "path", "transport", "traffic", "drive", "map"), listOf("transportation"), LucideIcons.All.RoadDefinition),
+    LucideIconMetadata("MapPinMinusInside", listOf("location", "waypoint", "marker", "drop", "minus", "remove", "delete", "cancel", "erase", "subtract", "reduce", "clear", "exclude", "-"), listOf("navigation", "travel"), LucideIcons.All.MapPinMinusInsideDefinition),
     
-    LucideIconMetadata("Rocket", listOf("release", "boost", "launch", "space", "version"), listOf("gaming", "development"), LucideIcons.All.RocketDefinition),
+    LucideIconMetadata("MapPinMinus", listOf("location", "waypoint", "marker", "drop", "minus", "remove", "delete", "cancel", "erase", "subtract", "reduce", "clear", "exclude", "-"), listOf("navigation", "travel"), LucideIcons.All.MapPinMinusDefinition),
     
-    LucideIconMetadata("RockingChair", listOf("chair", "furniture", "seat", "comfort", "relax"), listOf("home"), LucideIcons.All.RockingChairDefinition),
+    LucideIconMetadata("MapPinOff", listOf("location", "waypoint", "marker", "drop", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "remove"), listOf("navigation", "travel"), LucideIcons.All.MapPinOffDefinition),
     
-    LucideIconMetadata("RollerCoaster", listOf("attraction", "entertainment", "amusement park", "theme park", "funfair"), listOf("navigation"), LucideIcons.All.RollerCoasterDefinition),
+    LucideIconMetadata("MapPinPen", listOf("location", "waypoint", "marker", "drop", "edit", "modify", "update", "revise", "amend", "create", "change", "write", "writer", "writing", "pencil", "compose", "draft", "author", "annotate", "comment", "note", "draw", "sketch", "doodle", "rename", "customize"), listOf("navigation", "travel"), LucideIcons.All.MapPinPenDefinition),
     
-    LucideIconMetadata("Rose", listOf("roses", "thorns", "petals", "plant", "stem", "leaves", "spring", "bloom", "blossom", "gardening", "botanical", "flora", "florist", "bouquet", "bunch", "gift", "date", "romance", "romantic", "valentines day", "special occasion"), listOf("nature", "seasons", "sustainability", "home", "social"), LucideIcons.All.RoseDefinition),
+    LucideIconMetadata("MapPinPlusInside", listOf("location", "waypoint", "marker", "drop", "plus", "add", "new", "create", "+", "increase", "increment", "extra", "insert", "addition", "added"), listOf("navigation", "travel"), LucideIcons.All.MapPinPlusInsideDefinition),
     
-    LucideIconMetadata("Rotate3d", listOf("gizmo", "transform", "orientation", "orbit", "axis"), listOf("design"), LucideIcons.All.Rotate3dDefinition),
+    LucideIconMetadata("MapPinPlus", listOf("location", "waypoint", "marker", "drop", "plus", "add", "new", "create", "+", "increase", "increment", "extra", "insert", "addition", "added"), listOf("navigation", "travel"), LucideIcons.All.MapPinPlusDefinition),
     
-    LucideIconMetadata("RotateCcwKey", listOf("password", "key", "refresh", "change"), listOf("security", "account"), LucideIcons.All.RotateCcwKeyDefinition),
+    LucideIconMetadata("MapPinSearch", listOf("location", "waypoint", "marker", "drop", "search", "magnifier", "scan", "scanning", "browsing", "finding", "find", "lookup", "query", "locate", "explore", "discover", "browse", "inspect", "examine", "investigate", "magnifying glass", "lens", "zoom", "inspection", "visual search", "loupe", "navigation", "travel"), listOf("navigation", "travel"), LucideIcons.All.MapPinSearchDefinition),
     
-    LucideIconMetadata("RotateCcwSquare", listOf("left", "counter-clockwise", "rotate", "image", "90", "45", "degrees", "°"), listOf("layout", "design", "photography", "tools", "arrows"), LucideIcons.All.RotateCcwSquareDefinition),
+    LucideIconMetadata("MapPinXInside", listOf("location", "waypoint", "marker", "drop", "x", "remove", "delete", "cancel", "clear", "close", "discard", "dismiss", "erase", "abort", "reject", "canceled", "cancelled", "cancellation", "cross", "times", "ex", "×", "deny", "decline", "refuse", "disabled", "failed", "unavailable", "error"), listOf("navigation", "travel"), LucideIcons.All.MapPinXInsideDefinition),
     
-    LucideIconMetadata("RotateCcw", listOf("arrow", "left", "counter-clockwise", "restart", "reload", "rerun", "refresh", "backup", "undo", "replay", "redo", "retry", "rewind", "reverse"), listOf("arrows", "design", "photography"), LucideIcons.All.RotateCcwDefinition),
+    LucideIconMetadata("MapPinX", listOf("location", "waypoint", "marker", "drop", "x", "remove", "delete", "cancel", "clear", "close", "discard", "dismiss", "erase", "abort", "reject", "canceled", "cancelled", "cancellation", "cross", "times", "ex", "×", "deny", "decline", "refuse", "disabled", "failed", "unavailable", "error"), listOf("navigation", "travel"), LucideIcons.All.MapPinXDefinition),
     
-    LucideIconMetadata("RotateCwSquare", listOf("right", "clockwise", "rotate", "image", "90", "45", "degrees", "°"), listOf("layout", "design", "photography", "tools", "arrows"), LucideIcons.All.RotateCwSquareDefinition),
+    LucideIconMetadata("MapPin", listOf("location", "waypoint", "marker", "drop"), listOf("navigation", "travel"), LucideIcons.All.MapPinDefinition),
     
-    LucideIconMetadata("RotateCw", listOf("arrow", "right", "clockwise", "refresh", "reload", "rerun", "redo"), listOf("arrows", "design", "photography"), LucideIcons.All.RotateCwDefinition),
+    LucideIconMetadata("MapPinned", listOf("location", "waypoint", "marker", "drop"), listOf("navigation", "travel"), LucideIcons.All.MapPinnedDefinition),
     
-    LucideIconMetadata("RouteOff", listOf("path", "journey", "planner", "points", "stops", "stations", "reset", "clear", "cancelled", "closed", "blocked"), listOf("navigation"), LucideIcons.All.RouteOffDefinition),
+    LucideIconMetadata("MapPlus", listOf("location", "navigation", "travel", "plus", "add", "new", "create", "+", "increase", "increment", "extra", "insert", "addition", "added"), listOf("navigation", "travel"), LucideIcons.All.MapPlusDefinition),
     
-    LucideIconMetadata("Route", listOf("path", "journey", "planner", "points", "stops", "stations"), listOf("navigation"), LucideIcons.All.RouteDefinition),
+    LucideIconMetadata("Map", listOf("location", "navigation", "travel"), listOf("navigation", "travel"), LucideIcons.All.MapDefinition),
     
-    LucideIconMetadata("Router", listOf("computer", "server", "cloud"), listOf("development", "devices", "connectivity", "home"), LucideIcons.All.RouterDefinition),
+    LucideIconMetadata("MarginBottom", listOf("margin", "design", "style", "padding", "spacing", "gap", "outer spacing", "box model", "whitespace", "space", "offset", "alignment", "position", "layout", "css", "ui", "placement", "bottom", "bottommost", "bottom edge", "lower edge", "lower", "below", "vertical", "block", "y", "y-axis"), listOf("layout", "design"), LucideIcons.All.MarginBottomDefinition),
     
-    LucideIconMetadata("Rows2", listOf("lines", "list", "queue", "preview", "panel", "paragraphs", "parallel", "series", "split", "vertical", "horizontal", "half", "center", "middle", "even", "drawer"), listOf("layout", "design", "text"), LucideIcons.All.Rows2Definition),
+    LucideIconMetadata("MarginHorizontal", listOf("margin", "design", "style", "padding", "spacing", "gap", "outer spacing", "box model", "whitespace", "space", "offset", "alignment", "position", "layout", "css", "ui", "placement", "left", "left edge", "leftmost", "left side", "horizontal", "inline", "x", "x-axis", "right", "right edge", "rightmost", "right side"), listOf("layout", "design"), LucideIcons.All.MarginHorizontalDefinition),
     
-    LucideIconMetadata("Rows3", listOf("lines", "list", "queue", "preview", "paragraphs", "parallel", "series", "split", "vertical", "horizontal", "half", "center", "middle", "even", "drawers"), listOf("layout", "design", "text"), LucideIcons.All.Rows3Definition),
+    LucideIconMetadata("MarginLeft", listOf("margin", "design", "style", "padding", "spacing", "gap", "outer spacing", "box model", "whitespace", "space", "offset", "alignment", "position", "layout", "css", "ui", "placement", "left", "left edge", "leftmost", "left side", "horizontal", "inline", "x", "x-axis", "indent"), listOf("layout", "design"), LucideIcons.All.MarginLeftDefinition),
     
-    LucideIconMetadata("Rows4", listOf("lines", "list", "queue", "preview", "paragraphs", "parallel", "series", "split", "vertical", "horizontal", "half", "center", "middle", "even", "drawers", "grill"), listOf("layout", "design", "text"), LucideIcons.All.Rows4Definition),
+    LucideIconMetadata("MarginRight", listOf("margin", "design", "style", "padding", "spacing", "gap", "outer spacing", "box model", "whitespace", "space", "offset", "alignment", "position", "layout", "css", "ui", "placement", "right", "right edge", "rightmost", "right side", "horizontal", "inline", "x", "x-axis"), listOf("layout", "design"), LucideIcons.All.MarginRightDefinition),
     
-    LucideIconMetadata("Rss", listOf("feed", "subscribe", "news", "updates", "notifications", "content", "blog", "articles", "broadcast", "syndication", "reader", "channels", "posts", "publishing", "digest", "alert", "following", "inbox", "newsletter", "weblog", "podcast"), listOf("development", "social"), LucideIcons.All.RssDefinition),
+    LucideIconMetadata("MarginTop", listOf("margin", "design", "style", "padding", "spacing", "gap", "outer spacing", "box model", "whitespace", "space", "offset", "alignment", "position", "layout", "css", "ui", "placement", "top", "topmost", "top edge", "upper edge", "upper", "above", "vertical", "block", "y", "y-axis"), listOf("layout", "design"), LucideIcons.All.MarginTopDefinition),
     
-    LucideIconMetadata("RulerDimensionLine", listOf("measurements", "centimeters", "cm", "millimeters", "mm", "metre", "foot", "feet", "inches", "units", "size", "length", "width", "height", "dimensions", "depth", "breadth", "extent", "stationery"), listOf("tools", "design", "layout"), LucideIcons.All.RulerDimensionLineDefinition),
+    LucideIconMetadata("MarginVertical", listOf("margin", "design", "style", "padding", "spacing", "gap", "outer spacing", "box model", "whitespace", "space", "offset", "alignment", "position", "layout", "css", "ui", "placement", "top", "topmost", "top edge", "upper edge", "upper", "above", "vertical", "block", "y", "y-axis", "bottom", "bottommost", "bottom edge", "lower edge", "lower", "below"), listOf("layout", "design"), LucideIcons.All.MarginVerticalDefinition),
     
-    LucideIconMetadata("Ruler", listOf("measurements", "centimeters", "cm", "millimeters", "mm", "metre", "foot", "feet", "inches", "units", "size", "length", "width", "height", "dimensions", "depth", "breadth", "extent", "stationery"), listOf("tools", "design", "layout"), LucideIcons.All.RulerDefinition),
+    LucideIconMetadata("Margin", listOf("margin", "design", "style", "padding", "spacing", "gap", "outer spacing", "box model", "whitespace", "space", "offset", "alignment", "position", "layout", "css", "ui"), listOf("layout", "design"), LucideIcons.All.MarginDefinition),
     
-    LucideIconMetadata("RussianRuble", listOf("currency", "money", "payment"), listOf("finance"), LucideIcons.All.RussianRubleDefinition),
+    LucideIconMetadata("MarsStroke", listOf("gender", "androgyne", "transgender"), listOf("medical", "people"), LucideIcons.All.MarsStrokeDefinition),
     
-    LucideIconMetadata("Sailboat", listOf("ship", "boat", "harbor", "harbour", "dock"), listOf("transportation", "travel"), LucideIcons.All.SailboatDefinition),
+    LucideIconMetadata("Mars", listOf("gender", "sex", "male", "masculine", "man", "boy"), listOf("medical", "people"), LucideIcons.All.MarsDefinition),
     
-    LucideIconMetadata("Salad", listOf("food", "vegetarian", "dish", "restaurant", "course", "meal", "side", "vegetables", "health"), listOf("food-beverage", "emoji"), LucideIcons.All.SaladDefinition),
+    LucideIconMetadata("Martini", listOf("cocktail", "alcohol", "beverage", "bar", "drink", "glass", "spirit", "party", "celebration", "mixer"), listOf("food-beverage"), LucideIcons.All.MartiniDefinition),
     
-    LucideIconMetadata("Sandwich", listOf("food", "snack", "dish", "restaurant", "lunch", "meal"), listOf("food-beverage"), LucideIcons.All.SandwichDefinition),
+    LucideIconMetadata("MaterialRollOff", listOf("fabric", "textile", "textiles", "cloth", "bolt", "yardage", "sewing", "tailoring", "upholstery", "drapery", "inventory", "stock", "supply", "vinyl", "carpet", "flooring", "wallpaper", "leather", "foil", "media", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "non-textile", "fiber-free"), listOf("design", "shopping"), LucideIcons.All.MaterialRollOffDefinition),
     
-    LucideIconMetadata("SatelliteDish", listOf("antenna", "receiver", "dish aerial", "saucer"), listOf("connectivity", "devices", "multimedia"), LucideIcons.All.SatelliteDishDefinition),
+    LucideIconMetadata("MaterialRoll", listOf("fabric", "textile", "textiles", "cloth", "bolt", "yardage", "sewing", "tailoring", "upholstery", "drapery", "inventory", "stock", "supply", "vinyl", "carpet", "flooring", "wallpaper", "leather", "foil", "media"), listOf("design", "shopping"), LucideIcons.All.MaterialRollDefinition),
     
-    LucideIconMetadata("Satellite", listOf("space station", "orbit", "transmitter"), listOf("connectivity", "science"), LucideIcons.All.SatelliteDefinition),
+    LucideIconMetadata("Maximize2", listOf("fullscreen", "expand", "unfold", "dashed", "arrows"), listOf("layout", "design", "arrows"), LucideIcons.All.Maximize2Definition),
     
-    LucideIconMetadata("SaudiRiyal", listOf("currency", "money", "payment"), listOf("finance"), LucideIcons.All.SaudiRiyalDefinition),
+    LucideIconMetadata("Maximize", listOf("fullscreen", "expand", "unfold", "dashed"), listOf("layout", "design"), LucideIcons.All.MaximizeDefinition),
     
-    LucideIconMetadata("SaveAll", listOf("floppy disks", "copy"), listOf("text", "files"), LucideIcons.All.SaveAllDefinition),
+    LucideIconMetadata("Medal", listOf("prize", "sports", "winner", "trophy", "award", "achievement"), listOf("sports", "gaming"), LucideIcons.All.MedalDefinition),
     
-    LucideIconMetadata("SaveOff", listOf("floppy disk", "unsalvageable"), listOf("text", "files"), LucideIcons.All.SaveOffDefinition),
+    LucideIconMetadata("MegaphoneOff", listOf("advertisement", "announcement", "attention", "alert", "loudspeaker", "megaphone", "notification", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "silent"), listOf("multimedia", "notifications", "communication"), LucideIcons.All.MegaphoneOffDefinition),
     
-    LucideIconMetadata("Save", listOf("floppy disk"), listOf("text", "files"), LucideIcons.All.SaveDefinition),
+    LucideIconMetadata("Megaphone", listOf("advertisement", "announcement", "attention", "alert", "loudspeaker", "megaphone", "notification"), listOf("multimedia", "notifications", "communication"), LucideIcons.All.MegaphoneDefinition),
     
-    LucideIconMetadata("Scale3d", listOf("gizmo", "transform", "size", "axis"), listOf("design"), LucideIcons.All.Scale3dDefinition),
+    LucideIconMetadata("MemoryStick", listOf("ram", "random access", "technology", "computer", "chip", "circuit", "specs", "capacity", "gigabytes", "gb"), listOf("devices"), LucideIcons.All.MemoryStickDefinition),
     
-    LucideIconMetadata("Scale", listOf("balance", "legal", "license", "right", "rule", "law", "justice", "weight", "measure", "compare", "judge", "fair", "ethics", "decision"), listOf("navigation", "science", "finance"), LucideIcons.All.ScaleDefinition),
+    LucideIconMetadata("Menu", listOf("bars", "navigation", "hamburger", "options"), listOf("layout"), LucideIcons.All.MenuDefinition),
     
-    LucideIconMetadata("Scaling", listOf("scale", "resize", "design"), listOf("design"), LucideIcons.All.ScalingDefinition),
+    LucideIconMetadata("Merge", listOf("combine", "join", "unite"), listOf("development", "arrows"), LucideIcons.All.MergeDefinition),
     
-    LucideIconMetadata("ScanBarcode", listOf("checkout", "till", "cart", "transaction", "purchase", "buy", "product", "packaging", "retail", "consumer"), listOf("shopping", "devices"), LucideIcons.All.ScanBarcodeDefinition),
+    LucideIconMetadata("MessageCircleCheck", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "checkmark", "done", "completed", "finished", "successful", "confirmed", "verified", "validated", "approved", "accepted", "correct", "valid", "ticked", "task", "todo", "selected", "okay", "ok", "enabled", "moderate"), listOf("social", "communication"), LucideIcons.All.MessageCircleCheckDefinition),
     
-    LucideIconMetadata("ScanEye", listOf("preview", "zoom", "expand", "fullscreen", "gallery", "image", "camera", "watch", "surveillance", "retina", "focus", "lens", "biometric", "identification", "authentication", "access", "login"), listOf("photography", "multimedia", "accessibility", "security", "devices", "account"), LucideIcons.All.ScanEyeDefinition),
+    LucideIconMetadata("MessageCircleCode", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "coding", "programming", "development", "developer", "dev", "code review"), listOf("social", "communication", "development"), LucideIcons.All.MessageCircleCodeDefinition),
     
-    LucideIconMetadata("ScanFace", listOf("face", "biometric", "identification", "authentication", "2fa", "access", "login", "dashed"), listOf("account", "security", "devices", "social"), LucideIcons.All.ScanFaceDefinition),
+    LucideIconMetadata("MessageCircleDashedCheck", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "dashed", "dotted", "broken line", "draft", "checkmark", "done", "completed", "finished", "successful", "confirmed", "verified", "validated", "approved", "accepted", "correct", "valid", "ticked", "task", "todo", "selected", "okay", "ok", "enabled", "pending", "provisional", "verification", "confirmation", "status", "approval", "moderate", "resolved"), listOf("social", "communication"), LucideIcons.All.MessageCircleDashedCheckDefinition),
     
-    LucideIconMetadata("ScanHeart", listOf("health", "heart rate", "pulse", "monitoring", "healthiness", "screening", "dashed"), listOf("medical"), LucideIcons.All.ScanHeartDefinition),
+    LucideIconMetadata("MessageCircleDashed", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "dashed", "dotted", "broken line", "draft"), listOf("social", "communication"), LucideIcons.All.MessageCircleDashedDefinition),
     
-    LucideIconMetadata("ScanLine", listOf("checkout", "till", "cart", "transaction", "purchase", "buy", "product", "packaging", "retail", "consumer", "qr-code", "dashed"), listOf("devices", "shopping"), LucideIcons.All.ScanLineDefinition),
+    LucideIconMetadata("MessageCircleExclamationPoint", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "alert", "warning", "danger", "caution", "notice", "error", "risk", "concern", "hazard", "exclamation mark", "exclamation point", "!", "critical", "urgent", "severity", "punctuation", "symbol", "report", "abuse", "offense", "protected"), listOf("social", "communication", "notifications"), LucideIcons.All.MessageCircleExclamationPointDefinition),
     
-    LucideIconMetadata("ScanQrCode", listOf("barcode", "scan", "qrcode", "url", "information", "digital", "scanner"), listOf("account", "shopping", "devices", "security"), LucideIcons.All.ScanQrCodeDefinition),
+    LucideIconMetadata("MessageCircleHeart", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "favorite", "favourite", "like", "love", "save", "wishlist", "reaction", "health", "positive", "interest", "valentine", "dating", "date"), listOf("social", "communication"), LucideIcons.All.MessageCircleHeartDefinition),
     
-    LucideIconMetadata("ScanSearch", listOf("preview", "zoom", "expand", "fullscreen", "gallery", "image", "focus", "lens"), listOf("photography", "multimedia", "accessibility"), LucideIcons.All.ScanSearchDefinition),
+    LucideIconMetadata("MessageCircleMore", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "typing", "writing", "responding", "ellipsis", "etc", "et cetera", "...", "…"), listOf("social", "communication"), LucideIcons.All.MessageCircleMoreDefinition),
     
-    LucideIconMetadata("ScanText", listOf("recognition", "read", "translate", "copy", "lines"), listOf("text", "devices"), LucideIcons.All.ScanTextDefinition),
+    LucideIconMetadata("MessageCircleOff", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "x", "remove", "delete", "cancel", "clear", "close", "discard", "dismiss", "erase", "abort", "reject", "canceled", "cancelled", "cancellation", "cross", "times", "ex", "×", "deny", "decline", "refuse", "disabled", "failed", "unavailable", "error", "off", "disable", "hide", "restricted", "turn off", "block", "/", "inactive", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "silence", "mute", "moderate"), listOf("social", "communication"), LucideIcons.All.MessageCircleOffDefinition),
     
-    LucideIconMetadata("Scan", listOf("qr-code", "barcode", "checkout", "augmented reality", "ar", "target", "surveillance", "camera", "lens", "focus", "frame", "select", "box", "boundary", "bounds", "area", "square", "dashed"), listOf("devices", "shopping", "security", "social", "gaming"), LucideIcons.All.ScanDefinition),
+    LucideIconMetadata("MessageCirclePlus", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "plus", "add", "new", "create", "+", "increase", "increment", "extra", "insert", "addition", "added"), listOf("social", "communication"), LucideIcons.All.MessageCirclePlusDefinition),
     
-    LucideIconMetadata("School", listOf("building", "education", "childhood", "university", "learning", "campus", "scholar", "student", "lecture", "degree", "course", "academia", "study", "knowledge", "classroom", "research", "diploma", "graduation", "professor", "tutorial", "homework", "assignment", "exam"), listOf("buildings", "navigation"), LucideIcons.All.SchoolDefinition),
+    LucideIconMetadata("MessageCircleQuestionMark", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "help", "assistance", "support", "guide", "tutorial", "manual", "faq", "hint", "query", "unknown", "unidentified", "unspecified", "uncertain", "unsure", "doubt", "undetermined", "missing", "to be determined", "mystery", "question", "question mark", "?", "quiz", "inquiry", "enquiry", "ask", "punctuation", "symbol"), listOf("social", "communication"), LucideIcons.All.MessageCircleQuestionMarkDefinition),
     
-    LucideIconMetadata("ScissorsLineDashed", listOf("cut here", "along", "snip", "chop", "stationery", "crafts", "instructions", "diagram"), listOf("design", "tools"), LucideIcons.All.ScissorsLineDashedDefinition),
+    LucideIconMetadata("MessageCircleReply", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "reply", "response"), listOf("social", "communication"), LucideIcons.All.MessageCircleReplyDefinition),
     
-    LucideIconMetadata("Scissors", listOf("cut", "snip", "chop", "stationery", "crafts"), listOf("text", "design", "tools"), LucideIcons.All.ScissorsDefinition),
+    LucideIconMetadata("MessageCircleText", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "text", "typography", "typesetting", "formatting", "writing", "lines", "paragraph", "speech", "bubble", "sms", "texting", "messaging", "dm", "discussion", "thread", "transcript", "written", "support", "chatbot"), listOf("social", "communication"), LucideIcons.All.MessageCircleTextDefinition),
     
-    LucideIconMetadata("Scooter", listOf("vehicle", "drive", "trip", "journey", "transport", "electric", "ride", "urban", "commute", "speed"), listOf("transportation"), LucideIcons.All.ScooterDefinition),
+    LucideIconMetadata("MessageCircleX", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "x", "remove", "delete", "cancel", "clear", "close", "discard", "dismiss", "erase", "abort", "reject", "canceled", "cancelled", "cancellation", "cross", "times", "ex", "×", "deny", "decline", "refuse", "disabled", "failed", "unavailable", "error", "silence", "mute", "moderate"), listOf("social", "communication"), LucideIcons.All.MessageCircleXDefinition),
     
-    LucideIconMetadata("ScreenShareOff", listOf("desktop", "disconnect", "monitor"), listOf("connectivity", "devices", "communication"), LucideIcons.All.ScreenShareOffDefinition),
+    LucideIconMetadata("MessageCircle", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble"), listOf("social", "communication"), LucideIcons.All.MessageCircleDefinition),
     
-    LucideIconMetadata("ScreenShare", listOf("host", "desktop", "monitor"), listOf("connectivity", "devices", "communication"), LucideIcons.All.ScreenShareDefinition),
+    LucideIconMetadata("MessageSquareCheck", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "checkmark", "done", "completed", "finished", "successful", "confirmed", "verified", "validated", "approved", "accepted", "correct", "valid", "ticked", "task", "todo", "selected", "okay", "ok", "enabled", "moderate"), listOf("social", "communication"), LucideIcons.All.MessageSquareCheckDefinition),
     
-    LucideIconMetadata("ScrollText", listOf("paper", "log", "scripture", "document", "notes", "parchment", "list", "long", "script", "story", "code", "coding"), listOf("gaming", "development", "text"), LucideIcons.All.ScrollTextDefinition),
+    LucideIconMetadata("MessageSquareCode", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "coding", "programming", "development", "developer", "dev", "code review"), listOf("social", "communication", "development"), LucideIcons.All.MessageSquareCodeDefinition),
     
-    LucideIconMetadata("Scroll", listOf("paper", "log", "scripture", "document", "notes", "parchment", "list", "long", "script", "story", "code", "coding"), listOf("gaming", "development", "text"), LucideIcons.All.ScrollDefinition),
+    LucideIconMetadata("MessageSquareDashed", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "dashed", "dotted", "broken line", "draft"), listOf("social", "communication"), LucideIcons.All.MessageSquareDashedDefinition),
     
-    LucideIconMetadata("SearchAlert", listOf("find", "scan", "magnifier", "magnifying glass", "stop", "warning", "alert", "error", "anomaly", "lens"), listOf("text", "social"), LucideIcons.All.SearchAlertDefinition),
+    LucideIconMetadata("MessageSquareDiff", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "add", "patch", "difference", "plus", "minus", "plus-minus", "math", "code review", "coding", "version control", "git"), listOf("social", "communication", "development", "files"), LucideIcons.All.MessageSquareDiffDefinition),
     
-    LucideIconMetadata("SearchCheck", listOf("find", "scan", "magnifier", "magnifying glass", "found", "correct", "complete", "tick", "lens"), listOf("text", "social"), LucideIcons.All.SearchCheckDefinition),
+    LucideIconMetadata("MessageSquareDot", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "notification", "indicator", "badge", "pill", "bullet", "spot", "marker", "new", "status", "online", "active", "unread", "current", "unresolved"), listOf("social", "communication", "notifications"), LucideIcons.All.MessageSquareDotDefinition),
     
-    LucideIconMetadata("SearchCode", listOf("find", "scan", "magnifier", "magnifying glass", "grep", "chevrons", "<>", "lens"), listOf("text", "social", "development"), LucideIcons.All.SearchCodeDefinition),
+    LucideIconMetadata("MessageSquareExclamationPoint", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "alert", "warning", "danger", "caution", "notice", "error", "risk", "concern", "hazard", "exclamation mark", "exclamation point", "!", "critical", "urgent", "severity", "punctuation", "symbol", "report", "abuse", "offense", "protected"), listOf("social", "communication", "notifications"), LucideIcons.All.MessageSquareExclamationPointDefinition),
     
-    LucideIconMetadata("SearchSlash", listOf("find", "scan", "magnifier", "magnifying glass", "stop", "clear", "cancel", "abort", "/", "lens"), listOf("text", "social"), LucideIcons.All.SearchSlashDefinition),
+    LucideIconMetadata("MessageSquareHeart", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "favorite", "favourite", "like", "love", "save", "wishlist", "reaction", "health", "positive", "interest", "valentine", "dating", "date"), listOf("social", "communication"), LucideIcons.All.MessageSquareHeartDefinition),
     
-    LucideIconMetadata("SearchX", listOf("find", "scan", "magnifier", "magnifying glass", "stop", "clear", "cancel", "abort", "lens"), listOf("text", "social"), LucideIcons.All.SearchXDefinition),
+    LucideIconMetadata("MessageSquareLock", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "lock", "padlock", "private", "privacy", "protection", "password", "secure", "security", "safety", "protected", "restricted", "encrypted", "authorization", "read-only", "blocked", "locked"), listOf("social", "communication", "security"), LucideIcons.All.MessageSquareLockDefinition),
     
-    LucideIconMetadata("Search", listOf("find", "scan", "magnifier", "magnifying glass", "lens"), listOf("text", "social"), LucideIcons.All.SearchDefinition),
+    LucideIconMetadata("MessageSquareMore", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "typing", "writing", "responding", "ellipsis", "etc", "et cetera", "...", "…"), listOf("social", "communication"), LucideIcons.All.MessageSquareMoreDefinition),
     
-    LucideIconMetadata("Section", listOf("mark", "typography", "punctuation", "legal", "type", "text", "prose", "symbol"), listOf("text"), LucideIcons.All.SectionDefinition),
+    LucideIconMetadata("MessageSquareOff", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "x", "remove", "delete", "cancel", "clear", "close", "discard", "dismiss", "erase", "abort", "reject", "canceled", "cancelled", "cancellation", "cross", "times", "ex", "×", "deny", "decline", "refuse", "disabled", "failed", "unavailable", "error", "off", "disable", "hide", "restricted", "turn off", "block", "/", "inactive", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "silence", "mute", "moderate"), listOf("social", "communication"), LucideIcons.All.MessageSquareOffDefinition),
     
-    LucideIconMetadata("SendHorizontal", listOf("email", "message", "mail", "paper airplane", "paper aeroplane", "submit"), listOf("mail", "communication", "connectivity"), LucideIcons.All.SendHorizontalDefinition),
+    LucideIconMetadata("MessageSquarePlus", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "plus", "add", "new", "create", "+", "increase", "increment", "extra", "insert", "addition", "added", "suggest", "suggestion"), listOf("social", "communication"), LucideIcons.All.MessageSquarePlusDefinition),
     
-    LucideIconMetadata("SendToBack", listOf("bring", "send", "move", "under", "back", "backwards", "overlap", "layer", "order"), listOf("design", "layout"), LucideIcons.All.SendToBackDefinition),
+    LucideIconMetadata("MessageSquareQuote", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "blockquote", "quotation", "indent", "reply", "response"), listOf("social", "communication", "text"), LucideIcons.All.MessageSquareQuoteDefinition),
     
-    LucideIconMetadata("Send", listOf("email", "message", "mail", "paper airplane", "paper aeroplane", "submit"), listOf("mail", "communication", "connectivity"), LucideIcons.All.SendDefinition),
+    LucideIconMetadata("MessageSquareReply", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "reply", "response"), listOf("social", "communication"), LucideIcons.All.MessageSquareReplyDefinition),
     
-    LucideIconMetadata("SeparatorHorizontal", listOf("move", "split"), listOf("text", "arrows", "layout"), LucideIcons.All.SeparatorHorizontalDefinition),
+    LucideIconMetadata("MessageSquareShare", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "network", "forward"), listOf("social", "communication"), LucideIcons.All.MessageSquareShareDefinition),
     
-    LucideIconMetadata("SeparatorVertical", listOf("move", "split"), listOf("text", "arrows", "layout"), LucideIcons.All.SeparatorVerticalDefinition),
+    LucideIconMetadata("MessageSquareText", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "text", "typography", "typesetting", "formatting", "writing", "lines", "paragraph"), listOf("social", "communication"), LucideIcons.All.MessageSquareTextDefinition),
     
-    LucideIconMetadata("ServerCog", listOf("cloud", "storage", "computing", "cog", "gear"), listOf("development", "devices"), LucideIcons.All.ServerCogDefinition),
+    LucideIconMetadata("MessageSquareX", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble", "x", "remove", "delete", "cancel", "clear", "close", "discard", "dismiss", "erase", "abort", "reject", "canceled", "cancelled", "cancellation", "cross", "times", "ex", "×", "deny", "decline", "refuse", "disabled", "failed", "unavailable", "error", "silence", "mute", "moderate"), listOf("social", "communication"), LucideIcons.All.MessageSquareXDefinition),
     
-    LucideIconMetadata("ServerCrash", listOf("cloud", "storage", "problem", "error"), listOf("development", "devices"), LucideIcons.All.ServerCrashDefinition)
+    LucideIconMetadata("MessageSquare", listOf("comment", "chat", "conversation", "dialog", "feedback", "speech bubble"), listOf("social", "communication"), LucideIcons.All.MessageSquareDefinition)
     
 )

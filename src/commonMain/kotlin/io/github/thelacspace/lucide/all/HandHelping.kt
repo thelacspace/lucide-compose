@@ -37,3 +37,12 @@ public val LucideIcons.All.HandHelpingDefinition: LucideIconDefinition
 
 public val LucideIcons.All.HandHelping: ImageVector
     @Composable get() = HandHelpingDefinition.asImageVector()
+
+
+@Deprecated("Renamed to HandHelping. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("HandHelpingDefinition", "io.github.thelacspace.lucide.all.HandHelpingDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.HelpingHandDefinition: LucideIconDefinition
+    get() = HandHelpingDefinition
+
+@Deprecated("Renamed to HandHelping. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("HandHelping", "io.github.thelacspace.lucide.all.HandHelping"), DeprecationLevel.WARNING)
+public val LucideIcons.All.HelpingHand: ImageVector
+    @Composable get() = HandHelping

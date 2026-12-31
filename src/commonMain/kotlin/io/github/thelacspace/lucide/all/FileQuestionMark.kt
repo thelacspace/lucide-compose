@@ -22,13 +22,13 @@ private val _ActivityDefinition = LucideIconDefinition("FileQuestionMark") { str
                 close()
             }
             lucidePath(strokeWidth) {
-                moveTo(12f, 17f)
-                horizontalLineToRelative(.01f)
+                moveTo(9f, 9.5f)
+                arcToRelative(3f, 2.5f, 0f, false, true, 6f, 0f)
+                curveToRelative(0f, 2f, -2f, 2f, -3f, 3.5f)
             }
             lucidePath(strokeWidth) {
-                moveTo(9.1f, 9f)
-                arcToRelative(3f, 3f, 0f, false, true, 5.82f, 1f)
-                curveToRelative(0f, 2f, -3f, 3f, -3f, 3f)
+                moveTo(12f, 17f)
+                horizontalLineToRelative(.01f)
             }
 }
 
@@ -37,3 +37,12 @@ public val LucideIcons.All.FileQuestionMarkDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FileQuestionMark: ImageVector
     @Composable get() = FileQuestionMarkDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FileQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileQuestionMarkDefinition", "io.github.thelacspace.lucide.all.FileQuestionMarkDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.FileQuestionDefinition: LucideIconDefinition
+    get() = FileQuestionMarkDefinition
+
+@Deprecated("Renamed to FileQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileQuestionMark", "io.github.thelacspace.lucide.all.FileQuestionMark"), DeprecationLevel.WARNING)
+public val LucideIcons.All.FileQuestion: ImageVector
+    @Composable get() = FileQuestionMark

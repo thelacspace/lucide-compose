@@ -11,13 +11,13 @@ private val _ActivityDefinition = LucideIconDefinition("SquareMenu") { strokeWid
     lucidePath(strokeWidth) {
                 moveTo(5.0f, 3.0f)
                 horizontalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
             lucidePath(strokeWidth) {
@@ -39,3 +39,12 @@ public val LucideIcons.All.SquareMenuDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareMenu: ImageVector
     @Composable get() = SquareMenuDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareMenu. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareMenuDefinition", "io.github.thelacspace.lucide.all.SquareMenuDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.MenuSquareDefinition: LucideIconDefinition
+    get() = SquareMenuDefinition
+
+@Deprecated("Renamed to SquareMenu. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareMenu", "io.github.thelacspace.lucide.all.SquareMenu"), DeprecationLevel.WARNING)
+public val LucideIcons.All.MenuSquare: ImageVector
+    @Composable get() = SquareMenu

@@ -18,11 +18,11 @@ private val _ActivityDefinition = LucideIconDefinition("Radar") { strokeWidth ->
             }
             lucidePath(strokeWidth) {
                 moveTo(2.29f, 9.62f)
-                arcTo(10f, 10f, 0f, true, false, 21.31f, 8.35f)
+                arcToRelative(10f, 10f, 0f, true, false, 19.02f, -1.27f)
             }
             lucidePath(strokeWidth) {
                 moveTo(16.24f, 7.76f)
-                arcTo(6f, 6f, 0f, true, false, 8.23f, 16.67f)
+                arcToRelative(6f, 6f, 0f, true, false, -8.01f, 8.91f)
             }
             lucidePath(strokeWidth) {
                 moveTo(12f, 18f)
@@ -30,7 +30,7 @@ private val _ActivityDefinition = LucideIconDefinition("Radar") { strokeWidth ->
             }
             lucidePath(strokeWidth) {
                 moveTo(17.99f, 11.66f)
-                arcTo(6f, 6f, 0f, false, true, 15.77f, 16.67f)
+                arcToRelative(6f, 6f, 0f, false, true, -2.22f, 5.01f)
             }
             lucidePath(strokeWidth) {
                 moveTo(10.0f, 12.0f)

@@ -27,7 +27,7 @@ private val _ActivityDefinition = LucideIconDefinition("PlaneTakeoff") { strokeW
                 lineToRelative(4.02f, 3f)
                 arcToRelative(2f, 2f, 0f, false, false, 2.1f, .2f)
                 lineToRelative(4.19f, -2.06f)
-                arcToRelative(2.41f, 2.41f, 0f, false, true, 1.73f, -.17f)
+                arcToRelative(2.4f, 2.4f, 0f, false, true, 1.73f, -.17f)
                 lineTo(21f, 7f)
                 arcToRelative(1.4f, 1.4f, 0f, false, true, .87f, 1.99f)
                 lineToRelative(-.38f, .76f)

@@ -28,12 +28,12 @@ private val _ActivityDefinition = LucideIconDefinition("Snail") { strokeWidth ->
                 verticalLineToRelative(6f)
             }
             lucidePath(strokeWidth) {
-                moveTo(18f, 3f)
-                lineTo(19.1f, 5.2f)
+                moveToRelative(18f, 3f)
+                lineToRelative(1.1f, 2.2f)
             }
             lucidePath(strokeWidth) {
-                moveTo(22f, 3f)
-                lineTo(20.9f, 5.2f)
+                moveToRelative(22f, 3f)
+                lineToRelative(-1.1f, 2.2f)
             }
 }
 

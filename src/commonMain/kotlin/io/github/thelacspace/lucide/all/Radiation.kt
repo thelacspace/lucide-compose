@@ -13,12 +13,12 @@ private val _ActivityDefinition = LucideIconDefinition("Radiation") { strokeWidt
                 horizontalLineToRelative(.01f)
             }
             lucidePath(strokeWidth) {
-                moveTo(14f, 15.4641f)
+                moveTo(14f, 15.464f)
                 arcToRelative(4f, 4f, 0f, false, true, -4f, 0f)
-                lineTo(7.52786f, 19.74597f)
-                arcTo(1f, 1f, 0f, false, false, 7.99303f, 21.16211f)
-                arcTo(10f, 10f, 0f, false, false, 16.00697f, 21.16211f)
-                arcTo(1f, 1f, 0f, false, false, 16.47214f, 19.74597f)
+                lineToRelative(-2.472f, 4.282f)
+                arcToRelative(1f, 1f, 0f, false, false, .465f, 1.416f)
+                arcToRelative(10f, 10f, 0f, false, false, 8.014f, 0f)
+                arcToRelative(1f, 1f, 0f, false, false, .465f, -1.416f)
                 close()
             }
             lucidePath(strokeWidth) {

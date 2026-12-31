@@ -9,17 +9,18 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("SwissFranc") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(10f, 21f)
-                verticalLineTo(3f)
-                horizontalLineToRelative(8f)
+                moveTo(10f, 10f)
+                horizontalLineToRelative(7f)
+            }
+            lucidePath(strokeWidth) {
+                moveTo(10f, 20f)
+                verticalLineTo(5f)
+                arcToRelative(1f, 1f, 0f, false, true, 1f, -1f)
+                horizontalLineToRelative(7f)
             }
             lucidePath(strokeWidth) {
                 moveTo(6f, 16f)
                 horizontalLineToRelative(9f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(10f, 9.5f)
-                horizontalLineToRelative(7f)
             }
 }
 

@@ -3,207 +3,208 @@ package io.github.thelacspace.lucide.metadata
 import io.github.thelacspace.lucide.all.*
 import io.github.thelacspace.lucide.LucideIconMetadata
 import io.github.thelacspace.lucide.LucideIcons
+import io.github.thelacspace.lucide.LucideIconDefinition
 
 internal val lucideMetadata8 = listOf(
     
-    LucideIconMetadata("HeartPulse", listOf("heartbeat", "pulse", "health", "medical", "blood pressure", "cardiac", "systole", "diastole"), listOf("medical"), LucideIcons.All.HeartPulseDefinition),
+    LucideIconMetadata("FileOutput", listOf("document", "out", "outside", "outwards", "output", "outgoing", "export", "leave", "egress", "exit"), listOf("files"), LucideIcons.All.FileOutputDefinition),
     
-    LucideIconMetadata("HeartX", listOf("unlike", "unfavorite", "remove", "reject", "dismiss", "delete", "clear"), listOf("social", "multimedia", "design", "shapes"), LucideIcons.All.HeartXDefinition),
+    LucideIconMetadata("FilePenLine", listOf("document", "edit", "modify", "update", "revise", "amend", "create", "change", "write", "writer", "writing", "pencil", "compose", "draft", "author", "annotate", "comment", "note", "draw", "sketch", "doodle", "rename", "customize", "signature"), listOf("files"), LucideIcons.All.FilePenLineDefinition),
     
-    LucideIconMetadata("Heart", listOf("like", "love", "emotion", "suit", "playing", "cards"), listOf("medical", "social", "multimedia", "emoji", "gaming", "shapes"), LucideIcons.All.HeartDefinition),
+    LucideIconMetadata("FilePen", listOf("document", "edit", "modify", "update", "revise", "amend", "create", "change", "write", "writer", "writing", "pencil", "compose", "draft", "author", "annotate", "comment", "note", "draw", "sketch", "doodle", "rename", "customize", "signature"), listOf("files"), LucideIcons.All.FilePenDefinition),
     
-    LucideIconMetadata("Heater", listOf("heating", "warmth", "comfort", "fire", "stove", "electric", "electronics", "amenities"), listOf("home", "devices", "travel"), LucideIcons.All.HeaterDefinition),
+    LucideIconMetadata("FilePlay", listOf("document", "start", "run", "running", "execute", "launch", "resume", "preview", "begin", "continue", "proceed", "activate", "trigger", "initiate", "movie", "video", "film"), listOf("files", "multimedia"), LucideIcons.All.FilePlayDefinition),
     
-    LucideIconMetadata("Helicopter", listOf("transport", "flying", "rotor", "aviation", "helipad", "gear", "flyer", "technology", "helicopter", "aircraft", "vehicle"), listOf("transportation", "travel"), LucideIcons.All.HelicopterDefinition),
+    LucideIconMetadata("FilePlusCorner", listOf("document", "plus", "add", "new", "create", "+", "increase", "increment", "extra", "insert", "addition", "added"), listOf("files"), LucideIcons.All.FilePlusCornerDefinition),
     
-    LucideIconMetadata("Hexagon", listOf("shape", "node.js", "logo"), listOf("shapes", "development"), LucideIcons.All.HexagonDefinition),
+    LucideIconMetadata("FilePlus", listOf("document", "plus", "add", "new", "create", "+", "increase", "increment", "extra", "insert", "addition", "added"), listOf("files"), LucideIcons.All.FilePlusDefinition),
     
-    LucideIconMetadata("Highlighter", listOf("mark", "text"), listOf("text", "design"), LucideIcons.All.HighlighterDefinition),
+    LucideIconMetadata("FileQuestionMark", listOf("document", "help", "assistance", "support", "guide", "tutorial", "manual", "faq", "hint", "query", "unknown", "unidentified", "unspecified", "uncertain", "unsure", "doubt", "undetermined", "missing", "to be determined", "mystery", "question", "question mark", "?", "quiz", "inquiry", "enquiry", "ask", "punctuation", "symbol", "readme", "404", "not found", "page not found"), listOf("files"), LucideIcons.All.FileQuestionMarkDefinition),
     
-    LucideIconMetadata("History", listOf("time", "redo", "undo", "rewind", "timeline", "version", "time machine", "backup", "rotate", "ccw"), listOf("arrows", "time"), LucideIcons.All.HistoryDefinition),
+    LucideIconMetadata("FileScan", listOf("document", "qr-code", "barcode", "checkout", "augmented reality", "ar", "target", "surveillance", "camera", "lens", "focus", "frame", "select", "box", "boundary", "bounds", "area", "square", "dashed", "scan", "code"), listOf("files"), LucideIcons.All.FileScanDefinition),
     
-    LucideIconMetadata("HopOff", listOf("beer", "brewery", "drink", "hop free", "allergy", "intolerance", "diet"), listOf("food-beverage"), LucideIcons.All.HopOffDefinition),
+    LucideIconMetadata("FileSearchCorner", listOf("document", "search", "magnifier", "scan", "scanning", "browsing", "finding", "find", "lookup", "query", "locate", "explore", "discover", "browse", "inspect", "examine", "investigate", "magnifying glass", "lens", "zoom", "inspection", "visual search", "loupe", "lost", "browser"), listOf("files"), LucideIcons.All.FileSearchCornerDefinition),
     
-    LucideIconMetadata("Hop", listOf("beer", "brewery", "drink"), listOf("food-beverage"), LucideIcons.All.HopDefinition),
+    LucideIconMetadata("FileSearch", listOf("document", "search", "magnifier", "scan", "scanning", "browsing", "finding", "find", "lookup", "query", "locate", "explore", "discover", "browse", "inspect", "examine", "investigate", "magnifying glass", "lens", "zoom", "inspection", "visual search", "loupe", "lost", "browser"), listOf("files"), LucideIcons.All.FileSearchDefinition),
     
-    LucideIconMetadata("Hospital", listOf("infirmary", "sanatorium", "healthcare", "doctor", "hospice", "clinic", "emergency room", "ward", "building", "medical", "vet"), listOf("medical", "buildings", "navigation", "travel"), LucideIcons.All.HospitalDefinition),
+    LucideIconMetadata("FileSignal", listOf("document", "audio", "music", "volume"), listOf("files", "multimedia"), LucideIcons.All.FileSignalDefinition),
     
-    LucideIconMetadata("Hotel", listOf("building", "hostel", "motel", "inn"), listOf("buildings", "navigation", "travel"), LucideIcons.All.HotelDefinition),
+    LucideIconMetadata("FileSliders", listOf("document", "settings", "filters", "controls", "configuration", "preferences", "system", "admin", "edit"), listOf("files", "development"), LucideIcons.All.FileSlidersDefinition),
     
-    LucideIconMetadata("Hourglass", listOf("timer", "time", "sandglass"), listOf("time", "gaming"), LucideIcons.All.HourglassDefinition),
+    LucideIconMetadata("FileSpreadsheet", listOf("document", "spreadsheet", "sheet", "table", "csv", "xls", "xlsx", "excel"), listOf("files"), LucideIcons.All.FileSpreadsheetDefinition),
     
-    LucideIconMetadata("HouseHeart", listOf("home sweet home", "abode", "building", "residence", "healthy living", "lifestyle"), listOf("home", "buildings", "medical"), LucideIcons.All.HouseHeartDefinition),
+    LucideIconMetadata("FileStack", listOf("document", "multiple", "copy", "documents", "versions", "revisions", "version control", "history"), listOf("files", "development"), LucideIcons.All.FileStackDefinition),
     
-    LucideIconMetadata("HousePlug", listOf("home", "living", "building", "residence", "architecture", "autarky", "energy"), listOf("buildings", "home", "sustainability"), LucideIcons.All.HousePlugDefinition),
+    LucideIconMetadata("FileSymlink", listOf("document", "symlink", "symbolic", "link"), listOf("files"), LucideIcons.All.FileSymlinkDefinition),
     
-    LucideIconMetadata("HousePlus", listOf("home", "living", "medical", "new", "addition", "building", "residence", "architecture"), listOf("buildings", "medical"), LucideIcons.All.HousePlusDefinition),
+    LucideIconMetadata("FileTerminal", listOf("document", "terminal", "bash", "script", "executable"), listOf("files", "development"), LucideIcons.All.FileTerminalDefinition),
     
-    LucideIconMetadata("HouseWifi", listOf("home", "living", "building", "wifi", "connectivity"), listOf("home", "buildings", "connectivity"), LucideIcons.All.HouseWifiDefinition),
+    LucideIconMetadata("FileTextSparkles", listOf("document", "text", "typography", "typesetting", "formatting", "writing", "lines", "paragraph", "data", "txt", "pdf", "doc", "docx", "word", "docs", "sparkle", "magic", "ai", "stars", "glitter", "shimmer", "twinkle", "shine", "shiny", "enchantment", "polish", "sanitize", "artificial intelligence", "smart", "assistant", "automation", "generate", "enhancement", "summarize", "enhance"), listOf("files", "text", "ai"), LucideIcons.All.FileTextSparklesDefinition),
     
-    LucideIconMetadata("House", listOf("home", "living", "building", "residence", "architecture"), listOf("buildings", "home", "navigation"), LucideIcons.All.HouseDefinition),
+    LucideIconMetadata("FileText", listOf("document", "text", "typography", "typesetting", "formatting", "writing", "lines", "paragraph", "data", "txt", "pdf", "doc", "docx", "word", "docs"), listOf("files", "text"), LucideIcons.All.FileTextDefinition),
     
-    LucideIconMetadata("IceCreamBowl", listOf("gelato", "food", "dessert", "dish", "restaurant", "course", "meal"), listOf("food-beverage"), LucideIcons.All.IceCreamBowlDefinition),
+    LucideIconMetadata("FileTypeCorner", listOf("document", "alphabet", "character", "text", "font", "typography", "type"), listOf("files", "text"), LucideIcons.All.FileTypeCornerDefinition),
     
-    LucideIconMetadata("IceCreamCone", listOf("gelato", "food"), listOf("food-beverage"), LucideIcons.All.IceCreamConeDefinition),
+    LucideIconMetadata("FileType", listOf("document", "alphabet", "character", "text", "font", "typography", "type"), listOf("files", "text"), LucideIcons.All.FileTypeDefinition),
     
-    LucideIconMetadata("IdCardLanyard", listOf("id-card", "id-card-lanyard", "identity", "employee", "gate-pass", "badge"), listOf("security", "account"), LucideIcons.All.IdCardLanyardDefinition),
+    LucideIconMetadata("FileUp", listOf("document", "direction", "movement", "vertical", "upward", "upwards", "north", "ascend", "page up", "upload", "import", "export"), listOf("files"), LucideIcons.All.FileUpDefinition),
     
-    LucideIconMetadata("IdCard", listOf("card", "badge", "identity", "authentication", "secure"), listOf("security", "account"), LucideIcons.All.IdCardDefinition),
+    LucideIconMetadata("FileUser", listOf("document", "user", "people", "identity", "individual", "personal", "person", "account", "contact", "profile", "member", "client", "participant", "guest", "customer", "username", "personal information", "listing", "networking", "cover letter", "resume", "cv", "curriculum vitae", "application form"), listOf("files", "account"), LucideIcons.All.FileUserDefinition),
     
-    LucideIconMetadata("ImageDown", listOf("picture", "photo", "download", "save", "export"), listOf("photography", "text", "multimedia", "files"), LucideIcons.All.ImageDownDefinition),
+    LucideIconMetadata("FileVideoCamera", listOf("document", "camera", "movie", "film", "recording", "motion picture", "camcorder", "reel", "video"), listOf("files", "multimedia"), LucideIcons.All.FileVideoCameraDefinition),
     
-    LucideIconMetadata("ImageMinus", listOf("remove", "delete"), listOf("photography", "multimedia", "files"), LucideIcons.All.ImageMinusDefinition),
+    LucideIconMetadata("FileVolume", listOf("document", "music", "sound", "mute", "speaker", "audio", "volume"), listOf("files", "multimedia"), LucideIcons.All.FileVolumeDefinition),
     
-    LucideIconMetadata("ImageOff", listOf("picture", "photo"), listOf("photography", "multimedia", "files"), LucideIcons.All.ImageOffDefinition),
+    LucideIconMetadata("FileXCorner", listOf("document", "x", "remove", "delete", "cancel", "clear", "close", "discard", "dismiss", "erase", "abort", "reject", "canceled", "cancelled", "cancellation", "cross", "times", "ex", "×", "deny", "decline", "refuse", "disabled", "failed", "unavailable", "error", "lost", "404", "not found", "page not found"), listOf("files"), LucideIcons.All.FileXCornerDefinition),
     
-    LucideIconMetadata("ImagePlay", listOf("picture", "gif", "photo"), listOf("photography", "text", "multimedia", "files"), LucideIcons.All.ImagePlayDefinition),
+    LucideIconMetadata("FileX", listOf("document", "x", "remove", "delete", "cancel", "clear", "close", "discard", "dismiss", "erase", "abort", "reject", "canceled", "cancelled", "cancellation", "cross", "times", "ex", "×", "deny", "decline", "refuse", "disabled", "failed", "unavailable", "error", "lost", "404", "not found", "page not found"), listOf("files"), LucideIcons.All.FileXDefinition),
     
-    LucideIconMetadata("ImagePlus", listOf("add", "create", "picture"), listOf("photography", "multimedia", "files"), LucideIcons.All.ImagePlusDefinition),
+    LucideIconMetadata("File", listOf("document"), listOf("files"), LucideIcons.All.FileDefinition),
     
-    LucideIconMetadata("ImageUp", listOf("picture", "photo", "upload", "import"), listOf("photography", "text", "multimedia", "files"), LucideIcons.All.ImageUpDefinition),
+    LucideIconMetadata("Files", listOf("multiple", "copy", "documents"), listOf("files"), LucideIcons.All.FilesDefinition),
     
-    LucideIconMetadata("ImageUpscale", listOf("resize", "picture", "sharpen", "increase"), listOf("photography", "multimedia"), LucideIcons.All.ImageUpscaleDefinition),
+    LucideIconMetadata("Film", listOf("movie", "video", "reel", "camera", "cinema", "entertainment"), listOf("photography", "multimedia"), LucideIcons.All.FilmDefinition),
     
-    LucideIconMetadata("Image", listOf("picture", "photo"), listOf("photography", "text", "multimedia", "files"), LucideIcons.All.ImageDefinition),
+    LucideIconMetadata("FingerprintPattern", listOf("2fa", "authentication", "biometric", "identity", "security"), listOf("account", "security"), LucideIcons.All.FingerprintPatternDefinition),
     
-    LucideIconMetadata("Images", listOf("picture", "photo", "multiple", "copy", "gallery", "album", "collection", "slideshow", "showcase"), listOf("photography", "text", "multimedia", "files"), LucideIcons.All.ImagesDefinition),
+    LucideIconMetadata("FireExtinguisher", listOf("flames", "smoke", "foam", "water", "spray", "hose", "firefighter", "fireman", "department", "brigade", "station", "emergency", "suppress", "compressed", "tank", "cylinder", "safety", "equipment", "amenities"), listOf("home", "tools"), LucideIcons.All.FireExtinguisherDefinition),
     
-    LucideIconMetadata("Import", listOf("save"), listOf("arrows", "files"), LucideIcons.All.ImportDefinition),
+    LucideIconMetadata("FishOff", listOf("dish", "restaurant", "course", "meal", "seafood", "pet", "sea", "marine", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "food", "animal", "allergy", "intolerance", "diet"), listOf("food-beverage", "animals"), LucideIcons.All.FishOffDefinition),
     
-    LucideIconMetadata("Inbox", listOf("email"), listOf("account", "mail"), LucideIcons.All.InboxDefinition),
+    LucideIconMetadata("FishSymbol", listOf("dish", "restaurant", "course", "meal", "seafood", "pet", "sea", "marine"), listOf("food-beverage", "animals"), LucideIcons.All.FishSymbolDefinition),
     
-    LucideIconMetadata("IndianRupee", listOf("currency", "money", "payment"), listOf("finance"), LucideIcons.All.IndianRupeeDefinition),
+    LucideIconMetadata("Fish", listOf("dish", "restaurant", "course", "meal", "seafood", "pet", "sea", "marine"), listOf("food-beverage", "animals"), LucideIcons.All.FishDefinition),
     
-    LucideIconMetadata("Infinity", listOf("unlimited", "forever", "loop", "math"), listOf("multimedia"), LucideIcons.All.InfinityDefinition),
+    LucideIconMetadata("FishingHook", listOf("sea", "boating", "angler", "bait", "reel", "tackle", "marine", "outdoors", "fish", "fishing", "hook", "sports", "travel"), listOf("sports", "travel"), LucideIcons.All.FishingHookDefinition),
     
-    LucideIconMetadata("Info", listOf("about", "advice", "clue", "details", "help", "hint", "indicator", "information", "knowledge", "notice", "status", "support", "tooltip"), listOf("accessibility", "notifications"), LucideIcons.All.InfoDefinition),
+    LucideIconMetadata("FishingRod", listOf("fishing", "rod", "hobby", "equipment", "reel"), listOf("sports", "travel"), LucideIcons.All.FishingRodDefinition),
     
-    LucideIconMetadata("InspectionPanel", listOf("access", "cover", "tile", "metal", "materials", "screws"), listOf("tools"), LucideIcons.All.InspectionPanelDefinition),
+    LucideIconMetadata("FlagOff", listOf("report", "marker", "notification", "warning", "milestone", "goal", "notice", "signal", "attention", "banner", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "unflag", "unmark"), listOf("account", "social"), LucideIcons.All.FlagOffDefinition),
     
-    LucideIconMetadata("Italic", listOf("oblique", "text", "format"), listOf("text"), LucideIcons.All.ItalicDefinition),
+    LucideIconMetadata("FlagTriangleLeft", listOf("direction", "movement", "horizontal", "leftward", "leftwards", "west", "report", "timeline", "marker", "pin"), listOf("development", "navigation"), LucideIcons.All.FlagTriangleLeftDefinition),
     
-    LucideIconMetadata("IterationCcw", listOf("arrow", "right"), listOf("arrows", "design"), LucideIcons.All.IterationCcwDefinition),
+    LucideIconMetadata("FlagTriangleRight", listOf("direction", "movement", "horizontal", "rightward", "rightwards", "east", "report", "timeline", "marker", "pin"), listOf("development", "navigation"), LucideIcons.All.FlagTriangleRightDefinition),
     
-    LucideIconMetadata("IterationCw", listOf("arrow", "left"), listOf("arrows", "design"), LucideIcons.All.IterationCwDefinition),
+    LucideIconMetadata("Flag", listOf("report", "marker", "notification", "warning", "milestone", "goal", "notice", "signal", "attention", "banner"), listOf("account", "social"), LucideIcons.All.FlagDefinition),
     
-    LucideIconMetadata("JapaneseYen", listOf("currency", "money", "payment"), listOf("finance"), LucideIcons.All.JapaneseYenDefinition),
+    LucideIconMetadata("FlameKindling", listOf("campfire", "camping", "wilderness", "outdoors", "lit", "warmth", "wood", "twigs", "sticks"), listOf("nature"), LucideIcons.All.FlameKindlingDefinition),
     
-    LucideIconMetadata("Joystick", listOf("game", "console", "control stick"), listOf("gaming", "devices"), LucideIcons.All.JoystickDefinition),
+    LucideIconMetadata("Flame", listOf("heat", "burn", "light", "glow", "ignite", "passion", "ember", "fire", "lit", "burning", "spark", "embers", "smoke", "firefighter", "fireman", "department", "brigade", "station", "emergency"), listOf("weather", "social", "gaming"), LucideIcons.All.FlameDefinition),
     
-    LucideIconMetadata("Kanban", listOf("projects", "manage", "overview", "board", "tickets", "issues", "roadmap", "plan", "intentions", "productivity", "work", "agile", "code", "coding"), listOf("charts", "development", "design"), LucideIcons.All.KanbanDefinition),
+    LucideIconMetadata("FlashlightOff", listOf("torch", "light", "beam", "emergency", "safety", "tool", "bright", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line"), listOf("photography", "devices"), LucideIcons.All.FlashlightOffDefinition),
     
-    LucideIconMetadata("Kayak", listOf("kayak", "boat", "paddle", "water", "sport", "recreation", "adventure", "outdoors", "equipment", "lake", "ocean"), listOf("transportation"), LucideIcons.All.KayakDefinition),
+    LucideIconMetadata("Flashlight", listOf("torch", "light", "beam", "emergency", "safety", "tool", "bright"), listOf("photography", "devices"), LucideIcons.All.FlashlightDefinition),
     
-    LucideIconMetadata("KeyRound", listOf("password", "login", "authentication", "secure", "unlock"), listOf("security", "account"), LucideIcons.All.KeyRoundDefinition),
+    LucideIconMetadata("FlaskConicalOff", listOf("beaker", "erlenmeyer", "lab", "chemistry", "experiment", "test", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "non toxic"), listOf("science", "gaming"), LucideIcons.All.FlaskConicalOffDefinition),
     
-    LucideIconMetadata("KeySquare", listOf("password", "login", "authentication", "secure", "unlock", "car key"), listOf("security", "account"), LucideIcons.All.KeySquareDefinition),
+    LucideIconMetadata("FlaskConical", listOf("beaker", "erlenmeyer", "lab", "chemistry", "experiment", "test"), listOf("science", "gaming"), LucideIcons.All.FlaskConicalDefinition),
     
-    LucideIconMetadata("Key", listOf("password", "login", "authentication", "secure", "unlock", "keychain", "key ring", "fob"), listOf("security", "account"), LucideIcons.All.KeyDefinition),
+    LucideIconMetadata("FlaskRound", listOf("beaker", "lab", "chemistry", "experiment", "test"), listOf("science", "gaming"), LucideIcons.All.FlaskRoundDefinition),
     
-    LucideIconMetadata("KeyboardMusic", listOf("music", "audio", "sound", "noise", "notes", "keys", "chord", "octave", "midi", "controller", "instrument", "electric", "signal", "digital", "studio", "production", "producer", "pianist", "piano", "play", "performance", "concert"), listOf("multimedia", "devices"), LucideIcons.All.KeyboardMusicDefinition),
+    LucideIconMetadata("Flower2", listOf("sustainability", "nature", "plant", "spring"), listOf("nature", "sustainability"), LucideIcons.All.Flower2Definition),
     
-    LucideIconMetadata("KeyboardOff", listOf("unkeys", "layout", "spell", "settings", "mouse"), listOf("devices", "text", "development"), LucideIcons.All.KeyboardOffDefinition),
+    LucideIconMetadata("Flower", listOf("sustainability", "nature", "plant", "spring"), listOf("nature", "sustainability"), LucideIcons.All.FlowerDefinition),
     
-    LucideIconMetadata("Keyboard", listOf("layout", "spell", "settings", "mouse"), listOf("text", "devices", "development"), LucideIcons.All.KeyboardDefinition),
+    LucideIconMetadata("Focus", listOf("camera", "lens", "photo", "dashed"), listOf("photography"), LucideIcons.All.FocusDefinition),
     
-    LucideIconMetadata("LampCeiling", listOf("lighting", "household", "home", "furniture"), listOf("home"), LucideIcons.All.LampCeilingDefinition),
+    LucideIconMetadata("FolderArchive", listOf("directory", "archive", "zip", "package"), listOf("files"), LucideIcons.All.FolderArchiveDefinition),
     
-    LucideIconMetadata("LampDesk", listOf("lighting", "household", "office", "desk", "home", "furniture"), listOf("home"), LucideIcons.All.LampDeskDefinition),
+    LucideIconMetadata("FolderBookmark", listOf("directory", "folder", "bookmark", "file", "mark", "storage", "archive", "project", "favorite", "favourite", "save", "read later"), listOf("files"), LucideIcons.All.FolderBookmarkDefinition),
     
-    LucideIconMetadata("LampFloor", listOf("lighting", "household", "floor", "home", "furniture"), listOf("home"), LucideIcons.All.LampFloorDefinition),
+    LucideIconMetadata("FolderBox", listOf("directory", "cube", "3d", "model", "asset", "object", "package", "archive", "isometric", "cad", "blueprint"), listOf("files", "design", "development"), LucideIcons.All.FolderBoxDefinition),
     
-    LucideIconMetadata("LampWallDown", listOf("lighting", "household", "wall", "home", "furniture"), listOf("home"), LucideIcons.All.LampWallDownDefinition),
+    LucideIconMetadata("FolderCheck", listOf("directory", "checkmark", "done", "completed", "finished", "successful", "confirmed", "verified", "validated", "approved", "accepted", "correct", "valid", "ticked", "task", "todo", "selected", "okay", "ok", "enabled"), listOf("files"), LucideIcons.All.FolderCheckDefinition),
     
-    LucideIconMetadata("LampWallUp", listOf("lighting", "household", "wall", "home", "furniture"), listOf("home"), LucideIcons.All.LampWallUpDefinition),
+    LucideIconMetadata("FolderClock", listOf("directory", "clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history"), listOf("files", "time"), LucideIcons.All.FolderClockDefinition),
     
-    LucideIconMetadata("Lamp", listOf("lighting", "household", "home", "furniture"), listOf("home"), LucideIcons.All.LampDefinition),
+    LucideIconMetadata("FolderClosed", listOf("directory", "closed"), listOf("files"), LucideIcons.All.FolderClosedDefinition),
     
-    LucideIconMetadata("LandPlot", listOf("area", "surface", "square metres", "allotment", "parcel", "property", "plane", "acres", "measure", "distance", "isometric", "flag", "golf course", "hole"), listOf("design", "tools", "math", "sports", "gaming"), LucideIcons.All.LandPlotDefinition),
+    LucideIconMetadata("FolderCode", listOf("directory", "coding", "programming", "development", "developer", "dev", "develop", "software"), listOf("files", "development"), LucideIcons.All.FolderCodeDefinition),
     
-    LucideIconMetadata("Landmark", listOf("bank", "building", "capitol", "finance", "money", "museum", "art gallery", "hall", "institute", "pediment", "portico", "doric", "columns", "pillars", "classical", "architecture", "government", "institution", "monument", "site", "history", "historic", "library", "temple", "ancient", "structure"), listOf("finance", "navigation", "buildings"), LucideIcons.All.LandmarkDefinition),
+    LucideIconMetadata("FolderCog", listOf("directory", "cog", "cogwheel", "gear", "pinion", "sprocket", "settings", "configuration", "preferences", "options", "customization", "controls", "control panel", "edit", "tools", "control"), listOf("files"), LucideIcons.All.FolderCogDefinition),
     
-    LucideIconMetadata("Languages", listOf("translate"), listOf("text"), LucideIcons.All.LanguagesDefinition),
+    LucideIconMetadata("FolderDot", listOf("directory", "notification", "indicator", "badge", "pill", "bullet", "spot", "marker", "new", "status", "online", "active", "unread", "current", "root", "project", "pinned", "cogged", "gear", "mechanical", "machinery", "configuration", "controls", "preferences", "settings", "system", "admin", "edit"), listOf("files", "development"), LucideIcons.All.FolderDotDefinition),
     
-    LucideIconMetadata("LaptopMinimalCheck", listOf("computer", "screen", "remote", "success", "done", "todo", "tick", "complete", "task"), listOf("devices", "notifications"), LucideIcons.All.LaptopMinimalCheckDefinition),
+    LucideIconMetadata("FolderDown", listOf("directory", "direction", "movement", "vertical", "downward", "downwards", "south", "descend", "page down", "download", "import", "export"), listOf("files"), LucideIcons.All.FolderDownDefinition),
     
-    LucideIconMetadata("LaptopMinimal", listOf("computer", "screen", "remote"), listOf("devices"), LucideIcons.All.LaptopMinimalDefinition),
+    LucideIconMetadata("FolderGit2", listOf("directory", "root", "project", "git", "repo"), listOf("files", "development"), LucideIcons.All.FolderGit2Definition),
     
-    LucideIconMetadata("Laptop", listOf("computer", "screen", "remote"), listOf("devices"), LucideIcons.All.LaptopDefinition),
+    LucideIconMetadata("FolderGit", listOf("directory", "root", "project", "git", "repo"), listOf("files", "development"), LucideIcons.All.FolderGitDefinition),
     
-    LucideIconMetadata("LassoSelect", listOf("select", "cursor"), listOf("arrows", "design", "cursors"), LucideIcons.All.LassoSelectDefinition),
+    LucideIconMetadata("FolderHeart", listOf("directory", "favorite", "favourite", "like", "love", "save", "wishlist", "reaction", "health", "bookmark", "quick link"), listOf("files"), LucideIcons.All.FolderHeartDefinition),
     
-    LucideIconMetadata("Lasso", listOf("select", "cursor"), listOf("design", "cursors"), LucideIcons.All.LassoDefinition),
+    LucideIconMetadata("FolderInput", listOf("directory", "in", "inside", "inwards", "input", "incoming", "import", "insert", "entry", "entrance", "ingress"), listOf("files"), LucideIcons.All.FolderInputDefinition),
     
-    LucideIconMetadata("Laugh", listOf("emoji", "face", "happy", "good", "emotion"), listOf("emoji"), LucideIcons.All.LaughDefinition),
+    LucideIconMetadata("FolderKanban", listOf("directory", "projects", "manage", "overview", "board", "tickets", "issues", "roadmap", "plan", "intentions", "productivity", "work", "agile", "code", "coding", "project", "root"), listOf("files", "charts", "development"), LucideIcons.All.FolderKanbanDefinition),
     
-    LucideIconMetadata("Layers2", listOf("stack", "pile", "pages", "sheets", "paperwork", "copies", "copy", "duplicate", "double", "shortcuts"), listOf("design", "layout"), LucideIcons.All.Layers2Definition),
+    LucideIconMetadata("FolderKey", listOf("directory", "key", "password", "security", "secure", "keychain", "key ring", "access", "credentials", "unlocked", "permission", "authentication", "authorization", "passkey", "secret", "token", "API key", "encryption", "protection", "protected", "privacy", "private", "public", "license", "ownership"), listOf("files", "security"), LucideIcons.All.FolderKeyDefinition),
     
-    LucideIconMetadata("LayersMinus", listOf("stack", "pile", "pages", "sheets", "paperwork", "copies", "copy", "layers", "remove", "delete"), listOf("design", "layout"), LucideIcons.All.LayersMinusDefinition),
+    LucideIconMetadata("FolderLock", listOf("directory", "lock", "padlock", "private", "privacy", "protection", "password", "secure", "security", "safety", "protected", "restricted", "encrypted", "authorization", "read-only", "blocked", "locked"), listOf("files", "security"), LucideIcons.All.FolderLockDefinition),
     
-    LucideIconMetadata("LayersPlus", listOf("stack", "layers", "add", "new", "increase", "create", "positive", "copy", "upgrade"), listOf("design", "layout"), LucideIcons.All.LayersPlusDefinition),
+    LucideIconMetadata("FolderMinus", listOf("directory", "minus", "remove", "delete", "cancel", "erase", "subtract", "reduce", "clear", "exclude", "-"), listOf("files"), LucideIcons.All.FolderMinusDefinition),
     
-    LucideIconMetadata("Layers", listOf("stack", "pile", "pages", "sheets", "paperwork", "copies", "copy"), listOf("design", "layout"), LucideIcons.All.LayersDefinition),
+    LucideIconMetadata("FolderNetwork", listOf("directory", "network", "ftp", "sftp", "file transfer", "file transfer protocol", "shared folder", "file sharing", "network drive", "network storage", "remote", "server", "nas", "smb", "nfs"), listOf("files", "connectivity", "development"), LucideIcons.All.FolderNetworkDefinition),
     
-    LucideIconMetadata("LayoutDashboard", listOf("masonry", "brick"), listOf("design", "layout"), LucideIcons.All.LayoutDashboardDefinition),
+    LucideIconMetadata("FolderOff", listOf("directory", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "exclude", "ignore", "ungrouped", "unassigned", "unfiled"), listOf("files"), LucideIcons.All.FolderOffDefinition),
     
-    LucideIconMetadata("LayoutGrid", listOf("app", "home", "start"), listOf("design", "layout"), LucideIcons.All.LayoutGridDefinition),
+    LucideIconMetadata("FolderOpenDot", listOf("directory", "notification", "indicator", "badge", "pill", "bullet", "spot", "marker", "new", "status", "online", "active", "unread", "current", "root", "project", "pinned"), listOf("files", "development"), LucideIcons.All.FolderOpenDotDefinition),
     
-    LucideIconMetadata("LayoutList", listOf("todo", "tasks", "items", "pending", "image", "photo"), listOf("design", "layout", "photography", "text"), LucideIcons.All.LayoutListDefinition),
+    LucideIconMetadata("FolderOpen", listOf("directory"), listOf("files"), LucideIcons.All.FolderOpenDefinition),
     
-    LucideIconMetadata("LayoutPanelLeft", listOf("app", "home", "start", "grid"), listOf("design", "layout"), LucideIcons.All.LayoutPanelLeftDefinition),
+    LucideIconMetadata("FolderOutput", listOf("directory", "out", "outside", "outwards", "output", "outgoing", "export", "leave", "egress", "exit"), listOf("files"), LucideIcons.All.FolderOutputDefinition),
     
-    LucideIconMetadata("LayoutPanelTop", listOf("window", "webpage", "block", "section", "grid", "template", "structure"), listOf("layout"), LucideIcons.All.LayoutPanelTopDefinition),
+    LucideIconMetadata("FolderPen", listOf("directory", "edit", "modify", "update", "revise", "amend", "create", "change", "write", "writer", "writing", "pencil", "compose", "draft", "author", "annotate", "comment", "note", "draw", "sketch", "doodle", "rename", "customize"), listOf("files"), LucideIcons.All.FolderPenDefinition),
     
-    LucideIconMetadata("LayoutTemplate", listOf("window", "webpage", "block", "section"), listOf("layout"), LucideIcons.All.LayoutTemplateDefinition),
+    LucideIconMetadata("FolderPlusCorner", listOf("directory", "plus", "add", "new", "create", "+", "increase", "increment", "extra", "insert", "addition", "added"), listOf("files"), LucideIcons.All.FolderPlusCornerDefinition),
     
-    LucideIconMetadata("Leaf", listOf("sustainability", "nature", "energy", "plant", "autumn"), listOf("nature", "sustainability", "seasons"), LucideIcons.All.LeafDefinition),
+    LucideIconMetadata("FolderPlus", listOf("directory", "plus", "add", "new", "create", "+", "increase", "increment", "extra", "insert", "addition", "added"), listOf("files"), LucideIcons.All.FolderPlusDefinition),
     
-    LucideIconMetadata("LeafyGreen", listOf("salad", "lettuce", "vegetable", "chard", "cabbage", "bok choy"), listOf("food-beverage", "emoji", "sustainability"), LucideIcons.All.LeafyGreenDefinition),
+    LucideIconMetadata("FolderRoot", listOf("directory", "root", "project", "git", "repo"), listOf("files", "development"), LucideIcons.All.FolderRootDefinition),
     
-    LucideIconMetadata("Lectern", listOf("pulpit", "podium", "stand"), listOf("communication", "multimedia"), LucideIcons.All.LecternDefinition),
+    LucideIconMetadata("FolderSearch2", listOf("directory", "search", "magnifier", "scan", "scanning", "browsing", "finding", "find", "lookup", "query", "locate", "explore", "discover", "browse", "inspect", "examine", "investigate", "magnifying glass", "lens", "zoom", "inspection", "visual search", "loupe", "lost", "browser"), listOf("files"), LucideIcons.All.FolderSearch2Definition),
     
-    LucideIconMetadata("LensConcave", listOf("concave", "lens", "optics", "light", "magnification", "curved", "focus", "refraction", "science", "physics", "eyeglass", "telescope", "microscope"), listOf("science", "tools", "shapes"), LucideIcons.All.LensConcaveDefinition),
+    LucideIconMetadata("FolderSearch", listOf("directory", "search", "magnifier", "scan", "scanning", "browsing", "finding", "find", "lookup", "query", "locate", "explore", "discover", "browse", "inspect", "examine", "investigate", "magnifying glass", "lens", "zoom", "inspection", "visual search", "loupe", "lost", "browser"), listOf("files"), LucideIcons.All.FolderSearchDefinition),
     
-    LucideIconMetadata("LensConvex", listOf("convex", "lens", "optics", "magnification", "focus", "light", "refraction", "physics", "eyeglass", "telescope", "microscope", "curved", "science"), listOf("science", "tools", "shapes"), LucideIcons.All.LensConvexDefinition),
+    LucideIconMetadata("FolderSymlink", listOf("directory", "symlink", "symbolic", "link"), listOf("files"), LucideIcons.All.FolderSymlinkDefinition),
     
-    LucideIconMetadata("LibraryBig", listOf("books", "reading", "written", "authors", "stories", "fiction", "novels", "information", "knowledge", "education", "high school", "university", "college", "academy", "learning", "study", "research", "collection", "vinyl", "records", "albums", "music", "package"), listOf("text", "photography", "multimedia", "navigation", "development"), LucideIcons.All.LibraryBigDefinition),
+    LucideIconMetadata("FolderSync", listOf("directory", "synchronize", "synchronise", "refresh", "reload", "update", "reconnect", "retry", "renew", "rerun", "repeat", "cycle", "transfer", "backup"), listOf("files"), LucideIcons.All.FolderSyncDefinition),
     
-    LucideIconMetadata("Library", listOf("books", "reading", "written", "authors", "stories", "fiction", "novels", "information", "knowledge", "education", "high school", "university", "college", "academy", "learning", "study", "research", "collection", "vinyl", "records", "albums", "music", "package"), listOf("text", "photography", "multimedia", "navigation", "development"), LucideIcons.All.LibraryDefinition),
+    LucideIconMetadata("FolderTree", listOf("directory", "tree", "browser"), listOf("files"), LucideIcons.All.FolderTreeDefinition),
     
-    LucideIconMetadata("LifeBuoy", listOf("preserver", "life belt", "lifesaver", "help", "rescue", "ship", "ring", "raft", "inflatable", "wheel", "donut"), listOf("accessibility", "medical"), LucideIcons.All.LifeBuoyDefinition),
+    LucideIconMetadata("FolderUp", listOf("directory", "direction", "movement", "vertical", "upward", "upwards", "north", "ascend", "page up", "upload", "import", "export"), listOf("files"), LucideIcons.All.FolderUpDefinition),
     
-    LucideIconMetadata("Ligature", listOf("text", "font", "typography", "alternates", "alternatives"), listOf("text"), LucideIcons.All.LigatureDefinition),
+    LucideIconMetadata("FolderUser", listOf("directory", "user", "people", "identity", "individual", "personal", "person", "account", "contact", "profile", "member", "client", "participant", "guest", "customer", "username", "document", "home folder", "shared", "access", "owner"), listOf("files", "account"), LucideIcons.All.FolderUserDefinition),
     
-    LucideIconMetadata("LightbulbOff", listOf("lights"), listOf("photography"), LucideIcons.All.LightbulbOffDefinition),
+    LucideIconMetadata("FolderUsers", listOf("directory", "user", "people", "identity", "individual", "personal", "person", "account", "contact", "profile", "member", "client", "participant", "guest", "customer", "username", "shared", "document", "group", "team", "permission", "access", "collaboration", "organization"), listOf("files", "account", "people"), LucideIcons.All.FolderUsersDefinition),
     
-    LucideIconMetadata("Lightbulb", listOf("idea", "bright", "lights"), listOf("photography"), LucideIcons.All.LightbulbDefinition),
+    LucideIconMetadata("FolderX", listOf("directory", "x", "remove", "delete", "cancel", "clear", "close", "discard", "dismiss", "erase", "abort", "reject", "canceled", "cancelled", "cancellation", "cross", "times", "ex", "×", "deny", "decline", "refuse", "disabled", "failed", "unavailable", "error"), listOf("files"), LucideIcons.All.FolderXDefinition),
     
-    LucideIconMetadata("LineDotRightHorizontal", listOf("code", "version control", "waypoint", "stop", "station", "last", "end"), listOf("development", "navigation"), LucideIcons.All.LineDotRightHorizontalDefinition),
+    LucideIconMetadata("Folder", listOf("directory"), listOf("files"), LucideIcons.All.FolderDefinition),
     
-    LucideIconMetadata("LineSquiggle", listOf("line", "snakes", "annotate", "curve", "doodle", "stroke", "pen", "tool", "gesture", "draw", "wave", "art", "road"), listOf("shapes", "math", "design"), LucideIcons.All.LineSquiggleDefinition),
+    LucideIconMetadata("Folders", listOf("multiple", "copy", "directories"), listOf("files"), LucideIcons.All.FoldersDefinition),
     
-    LucideIconMetadata("LineStyle", listOf("line", "stroke", "style", "dashed", "border"), listOf("design", "tools"), LucideIcons.All.LineStyleDefinition),
+    LucideIconMetadata("FootballHelmet", listOf("american", "gridiron", "team", "protective equipment", "protection", "padding", "headgear", "safety", "concussion", "nfl"), listOf("sports", "gaming"), LucideIcons.All.FootballHelmetDefinition),
     
-    LucideIconMetadata("Link2Off", listOf("unchain", "chain"), listOf("text"), LucideIcons.All.Link2OffDefinition),
+    LucideIconMetadata("Football", listOf("soccer", "futbol", "kick", "pitch", "goal", "score", "bounce"), listOf("sports", "gaming"), LucideIcons.All.FootballDefinition),
     
-    LucideIconMetadata("Link2", listOf("chain", "url"), listOf("text", "account"), LucideIcons.All.Link2Definition),
+    LucideIconMetadata("Footprints", listOf("steps", "walking", "foot", "feet", "trail", "shoe"), listOf("navigation"), LucideIcons.All.FootprintsDefinition),
     
-    LucideIconMetadata("Link", listOf("chain", "url"), listOf("text", "account"), LucideIcons.All.LinkDefinition),
+    LucideIconMetadata("Forklift", listOf("machinery", "industrial", "warehouse", "lifting", "storage", "equipment", "heavy-duty", "moving", "vehicle", "transport", "logistics"), listOf("transportation", "logistics"), LucideIcons.All.ForkliftDefinition),
     
-    LucideIconMetadata("ListCheck", listOf("done", "check", "tick", "complete", "list", "to-do", "bom"), listOf("text"), LucideIcons.All.ListCheckDefinition),
+    LucideIconMetadata("Form", listOf("document", "page", "file", "layout", "paper", "stub", "formality", "structure", "template", "inputs", "design", "components"), listOf("development"), LucideIcons.All.FormDefinition),
     
-    LucideIconMetadata("ListChecks", listOf("todo", "done", "check", "tick", "complete", "tasks", "items", "pending"), listOf("text"), LucideIcons.All.ListChecksDefinition),
+    LucideIconMetadata("Forward", listOf("send", "share", "email", "redirect"), listOf("mail"), LucideIcons.All.ForwardDefinition),
     
-    LucideIconMetadata("ListChevronsDownUp", listOf("options", "items", "collapse", "expand", "details", "disclosure", "show", "hide", "toggle", "accordion", "more", "less", "fold", "unfold", "vertical"), listOf("text", "arrows"), LucideIcons.All.ListChevronsDownUpDefinition),
+    LucideIconMetadata("Frame", listOf("logo", "design", "tool"), listOf("design", "photography"), LucideIcons.All.FrameDefinition),
     
-    LucideIconMetadata("ListChevronsUpDown", listOf("options", "items", "collapse", "expand", "details", "disclosure", "show", "hide", "toggle", "accordion", "more", "less", "fold", "unfold", "vertical"), listOf("text", "arrows"), LucideIcons.All.ListChevronsUpDownDefinition),
+    LucideIconMetadata("Fuel", listOf("filling-station", "gas", "petrol", "tank"), listOf("transportation", "navigation"), LucideIcons.All.FuelDefinition),
     
-    LucideIconMetadata("ListCollapse", listOf("items", "collapse", "expand", "details", "disclosure", "show", "hide", "toggle", "accordion", "more", "less", "fold", "unfold"), listOf("text"), LucideIcons.All.ListCollapseDefinition),
+    LucideIconMetadata("Fullscreen", listOf("expand", "unfold", "zoom", "preview", "focus", "camera", "lens", "image"), listOf("layout", "multimedia", "photography"), LucideIcons.All.FullscreenDefinition),
     
-    LucideIconMetadata("ListEnd", listOf("queue", "bottom", "end", "playlist"), listOf("multimedia", "text"), LucideIcons.All.ListEndDefinition),
+    LucideIconMetadata("FunnelPlus", listOf("filter", "hopper", "plus", "add", "new", "create", "+", "increase", "increment", "extra", "insert", "addition", "added"), listOf("layout"), LucideIcons.All.FunnelPlusDefinition),
     
-    LucideIconMetadata("ListFilterPlus", listOf("filter", "plus", "options", "add"), listOf("text", "layout"), LucideIcons.All.ListFilterPlusDefinition),
+    LucideIconMetadata("FunnelX", listOf("filter", "hopper", "x", "remove", "delete", "cancel", "clear", "close", "discard", "dismiss", "erase", "abort", "reject", "canceled", "cancelled", "cancellation", "cross", "times", "ex", "×", "deny", "decline", "refuse", "disabled", "failed", "unavailable", "error"), listOf("layout"), LucideIcons.All.FunnelXDefinition),
     
-    LucideIconMetadata("ListFilter", listOf("options"), listOf("text"), LucideIcons.All.ListFilterDefinition)
+    LucideIconMetadata("Funnel", listOf("filter", "hopper"), listOf("layout"), LucideIcons.All.FunnelDefinition)
     
 )

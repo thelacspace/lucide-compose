@@ -9,20 +9,20 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("GeorgianLari") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(11.5f, 21f)
-                arcToRelative(7.5f, 7.5f, 0f, true, true, 7.35f, -9f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(13f, 12f)
+                moveTo(10f, 10f)
                 verticalLineTo(3f)
             }
             lucidePath(strokeWidth) {
-                moveTo(4f, 21f)
-                horizontalLineToRelative(16f)
+                moveTo(14f, 10f)
+                verticalLineTo(3f)
             }
             lucidePath(strokeWidth) {
-                moveTo(9f, 12f)
-                verticalLineTo(3f)
+                moveTo(19f, 13f)
+                arcToRelative(7f, 7f, 0f, true, false, -7f, 7f)
+            }
+            lucidePath(strokeWidth) {
+                moveTo(5f, 20f)
+                horizontalLineToRelative(14f)
             }
 }
 

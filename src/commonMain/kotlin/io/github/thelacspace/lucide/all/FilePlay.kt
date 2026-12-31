@@ -43,3 +43,12 @@ public val LucideIcons.All.FilePlayDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FilePlay: ImageVector
     @Composable get() = FilePlayDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FilePlay. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FilePlayDefinition", "io.github.thelacspace.lucide.all.FilePlayDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.FileVideoDefinition: LucideIconDefinition
+    get() = FilePlayDefinition
+
+@Deprecated("Renamed to FilePlay. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FilePlay", "io.github.thelacspace.lucide.all.FilePlay"), DeprecationLevel.WARNING)
+public val LucideIcons.All.FileVideo: ImageVector
+    @Composable get() = FilePlay

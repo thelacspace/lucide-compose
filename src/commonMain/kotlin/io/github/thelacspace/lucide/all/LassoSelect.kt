@@ -21,13 +21,12 @@ private val _ActivityDefinition = LucideIconDefinition("LassoSelect") { strokeWi
                 arcTo(6.8f, 6.8f, 0f, false, true, 2f, 10f)
                 curveToRelative(0f, -4.42f, 4.48f, -8f, 10f, -8f)
                 reflectiveCurveToRelative(10f, 3.58f, 10f, 8f)
-                arcToRelative(7.19f, 7.19f, 0f, false, true, -.33f, 2f)
+                arcToRelative(7.2f, 7.2f, 0f, false, true, -.33f, 2f)
             }
             lucidePath(strokeWidth) {
-                moveTo(5f, 18f)
-                arcToRelative(2f, 2f, 0f, true, false, 0f, -4f)
-                arcToRelative(2f, 2f, 0f, false, false, 0f, 4f)
-                close()
+                moveTo(3.0f, 16.0f)
+                arcToRelative(2.0f, 2.0f, 0f, true, false, 4.0f, 0f)
+                arcToRelative(2.0f, 2.0f, 0f, true, false, -4.0f, 0f)
             }
             lucidePath(strokeWidth) {
                 moveTo(14.33f, 22f)
@@ -41,7 +40,6 @@ private val _ActivityDefinition = LucideIconDefinition("LassoSelect") { strokeWi
                 horizontalLineToRelative(-4.49f)
                 lineToRelative(-2.57f, 3.85f)
                 arcToRelative(.35f, .35f, 0f, false, true, -.28f, .14f)
-                close()
             }
 }
 

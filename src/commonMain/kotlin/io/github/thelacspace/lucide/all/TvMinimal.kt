@@ -15,13 +15,13 @@ private val _ActivityDefinition = LucideIconDefinition("TvMinimal") { strokeWidt
             lucidePath(strokeWidth) {
                 moveTo(4.0f, 3.0f)
                 horizontalLineToRelative(16.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(10.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-16.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-10.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
 }
@@ -31,3 +31,12 @@ public val LucideIcons.All.TvMinimalDefinition: LucideIconDefinition
 
 public val LucideIcons.All.TvMinimal: ImageVector
     @Composable get() = TvMinimalDefinition.asImageVector()
+
+
+@Deprecated("Renamed to TvMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TvMinimalDefinition", "io.github.thelacspace.lucide.all.TvMinimalDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Tv2Definition: LucideIconDefinition
+    get() = TvMinimalDefinition
+
+@Deprecated("Renamed to TvMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TvMinimal", "io.github.thelacspace.lucide.all.TvMinimal"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Tv2: ImageVector
+    @Composable get() = TvMinimal

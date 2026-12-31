@@ -34,3 +34,12 @@ public val LucideIcons.All.Move3dDefinition: LucideIconDefinition
 
 public val LucideIcons.All.Move3d: ImageVector
     @Composable get() = Move3dDefinition.asImageVector()
+
+
+@Deprecated("Renamed to Move3d. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Move3dDefinition", "io.github.thelacspace.lucide.all.Move3dDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Move3DDefinition: LucideIconDefinition
+    get() = Move3dDefinition
+
+@Deprecated("Renamed to Move3d. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Move3d", "io.github.thelacspace.lucide.all.Move3d"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Move3D: ImageVector
+    @Composable get() = Move3d

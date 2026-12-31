@@ -11,13 +11,13 @@ private val _ActivityDefinition = LucideIconDefinition("SquareDot") { strokeWidt
     lucidePath(strokeWidth) {
                 moveTo(5.0f, 3.0f)
                 horizontalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
             lucidePath(strokeWidth) {
@@ -32,3 +32,12 @@ public val LucideIcons.All.SquareDotDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareDot: ImageVector
     @Composable get() = SquareDotDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareDot. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareDotDefinition", "io.github.thelacspace.lucide.all.SquareDotDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.DotSquareDefinition: LucideIconDefinition
+    get() = SquareDotDefinition
+
+@Deprecated("Renamed to SquareDot. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareDot", "io.github.thelacspace.lucide.all.SquareDot"), DeprecationLevel.WARNING)
+public val LucideIcons.All.DotSquare: ImageVector
+    @Composable get() = SquareDot

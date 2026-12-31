@@ -26,7 +26,6 @@ private val _ActivityDefinition = LucideIconDefinition("Shirt") { strokeWidth ->
                 arcToRelative(1f, 1f, 0f, false, false, .99f, -.84f)
                 lineToRelative(.58f, -3.47f)
                 arcToRelative(2f, 2f, 0f, false, false, -1.34f, -2.23f)
-                close()
             }
 }
 

@@ -9,50 +9,50 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("Columns3Cog") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(10.5f, 21f)
+                moveTo(10.6f, 21f)
                 horizontalLineTo(5f)
                 arcToRelative(2f, 2f, 0f, false, true, -2f, -2f)
                 verticalLineTo(5f)
                 arcToRelative(2f, 2f, 0f, false, true, 2f, -2f)
                 horizontalLineToRelative(14f)
                 arcToRelative(2f, 2f, 0f, false, true, 2f, 2f)
-                verticalLineToRelative(5.5f)
+                verticalLineToRelative(5.6f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(14.3f, 19.6f)
-                lineToRelative(1f, -.4f)
+                moveToRelative(14.305f, 19.53f)
+                lineToRelative(.923f, -.382f)
             }
             lucidePath(strokeWidth) {
                 moveTo(15f, 3f)
-                verticalLineToRelative(7.5f)
+                verticalLineToRelative(7.6f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(15.2f, 16.9f)
-                lineToRelative(-.9f, -.3f)
+                moveToRelative(15.229f, 16.852f)
+                lineToRelative(-.924f, -.383f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(16.6f, 21.7f)
-                lineToRelative(.3f, -.9f)
+                moveToRelative(16.852f, 15.228f)
+                lineToRelative(-.383f, -.923f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(16.8f, 15.3f)
-                lineToRelative(-.4f, -1f)
+                moveToRelative(16.852f, 20.772f)
+                lineToRelative(-.383f, .924f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(19.1f, 15.2f)
-                lineToRelative(.3f, -.9f)
+                moveToRelative(19.148f, 15.228f)
+                lineToRelative(.383f, -.923f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(19.6f, 21.7f)
-                lineToRelative(-.4f, -1f)
+                moveToRelative(19.53f, 21.696f)
+                lineToRelative(-.382f, -.924f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(20.7f, 16.8f)
-                lineToRelative(1f, -.4f)
+                moveToRelative(20.773f, 16.852f)
+                lineToRelative(.922f, -.383f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(21.7f, 19.4f)
-                lineToRelative(-.9f, -.3f)
+                moveToRelative(20.773f, 19.148f)
+                lineToRelative(.922f, .383f)
             }
             lucidePath(strokeWidth) {
                 moveTo(9f, 3f)
@@ -70,3 +70,21 @@ public val LucideIcons.All.Columns3CogDefinition: LucideIconDefinition
 
 public val LucideIcons.All.Columns3Cog: ImageVector
     @Composable get() = Columns3CogDefinition.asImageVector()
+
+
+@Deprecated("Renamed to Columns3Cog. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Columns3CogDefinition", "io.github.thelacspace.lucide.all.Columns3CogDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ColumnsSettingsDefinition: LucideIconDefinition
+    get() = Columns3CogDefinition
+
+@Deprecated("Renamed to Columns3Cog. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Columns3Cog", "io.github.thelacspace.lucide.all.Columns3Cog"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ColumnsSettings: ImageVector
+    @Composable get() = Columns3Cog
+
+
+@Deprecated("Renamed to Columns3Cog. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Columns3CogDefinition", "io.github.thelacspace.lucide.all.Columns3CogDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.TableConfigDefinition: LucideIconDefinition
+    get() = Columns3CogDefinition
+
+@Deprecated("Renamed to Columns3Cog. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Columns3Cog", "io.github.thelacspace.lucide.all.Columns3Cog"), DeprecationLevel.WARNING)
+public val LucideIcons.All.TableConfig: ImageVector
+    @Composable get() = Columns3Cog

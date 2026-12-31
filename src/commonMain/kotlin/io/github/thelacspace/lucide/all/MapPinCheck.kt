@@ -14,7 +14,7 @@ private val _ActivityDefinition = LucideIconDefinition("MapPinCheck") { strokeWi
                 arcToRelative(8f, 8f, 0f, false, false, -16f, 0f)
                 curveToRelative(0f, 4.993f, 5.539f, 10.193f, 7.399f, 11.799f)
                 arcToRelative(1f, 1f, 0f, false, false, 1.202f, 0f)
-                arcToRelative(32.197f, 32.197f, 0f, false, false, .813f, -.728f)
+                arcToRelative(32f, 32f, 0f, false, false, .813f, -.728f)
             }
             lucidePath(strokeWidth) {
                 moveTo(9.0f, 10.0f)

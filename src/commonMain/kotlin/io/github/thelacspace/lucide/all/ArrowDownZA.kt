@@ -40,3 +40,12 @@ public val LucideIcons.All.ArrowDownZADefinition: LucideIconDefinition
 
 public val LucideIcons.All.ArrowDownZA: ImageVector
     @Composable get() = ArrowDownZADefinition.asImageVector()
+
+
+@Deprecated("Renamed to ArrowDownZA. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowDownZADefinition", "io.github.thelacspace.lucide.all.ArrowDownZADefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ArrowDownZaDefinition: LucideIconDefinition
+    get() = ArrowDownZADefinition
+
+@Deprecated("Renamed to ArrowDownZA. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ArrowDownZA", "io.github.thelacspace.lucide.all.ArrowDownZA"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ArrowDownZa: ImageVector
+    @Composable get() = ArrowDownZA

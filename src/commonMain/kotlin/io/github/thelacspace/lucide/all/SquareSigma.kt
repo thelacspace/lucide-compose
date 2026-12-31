@@ -11,23 +11,26 @@ private val _ActivityDefinition = LucideIconDefinition("SquareSigma") { strokeWi
     lucidePath(strokeWidth) {
                 moveTo(5.0f, 3.0f)
                 horizontalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
             lucidePath(strokeWidth) {
-                moveTo(16f, 8.9f)
-                verticalLineTo(7f)
-                horizontalLineTo(8f)
-                lineToRelative(4f, 5f)
-                lineToRelative(-4f, 5f)
-                horizontalLineToRelative(8f)
-                verticalLineToRelative(-1.9f)
+                moveTo(15f, 9f)
+                arcToRelative(1f, 1f, 0f, false, false, -.999f, -1f)
+                horizontalLineTo(9.499f)
+                arcToRelative(.5f, .5f, 0f, false, false, -.416f, .777f)
+                lineToRelative(1.774f, 2.67f)
+                arcToRelative(1f, 1f, 0f, false, true, 0f, 1.107f)
+                lineToRelative(-1.774f, 2.67f)
+                arcToRelative(.5f, .5f, 0f, false, false, .416f, .776f)
+                horizontalLineToRelative(4.602f)
+                arcToRelative(.9f, .9f, 0f, false, false, .9f, -.9f)
             }
 }
 
@@ -36,3 +39,12 @@ public val LucideIcons.All.SquareSigmaDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareSigma: ImageVector
     @Composable get() = SquareSigmaDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareSigma. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareSigmaDefinition", "io.github.thelacspace.lucide.all.SquareSigmaDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.SigmaSquareDefinition: LucideIconDefinition
+    get() = SquareSigmaDefinition
+
+@Deprecated("Renamed to SquareSigma. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareSigma", "io.github.thelacspace.lucide.all.SquareSigma"), DeprecationLevel.WARNING)
+public val LucideIcons.All.SigmaSquare: ImageVector
+    @Composable get() = SquareSigma

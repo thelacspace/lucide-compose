@@ -27,3 +27,12 @@ public val LucideIcons.All.TextAlignJustifyDefinition: LucideIconDefinition
 
 public val LucideIcons.All.TextAlignJustify: ImageVector
     @Composable get() = TextAlignJustifyDefinition.asImageVector()
+
+
+@Deprecated("Renamed to TextAlignJustify. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TextAlignJustifyDefinition", "io.github.thelacspace.lucide.all.TextAlignJustifyDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.AlignJustifyDefinition: LucideIconDefinition
+    get() = TextAlignJustifyDefinition
+
+@Deprecated("Renamed to TextAlignJustify. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TextAlignJustify", "io.github.thelacspace.lucide.all.TextAlignJustify"), DeprecationLevel.WARNING)
+public val LucideIcons.All.AlignJustify: ImageVector
+    @Composable get() = TextAlignJustify

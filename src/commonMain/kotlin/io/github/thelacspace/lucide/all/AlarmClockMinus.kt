@@ -40,3 +40,12 @@ public val LucideIcons.All.AlarmClockMinusDefinition: LucideIconDefinition
 
 public val LucideIcons.All.AlarmClockMinus: ImageVector
     @Composable get() = AlarmClockMinusDefinition.asImageVector()
+
+
+@Deprecated("Renamed to AlarmClockMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("AlarmClockMinusDefinition", "io.github.thelacspace.lucide.all.AlarmClockMinusDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.AlarmMinusDefinition: LucideIconDefinition
+    get() = AlarmClockMinusDefinition
+
+@Deprecated("Renamed to AlarmClockMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("AlarmClockMinus", "io.github.thelacspace.lucide.all.AlarmClockMinus"), DeprecationLevel.WARNING)
+public val LucideIcons.All.AlarmMinus: ImageVector
+    @Composable get() = AlarmClockMinus

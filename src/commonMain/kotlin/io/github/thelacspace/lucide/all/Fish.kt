@@ -11,10 +11,9 @@ private val _ActivityDefinition = LucideIconDefinition("Fish") { strokeWidth ->
     lucidePath(strokeWidth) {
                 moveTo(6.5f, 12f)
                 curveToRelative(.94f, -3.46f, 4.94f, -6f, 8.5f, -6f)
-                curveToRelative(3.56f, 0f, 6.06f, 2.54f, 7f, 6f)
+                reflectiveCurveToRelative(6.06f, 2.54f, 7f, 6f)
                 curveToRelative(-.94f, 3.47f, -3.44f, 6f, -7f, 6f)
                 reflectiveCurveToRelative(-7.56f, -2.53f, -8.5f, -6f)
-                close()
             }
             lucidePath(strokeWidth) {
                 moveTo(18f, 12f)

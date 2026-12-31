@@ -14,7 +14,6 @@ private val _ActivityDefinition = LucideIconDefinition("Thermometer") { strokeWi
                 arcToRelative(4f, 4f, 0f, true, true, -4f, 0f)
                 verticalLineTo(4f)
                 arcToRelative(2f, 2f, 0f, false, true, 4f, 0f)
-                close()
             }
 }
 

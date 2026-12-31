@@ -9,6 +9,24 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("VibrateOff") { strokeWidth ->
     lucidePath(strokeWidth) {
+                moveTo(10.657f, 5f)
+                horizontalLineTo(14f)
+                arcToRelative(2f, 2f, 0f, false, true, 2f, 2f)
+                verticalLineToRelative(3.343f)
+            }
+            lucidePath(strokeWidth) {
+                moveTo(16f, 16f)
+                verticalLineToRelative(1f)
+                arcToRelative(2f, 2f, 0f, false, true, -2f, 2f)
+                horizontalLineToRelative(-4f)
+                arcToRelative(2f, 2f, 0f, false, true, -2f, -2f)
+                verticalLineTo(8f)
+            }
+            lucidePath(strokeWidth) {
+                moveToRelative(2f, 2f)
+                lineToRelative(20f, 20f)
+            }
+            lucidePath(strokeWidth) {
                 moveToRelative(2f, 8f)
                 lineToRelative(2f, 2f)
                 lineToRelative(-2f, 2f)
@@ -21,24 +39,6 @@ private val _ActivityDefinition = LucideIconDefinition("VibrateOff") { strokeWid
                 lineToRelative(2f, 2f)
                 lineToRelative(-2f, 2f)
                 lineToRelative(2f, 2f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(8f, 8f)
-                verticalLineToRelative(10f)
-                curveToRelative(0f, .55f, .45f, 1f, 1f, 1f)
-                horizontalLineToRelative(6f)
-                curveToRelative(.55f, 0f, 1f, -.45f, 1f, -1f)
-                verticalLineToRelative(-2f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(16f, 10.34f)
-                verticalLineTo(6f)
-                curveToRelative(0f, -.55f, -.45f, -1f, -1f, -1f)
-                horizontalLineToRelative(-4.34f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(2f, 2f)
-                lineTo(22f, 22f)
             }
 }
 

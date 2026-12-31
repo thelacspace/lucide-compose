@@ -27,13 +27,13 @@ private val _ActivityDefinition = LucideIconDefinition("CableCar") { strokeWidth
             lucidePath(strokeWidth) {
                 moveTo(7.0f, 12.0f)
                 horizontalLineToRelative(10.0f)
-                arcToRelative(3.0f, 0.0f, 0f, false, true, 3.0f, 0.0f)
-                verticalLineToRelative(10.0f)
-                arcToRelative(3.0f, 0.0f, 0f, false, true, -3.0f, 0.0f)
+                arcToRelative(3.0f, 3.0f, 0f, false, true, 3.0f, 3.0f)
+                verticalLineToRelative(4.0f)
+                arcToRelative(3.0f, 3.0f, 0f, false, true, -3.0f, 3.0f)
                 horizontalLineToRelative(-10.0f)
-                arcToRelative(3.0f, 0.0f, 0f, false, true, -3.0f, -0.0f)
-                verticalLineToRelative(-10.0f)
-                arcToRelative(3.0f, 0.0f, 0f, false, true, 3.0f, -0.0f)
+                arcToRelative(3.0f, 3.0f, 0f, false, true, -3.0f, -3.0f)
+                verticalLineToRelative(-4.0f)
+                arcToRelative(3.0f, 3.0f, 0f, false, true, 3.0f, -3.0f)
                 close()
             }
             lucidePath(strokeWidth) {

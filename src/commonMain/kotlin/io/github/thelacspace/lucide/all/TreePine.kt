@@ -26,7 +26,6 @@ private val _ActivityDefinition = LucideIconDefinition("TreePine") { strokeWidth
                 horizontalLineTo(15f)
                 lineToRelative(3f, 3.3f)
                 arcToRelative(1f, 1f, 0f, false, true, -.7f, 1.7f)
-                horizontalLineTo(17f)
                 close()
             }
             lucidePath(strokeWidth) {

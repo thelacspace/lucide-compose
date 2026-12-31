@@ -75,3 +75,12 @@ public val LucideIcons.All.SquareDashedKanbanDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareDashedKanban: ImageVector
     @Composable get() = SquareDashedKanbanDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareDashedKanban. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareDashedKanbanDefinition", "io.github.thelacspace.lucide.all.SquareDashedKanbanDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.KanbanSquareDashedDefinition: LucideIconDefinition
+    get() = SquareDashedKanbanDefinition
+
+@Deprecated("Renamed to SquareDashedKanban. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareDashedKanban", "io.github.thelacspace.lucide.all.SquareDashedKanban"), DeprecationLevel.WARNING)
+public val LucideIcons.All.KanbanSquareDashed: ImageVector
+    @Composable get() = SquareDashedKanban

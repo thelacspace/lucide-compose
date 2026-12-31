@@ -11,13 +11,13 @@ private val _ActivityDefinition = LucideIconDefinition("PanelLeftClose") { strok
     lucidePath(strokeWidth) {
                 moveTo(5.0f, 3.0f)
                 horizontalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
             lucidePath(strokeWidth) {
@@ -36,3 +36,12 @@ public val LucideIcons.All.PanelLeftCloseDefinition: LucideIconDefinition
 
 public val LucideIcons.All.PanelLeftClose: ImageVector
     @Composable get() = PanelLeftCloseDefinition.asImageVector()
+
+
+@Deprecated("Renamed to PanelLeftClose. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelLeftCloseDefinition", "io.github.thelacspace.lucide.all.PanelLeftCloseDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.SidebarCloseDefinition: LucideIconDefinition
+    get() = PanelLeftCloseDefinition
+
+@Deprecated("Renamed to PanelLeftClose. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelLeftClose", "io.github.thelacspace.lucide.all.PanelLeftClose"), DeprecationLevel.WARNING)
+public val LucideIcons.All.SidebarClose: ImageVector
+    @Composable get() = PanelLeftClose

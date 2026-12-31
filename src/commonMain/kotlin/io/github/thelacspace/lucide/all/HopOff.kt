@@ -26,7 +26,7 @@ private val _ActivityDefinition = LucideIconDefinition("HopOff") { strokeWidth -
             }
             lucidePath(strokeWidth) {
                 moveTo(17.99f, 5.52f)
-                arcToRelative(20.83f, 20.83f, 0f, false, true, 3.15f, 4.5f)
+                arcToRelative(20.8f, 20.8f, 0f, false, true, 3.15f, 4.5f)
                 arcToRelative(.8f, .8f, 0f, false, true, -.68f, 1.13f)
                 curveToRelative(-1.17f, .1f, -2.5f, .02f, -3.9f, -.25f)
             }

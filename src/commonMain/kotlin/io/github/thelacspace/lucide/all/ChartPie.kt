@@ -28,3 +28,12 @@ public val LucideIcons.All.ChartPieDefinition: LucideIconDefinition
 
 public val LucideIcons.All.ChartPie: ImageVector
     @Composable get() = ChartPieDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ChartPie. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartPieDefinition", "io.github.thelacspace.lucide.all.ChartPieDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.PieChartDefinition: LucideIconDefinition
+    get() = ChartPieDefinition
+
+@Deprecated("Renamed to ChartPie. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartPie", "io.github.thelacspace.lucide.all.ChartPie"), DeprecationLevel.WARNING)
+public val LucideIcons.All.PieChart: ImageVector
+    @Composable get() = ChartPie

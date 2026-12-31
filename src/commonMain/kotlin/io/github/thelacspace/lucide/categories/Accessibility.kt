@@ -7,8 +7,8 @@ import io.github.thelacspace.lucide.all.*
 
 object LucideIconsAccessibility {
     
-    val AccessibilityDefinition get() = LucideIcons.All.AccessibilityDefinition
-    val Accessibility: ImageVector @Composable get() = LucideIcons.All.Accessibility
+    val AdDefinition get() = LucideIcons.All.AdDefinition
+    val Ad: ImageVector @Composable get() = LucideIcons.All.Ad
     
     val BabyDefinition get() = LucideIcons.All.BabyDefinition
     val Baby: ImageVector @Composable get() = LucideIcons.All.Baby
@@ -18,6 +18,15 @@ object LucideIconsAccessibility {
     
     val BadgeQuestionMarkDefinition get() = LucideIcons.All.BadgeQuestionMarkDefinition
     val BadgeQuestionMark: ImageVector @Composable get() = LucideIcons.All.BadgeQuestionMark
+    
+    val CaptionsDefinition get() = LucideIcons.All.CaptionsDefinition
+    val Captions: ImageVector @Composable get() = LucideIcons.All.Captions
+    
+    val CaptionsOffDefinition get() = LucideIcons.All.CaptionsOffDefinition
+    val CaptionsOff: ImageVector @Composable get() = LucideIcons.All.CaptionsOff
+    
+    val CirclePersonArmsSpreadDefinition get() = LucideIcons.All.CirclePersonArmsSpreadDefinition
+    val CirclePersonArmsSpread: ImageVector @Composable get() = LucideIcons.All.CirclePersonArmsSpread
     
     val CircleQuestionMarkDefinition get() = LucideIcons.All.CircleQuestionMarkDefinition
     val CircleQuestionMark: ImageVector @Composable get() = LucideIcons.All.CircleQuestionMark
@@ -37,11 +46,17 @@ object LucideIconsAccessibility {
     val EclipseDefinition get() = LucideIcons.All.EclipseDefinition
     val Eclipse: ImageVector @Composable get() = LucideIcons.All.Eclipse
     
+    val ElevatorDefinition get() = LucideIcons.All.ElevatorDefinition
+    val Elevator: ImageVector @Composable get() = LucideIcons.All.Elevator
+    
     val EyeDefinition get() = LucideIcons.All.EyeDefinition
     val Eye: ImageVector @Composable get() = LucideIcons.All.Eye
     
     val EyeClosedDefinition get() = LucideIcons.All.EyeClosedDefinition
     val EyeClosed: ImageVector @Composable get() = LucideIcons.All.EyeClosed
+    
+    val EyeDashedDefinition get() = LucideIcons.All.EyeDashedDefinition
+    val EyeDashed: ImageVector @Composable get() = LucideIcons.All.EyeDashed
     
     val EyeOffDefinition get() = LucideIcons.All.EyeOffDefinition
     val EyeOff: ImageVector @Composable get() = LucideIcons.All.EyeOff
@@ -64,11 +79,29 @@ object LucideIconsAccessibility {
     val MoonStarDefinition get() = LucideIcons.All.MoonStarDefinition
     val MoonStar: ImageVector @Composable get() = LucideIcons.All.MoonStar
     
-    val PersonStandingDefinition get() = LucideIcons.All.PersonStandingDefinition
-    val PersonStanding: ImageVector @Composable get() = LucideIcons.All.PersonStanding
+    val MouthDefinition get() = LucideIcons.All.MouthDefinition
+    val Mouth: ImageVector @Composable get() = LucideIcons.All.Mouth
     
-    val ScanEyeDefinition get() = LucideIcons.All.ScanEyeDefinition
-    val ScanEye: ImageVector @Composable get() = LucideIcons.All.ScanEye
+    val MouthOffDefinition get() = LucideIcons.All.MouthOffDefinition
+    val MouthOff: ImageVector @Composable get() = LucideIcons.All.MouthOff
+    
+    val PersonDefinition get() = LucideIcons.All.PersonDefinition
+    val Person: ImageVector @Composable get() = LucideIcons.All.Person
+    
+    val PersonArmsSpreadDefinition get() = LucideIcons.All.PersonArmsSpreadDefinition
+    val PersonArmsSpread: ImageVector @Composable get() = LucideIcons.All.PersonArmsSpread
+    
+    val PersonWalkingCaneDefinition get() = LucideIcons.All.PersonWalkingCaneDefinition
+    val PersonWalkingCane: ImageVector @Composable get() = LucideIcons.All.PersonWalkingCane
+    
+    val PersonWalkingStickDefinition get() = LucideIcons.All.PersonWalkingStickDefinition
+    val PersonWalkingStick: ImageVector @Composable get() = LucideIcons.All.PersonWalkingStick
+    
+    val PersonWheelchairDefinition get() = LucideIcons.All.PersonWheelchairDefinition
+    val PersonWheelchair: ImageVector @Composable get() = LucideIcons.All.PersonWheelchair
+    
+    val PersonWheelchairMobilityDefinition get() = LucideIcons.All.PersonWheelchairMobilityDefinition
+    val PersonWheelchairMobility: ImageVector @Composable get() = LucideIcons.All.PersonWheelchairMobility
     
     val ScanSearchDefinition get() = LucideIcons.All.ScanSearchDefinition
     val ScanSearch: ImageVector @Composable get() = LucideIcons.All.ScanSearch
@@ -88,13 +121,41 @@ object LucideIconsAccessibility {
     val SunMoonDefinition get() = LucideIcons.All.SunMoonDefinition
     val SunMoon: ImageVector @Composable get() = LucideIcons.All.SunMoon
     
-    val TransgenderDefinition get() = LucideIcons.All.TransgenderDefinition
-    val Transgender: ImageVector @Composable get() = LucideIcons.All.Transgender
-    
     val ZoomInDefinition get() = LucideIcons.All.ZoomInDefinition
     val ZoomIn: ImageVector @Composable get() = LucideIcons.All.ZoomIn
     
     val ZoomOutDefinition get() = LucideIcons.All.ZoomOutDefinition
     val ZoomOut: ImageVector @Composable get() = LucideIcons.All.ZoomOut
+    
+    
+    @Deprecated("Renamed to PersonWheelchairMobility. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PersonWheelchairMobilityDefinition"), DeprecationLevel.WARNING)
+    val AccessibilityDefinition get() = LucideIcons.All.PersonWheelchairMobilityDefinition
+    @Deprecated("Renamed to PersonWheelchairMobility. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PersonWheelchairMobility"), DeprecationLevel.WARNING)
+    val Accessibility: ImageVector @Composable get() = LucideIcons.All.PersonWheelchairMobility
+    
+    @Deprecated("Renamed to BadgeQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeQuestionMarkDefinition"), DeprecationLevel.WARNING)
+    val BadgeHelpDefinition get() = LucideIcons.All.BadgeQuestionMarkDefinition
+    @Deprecated("Renamed to BadgeQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BadgeQuestionMark"), DeprecationLevel.WARNING)
+    val BadgeHelp: ImageVector @Composable get() = LucideIcons.All.BadgeQuestionMark
+    
+    @Deprecated("Renamed to CircleQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleQuestionMarkDefinition"), DeprecationLevel.WARNING)
+    val CircleHelpDefinition get() = LucideIcons.All.CircleQuestionMarkDefinition
+    @Deprecated("Renamed to CircleQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleQuestionMark"), DeprecationLevel.WARNING)
+    val CircleHelp: ImageVector @Composable get() = LucideIcons.All.CircleQuestionMark
+    
+    @Deprecated("Renamed to CircleQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleQuestionMarkDefinition"), DeprecationLevel.WARNING)
+    val HelpCircleDefinition get() = LucideIcons.All.CircleQuestionMarkDefinition
+    @Deprecated("Renamed to CircleQuestionMark. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleQuestionMark"), DeprecationLevel.WARNING)
+    val HelpCircle: ImageVector @Composable get() = LucideIcons.All.CircleQuestionMark
+    
+    @Deprecated("Renamed to PersonArmsSpread. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PersonArmsSpreadDefinition"), DeprecationLevel.WARNING)
+    val PersonStandingDefinition get() = LucideIcons.All.PersonArmsSpreadDefinition
+    @Deprecated("Renamed to PersonArmsSpread. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PersonArmsSpread"), DeprecationLevel.WARNING)
+    val PersonStanding: ImageVector @Composable get() = LucideIcons.All.PersonArmsSpread
+    
+    @Deprecated("Renamed to Captions. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CaptionsDefinition"), DeprecationLevel.WARNING)
+    val SubtitlesDefinition get() = LucideIcons.All.CaptionsDefinition
+    @Deprecated("Renamed to Captions. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Captions"), DeprecationLevel.WARNING)
+    val Subtitles: ImageVector @Composable get() = LucideIcons.All.Captions
     
 }

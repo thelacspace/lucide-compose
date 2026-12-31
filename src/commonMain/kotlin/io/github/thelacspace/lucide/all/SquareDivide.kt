@@ -39,3 +39,12 @@ public val LucideIcons.All.SquareDivideDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareDivide: ImageVector
     @Composable get() = SquareDivideDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareDivide. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareDivideDefinition", "io.github.thelacspace.lucide.all.SquareDivideDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.DivideSquareDefinition: LucideIconDefinition
+    get() = SquareDivideDefinition
+
+@Deprecated("Renamed to SquareDivide. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareDivide", "io.github.thelacspace.lucide.all.SquareDivide"), DeprecationLevel.WARNING)
+public val LucideIcons.All.DivideSquare: ImageVector
+    @Composable get() = SquareDivide

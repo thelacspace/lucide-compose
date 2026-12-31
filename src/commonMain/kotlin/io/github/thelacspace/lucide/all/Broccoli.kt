@@ -30,7 +30,7 @@ private val _ActivityDefinition = LucideIconDefinition("Broccoli") { strokeWidth
                 arcTo(4f, 4f, 0f, false, true, 16.7f, 4.48f)
                 arcToRelative(2f, 2f, 0f, false, true, 2.82f, 2.82f)
                 arcToRelative(4f, 4f, 0f, false, true, 1.002f, 6.805f)
-                arcTo(4f, 4f, 0f, true, true, 13f, 16f)
+                arcToRelative(4f, 4f, 0f, true, true, -7.51f, 1.59f)
             }
 }
 

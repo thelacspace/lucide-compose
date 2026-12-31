@@ -28,3 +28,12 @@ public val LucideIcons.All.CircleGaugeDefinition: LucideIconDefinition
 
 public val LucideIcons.All.CircleGauge: ImageVector
     @Composable get() = CircleGaugeDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CircleGauge. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleGaugeDefinition", "io.github.thelacspace.lucide.all.CircleGaugeDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.GaugeCircleDefinition: LucideIconDefinition
+    get() = CircleGaugeDefinition
+
+@Deprecated("Renamed to CircleGauge. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleGauge", "io.github.thelacspace.lucide.all.CircleGauge"), DeprecationLevel.WARNING)
+public val LucideIcons.All.GaugeCircle: ImageVector
+    @Composable get() = CircleGauge

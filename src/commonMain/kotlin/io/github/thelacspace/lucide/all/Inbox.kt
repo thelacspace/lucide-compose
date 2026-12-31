@@ -28,7 +28,6 @@ private val _ActivityDefinition = LucideIconDefinition("Inbox") { strokeWidth ->
                 arcTo(2f, 2f, 0f, false, false, 16.76f, 4f)
                 horizontalLineTo(7.24f)
                 arcToRelative(2f, 2f, 0f, false, false, -1.79f, 1.11f)
-                close()
             }
 }
 

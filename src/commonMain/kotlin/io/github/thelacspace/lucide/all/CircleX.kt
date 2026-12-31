@@ -28,3 +28,12 @@ public val LucideIcons.All.CircleXDefinition: LucideIconDefinition
 
 public val LucideIcons.All.CircleX: ImageVector
     @Composable get() = CircleXDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CircleX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleXDefinition", "io.github.thelacspace.lucide.all.CircleXDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.XCircleDefinition: LucideIconDefinition
+    get() = CircleXDefinition
+
+@Deprecated("Renamed to CircleX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleX", "io.github.thelacspace.lucide.all.CircleX"), DeprecationLevel.WARNING)
+public val LucideIcons.All.XCircle: ImageVector
+    @Composable get() = CircleX

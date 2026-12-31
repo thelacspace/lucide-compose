@@ -47,3 +47,12 @@ public val LucideIcons.All.SparklesDefinition: LucideIconDefinition
 
 public val LucideIcons.All.Sparkles: ImageVector
     @Composable get() = SparklesDefinition.asImageVector()
+
+
+@Deprecated("Renamed to Sparkles. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SparklesDefinition", "io.github.thelacspace.lucide.all.SparklesDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.StarsDefinition: LucideIconDefinition
+    get() = SparklesDefinition
+
+@Deprecated("Renamed to Sparkles. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Sparkles", "io.github.thelacspace.lucide.all.Sparkles"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Stars: ImageVector
+    @Composable get() = Sparkles

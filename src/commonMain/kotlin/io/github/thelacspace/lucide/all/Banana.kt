@@ -21,7 +21,6 @@ private val _ActivityDefinition = LucideIconDefinition("Banana") { strokeWidth -
                 curveToRelative(0f, 6.5f, -4.2f, 12f, -10.49f, 12f)
                 curveTo(5.11f, 22f, 2f, 22f, 2f, 20f)
                 curveToRelative(0f, -1.5f, 1.14f, -1.55f, 3.15f, -2.11f)
-                close()
             }
 }
 

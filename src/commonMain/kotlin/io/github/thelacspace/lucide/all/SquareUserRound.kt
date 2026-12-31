@@ -20,13 +20,13 @@ private val _ActivityDefinition = LucideIconDefinition("SquareUserRound") { stro
             lucidePath(strokeWidth) {
                 moveTo(5.0f, 3.0f)
                 horizontalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
 }
@@ -36,3 +36,12 @@ public val LucideIcons.All.SquareUserRoundDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareUserRound: ImageVector
     @Composable get() = SquareUserRoundDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareUserRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareUserRoundDefinition", "io.github.thelacspace.lucide.all.SquareUserRoundDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.UserSquare2Definition: LucideIconDefinition
+    get() = SquareUserRoundDefinition
+
+@Deprecated("Renamed to SquareUserRound. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareUserRound", "io.github.thelacspace.lucide.all.SquareUserRound"), DeprecationLevel.WARNING)
+public val LucideIcons.All.UserSquare2: ImageVector
+    @Composable get() = SquareUserRound

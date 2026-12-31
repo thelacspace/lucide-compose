@@ -9,24 +9,24 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("SaudiRiyal") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveToRelative(20f, 19.5f)
-                lineToRelative(-5.5f, 1.2f)
+                moveTo(10f, 2.977f)
+                verticalLineToRelative(13.19f)
+                arcToRelative(2f, 2f, 0f, false, true, -1.23f, 1.846f)
+                lineTo(4f, 19.999f)
             }
             lucidePath(strokeWidth) {
-                moveTo(14.5f, 4f)
-                verticalLineToRelative(11.22f)
-                arcToRelative(1f, 1f, 0f, false, false, 1.242f, .97f)
-                lineTo(20f, 15.2f)
+                moveTo(14f, 4f)
+                verticalLineToRelative(9.523f)
+                arcToRelative(1f, 1f, 0f, false, false, 1.371f, .928f)
+                lineTo(19f, 13f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(2.978f, 19.351f)
-                lineToRelative(5.549f, -1.363f)
-                arcTo(2f, 2f, 0f, false, false, 10f, 16f)
-                verticalLineTo(2f)
+                moveToRelative(19f, 18f)
+                lineToRelative(-5f, 2f)
             }
             lucidePath(strokeWidth) {
-                moveTo(20f, 10f)
-                lineTo(4f, 13.5f)
+                moveTo(19f, 8f)
+                lineTo(4f, 14f)
             }
 }
 

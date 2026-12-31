@@ -22,12 +22,12 @@ private val _ActivityDefinition = LucideIconDefinition("ShieldOff") { strokeWidt
             }
             lucidePath(strokeWidth) {
                 moveTo(9.309f, 3.652f)
-                arcTo(12.252f, 12.252f, 0f, false, false, 11.24f, 2.28f)
+                arcTo(12.3f, 12.3f, 0f, false, false, 11.24f, 2.28f)
                 arcToRelative(1.17f, 1.17f, 0f, false, true, 1.52f, 0f)
                 curveTo(14.51f, 3.81f, 17f, 5f, 19f, 5f)
                 arcToRelative(1f, 1f, 0f, false, true, 1f, 1f)
                 verticalLineToRelative(7f)
-                arcToRelative(9.784f, 9.784f, 0f, false, true, -.08f, 1.264f)
+                arcToRelative(10f, 10f, 0f, false, true, -.08f, 1.264f)
             }
 }
 

@@ -33,7 +33,6 @@ private val _ActivityDefinition = LucideIconDefinition("PlaneLanding") { strokeW
                 curveToRelative(-.47f, .06f, -.95f, -.02f, -1.37f, -.24f)
                 lineTo(4.29f, 11.15f)
                 arcToRelative(2f, 2f, 0f, false, true, -.52f, -.38f)
-                close()
             }
 }
 

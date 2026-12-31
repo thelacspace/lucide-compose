@@ -27,3 +27,12 @@ public val LucideIcons.All.ChartNoAxesColumnDefinition: LucideIconDefinition
 
 public val LucideIcons.All.ChartNoAxesColumn: ImageVector
     @Composable get() = ChartNoAxesColumnDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ChartNoAxesColumn. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartNoAxesColumnDefinition", "io.github.thelacspace.lucide.all.ChartNoAxesColumnDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.BarChart2Definition: LucideIconDefinition
+    get() = ChartNoAxesColumnDefinition
+
+@Deprecated("Renamed to ChartNoAxesColumn. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartNoAxesColumn", "io.github.thelacspace.lucide.all.ChartNoAxesColumn"), DeprecationLevel.WARNING)
+public val LucideIcons.All.BarChart2: ImageVector
+    @Composable get() = ChartNoAxesColumn

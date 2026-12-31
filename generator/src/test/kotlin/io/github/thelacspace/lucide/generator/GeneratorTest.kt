@@ -2,10 +2,12 @@ package io.github.thelacspace.lucide.generator
 
 import java.io.File
 import java.nio.file.Files
+import java.time.LocalDate
 import kotlin.test.AfterTest
 import kotlin.test.BeforeTest
 import kotlin.test.Test
 import kotlin.test.assertEquals
+import kotlin.test.assertFailsWith
 import kotlin.test.assertTrue
 
 class GeneratorTest {
@@ -69,6 +71,121 @@ class GeneratorTest {
         val paths = generator.parseSvg(trophySvg)
         assertTrue(paths.isNotEmpty(), "Should parse at least one path from trophy.svg")
     }
+
+    @Test
+    fun testRectWithOnlyRxHasRoundCorners() {
+        val path = generator.parseSvg(svg("""<rect width="18" height="18" x="3" y="3" rx="2" />""")).single()
+        assertTrue(path.contains("a 2.0,2.0"), path)
+    }
+
+    @Test
+    fun testEllipseIsNotDropped() {
+        val path = generator.parseSvg(svg("""<ellipse cx="12" cy="5" rx="9" ry="3" />""")).single()
+        assertTrue(path.startsWith("M 3.0,5.0 a 9.0,3.0"), path)
+    }
+
+    @Test
+    fun testUnsupportedElementFails() {
+        assertFailsWith<IllegalStateException> { generator.parseSvg(svg("<g />")) }
+    }
+
+    @Test
+    fun testNamesDifferingOnlyByCaseKeepBothFiles() {
+        val source = File(tempOutputDir, "source").apply { mkdirs() }
+        val shape = """<svg><path d="M 1 1 L 2 2" /></svg>"""
+        File(source, "letter-s.svg").writeText(shape)
+        File(source, "letters.svg").writeText(shape)
+
+        LucideGenerator(source, tempOutputDir, templateDir, "1.0.0").generate()
+
+        assertEquals(2, File(tempOutputDir, "all").listFiles()?.size)
+    }
+
+    @Test
+    fun testEmptySourceKeepsExistingOutput() {
+        val existing = File(tempOutputDir, "all/Keep.kt").apply { parentFile.mkdirs(); writeText("") }
+        val source = File(tempOutputDir, "empty").apply { mkdirs() }
+
+        assertFailsWith<IllegalArgumentException> {
+            LucideGenerator(source, tempOutputDir, templateDir, "1.0.0").generate()
+        }
+        assertTrue(existing.exists())
+    }
+
+    @Test
+    fun testExtendsAndGroupMarkersAreResolved() {
+        val source = File(tempOutputDir, "upstream/icons").apply { mkdirs() }
+        val groups = File(tempOutputDir, "upstream/groups").apply { mkdirs() }
+        File(groups, "plus.json").writeText("""{"tags": ["add"]}""")
+        val shape = """<svg><path d="M 1 1 L 2 2" /></svg>"""
+        File(source, "clock.svg").writeText(shape)
+        File(source, "clock.json").writeText("""{"tags": ["time"], "categories": ["devices"]}""")
+        File(source, "clock-plus.svg").writeText(shape)
+        File(source, "clock-plus.json").writeText(
+            """{"tags": ["${'$'}extends:clock", "${'$'}group:plus"], "categories": ["${'$'}extends:clock"]}"""
+        )
+
+        LucideGenerator(source, tempOutputDir, templateDir, "1.0.0").generate()
+
+        val metadata = File(tempOutputDir, "metadata/LucideMetadata0.kt").readText()
+        assertTrue(metadata.contains(""""ClockPlus", listOf("time", "add"), listOf("devices")"""), metadata)
+    }
+
+    @Test
+    fun testAliasesKeepOldNames() {
+        val source = File(tempOutputDir, "aliased").apply { mkdirs() }
+        val shape = """<svg><path d="M 1 1 L 2 2" /></svg>"""
+        File(source, "house.svg").writeText(shape)
+        File(source, "house.json").writeText(
+            """{"categories": ["home"], "aliases": [
+                {"name": "home", "deprecated": true},
+                {"name": "dwelling"},
+                {"name": "hut", "deprecated": true}
+            ]}"""
+        )
+        File(source, "hut.svg").writeText(shape)
+
+        LucideGenerator(source, tempOutputDir, templateDir, "1.0.0").generate()
+
+        val icon = File(tempOutputDir, "all/House.kt").readText()
+        assertTrue(icon.contains("LucideIcons.All.Home: ImageVector"), icon)
+        assertTrue(icon.contains("@Composable get() = House\n"), icon)
+        assertTrue(icon.contains("LucideIcons.All.Dwelling: ImageVector"), "Unflagged aliases count too")
+        assertTrue("LucideIcons.All.Hut" !in icon, "A current icon wins over an alias")
+        assertTrue(File(tempOutputDir, "categories/Home.kt").readText().contains("val Home: ImageVector"))
+    }
+
+    @Test
+    fun testOldNameWarnsThenFailsThenIsRemoved() {
+        val source = File(tempOutputDir, "renamed").apply { mkdirs() }
+        File(source, "house.svg").writeText("""<svg><path d="M 1 1 L 2 2" /></svg>""")
+        val metadata = File(source, "house.json")
+        val aliasFile = File(tempOutputDir, "aliases.json")
+
+        fun generateOn(date: String): String {
+            LucideGenerator(source, tempOutputDir, templateDir, "1.0.0", aliasFile, LocalDate.parse(date))
+                .generate()
+            return File(tempOutputDir, "all/House.kt").readText()
+        }
+
+        metadata.writeText("""{"aliases": [{"name": "home"}]}""")
+        val first = generateOn("2026-01-01")
+        assertTrue(first.contains("DeprecationLevel.WARNING"), first)
+        assertTrue(first.contains("Compile error from 2026-07-01, removed from 2026-10-01."), first)
+
+        // Lucide dropping the alias does not shorten the schedule.
+        metadata.writeText("{}")
+        val later = generateOn("2026-07-01")
+        assertTrue(later.contains("DeprecationLevel.ERROR"), later)
+        assertTrue(later.contains("LucideIcons.All.Home:"), later)
+
+        metadata.writeText("""{"aliases": [{"name": "home"}]}""")
+        val expired = generateOn("2026-10-01")
+        assertTrue("LucideIcons.All.Home" !in expired, expired)
+    }
+
+    private fun svg(body: String) =
+        File(tempOutputDir, "shape.svg").apply { writeText("<svg>$body</svg>") }
 
     @Test
     fun testFullGenerationFlow() {

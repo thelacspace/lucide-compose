@@ -3,70 +3,136 @@ package io.github.thelacspace.lucide.generator
 import com.github.jknack.handlebars.Handlebars
 import com.github.jknack.handlebars.io.FileTemplateLoader
 import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
 import org.w3c.dom.Element
 import java.io.File
+import java.time.LocalDate
 import javax.xml.parsers.DocumentBuilderFactory
 
 data class IconMetadata(
     val tags: List<String> = emptyList(),
-    val categories: List<String> = emptyList()
+    val categories: List<String> = emptyList(),
+    val aliases: List<String> = emptyList()
 )
 
 class LucideGenerator(
     private val sourceDir: File,
     private val outputDir: File,
     private val templateDir: File,
-    private val version: String
+    private val version: String,
+    private val aliasFile: File = File(outputDir, "aliases.json"),
+    private val today: LocalDate = LocalDate.now()
 ) {
     private val handlebars = Handlebars(FileTemplateLoader(templateDir, ".hbs"))
 
+    private companion object {
+        val MARKER = Regex("^\\$[a-zA-Z]+:")
+    }
+
     fun generate() {
-        if (!sourceDir.exists()) {
-            println("Source directory ${sourceDir.absolutePath} does not exist.")
-            return
-        }
+        val svgFiles = sourceDir.listFiles { file -> file.extension == "svg" } ?: emptyArray()
+        // Check the input before deleting anything, so a wrong path cannot wipe the library.
+        require(svgFiles.isNotEmpty()) { "No SVG files found in ${sourceDir.absolutePath}" }
 
         prepareOutputDirectories()
 
-        val svgFiles = sourceDir.listFiles { file -> file.extension == "svg" } ?: emptyArray()
         val jsonFiles = sourceDir.listFiles { file -> file.extension == "json" }
             ?.associateBy { it.nameWithoutExtension } ?: emptyMap()
 
         println("Found ${svgFiles.size} icons.")
 
+        val rawMetadata = jsonFiles.mapValues { parseIconMetadata(it.value.readText()) }
+        // Lucide keeps tag groups in a folder next to the icons folder.
+        val groups = File(sourceDir.absoluteFile.parentFile, "groups")
+            .listFiles { file -> file.extension == "json" }
+            ?.associate { it.nameWithoutExtension to parseIconMetadata(it.readText()).tags }
+            ?: emptyMap()
+
         val categoryMap = mutableMapOf<String, MutableList<String>>()
         val allIconsMetadata = mutableListOf<Map<String, Any>>()
+        val usedFileNames = mutableSetOf<String>()
+        val categoryAliases = mutableMapOf<String, MutableList<Map<String, String>>>()
+        val iconNames = svgFiles.map { it.nameWithoutExtension.toPascalCase() }.toSet()
+        val upstreamRenames = mutableMapOf<String, String>()
+        rawMetadata.toSortedMap().forEach { (name, metadata) ->
+            val newName = name.toPascalCase()
+            if (newName in iconNames) {
+                metadata.aliases.forEach { upstreamRenames.putIfAbsent(it.toPascalCase(), newName) }
+            }
+        }
+        val oldNames = AliasSchedule(aliasFile, today).update(upstreamRenames, iconNames)
+            .groupBy { it.newName }
 
         svgFiles.sortedBy { it.name }.forEach { svgFile ->
             val originalName = svgFile.nameWithoutExtension
             val iconName = originalName.toPascalCase()
 
-            val metadata = jsonFiles[originalName]?.let { jsonFile ->
-                parseIconMetadata(jsonFile.readText())
-            } ?: IconMetadata()
+            val metadata = if (originalName in rawMetadata) {
+                IconMetadata(
+                    tags = expand(originalName, rawMetadata, groups) { it.tags },
+                    categories = expand(originalName, rawMetadata, groups) { it.categories }
+                )
+            } else {
+                IconMetadata()
+            }
 
             metadata.categories.forEach { category ->
                 categoryMap.getOrPut(category) { mutableListOf() }.add(iconName)
             }
 
+            val aliases = oldNames[iconName].orEmpty().map { it.toTemplateData() }
+            metadata.categories.forEach { category ->
+                categoryAliases.getOrPut(category) { mutableListOf() }.addAll(aliases)
+            }
+
             allIconsMetadata.add(
                 mapOf(
                 "name" to iconName,
-                "tags" to metadata.tags.joinToString(", ") { "\"$it\"" },
-                "categories" to metadata.categories.joinToString(", ") { "\"$it\"" }
+                "tags" to metadata.tags.joinToString(", ") { it.toKotlinLiteral() },
+                "categories" to metadata.categories.joinToString(", ") { it.toKotlinLiteral() }
             ))
 
-            generateIconFile(svgFile, iconName)
+            // Names such as LetterS and Letters differ only by case, which would overwrite one
+            // file (and its JVM class) on macOS and Windows.
+            var fileName = iconName
+            while (!usedFileNames.add(fileName.lowercase())) fileName += "Icon"
+
+            generateIconFile(svgFile, iconName, fileName, aliases)
         }
 
-        generateCategories(categoryMap)
+        generateCategories(categoryMap, categoryAliases)
         generateMainObject(categoryMap.keys.sorted())
         generateMetadata(allIconsMetadata)
 
         println("Generation complete.")
+    }
+
+    /** Expands `$extends:<icon>` and `$group:<name>` markers used by Lucide metadata. */
+    private fun expand(
+        iconName: String,
+        metadata: Map<String, IconMetadata>,
+        groups: Map<String, List<String>>,
+        seen: Set<String> = emptySet(),
+        field: (IconMetadata) -> List<String>
+    ): List<String> {
+        require(iconName !in seen) { "Circular \$extends at $iconName" }
+        val own = requireNotNull(metadata[iconName]) { "\$extends points to unknown icon $iconName" }
+
+        return field(own).flatMap { entry ->
+            when {
+                entry.startsWith("\$extends:") ->
+                    expand(entry.substringAfter(':'), metadata, groups, seen + iconName, field)
+
+                entry.startsWith("\$group:") ->
+                    requireNotNull(groups[entry.substringAfter(':')]) { "Unknown group $entry in $iconName" }
+
+                MARKER.containsMatchIn(entry) -> error("Unsupported marker $entry in $iconName")
+                else -> listOf(entry)
+            }
+        }.distinct()
     }
 
     private fun prepareOutputDirectories() {
@@ -88,13 +154,34 @@ class LucideGenerator(
             val tags = element["tags"]?.jsonArray?.map { it.jsonPrimitive.content } ?: emptyList()
             val categories =
                 element["categories"]?.jsonArray?.map { it.jsonPrimitive.content } ?: emptyList()
-            IconMetadata(tags, categories)
+            // Aliases are former names. Recent renames are not flagged as deprecated yet, so take all.
+            val aliases = element["aliases"]?.jsonArray.orEmpty().mapNotNull { alias ->
+                val name = if (alias is JsonObject) alias["name"] else alias
+                name?.jsonPrimitive?.content
+            }
+            IconMetadata(tags, categories, aliases)
         } catch (_: Exception) {
             IconMetadata()
         }
     }
 
-    private fun generateIconFile(svgFile: File, iconName: String) {
+    private fun OldName.toTemplateData() = mapOf(
+        "oldName" to oldName,
+        "newName" to newName,
+        "level" to level,
+        "message" to if (level == "WARNING") {
+            "Renamed to $newName. Compile error from $errorFrom, removed from $removeFrom."
+        } else {
+            "Renamed to $newName. Removed from $removeFrom."
+        }
+    )
+
+    private fun generateIconFile(
+        svgFile: File,
+        iconName: String,
+        fileName: String,
+        aliases: List<Map<String, String>>
+    ) {
         val pathsData = parseSvg(svgFile)
         val pathsCode = pathsData.joinToString("\n            ") { path ->
             val indentedPath =
@@ -108,11 +195,12 @@ class LucideGenerator(
         val content = template.apply(
             mapOf(
                 "name" to iconName,
-                "paths" to pathsCode
+                "paths" to pathsCode,
+                "aliases" to aliases
             )
         )
 
-        File(outputDir, "all/$iconName.kt").writeText(content.trim() + "\n")
+        File(outputDir, "all/$fileName.kt").writeText(content.trim() + "\n")
     }
 
     fun parseSvg(file: File): List<String> {
@@ -142,15 +230,24 @@ class LucideGenerator(
                             node.getAttribute("y").let { if (it.isEmpty()) 0f else it.toFloat() }
                         val w = node.getAttribute("width").toFloat()
                         val h = node.getAttribute("height").toFloat()
-                        val rx =
-                            node.getAttribute("rx").let { if (it.isEmpty()) 0f else it.toFloat() }
-                        val ry =
-                            node.getAttribute("ry").let { if (it.isEmpty()) 0f else it.toFloat() }
+                        // Per the SVG spec, a missing radius takes the value of the other one.
+                        val rxAttr = node.getAttribute("rx").toFloatOrNull()
+                        val ryAttr = node.getAttribute("ry").toFloatOrNull()
+                        val rx = rxAttr ?: ryAttr ?: 0f
+                        val ry = ryAttr ?: rxAttr ?: 0f
                         if (rx > 0 || ry > 0) {
                             paths.add("M ${x + rx},$y h ${w - rx * 2} a $rx,$ry 0 0,1 $rx,$ry v ${h - ry * 2} a $rx,$ry 0 0,1 -$rx,$ry h -${w - rx * 2} a $rx,$ry 0 0,1 -$rx,-$ry v -${h - ry * 2} a $rx,$ry 0 0,1 $rx,-$ry Z")
                         } else {
                             paths.add("M $x,$y h $w v $h h -$w Z")
                         }
+                    }
+
+                    "ellipse" -> {
+                        val cx = node.getAttribute("cx").toFloat()
+                        val cy = node.getAttribute("cy").toFloat()
+                        val rx = node.getAttribute("rx").toFloat()
+                        val ry = node.getAttribute("ry").toFloat()
+                        paths.add("M ${cx - rx},$cy a $rx,$ry 0 1,0 ${rx * 2},0 a $rx,$ry 0 1,0 -${rx * 2},0")
                     }
 
                     "line" -> {
@@ -175,6 +272,9 @@ class LucideGenerator(
                             }
                         }
                     }
+
+                    // Fail loudly instead of publishing an icon with a missing shape.
+                    else -> error("Unsupported SVG element <${node.tagName}> in ${file.name}")
                 }
             }
         }
@@ -285,8 +385,7 @@ class LucideGenerator(
                     }
                 }
             } catch (e: Exception) {
-                println("Error parsing tokens for command $currentCommand: ${e.message}")
-                break
+                throw IllegalArgumentException("Cannot parse command $currentCommand in path: $d", e)
             }
 
             if (i < tokens.size && !tokens[i][0].isLetter() && currentCommand.lowercase() != "z") {
@@ -299,14 +398,18 @@ class LucideGenerator(
         return sb.toString().trim()
     }
 
-    private fun generateCategories(categoryMap: Map<String, List<String>>) {
+    private fun generateCategories(
+        categoryMap: Map<String, List<String>>,
+        categoryAliases: Map<String, List<Map<String, String>>>
+    ) {
         val template = handlebars.compile("category")
         categoryMap.forEach { (category, icons) ->
             val className = category.toPascalCase()
             val content = template.apply(
                 mapOf(
                     "className" to className,
-                    "icons" to icons.sorted()
+                    "icons" to icons.sorted(),
+                    "aliases" to categoryAliases[category].orEmpty().sortedBy { it["oldName"] }
                 )
             )
             File(outputDir, "categories/$className.kt").writeText(content.trim() + "\n")
@@ -349,6 +452,9 @@ class LucideGenerator(
         )
         File(outputDir, "LucideMetadata.kt").writeText(content.trim() + "\n")
     }
+
+    private fun String.toKotlinLiteral(): String =
+        "\"" + replace("\\", "\\\\").replace("\"", "\\\"").replace("$", "\\$") + "\""
 
     fun String.toPascalCase(): String {
         return this.split("-", "_", " ")

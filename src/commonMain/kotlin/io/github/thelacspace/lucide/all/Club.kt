@@ -17,7 +17,7 @@ private val _ActivityDefinition = LucideIconDefinition("Club") { strokeWidth ->
             }
             lucidePath(strokeWidth) {
                 moveTo(12f, 17.66f)
-                lineTo(12f, 22f)
+                verticalLineTo(22f)
             }
 }
 

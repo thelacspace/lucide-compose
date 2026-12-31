@@ -18,15 +18,15 @@ private val _ActivityDefinition = LucideIconDefinition("MessageCircleReply") { s
                 arcToRelative(10f, 10f, 0f, true, false, -4.777f, -4.719f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(10f, 15f)
-                lineToRelative(-3f, -3f)
-                lineToRelative(3f, -3f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(7f, 12f)
-                horizontalLineToRelative(8f)
+                moveTo(8f, 12f)
+                horizontalLineToRelative(6f)
                 arcToRelative(2f, 2f, 0f, false, true, 2f, 2f)
                 verticalLineToRelative(1f)
+            }
+            lucidePath(strokeWidth) {
+                moveToRelative(11f, 15f)
+                lineToRelative(-3f, -3f)
+                lineToRelative(3f, -3f)
             }
 }
 

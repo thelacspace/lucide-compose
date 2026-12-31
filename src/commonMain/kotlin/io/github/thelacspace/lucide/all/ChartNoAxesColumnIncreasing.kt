@@ -27,3 +27,12 @@ public val LucideIcons.All.ChartNoAxesColumnIncreasingDefinition: LucideIconDefi
 
 public val LucideIcons.All.ChartNoAxesColumnIncreasing: ImageVector
     @Composable get() = ChartNoAxesColumnIncreasingDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ChartNoAxesColumnIncreasing. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartNoAxesColumnIncreasingDefinition", "io.github.thelacspace.lucide.all.ChartNoAxesColumnIncreasingDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.BarChartDefinition: LucideIconDefinition
+    get() = ChartNoAxesColumnIncreasingDefinition
+
+@Deprecated("Renamed to ChartNoAxesColumnIncreasing. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartNoAxesColumnIncreasing", "io.github.thelacspace.lucide.all.ChartNoAxesColumnIncreasing"), DeprecationLevel.WARNING)
+public val LucideIcons.All.BarChart: ImageVector
+    @Composable get() = ChartNoAxesColumnIncreasing

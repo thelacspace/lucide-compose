@@ -61,3 +61,12 @@ public val LucideIcons.All.UserRoundCogDefinition: LucideIconDefinition
 
 public val LucideIcons.All.UserRoundCog: ImageVector
     @Composable get() = UserRoundCogDefinition.asImageVector()
+
+
+@Deprecated("Renamed to UserRoundCog. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundCogDefinition", "io.github.thelacspace.lucide.all.UserRoundCogDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.UserCog2Definition: LucideIconDefinition
+    get() = UserRoundCogDefinition
+
+@Deprecated("Renamed to UserRoundCog. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UserRoundCog", "io.github.thelacspace.lucide.all.UserRoundCog"), DeprecationLevel.WARNING)
+public val LucideIcons.All.UserCog2: ImageVector
+    @Composable get() = UserRoundCog

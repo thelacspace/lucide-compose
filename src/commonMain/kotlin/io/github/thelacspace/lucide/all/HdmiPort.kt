@@ -15,17 +15,21 @@ private val _ActivityDefinition = LucideIconDefinition("HdmiPort") { strokeWidth
                 arcToRelative(1f, 1f, 0f, false, false, -1f, 1f)
                 verticalLineToRelative(4f)
                 arcToRelative(1f, 1f, 0f, false, false, 1f, 1f)
-                horizontalLineToRelative(1f)
-                lineToRelative(2f, 2f)
-                horizontalLineToRelative(12f)
-                lineToRelative(2f, -2f)
-                horizontalLineToRelative(1f)
+                horizontalLineToRelative(.5f)
+                arcToRelative(2f, 2f, 0f, false, true, 1.6f, .8f)
+                lineToRelative(.3f, .4f)
+                arcTo(2f, 2f, 0f, false, false, 7f, 16f)
+                horizontalLineToRelative(10f)
+                arcToRelative(2f, 2f, 0f, false, false, 1.6f, -.8f)
+                lineToRelative(.3f, -.4f)
+                arcToRelative(2f, 2f, 0f, false, true, 1.6f, -.8f)
+                horizontalLineToRelative(.5f)
                 arcToRelative(1f, 1f, 0f, false, false, 1f, -1f)
                 close()
             }
             lucidePath(strokeWidth) {
-                moveTo(7.5f, 12f)
-                horizontalLineToRelative(9f)
+                moveTo(8f, 12f)
+                horizontalLineToRelative(8f)
             }
 }
 

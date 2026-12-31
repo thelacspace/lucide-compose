@@ -9,11 +9,11 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("WavesArrowUp") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(12f, 2f)
-                verticalLineToRelative(8f)
+                moveTo(12f, 3f)
+                verticalLineToRelative(6f)
             }
             lucidePath(strokeWidth) {
-                moveTo(2f, 15f)
+                moveTo(2f, 14f)
                 curveToRelative(.6f, .5f, 1.2f, 1f, 2.5f, 1f)
                 curveToRelative(2.5f, 0f, 2.5f, -2f, 5f, -2f)
                 curveToRelative(2.6f, 0f, 2.4f, 2f, 5f, 2f)
@@ -21,7 +21,7 @@ private val _ActivityDefinition = LucideIconDefinition("WavesArrowUp") { strokeW
                 curveToRelative(1.3f, 0f, 1.9f, .5f, 2.5f, 1f)
             }
             lucidePath(strokeWidth) {
-                moveTo(2f, 21f)
+                moveTo(2f, 20f)
                 curveToRelative(.6f, .5f, 1.2f, 1f, 2.5f, 1f)
                 curveToRelative(2.5f, 0f, 2.5f, -2f, 5f, -2f)
                 curveToRelative(2.6f, 0f, 2.4f, 2f, 5f, 2f)
@@ -29,9 +29,9 @@ private val _ActivityDefinition = LucideIconDefinition("WavesArrowUp") { strokeW
                 curveToRelative(1.3f, 0f, 1.9f, .5f, 2.5f, 1f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(8f, 6f)
-                lineToRelative(4f, -4f)
-                lineToRelative(4f, 4f)
+                moveToRelative(9f, 6f)
+                lineToRelative(3f, -3f)
+                lineToRelative(3f, 3f)
             }
 }
 

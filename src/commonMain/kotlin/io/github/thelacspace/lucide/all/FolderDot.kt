@@ -22,7 +22,6 @@ private val _ActivityDefinition = LucideIconDefinition("FolderDot") { strokeWidt
                 arcToRelative(2f, 2f, 0f, false, false, -2f, 2f)
                 verticalLineToRelative(13f)
                 curveToRelative(0f, 1.1f, .9f, 2f, 2f, 2f)
-                close()
             }
             lucidePath(strokeWidth) {
                 moveTo(11.0f, 13.0f)

@@ -15,13 +15,13 @@ private val _ActivityDefinition = LucideIconDefinition("ChartCandlestick") { str
             lucidePath(strokeWidth) {
                 moveTo(8.0f, 9.0f)
                 horizontalLineToRelative(2.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, 1.0f, 0.0f)
-                verticalLineToRelative(6.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, -1.0f, 0.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, 1.0f, 1.0f)
+                verticalLineToRelative(4.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, -1.0f, 1.0f)
                 horizontalLineToRelative(-2.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, -1.0f, -0.0f)
-                verticalLineToRelative(-6.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, 1.0f, -0.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, -1.0f, -1.0f)
+                verticalLineToRelative(-4.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, 1.0f, -1.0f)
                 close()
             }
             lucidePath(strokeWidth) {
@@ -35,13 +35,13 @@ private val _ActivityDefinition = LucideIconDefinition("ChartCandlestick") { str
             lucidePath(strokeWidth) {
                 moveTo(16.0f, 5.0f)
                 horizontalLineToRelative(2.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, 1.0f, 0.0f)
-                verticalLineToRelative(8.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, -1.0f, 0.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, 1.0f, 1.0f)
+                verticalLineToRelative(6.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, -1.0f, 1.0f)
                 horizontalLineToRelative(-2.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, -1.0f, -0.0f)
-                verticalLineToRelative(-8.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, 1.0f, -0.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, -1.0f, -1.0f)
+                verticalLineToRelative(-6.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, 1.0f, -1.0f)
                 close()
             }
             lucidePath(strokeWidth) {
@@ -61,3 +61,12 @@ public val LucideIcons.All.ChartCandlestickDefinition: LucideIconDefinition
 
 public val LucideIcons.All.ChartCandlestick: ImageVector
     @Composable get() = ChartCandlestickDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ChartCandlestick. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartCandlestickDefinition", "io.github.thelacspace.lucide.all.ChartCandlestickDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.CandlestickChartDefinition: LucideIconDefinition
+    get() = ChartCandlestickDefinition
+
+@Deprecated("Renamed to ChartCandlestick. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartCandlestick", "io.github.thelacspace.lucide.all.ChartCandlestick"), DeprecationLevel.WARNING)
+public val LucideIcons.All.CandlestickChart: ImageVector
+    @Composable get() = ChartCandlestick

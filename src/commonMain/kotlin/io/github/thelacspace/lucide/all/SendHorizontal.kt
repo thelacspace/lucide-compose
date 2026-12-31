@@ -9,19 +9,19 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("SendHorizontal") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(3.714f, 3.048f)
-                arcToRelative(.498f, .498f, 0f, false, false, -.683f, .627f)
-                lineToRelative(2.843f, 7.627f)
-                arcToRelative(2f, 2f, 0f, false, true, 0f, 1.396f)
-                lineToRelative(-2.842f, 7.627f)
-                arcToRelative(.498f, .498f, 0f, false, false, .682f, .627f)
-                lineToRelative(18f, -8.5f)
-                arcToRelative(.5f, .5f, 0f, false, false, 0f, -.904f)
-                close()
+                moveTo(22f, 12f)
+                horizontalLineTo(6f)
             }
             lucidePath(strokeWidth) {
-                moveTo(6f, 12f)
-                horizontalLineToRelative(16f)
+                moveTo(3.1f, 5.43f)
+                arcToRelative(1f, 1f, 0f, false, true, 1.28f, -1.35f)
+                lineToRelative(17f, 7f)
+                arcToRelative(1f, 1f, 0f, false, true, 0f, 1.84f)
+                lineToRelative(-17f, 7f)
+                arcToRelative(1f, 1f, 0f, false, true, -1.28f, -1.35f)
+                lineToRelative(2.5f, -5.28f)
+                arcToRelative(3f, 3f, 0f, false, false, 0f, -2.58f)
+                close()
             }
 }
 
@@ -30,3 +30,12 @@ public val LucideIcons.All.SendHorizontalDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SendHorizontal: ImageVector
     @Composable get() = SendHorizontalDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SendHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SendHorizontalDefinition", "io.github.thelacspace.lucide.all.SendHorizontalDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.SendHorizonalDefinition: LucideIconDefinition
+    get() = SendHorizontalDefinition
+
+@Deprecated("Renamed to SendHorizontal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SendHorizontal", "io.github.thelacspace.lucide.all.SendHorizontal"), DeprecationLevel.WARNING)
+public val LucideIcons.All.SendHorizonal: ImageVector
+    @Composable get() = SendHorizontal

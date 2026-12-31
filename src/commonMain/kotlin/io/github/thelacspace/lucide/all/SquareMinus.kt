@@ -11,13 +11,13 @@ private val _ActivityDefinition = LucideIconDefinition("SquareMinus") { strokeWi
     lucidePath(strokeWidth) {
                 moveTo(5.0f, 3.0f)
                 horizontalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
             lucidePath(strokeWidth) {
@@ -31,3 +31,12 @@ public val LucideIcons.All.SquareMinusDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareMinus: ImageVector
     @Composable get() = SquareMinusDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareMinusDefinition", "io.github.thelacspace.lucide.all.SquareMinusDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.MinusSquareDefinition: LucideIconDefinition
+    get() = SquareMinusDefinition
+
+@Deprecated("Renamed to SquareMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareMinus", "io.github.thelacspace.lucide.all.SquareMinus"), DeprecationLevel.WARNING)
+public val LucideIcons.All.MinusSquare: ImageVector
+    @Composable get() = SquareMinus

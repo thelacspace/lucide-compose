@@ -34,6 +34,9 @@ object LucideIconsDevices {
     val BatteryChargingDefinition get() = LucideIcons.All.BatteryChargingDefinition
     val BatteryCharging: ImageVector @Composable get() = LucideIcons.All.BatteryCharging
     
+    val BatteryExclamationPointDefinition get() = LucideIcons.All.BatteryExclamationPointDefinition
+    val BatteryExclamationPoint: ImageVector @Composable get() = LucideIcons.All.BatteryExclamationPoint
+    
     val BatteryFullDefinition get() = LucideIcons.All.BatteryFullDefinition
     val BatteryFull: ImageVector @Composable get() = LucideIcons.All.BatteryFull
     
@@ -45,9 +48,6 @@ object LucideIconsDevices {
     
     val BatteryPlusDefinition get() = LucideIcons.All.BatteryPlusDefinition
     val BatteryPlus: ImageVector @Composable get() = LucideIcons.All.BatteryPlus
-    
-    val BatteryWarningDefinition get() = LucideIcons.All.BatteryWarningDefinition
-    val BatteryWarning: ImageVector @Composable get() = LucideIcons.All.BatteryWarning
     
     val BellElectricDefinition get() = LucideIcons.All.BellElectricDefinition
     val BellElectric: ImageVector @Composable get() = LucideIcons.All.BellElectric
@@ -73,11 +73,20 @@ object LucideIconsDevices {
     val CalculatorDefinition get() = LucideIcons.All.CalculatorDefinition
     val Calculator: ImageVector @Composable get() = LucideIcons.All.Calculator
     
+    val CamcorderDefinition get() = LucideIcons.All.CamcorderDefinition
+    val Camcorder: ImageVector @Composable get() = LucideIcons.All.Camcorder
+    
+    val CamcorderOffDefinition get() = LucideIcons.All.CamcorderOffDefinition
+    val CamcorderOff: ImageVector @Composable get() = LucideIcons.All.CamcorderOff
+    
     val CameraDefinition get() = LucideIcons.All.CameraDefinition
     val Camera: ImageVector @Composable get() = LucideIcons.All.Camera
     
     val CameraOffDefinition get() = LucideIcons.All.CameraOffDefinition
     val CameraOff: ImageVector @Composable get() = LucideIcons.All.CameraOff
+    
+    val CarBatteryDefinition get() = LucideIcons.All.CarBatteryDefinition
+    val CarBattery: ImageVector @Composable get() = LucideIcons.All.CarBattery
     
     val CardSimDefinition get() = LucideIcons.All.CardSimDefinition
     val CardSim: ImageVector @Composable get() = LucideIcons.All.CardSim
@@ -97,29 +106,50 @@ object LucideIconsDevices {
     val ChevronsLeftRightEllipsisDefinition get() = LucideIcons.All.ChevronsLeftRightEllipsisDefinition
     val ChevronsLeftRightEllipsis: ImageVector @Composable get() = LucideIcons.All.ChevronsLeftRightEllipsis
     
+    val CirclePowerDefinition get() = LucideIcons.All.CirclePowerDefinition
+    val CirclePower: ImageVector @Composable get() = LucideIcons.All.CirclePower
+    
+    val CircuitBoardDefinition get() = LucideIcons.All.CircuitBoardDefinition
+    val CircuitBoard: ImageVector @Composable get() = LucideIcons.All.CircuitBoard
+    
     val ComputerDefinition get() = LucideIcons.All.ComputerDefinition
     val Computer: ImageVector @Composable get() = LucideIcons.All.Computer
     
     val CpuDefinition get() = LucideIcons.All.CpuDefinition
     val Cpu: ImageVector @Composable get() = LucideIcons.All.Cpu
     
+    val CpuAiDefinition get() = LucideIcons.All.CpuAiDefinition
+    val CpuAi: ImageVector @Composable get() = LucideIcons.All.CpuAi
+    
     val DatabaseDefinition get() = LucideIcons.All.DatabaseDefinition
     val Database: ImageVector @Composable get() = LucideIcons.All.Database
+    
+    val DatabaseArrowDownDefinition get() = LucideIcons.All.DatabaseArrowDownDefinition
+    val DatabaseArrowDown: ImageVector @Composable get() = LucideIcons.All.DatabaseArrowDown
+    
+    val DatabaseArrowUpDefinition get() = LucideIcons.All.DatabaseArrowUpDefinition
+    val DatabaseArrowUp: ImageVector @Composable get() = LucideIcons.All.DatabaseArrowUp
     
     val DatabaseBackupDefinition get() = LucideIcons.All.DatabaseBackupDefinition
     val DatabaseBackup: ImageVector @Composable get() = LucideIcons.All.DatabaseBackup
     
+    val DatabaseCheckDefinition get() = LucideIcons.All.DatabaseCheckDefinition
+    val DatabaseCheck: ImageVector @Composable get() = LucideIcons.All.DatabaseCheck
+    
+    val DatabaseMinusDefinition get() = LucideIcons.All.DatabaseMinusDefinition
+    val DatabaseMinus: ImageVector @Composable get() = LucideIcons.All.DatabaseMinus
+    
+    val DatabasePlusDefinition get() = LucideIcons.All.DatabasePlusDefinition
+    val DatabasePlus: ImageVector @Composable get() = LucideIcons.All.DatabasePlus
+    
     val DatabaseSearchDefinition get() = LucideIcons.All.DatabaseSearchDefinition
     val DatabaseSearch: ImageVector @Composable get() = LucideIcons.All.DatabaseSearch
     
+    val DatabaseXDefinition get() = LucideIcons.All.DatabaseXDefinition
+    val DatabaseX: ImageVector @Composable get() = LucideIcons.All.DatabaseX
+    
     val DatabaseZapDefinition get() = LucideIcons.All.DatabaseZapDefinition
     val DatabaseZap: ImageVector @Composable get() = LucideIcons.All.DatabaseZap
-    
-    val DiamondMinusDefinition get() = LucideIcons.All.DiamondMinusDefinition
-    val DiamondMinus: ImageVector @Composable get() = LucideIcons.All.DiamondMinus
-    
-    val DiamondPlusDefinition get() = LucideIcons.All.DiamondPlusDefinition
-    val DiamondPlus: ImageVector @Composable get() = LucideIcons.All.DiamondPlus
     
     val DiscDefinition get() = LucideIcons.All.DiscDefinition
     val Disc: ImageVector @Composable get() = LucideIcons.All.Disc
@@ -133,23 +163,26 @@ object LucideIconsDevices {
     val DiscAlbumDefinition get() = LucideIcons.All.DiscAlbumDefinition
     val DiscAlbum: ImageVector @Composable get() = LucideIcons.All.DiscAlbum
     
+    val DisplayPortDefinition get() = LucideIcons.All.DisplayPortDefinition
+    val DisplayPort: ImageVector @Composable get() = LucideIcons.All.DisplayPort
+    
     val DrillDefinition get() = LucideIcons.All.DrillDefinition
     val Drill: ImageVector @Composable get() = LucideIcons.All.Drill
     
     val DroneDefinition get() = LucideIcons.All.DroneDefinition
     val Drone: ImageVector @Composable get() = LucideIcons.All.Drone
     
-    val DrumDefinition get() = LucideIcons.All.DrumDefinition
-    val Drum: ImageVector @Composable get() = LucideIcons.All.Drum
+    val EarbudsDefinition get() = LucideIcons.All.EarbudsDefinition
+    val Earbuds: ImageVector @Composable get() = LucideIcons.All.Earbuds
     
-    val EarthLockDefinition get() = LucideIcons.All.EarthLockDefinition
-    val EarthLock: ImageVector @Composable get() = LucideIcons.All.EarthLock
+    val EarbudsOffDefinition get() = LucideIcons.All.EarbudsOffDefinition
+    val EarbudsOff: ImageVector @Composable get() = LucideIcons.All.EarbudsOff
+    
+    val EjectDefinition get() = LucideIcons.All.EjectDefinition
+    val Eject: ImageVector @Composable get() = LucideIcons.All.Eject
     
     val EthernetPortDefinition get() = LucideIcons.All.EthernetPortDefinition
     val EthernetPort: ImageVector @Composable get() = LucideIcons.All.EthernetPort
-    
-    val FingerprintPatternDefinition get() = LucideIcons.All.FingerprintPatternDefinition
-    val FingerprintPattern: ImageVector @Composable get() = LucideIcons.All.FingerprintPattern
     
     val FlashlightDefinition get() = LucideIcons.All.FlashlightDefinition
     val Flashlight: ImageVector @Composable get() = LucideIcons.All.Flashlight
@@ -165,15 +198,6 @@ object LucideIconsDevices {
     
     val GamepadDirectionalDefinition get() = LucideIcons.All.GamepadDirectionalDefinition
     val GamepadDirectional: ImageVector @Composable get() = LucideIcons.All.GamepadDirectional
-    
-    val GlobeLockDefinition get() = LucideIcons.All.GlobeLockDefinition
-    val GlobeLock: ImageVector @Composable get() = LucideIcons.All.GlobeLock
-    
-    val GlobeOffDefinition get() = LucideIcons.All.GlobeOffDefinition
-    val GlobeOff: ImageVector @Composable get() = LucideIcons.All.GlobeOff
-    
-    val GlobeXDefinition get() = LucideIcons.All.GlobeXDefinition
-    val GlobeX: ImageVector @Composable get() = LucideIcons.All.GlobeX
     
     val GpuDefinition get() = LucideIcons.All.GpuDefinition
     val Gpu: ImageVector @Composable get() = LucideIcons.All.Gpu
@@ -226,14 +250,26 @@ object LucideIconsDevices {
     val LaptopMinimalCheckDefinition get() = LucideIcons.All.LaptopMinimalCheckDefinition
     val LaptopMinimalCheck: ImageVector @Composable get() = LucideIcons.All.LaptopMinimalCheck
     
+    val LaptopMinimalOffDefinition get() = LucideIcons.All.LaptopMinimalOffDefinition
+    val LaptopMinimalOff: ImageVector @Composable get() = LucideIcons.All.LaptopMinimalOff
+    
+    val LaptopMinimalXDefinition get() = LucideIcons.All.LaptopMinimalXDefinition
+    val LaptopMinimalX: ImageVector @Composable get() = LucideIcons.All.LaptopMinimalX
+    
     val MemoryStickDefinition get() = LucideIcons.All.MemoryStickDefinition
     val MemoryStick: ImageVector @Composable get() = LucideIcons.All.MemoryStick
     
     val MicDefinition get() = LucideIcons.All.MicDefinition
     val Mic: ImageVector @Composable get() = LucideIcons.All.Mic
     
+    val MicAudioLinesDefinition get() = LucideIcons.All.MicAudioLinesDefinition
+    val MicAudioLines: ImageVector @Composable get() = LucideIcons.All.MicAudioLines
+    
     val MicOffDefinition get() = LucideIcons.All.MicOffDefinition
     val MicOff: ImageVector @Composable get() = LucideIcons.All.MicOff
+    
+    val MicSignalDefinition get() = LucideIcons.All.MicSignalDefinition
+    val MicSignal: ImageVector @Composable get() = LucideIcons.All.MicSignal
     
     val MicVocalDefinition get() = LucideIcons.All.MicVocalDefinition
     val MicVocal: ImageVector @Composable get() = LucideIcons.All.MicVocal
@@ -241,8 +277,14 @@ object LucideIconsDevices {
     val MicrochipDefinition get() = LucideIcons.All.MicrochipDefinition
     val Microchip: ImageVector @Composable get() = LucideIcons.All.Microchip
     
+    val MidiPortDefinition get() = LucideIcons.All.MidiPortDefinition
+    val MidiPort: ImageVector @Composable get() = LucideIcons.All.MidiPort
+    
     val MonitorDefinition get() = LucideIcons.All.MonitorDefinition
     val Monitor: ImageVector @Composable get() = LucideIcons.All.Monitor
+    
+    val MonitorActivityDefinition get() = LucideIcons.All.MonitorActivityDefinition
+    val MonitorActivity: ImageVector @Composable get() = LucideIcons.All.MonitorActivity
     
     val MonitorCheckDefinition get() = LucideIcons.All.MonitorCheckDefinition
     val MonitorCheck: ImageVector @Composable get() = LucideIcons.All.MonitorCheck
@@ -264,6 +306,9 @@ object LucideIconsDevices {
     
     val MonitorPauseDefinition get() = LucideIcons.All.MonitorPauseDefinition
     val MonitorPause: ImageVector @Composable get() = LucideIcons.All.MonitorPause
+    
+    val MonitorPcDefinition get() = LucideIcons.All.MonitorPcDefinition
+    val MonitorPc: ImageVector @Composable get() = LucideIcons.All.MonitorPc
     
     val MonitorPlayDefinition get() = LucideIcons.All.MonitorPlayDefinition
     val MonitorPlay: ImageVector @Composable get() = LucideIcons.All.MonitorPlay
@@ -313,6 +358,9 @@ object LucideIconsDevices {
     val PhoneIncomingDefinition get() = LucideIcons.All.PhoneIncomingDefinition
     val PhoneIncoming: ImageVector @Composable get() = LucideIcons.All.PhoneIncoming
     
+    val PhoneLogDefinition get() = LucideIcons.All.PhoneLogDefinition
+    val PhoneLog: ImageVector @Composable get() = LucideIcons.All.PhoneLog
+    
     val PhoneMissedDefinition get() = LucideIcons.All.PhoneMissedDefinition
     val PhoneMissed: ImageVector @Composable get() = LucideIcons.All.PhoneMissed
     
@@ -334,11 +382,17 @@ object LucideIconsDevices {
     val PlugZapDefinition get() = LucideIcons.All.PlugZapDefinition
     val PlugZap: ImageVector @Composable get() = LucideIcons.All.PlugZap
     
-    val PresentationDefinition get() = LucideIcons.All.PresentationDefinition
-    val Presentation: ImageVector @Composable get() = LucideIcons.All.Presentation
+    val PowerDefinition get() = LucideIcons.All.PowerDefinition
+    val Power: ImageVector @Composable get() = LucideIcons.All.Power
+    
+    val PowerOffDefinition get() = LucideIcons.All.PowerOffDefinition
+    val PowerOff: ImageVector @Composable get() = LucideIcons.All.PowerOff
     
     val PrinterDefinition get() = LucideIcons.All.PrinterDefinition
     val Printer: ImageVector @Composable get() = LucideIcons.All.Printer
+    
+    val Printer3dDefinition get() = LucideIcons.All.Printer3dDefinition
+    val Printer3d: ImageVector @Composable get() = LucideIcons.All.Printer3d
     
     val PrinterCheckDefinition get() = LucideIcons.All.PrinterCheckDefinition
     val PrinterCheck: ImageVector @Composable get() = LucideIcons.All.PrinterCheck
@@ -367,6 +421,12 @@ object LucideIconsDevices {
     val RectangleGogglesDefinition get() = LucideIcons.All.RectangleGogglesDefinition
     val RectangleGoggles: ImageVector @Composable get() = LucideIcons.All.RectangleGoggles
     
+    val RectangleVerticalArrowDownDefinition get() = LucideIcons.All.RectangleVerticalArrowDownDefinition
+    val RectangleVerticalArrowDown: ImageVector @Composable get() = LucideIcons.All.RectangleVerticalArrowDown
+    
+    val RobotVacuumDefinition get() = LucideIcons.All.RobotVacuumDefinition
+    val RobotVacuum: ImageVector @Composable get() = LucideIcons.All.RobotVacuum
+    
     val RouterDefinition get() = LucideIcons.All.RouterDefinition
     val Router: ImageVector @Composable get() = LucideIcons.All.Router
     
@@ -379,8 +439,8 @@ object LucideIconsDevices {
     val ScanBarcodeDefinition get() = LucideIcons.All.ScanBarcodeDefinition
     val ScanBarcode: ImageVector @Composable get() = LucideIcons.All.ScanBarcode
     
-    val ScanEyeDefinition get() = LucideIcons.All.ScanEyeDefinition
-    val ScanEye: ImageVector @Composable get() = LucideIcons.All.ScanEye
+    val ScanBoxDefinition get() = LucideIcons.All.ScanBoxDefinition
+    val ScanBox: ImageVector @Composable get() = LucideIcons.All.ScanBox
     
     val ScanFaceDefinition get() = LucideIcons.All.ScanFaceDefinition
     val ScanFace: ImageVector @Composable get() = LucideIcons.All.ScanFace
@@ -409,8 +469,14 @@ object LucideIconsDevices {
     val ServerCrashDefinition get() = LucideIcons.All.ServerCrashDefinition
     val ServerCrash: ImageVector @Composable get() = LucideIcons.All.ServerCrash
     
+    val ServerNasDefinition get() = LucideIcons.All.ServerNasDefinition
+    val ServerNas: ImageVector @Composable get() = LucideIcons.All.ServerNas
+    
     val ServerOffDefinition get() = LucideIcons.All.ServerOffDefinition
     val ServerOff: ImageVector @Composable get() = LucideIcons.All.ServerOff
+    
+    val ServerPlusDefinition get() = LucideIcons.All.ServerPlusDefinition
+    val ServerPlus: ImageVector @Composable get() = LucideIcons.All.ServerPlus
     
     val SmartphoneDefinition get() = LucideIcons.All.SmartphoneDefinition
     val Smartphone: ImageVector @Composable get() = LucideIcons.All.Smartphone
@@ -418,8 +484,14 @@ object LucideIconsDevices {
     val SmartphoneChargingDefinition get() = LucideIcons.All.SmartphoneChargingDefinition
     val SmartphoneCharging: ImageVector @Composable get() = LucideIcons.All.SmartphoneCharging
     
+    val SmartphoneMusicDefinition get() = LucideIcons.All.SmartphoneMusicDefinition
+    val SmartphoneMusic: ImageVector @Composable get() = LucideIcons.All.SmartphoneMusic
+    
     val SmartphoneNfcDefinition get() = LucideIcons.All.SmartphoneNfcDefinition
     val SmartphoneNfc: ImageVector @Composable get() = LucideIcons.All.SmartphoneNfc
+    
+    val SmartphoneUserRoundDefinition get() = LucideIcons.All.SmartphoneUserRoundDefinition
+    val SmartphoneUserRound: ImageVector @Composable get() = LucideIcons.All.SmartphoneUserRound
     
     val SpeakerDefinition get() = LucideIcons.All.SpeakerDefinition
     val Speaker: ImageVector @Composable get() = LucideIcons.All.Speaker
@@ -427,8 +499,8 @@ object LucideIconsDevices {
     val SpotlightDefinition get() = LucideIcons.All.SpotlightDefinition
     val Spotlight: ImageVector @Composable get() = LucideIcons.All.Spotlight
     
-    val SquareMinusDefinition get() = LucideIcons.All.SquareMinusDefinition
-    val SquareMinus: ImageVector @Composable get() = LucideIcons.All.SquareMinus
+    val SquarePowerDefinition get() = LucideIcons.All.SquarePowerDefinition
+    val SquarePower: ImageVector @Composable get() = LucideIcons.All.SquarePower
     
     val SwitchCameraDefinition get() = LucideIcons.All.SwitchCameraDefinition
     val SwitchCamera: ImageVector @Composable get() = LucideIcons.All.SwitchCamera
@@ -438,9 +510,6 @@ object LucideIconsDevices {
     
     val TabletSmartphoneDefinition get() = LucideIcons.All.TabletSmartphoneDefinition
     val TabletSmartphone: ImageVector @Composable get() = LucideIcons.All.TabletSmartphone
-    
-    val ToiletDefinition get() = LucideIcons.All.ToiletDefinition
-    val Toilet: ImageVector @Composable get() = LucideIcons.All.Toilet
     
     val TouchpadDefinition get() = LucideIcons.All.TouchpadDefinition
     val Touchpad: ImageVector @Composable get() = LucideIcons.All.Touchpad
@@ -462,6 +531,9 @@ object LucideIconsDevices {
     
     val UsbDefinition get() = LucideIcons.All.UsbDefinition
     val Usb: ImageVector @Composable get() = LucideIcons.All.Usb
+    
+    val UsbCPortDefinition get() = LucideIcons.All.UsbCPortDefinition
+    val UsbCPort: ImageVector @Composable get() = LucideIcons.All.UsbCPort
     
     val VibrateDefinition get() = LucideIcons.All.VibrateDefinition
     val Vibrate: ImageVector @Composable get() = LucideIcons.All.Vibrate
@@ -490,6 +562,9 @@ object LucideIconsDevices {
     val WebcamDefinition get() = LucideIcons.All.WebcamDefinition
     val Webcam: ImageVector @Composable get() = LucideIcons.All.Webcam
     
+    val WebcamOffDefinition get() = LucideIcons.All.WebcamOffDefinition
+    val WebcamOff: ImageVector @Composable get() = LucideIcons.All.WebcamOff
+    
     val WifiDefinition get() = LucideIcons.All.WifiDefinition
     val Wifi: ImageVector @Composable get() = LucideIcons.All.Wifi
     
@@ -498,6 +573,9 @@ object LucideIconsDevices {
     
     val WifiHighDefinition get() = LucideIcons.All.WifiHighDefinition
     val WifiHigh: ImageVector @Composable get() = LucideIcons.All.WifiHigh
+    
+    val WifiLockDefinition get() = LucideIcons.All.WifiLockDefinition
+    val WifiLock: ImageVector @Composable get() = LucideIcons.All.WifiLock
     
     val WifiLowDefinition get() = LucideIcons.All.WifiLowDefinition
     val WifiLow: ImageVector @Composable get() = LucideIcons.All.WifiLow
@@ -519,5 +597,66 @@ object LucideIconsDevices {
     
     val ZapOffDefinition get() = LucideIcons.All.ZapOffDefinition
     val ZapOff: ImageVector @Composable get() = LucideIcons.All.ZapOff
+    
+    
+    @Deprecated("Renamed to AlarmClockCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("AlarmClockCheckDefinition"), DeprecationLevel.WARNING)
+    val AlarmCheckDefinition get() = LucideIcons.All.AlarmClockCheckDefinition
+    @Deprecated("Renamed to AlarmClockCheck. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("AlarmClockCheck"), DeprecationLevel.WARNING)
+    val AlarmCheck: ImageVector @Composable get() = LucideIcons.All.AlarmClockCheck
+    
+    @Deprecated("Renamed to AlarmClockMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("AlarmClockMinusDefinition"), DeprecationLevel.WARNING)
+    val AlarmMinusDefinition get() = LucideIcons.All.AlarmClockMinusDefinition
+    @Deprecated("Renamed to AlarmClockMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("AlarmClockMinus"), DeprecationLevel.WARNING)
+    val AlarmMinus: ImageVector @Composable get() = LucideIcons.All.AlarmClockMinus
+    
+    @Deprecated("Renamed to AlarmClockPlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("AlarmClockPlusDefinition"), DeprecationLevel.WARNING)
+    val AlarmPlusDefinition get() = LucideIcons.All.AlarmClockPlusDefinition
+    @Deprecated("Renamed to AlarmClockPlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("AlarmClockPlus"), DeprecationLevel.WARNING)
+    val AlarmPlus: ImageVector @Composable get() = LucideIcons.All.AlarmClockPlus
+    
+    @Deprecated("Renamed to BatteryExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BatteryExclamationPointDefinition"), DeprecationLevel.WARNING)
+    val BatteryWarningDefinition get() = LucideIcons.All.BatteryExclamationPointDefinition
+    @Deprecated("Renamed to BatteryExclamationPoint. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("BatteryExclamationPoint"), DeprecationLevel.WARNING)
+    val BatteryWarning: ImageVector @Composable get() = LucideIcons.All.BatteryExclamationPoint
+    
+    @Deprecated("Renamed to LaptopMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LaptopMinimalDefinition"), DeprecationLevel.WARNING)
+    val Laptop2Definition get() = LucideIcons.All.LaptopMinimalDefinition
+    @Deprecated("Renamed to LaptopMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LaptopMinimal"), DeprecationLevel.WARNING)
+    val Laptop2: ImageVector @Composable get() = LucideIcons.All.LaptopMinimal
+    
+    @Deprecated("Renamed to MicVocal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MicVocalDefinition"), DeprecationLevel.WARNING)
+    val Mic2Definition get() = LucideIcons.All.MicVocalDefinition
+    @Deprecated("Renamed to MicVocal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MicVocal"), DeprecationLevel.WARNING)
+    val Mic2: ImageVector @Composable get() = LucideIcons.All.MicVocal
+    
+    @Deprecated("Renamed to PlugZap. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PlugZapDefinition"), DeprecationLevel.WARNING)
+    val PlugZap2Definition get() = LucideIcons.All.PlugZapDefinition
+    @Deprecated("Renamed to PlugZap. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PlugZap"), DeprecationLevel.WARNING)
+    val PlugZap2: ImageVector @Composable get() = LucideIcons.All.PlugZap
+    
+    @Deprecated("Renamed to MicSignal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MicSignalDefinition"), DeprecationLevel.WARNING)
+    val PodcastDefinition get() = LucideIcons.All.MicSignalDefinition
+    @Deprecated("Renamed to MicSignal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MicSignal"), DeprecationLevel.WARNING)
+    val Podcast: ImageVector @Composable get() = LucideIcons.All.MicSignal
+    
+    @Deprecated("Renamed to CirclePower. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePowerDefinition"), DeprecationLevel.WARNING)
+    val PowerCircleDefinition get() = LucideIcons.All.CirclePowerDefinition
+    @Deprecated("Renamed to CirclePower. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePower"), DeprecationLevel.WARNING)
+    val PowerCircle: ImageVector @Composable get() = LucideIcons.All.CirclePower
+    
+    @Deprecated("Renamed to SquarePower. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePowerDefinition"), DeprecationLevel.WARNING)
+    val PowerSquareDefinition get() = LucideIcons.All.SquarePowerDefinition
+    @Deprecated("Renamed to SquarePower. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePower"), DeprecationLevel.WARNING)
+    val PowerSquare: ImageVector @Composable get() = LucideIcons.All.SquarePower
+    
+    @Deprecated("Renamed to Printer3d. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Printer3dDefinition"), DeprecationLevel.WARNING)
+    val Printer3DDefinition get() = LucideIcons.All.Printer3dDefinition
+    @Deprecated("Renamed to Printer3d. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Printer3d"), DeprecationLevel.WARNING)
+    val Printer3D: ImageVector @Composable get() = LucideIcons.All.Printer3d
+    
+    @Deprecated("Renamed to TvMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TvMinimalDefinition"), DeprecationLevel.WARNING)
+    val Tv2Definition get() = LucideIcons.All.TvMinimalDefinition
+    @Deprecated("Renamed to TvMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("TvMinimal"), DeprecationLevel.WARNING)
+    val Tv2: ImageVector @Composable get() = LucideIcons.All.TvMinimal
     
 }

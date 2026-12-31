@@ -3,207 +3,208 @@ package io.github.thelacspace.lucide.metadata
 import io.github.thelacspace.lucide.all.*
 import io.github.thelacspace.lucide.LucideIconMetadata
 import io.github.thelacspace.lucide.LucideIcons
+import io.github.thelacspace.lucide.LucideIconDefinition
 
 internal val lucideMetadata5 = listOf(
     
-    LucideIconMetadata("Croissant", listOf("bakery", "cooking", "food", "pastry"), listOf("food-beverage"), LucideIcons.All.CroissantDefinition),
+    LucideIconMetadata("CircleLetterS", listOf("alphabet", "character", "text", "font", "typography", "uppercase", "south", "small", "size", "second", "time", "sulfur", "chemistry", "save", "siemens", "electricity"), listOf("letters-digits"), LucideIcons.All.CircleLetterSDefinition),
     
-    LucideIconMetadata("Crop", listOf("photo", "image"), listOf("photography", "design"), LucideIcons.All.CropDefinition),
+    LucideIconMetadata("CircleLetterT", listOf("alphabet", "character", "text", "font", "typography", "uppercase", "tesla", "magnetism", "temperature", "tonne", "measurement", "time"), listOf("letters-digits"), LucideIcons.All.CircleLetterTDefinition),
     
-    LucideIconMetadata("Cross", listOf("healthcare", "first aid"), listOf("shapes"), LucideIcons.All.CrossDefinition),
+    LucideIconMetadata("CircleLetterU", listOf("alphabet", "character", "text", "font", "typography", "uppercase", "rack unit", "server", "equipment", "uranium", "chemistry"), listOf("letters-digits"), LucideIcons.All.CircleLetterUDefinition),
     
-    LucideIconMetadata("Crosshair", listOf("aim", "target"), listOf("photography"), LucideIcons.All.CrosshairDefinition),
+    LucideIconMetadata("CircleLetterV", listOf("alphabet", "character", "text", "font", "typography", "uppercase", "voltage", "volt", "electricity", "volume", "victory", "success", "vegan", "vegetarian", "video"), listOf("letters-digits"), LucideIcons.All.CircleLetterVDefinition),
     
-    LucideIconMetadata("Crown", listOf("diadem", "tiara", "circlet", "corona", "king", "ruler", "winner", "favourite"), listOf("gaming"), LucideIcons.All.CrownDefinition),
+    LucideIconMetadata("CircleLetterW", listOf("alphabet", "character", "text", "font", "typography", "uppercase", "watt", "power", "west", "width", "measurement", "tungsten", "chemistry", "win"), listOf("letters-digits"), LucideIcons.All.CircleLetterWDefinition),
     
-    LucideIconMetadata("Cuboid", listOf("brick", "block", "box", "3d", "solid", "volume", "container", "storage", "shipping", "carton", "geometry", "rectangular", "hexahedron", "butter", "tofu", "soap", "cheese", "package", "parcel", "crate"), listOf("shapes", "math", "food-beverage"), LucideIcons.All.CuboidDefinition),
+    LucideIconMetadata("CircleLetterX", listOf("alphabet", "character", "text", "font", "typography", "uppercase", "close", "dismiss", "multiply", "math", "unknown", "variable", "x-axis", "axis", "intersection", "cross", "chromosome"), listOf("letters-digits"), LucideIcons.All.CircleLetterXDefinition),
     
-    LucideIconMetadata("CupSoda", listOf("beverage", "cup", "drink", "soda", "straw", "water"), listOf("food-beverage"), LucideIcons.All.CupSodaDefinition),
+    LucideIconMetadata("CircleLetterY", listOf("alphabet", "character", "text", "font", "typography", "uppercase", "y-axis", "axis", "yes", "confirm", "year", "time", "chromosome"), listOf("letters-digits"), LucideIcons.All.CircleLetterYDefinition),
     
-    LucideIconMetadata("Currency", listOf("finance", "money"), listOf("finance"), LucideIcons.All.CurrencyDefinition),
+    LucideIconMetadata("CircleLetterZ", listOf("alphabet", "character", "text", "font", "typography", "uppercase", "z-axis", "axis", "sleep", "rest", "impedance", "electricity", "atomic number", "chemistry"), listOf("letters-digits"), LucideIcons.All.CircleLetterZDefinition),
     
-    LucideIconMetadata("Cylinder", listOf("shape", "elliptical", "geometry", "container", "storage", "tin", "pot"), listOf("shapes", "design", "math"), LucideIcons.All.CylinderDefinition),
+    LucideIconMetadata("CircleList", listOf("text", "typography", "typesetting", "formatting", "writing", "lines", "paragraph", "options", "bullets", "unordered", "items", "menu", "navigation", "view", "button"), listOf("text", "layout"), LucideIcons.All.CircleListDefinition),
     
-    LucideIconMetadata("Dam", listOf("electricity", "energy", "water"), listOf("buildings", "sustainability", "navigation"), LucideIcons.All.DamDefinition),
+    LucideIconMetadata("CircleMinus", listOf("minus", "remove", "delete", "cancel", "erase", "subtract", "reduce", "clear", "exclude", "-", "decrease", "calculate", "line", "operator", "code", "coding", "minimum", "downgrade"), listOf("math"), LucideIcons.All.CircleMinusDefinition),
     
-    LucideIconMetadata("DatabaseBackup", listOf("storage", "memory", "bytes", "servers", "backup", "timemachine", "rotate", "arrow", "left"), listOf("devices", "arrows", "design", "development", "photography"), LucideIcons.All.DatabaseBackupDefinition),
+    LucideIconMetadata("CircleOff", listOf("off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "diameter", "zero", "Ø", "nothing", "null", "void", "no", "stop", "error", "incorrect", "mistake", "wrong", "failure"), listOf("shapes"), LucideIcons.All.CircleOffDefinition),
     
-    LucideIconMetadata("DatabaseSearch", listOf("storage", "memory", "container", "tin", "pot", "bytes", "servers"), listOf("devices", "development"), LucideIcons.All.DatabaseSearchDefinition),
+    LucideIconMetadata("CirclePause", listOf("suspend", "hold", "halt", "wait", "freeze", "stop", "break", "interruption", "music", "audio"), listOf("multimedia"), LucideIcons.All.CirclePauseDefinition),
     
-    LucideIconMetadata("DatabaseZap", listOf("cache busting", "storage", "memory", "bytes", "servers", "power", "crash"), listOf("devices", "development"), LucideIcons.All.DatabaseZapDefinition),
+    LucideIconMetadata("CirclePercent", listOf("discount", "sale", "offer", "deal", "markdown", "savings", "reduction", "rate", "interest", "tax", "ratio", "fraction", "proportion", "percentage", "%", "marketing", "reduced", "price tag", "verified", "unverified", "sticker"), listOf("social", "finance", "shopping", "math"), LucideIcons.All.CirclePercentDefinition),
     
-    LucideIconMetadata("Database", listOf("storage", "memory", "container", "tin", "pot", "bytes", "servers"), listOf("devices", "development"), LucideIcons.All.DatabaseDefinition),
+    LucideIconMetadata("CirclePersonArmsSpread", listOf("universal access", "accessibility", "disability", "disabled", "dda", "inclusive", "universal", "human", "people"), listOf("accessibility", "people"), LucideIcons.All.CirclePersonArmsSpreadDefinition),
     
-    LucideIconMetadata("DecimalsArrowLeft", listOf("numerical", "decimal", "decrease", "less", "fewer", "precision", "rounding", "digits", "fraction", "float", "number"), listOf("design", "text", "arrows", "math"), LucideIcons.All.DecimalsArrowLeftDefinition),
+    LucideIconMetadata("CirclePile", listOf("off", "zero", "record", "shape", "circle-pile", "circle", "pile", "stack", "layer", "structure", "form", "group", "collection", "stock", "inventory", "materials", "warehouse"), listOf("shapes"), LucideIcons.All.CirclePileDefinition),
     
-    LucideIconMetadata("DecimalsArrowRight", listOf("numerical", "decimal", "increase", "more", "precision", "rounding", "digits", "fraction", "float", "number"), listOf("design", "text", "arrows", "math"), LucideIcons.All.DecimalsArrowRightDefinition),
+    LucideIconMetadata("CirclePlay", listOf("start", "run", "running", "execute", "launch", "resume", "preview", "begin", "continue", "proceed", "activate", "trigger", "initiate", "music"), listOf("multimedia"), LucideIcons.All.CirclePlayDefinition),
     
-    LucideIconMetadata("Delete", listOf("backspace", "remove"), listOf("text", "arrows"), LucideIcons.All.DeleteDefinition),
+    LucideIconMetadata("CirclePlus", listOf("plus", "add", "new", "create", "+", "increase", "increment", "extra", "insert", "addition", "added", "positive", "calculate", "crosshair", "aim", "target", "scope", "sight", "reticule", "maximum", "upgrade", "operator", "join", "concatenate", "code", "coding"), listOf("math", "development"), LucideIcons.All.CirclePlusDefinition),
     
-    LucideIconMetadata("Dessert", listOf("pudding", "christmas", "xmas", "custard", "iced bun", "icing", "fondant", "cake", "ice cream", "gelato", "sundae", "scoop", "dollop", "sugar", "food", "sweet"), listOf("food-beverage"), LucideIcons.All.DessertDefinition),
+    LucideIconMetadata("CirclePoundSterling", listOf("currency", "money", "cash", "banknote", "funds", "finance", "payment", "balance", "transaction", "bill", "invoice", "receipt", "fee", "subscription", "price", "cost", "amount", "revenue", "income", "expense", "banking", "exchange", "financial", "economy", "pricing", "prices", "monetization", "coin", "penny", "marketing", "british", "gbp", "£"), listOf("finance"), LucideIcons.All.CirclePoundSterlingDefinition),
     
-    LucideIconMetadata("Diameter", listOf("shape", "circle", "geometry", "trigonometry", "width", "height", "size", "calculate", "measure"), listOf("shapes", "math", "design", "tools"), LucideIcons.All.DiameterDefinition),
+    LucideIconMetadata("CirclePower", listOf("on", "off", "device", "switch", "toggle", "binary", "boolean", "reboot", "restart", "button", "keyboard", "troubleshoot"), listOf("devices"), LucideIcons.All.CirclePowerDefinition),
     
-    LucideIconMetadata("DiamondMinus", listOf("keyframe", "subtract", "remove", "decrease", "reduce", "calculator", "button", "keyboard", "line", "divider", "separator", "horizontal rule", "hr", "html", "markup", "markdown", "---", "toolbar", "operator", "code", "coding", "minimum", "downgrade"), listOf("multimedia", "photography", "tools", "devices"), LucideIcons.All.DiamondMinusDefinition),
+    LucideIconMetadata("CircleQuestionMark", listOf("help", "assistance", "support", "guide", "tutorial", "manual", "faq", "hint", "query", "unknown", "unidentified", "unspecified", "uncertain", "unsure", "doubt", "undetermined", "missing", "to be determined", "mystery", "question", "question mark", "?", "quiz", "inquiry", "enquiry", "ask", "punctuation", "symbol"), listOf("accessibility", "text", "notifications"), LucideIcons.All.CircleQuestionMarkDefinition),
     
-    LucideIconMetadata("DiamondPercent", listOf("verified", "unverified", "sale", "discount", "offer", "marketing", "sticker", "price tag"), listOf("social", "finance", "shopping", "math"), LucideIcons.All.DiamondPercentDefinition),
+    LucideIconMetadata("CircleSlash2", listOf("diameter", "zero", "ø", "nothing", "null", "void", "ban", "math", "divide", "division", "half", "split", "/", "average", "avg", "mean", "median", "normal"), listOf("development", "math", "shapes"), LucideIcons.All.CircleSlash2Definition),
     
-    LucideIconMetadata("DiamondPlus", listOf("keyframe", "add", "new", "increase", "increment", "positive", "calculate", "toolbar", "crosshair", "aim", "target", "scope", "sight", "reticule", "maximum", "upgrade", "extra", "+"), listOf("multimedia", "photography", "tools", "devices"), LucideIcons.All.DiamondPlusDefinition),
+    LucideIconMetadata("CircleSlash", listOf("off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "diameter", "zero", "Ø", "nothing", "null", "void", "no", "stop", "error", "incorrect", "mistake", "wrong", "failure", "divide", "division", "or"), listOf("development", "math"), LucideIcons.All.CircleSlashDefinition),
     
-    LucideIconMetadata("Diamond", listOf("square", "rectangle", "oblique", "rhombus", "shape", "suit", "playing", "cards"), listOf("shapes", "gaming"), LucideIcons.All.DiamondDefinition),
+    LucideIconMetadata("CircleSmallOff", listOf("shape", "bullet", "gender", "genderless", "off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "dot", "point", "node", "breakpoint", "toggle", "mute", "diameter"), listOf("shapes", "development"), LucideIcons.All.CircleSmallOffDefinition),
     
-    LucideIconMetadata("Dice1", listOf("dice", "random", "tabletop", "1", "board", "game"), listOf("gaming"), LucideIcons.All.Dice1Definition),
+    LucideIconMetadata("CircleSmall", listOf("shape", "bullet", "gender", "genderless"), listOf("shapes"), LucideIcons.All.CircleSmallDefinition),
     
-    LucideIconMetadata("Dice2", listOf("dice", "random", "tabletop", "2", "board", "game"), listOf("gaming"), LucideIcons.All.Dice2Definition),
+    LucideIconMetadata("CircleSpeedLines", listOf("fast", "quick", "motion", "movement", "moving", "velocity", "animation", "express", "acceleration", "rapid", "swift", "racing", "momentum", "motion blur"), listOf("design"), LucideIcons.All.CircleSpeedLinesDefinition),
     
-    LucideIconMetadata("Dice3", listOf("dice", "random", "tabletop", "3", "board", "game"), listOf("gaming"), LucideIcons.All.Dice3Definition),
+    LucideIconMetadata("CircleStar", listOf("starred", "featured", "favorite", "favourite", "save", "wishlist", "bookmark", "highlight", "important", "priority", "rating", "review", "score", "quality", "award", "achievement", "excellence", "like", "badge", "medal", "honour", "decoration", "order", "pin", "laurel", "trophy", "medallion", "insignia", "bronze", "silver", "gold"), listOf("sports", "gaming"), LucideIcons.All.CircleStarDefinition),
     
-    LucideIconMetadata("Dice4", listOf("dice", "random", "tabletop", "4", "board", "game"), listOf("gaming"), LucideIcons.All.Dice4Definition),
+    LucideIconMetadata("CircleStop", listOf("halt", "end", "terminate", "finish", "cancel", "abort", "discontinue", "interrupt", "break", "cease", "media", "music"), listOf("multimedia"), LucideIcons.All.CircleStopDefinition),
     
-    LucideIconMetadata("Dice5", listOf("dice", "random", "tabletop", "5", "board", "game"), listOf("gaming"), LucideIcons.All.Dice5Definition),
+    LucideIconMetadata("CircleUserRound", listOf("user", "people", "identity", "individual", "personal", "person", "account", "contact", "profile", "member", "client", "participant", "guest", "customer", "username"), listOf("account"), LucideIcons.All.CircleUserRoundDefinition),
     
-    LucideIconMetadata("Dice6", listOf("dice", "random", "tabletop", "6", "board", "game"), listOf("gaming"), LucideIcons.All.Dice6Definition),
+    LucideIconMetadata("CircleUser", listOf("user", "people", "identity", "individual", "personal", "person", "account", "contact", "profile", "member", "client", "participant", "guest", "customer", "username"), listOf("account"), LucideIcons.All.CircleUserDefinition),
     
-    LucideIconMetadata("Dices", listOf("dice", "random", "tabletop", "board", "game"), listOf("gaming"), LucideIcons.All.DicesDefinition),
+    LucideIconMetadata("CircleX", listOf("x", "remove", "delete", "cancel", "clear", "close", "discard", "dismiss", "erase", "abort", "reject", "canceled", "cancelled", "cancellation", "cross", "times", "ex", "×", "deny", "decline", "refuse", "disabled", "failed", "unavailable", "error", "incorrect", "wrong", "mistake", "failure", "linter", "multiply", "multiplication"), listOf("math", "notifications"), LucideIcons.All.CircleXDefinition),
     
-    LucideIconMetadata("Diff", listOf("patch", "difference", "compare", "plus", "minus", "plus-minus", "math"), listOf("development", "files"), LucideIcons.All.DiffDefinition),
+    LucideIconMetadata("Circle", listOf("off", "zero", "record", "shape"), listOf("shapes"), LucideIcons.All.CircleDefinition),
     
-    LucideIconMetadata("Disc2", listOf("album", "music", "vinyl", "record", "cd", "dvd", "format", "dj", "spin", "rotate", "rpm"), listOf("devices", "multimedia"), LucideIcons.All.Disc2Definition),
+    LucideIconMetadata("CirclesSmall", listOf("shape", "coins", "cash", "money", "bullet", "dot", "point", "node", "breakpoint", "collection", "composition", "tokens", "merge", "group", "overlap", "intersection", "venn", "diagram", "multiple"), listOf("shapes", "development"), LucideIcons.All.CirclesSmallDefinition),
     
-    LucideIconMetadata("Disc3", listOf("album", "music", "vinyl", "record", "cd", "dvd", "format", "dj", "spin", "rotate", "rpm"), listOf("devices", "multimedia"), LucideIcons.All.Disc3Definition),
+    LucideIconMetadata("CircuitBoard", listOf("computing", "electricity", "electronics"), listOf("science", "development", "devices"), LucideIcons.All.CircuitBoardDefinition),
     
-    LucideIconMetadata("DiscAlbum", listOf("album", "music", "songs", "format", "cd", "dvd", "vinyl", "sleeve", "cover", "platinum", "compilation", "ep", "recording", "playback", "spin", "rotate", "rpm", "dj"), listOf("devices", "multimedia"), LucideIcons.All.DiscAlbumDefinition),
+    LucideIconMetadata("Citrus", listOf("lemon", "orange", "grapefruit", "fruit"), listOf("food-beverage"), LucideIcons.All.CitrusDefinition),
     
-    LucideIconMetadata("Disc", listOf("album", "music", "songs", "format", "cd", "dvd", "vinyl", "sleeve", "cover", "platinum", "compilation", "ep", "recording", "playback", "spin", "rotate", "rpm", "dj"), listOf("devices", "multimedia"), LucideIcons.All.DiscDefinition),
+    LucideIconMetadata("Clapperboard", listOf("movie", "film", "video", "camera", "cinema", "cut", "action", "television", "tv", "show", "entertainment"), listOf("multimedia"), LucideIcons.All.ClapperboardDefinition),
     
-    LucideIconMetadata("Divide", listOf("calculate", "math", "division", "operator", "code", "÷", "/"), listOf("math", "development"), LucideIcons.All.DivideDefinition),
+    LucideIconMetadata("ClefAlto", listOf("do", "c", "music", "note", "key", "soprano", "mezzo", "alto", "staff", "pitch", "baritone", "major", "scale"), listOf("multimedia"), LucideIcons.All.ClefAltoDefinition),
     
-    LucideIconMetadata("DnaOff", listOf("gene", "gmo free", "helix", "heredity", "chromosome", "nucleic acid"), listOf("medical", "food-beverage"), LucideIcons.All.DnaOffDefinition),
+    LucideIconMetadata("ClefBass", listOf("fa", "f", "music", "note", "key", "baritone", "staff", "pitch", "bass", "subbass", "major", "scale"), listOf("multimedia"), LucideIcons.All.ClefBassDefinition),
     
-    LucideIconMetadata("Dna", listOf("gene", "gmo", "helix", "heredity", "chromosome", "nucleic acid"), listOf("medical"), LucideIcons.All.DnaDefinition),
+    LucideIconMetadata("ClefTreble", listOf("sol", "g", "music", "note", "key", "treble", "staff", "pitch", "violin", "solfege", "major", "scale"), listOf("multimedia"), LucideIcons.All.ClefTrebleDefinition),
     
-    LucideIconMetadata("Dock", listOf("desktop", "applications", "launch", "home", "menu bar", "bottom", "line", "macos", "osx"), listOf("layout", "design", "development", "files"), LucideIcons.All.DockDefinition),
+    LucideIconMetadata("ClipboardCheck", listOf("copy", "paste", "checkmark", "done", "completed", "finished", "successful", "confirmed", "verified", "validated", "approved", "accepted", "correct", "valid", "ticked", "task", "todo", "selected", "okay", "ok", "enabled", "copied", "pasted", "result", "checklist"), listOf("text"), LucideIcons.All.ClipboardCheckDefinition),
     
-    LucideIconMetadata("Dog", listOf("animal", "pet", "puppy", "hound", "canine"), listOf("animals"), LucideIcons.All.DogDefinition),
+    LucideIconMetadata("ClipboardClock", listOf("copy", "paste", "clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "log", "alarm", "reminder", "scheduled", "time tracking", "timesheets", "appointment", "logbook"), listOf("text", "time"), LucideIcons.All.ClipboardClockDefinition),
     
-    LucideIconMetadata("DollarSign", listOf("currency", "money", "payment"), listOf("finance"), LucideIcons.All.DollarSignDefinition),
+    LucideIconMetadata("ClipboardCopy", listOf("copy", "paste"), listOf("text"), LucideIcons.All.ClipboardCopyDefinition),
     
-    LucideIconMetadata("Donut", listOf("doughnut", "sprinkles", "topping", "fast food", "junk food", "snack", "treat", "sweet", "sugar", "dessert", "hollow", "ring"), listOf("food-beverage"), LucideIcons.All.DonutDefinition),
+    LucideIconMetadata("ClipboardList", listOf("copy", "paste", "text", "typography", "typesetting", "formatting", "writing", "lines", "paragraph", "tasks", "checklist"), listOf("text"), LucideIcons.All.ClipboardListDefinition),
     
-    LucideIconMetadata("DoorClosedLocked", listOf("entrance", "entry", "exit", "ingress", "egress", "gate", "gateway", "emergency exit", "lock"), listOf("home", "travel", "security"), LucideIcons.All.DoorClosedLockedDefinition),
+    LucideIconMetadata("ClipboardMinus", listOf("copy", "paste", "minus", "remove", "delete", "cancel", "erase", "subtract", "reduce", "clear", "exclude", "-", "document", "medical", "report", "doctor"), listOf("text"), LucideIcons.All.ClipboardMinusDefinition),
     
-    LucideIconMetadata("DoorClosed", listOf("entrance", "entry", "exit", "ingress", "egress", "gate", "gateway", "emergency exit"), listOf("home", "travel", "security"), LucideIcons.All.DoorClosedDefinition),
+    LucideIconMetadata("ClipboardPaste", listOf("copy", "paste"), listOf("text"), LucideIcons.All.ClipboardPasteDefinition),
     
-    LucideIconMetadata("DoorOpen", listOf("entrance", "entry", "exit", "ingress", "egress", "gate", "gateway", "emergency exit"), listOf("home", "travel", "security"), LucideIcons.All.DoorOpenDefinition),
+    LucideIconMetadata("ClipboardPenLine", listOf("copy", "paste", "edit", "modify", "update", "revise", "amend", "create", "change", "write", "writer", "writing", "pencil", "compose", "draft", "author", "annotate", "comment", "note", "draw", "sketch", "doodle", "rename", "customize", "signature"), listOf("text"), LucideIcons.All.ClipboardPenLineDefinition),
     
-    LucideIconMetadata("Dot", listOf("interpunct", "interpoint", "middot", "step", "punctuation", "period", "full stop", "end", "finish", "final", "characters", "font", "typography", "type", "center", "."), listOf("shapes", "text"), LucideIcons.All.DotDefinition),
+    LucideIconMetadata("ClipboardPen", listOf("copy", "paste", "edit", "modify", "update", "revise", "amend", "create", "change", "write", "writer", "writing", "pencil", "compose", "draft", "author", "annotate", "comment", "note", "draw", "sketch", "doodle", "rename", "customize", "signature"), listOf("text"), LucideIcons.All.ClipboardPenDefinition),
     
-    LucideIconMetadata("Download", listOf("import", "export", "save"), listOf("arrows", "files"), LucideIcons.All.DownloadDefinition),
+    LucideIconMetadata("ClipboardPlus", listOf("copy", "paste", "plus", "add", "new", "create", "+", "increase", "increment", "extra", "insert", "addition", "added", "document", "medical", "report", "doctor"), listOf("text", "medical"), LucideIcons.All.ClipboardPlusDefinition),
     
-    LucideIconMetadata("DraftingCompass", listOf("geometry", "trigonometry", "radius", "diameter", "circumference", "calculate", "measure", "arc", "curve", "draw", "sketch"), listOf("math", "design", "tools"), LucideIcons.All.DraftingCompassDefinition),
+    LucideIconMetadata("ClipboardType", listOf("copy", "paste", "alphabet", "character", "text", "font", "typography", "format"), listOf("text"), LucideIcons.All.ClipboardTypeDefinition),
     
-    LucideIconMetadata("Drama", listOf("drama", "masks", "theater", "theatre", "entertainment", "show"), listOf("multimedia"), LucideIcons.All.DramaDefinition),
+    LucideIconMetadata("ClipboardX", listOf("copy", "paste", "x", "remove", "delete", "cancel", "clear", "close", "discard", "dismiss", "erase", "abort", "reject", "canceled", "cancelled", "cancellation", "cross", "times", "ex", "×", "deny", "decline", "refuse", "disabled", "failed", "unavailable", "error"), listOf("text"), LucideIcons.All.ClipboardXDefinition),
     
-    LucideIconMetadata("Drill", listOf("power", "bit", "head", "hole", "diy", "toolbox", "build", "construction"), listOf("tools", "home", "devices"), LucideIcons.All.DrillDefinition),
+    LucideIconMetadata("Clipboard", listOf("copy", "paste"), listOf("text"), LucideIcons.All.ClipboardDefinition),
     
-    LucideIconMetadata("Drone", listOf("quadcopter", "uav", "aerial", "flight", "flying", "technology", "airborne", "robotics"), listOf("transportation", "devices"), LucideIcons.All.DroneDefinition),
+    LucideIconMetadata("Clock1", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm"), listOf("time"), LucideIcons.All.Clock1Definition),
     
-    LucideIconMetadata("DropletOff", listOf("water", "weather", "liquid", "fluid", "wet", "moisture", "damp", "bead", "globule"), listOf("weather", "gaming"), LucideIcons.All.DropletOffDefinition),
+    LucideIconMetadata("Clock10", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm"), listOf("time"), LucideIcons.All.Clock10Definition),
     
-    LucideIconMetadata("Droplet", listOf("water", "weather", "liquid", "fluid", "wet", "moisture", "damp", "bead", "globule"), listOf("weather", "gaming"), LucideIcons.All.DropletDefinition),
+    LucideIconMetadata("Clock11", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm"), listOf("time"), LucideIcons.All.Clock11Definition),
     
-    LucideIconMetadata("Droplets", listOf("water", "weather", "liquid", "fluid", "wet", "moisture", "damp", "bead", "globule"), listOf("weather"), LucideIcons.All.DropletsDefinition),
+    LucideIconMetadata("Clock12", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm", "noon", "midnight"), listOf("time"), LucideIcons.All.Clock12Definition),
     
-    LucideIconMetadata("Drum", listOf("drummer", "kit", "sticks", "instrument", "beat", "bang", "bass", "backing track", "band", "play", "performance", "concert", "march", "music", "audio", "sound", "noise", "loud"), listOf("multimedia", "devices"), LucideIcons.All.DrumDefinition),
+    LucideIconMetadata("Clock2", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm"), listOf("time"), LucideIcons.All.Clock2Definition),
     
-    LucideIconMetadata("Drumstick", listOf("food", "chicken", "meat"), listOf("food-beverage"), LucideIcons.All.DrumstickDefinition),
+    LucideIconMetadata("Clock3", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm"), listOf("time"), LucideIcons.All.Clock3Definition),
     
-    LucideIconMetadata("Dumbbell", listOf("barbell", "weight", "workout", "gym"), listOf("navigation", "sports"), LucideIcons.All.DumbbellDefinition),
+    LucideIconMetadata("Clock4", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm"), listOf("time"), LucideIcons.All.Clock4Definition),
     
-    LucideIconMetadata("EarOff", listOf("hearing", "hard of hearing", "hearing loss", "deafness", "noise", "silence", "audio", "accessibility"), listOf("medical", "accessibility"), LucideIcons.All.EarOffDefinition),
+    LucideIconMetadata("Clock5", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm"), listOf("time"), LucideIcons.All.Clock5Definition),
     
-    LucideIconMetadata("Ear", listOf("hearing", "noise", "audio", "accessibility"), listOf("medical", "accessibility"), LucideIcons.All.EarDefinition),
+    LucideIconMetadata("Clock6", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm"), listOf("time"), LucideIcons.All.Clock6Definition),
     
-    LucideIconMetadata("EarthLock", listOf("vpn", "private", "privacy", "network", "world", "browser", "security", "encryption", "protection", "connection"), listOf("security", "development", "devices"), LucideIcons.All.EarthLockDefinition),
+    LucideIconMetadata("Clock7", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm"), listOf("time"), LucideIcons.All.Clock7Definition),
     
-    LucideIconMetadata("Earth", listOf("world", "browser", "language", "translate", "globe"), listOf("navigation"), LucideIcons.All.EarthDefinition),
+    LucideIconMetadata("Clock8", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm"), listOf("time"), LucideIcons.All.Clock8Definition),
     
-    LucideIconMetadata("Eclipse", listOf("lunar", "solar", "crescent moon", "sun", "earth", "day", "night", "planet", "space", "mode", "dark", "light", "toggle", "switch", "color", "css", "styles", "display", "accessibility", "contrast", "brightness", "blend", "shade"), listOf("science", "design", "development", "accessibility", "photography"), LucideIcons.All.EclipseDefinition),
+    LucideIconMetadata("Clock9", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm"), listOf("time"), LucideIcons.All.Clock9Definition),
     
-    LucideIconMetadata("EggFried", listOf("food", "breakfast"), listOf("food-beverage"), LucideIcons.All.EggFriedDefinition),
+    LucideIconMetadata("ClockArrowDown", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm", "direction", "movement", "vertical", "downward", "downwards", "south", "descend", "page down", "sort", "order", "arrange", "reorder", "ascending", "descending", "increasing", "decreasing", "rising", "falling", "ordering", "arrangement", "sequence", "ranking", "filter"), listOf("time"), LucideIcons.All.ClockArrowDownDefinition),
     
-    LucideIconMetadata("EggOff", listOf("egg free", "vegan", "hatched", "bad egg"), listOf("food-beverage"), LucideIcons.All.EggOffDefinition),
+    LucideIconMetadata("ClockArrowLeft", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm", "direction", "movement", "horizontal", "leftward", "leftwards", "west", "assign", "range"), listOf("time"), LucideIcons.All.ClockArrowLeftDefinition),
     
-    LucideIconMetadata("Egg", listOf("bird", "chicken", "nest", "hatch", "shell", "incubate", "soft boiled", "hard", "breakfast", "brunch", "morning", "easter"), listOf("food-beverage", "animals"), LucideIcons.All.EggDefinition),
+    LucideIconMetadata("ClockArrowRight", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm", "direction", "movement", "horizontal", "rightward", "rightwards", "east", "range", "unassign"), listOf("time"), LucideIcons.All.ClockArrowRightDefinition),
     
-    LucideIconMetadata("Ellipse", listOf("shape", "geometry", "rounded", "smooth", "outline", "form", "boundary", "curve", "shapes", "ellipse", "oval"), listOf("shapes"), LucideIcons.All.EllipseDefinition),
+    LucideIconMetadata("ClockArrowUp", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm", "direction", "movement", "vertical", "upward", "upwards", "north", "ascend", "page up", "sort", "order", "arrange", "reorder", "ascending", "descending", "increasing", "decreasing", "rising", "falling", "ordering", "arrangement", "sequence", "ranking", "filter"), listOf("time"), LucideIcons.All.ClockArrowUpDefinition),
     
-    LucideIconMetadata("EllipsisVertical", listOf("menu", "options", "spread", "more", "further", "extra", "overflow", "dots", "…", "..."), listOf("layout"), LucideIcons.All.EllipsisVerticalDefinition),
+    LucideIconMetadata("ClockCheck", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm", "checkmark", "done", "completed", "finished", "successful", "confirmed", "verified", "validated", "approved", "accepted", "correct", "valid", "ticked", "task", "todo", "selected", "okay", "ok", "enabled"), listOf("time"), LucideIcons.All.ClockCheckDefinition),
     
-    LucideIconMetadata("Ellipsis", listOf("et cetera", "etc", "loader", "loading", "progress", "pending", "throbber", "menu", "options", "operator", "code", "coding", "spread", "rest", "more", "further", "extra", "overflow", "dots", "…", "..."), listOf("layout", "development"), LucideIcons.All.EllipsisDefinition),
+    LucideIconMetadata("ClockExclamationPoint", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm", "alert", "warning", "danger", "caution", "notice", "error", "risk", "concern", "hazard", "exclamation mark", "exclamation point", "!", "critical", "urgent", "severity", "punctuation", "symbol", "wrong"), listOf("time"), LucideIcons.All.ClockExclamationPointDefinition),
     
-    LucideIconMetadata("EqualApproximately", listOf("about", "calculate", "math", "operater"), listOf("math"), LucideIcons.All.EqualApproximatelyDefinition),
+    LucideIconMetadata("ClockFading", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm"), listOf("time"), LucideIcons.All.ClockFadingDefinition),
     
-    LucideIconMetadata("EqualNot", listOf("calculate", "off", "math", "operator", "code", "≠"), listOf("math", "development"), LucideIcons.All.EqualNotDefinition),
+    LucideIconMetadata("ClockPlus", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm", "plus", "add", "new", "create", "+", "increase", "increment", "extra", "insert", "addition", "added"), listOf("time"), LucideIcons.All.ClockPlusDefinition),
     
-    LucideIconMetadata("Equal", listOf("calculate", "math", "operator", "assignment", "code", "="), listOf("math", "development"), LucideIcons.All.EqualDefinition),
+    LucideIconMetadata("ClockX", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm", "x", "remove", "delete", "cancel", "clear", "close", "discard", "dismiss", "erase", "abort", "reject", "canceled", "cancelled", "cancellation", "cross", "times", "ex", "×", "deny", "decline", "refuse", "disabled", "failed", "unavailable", "error", "expire", "expired", "expiry", "expiration", "timeout", "timed out", "invalid", "session", "reservation"), listOf("time"), LucideIcons.All.ClockXDefinition),
     
-    LucideIconMetadata("Eraser", listOf("pencil", "drawing", "undo", "delete", "clear", "trash", "remove"), listOf("text"), LucideIcons.All.EraserDefinition),
+    LucideIconMetadata("Clock", listOf("clock", "time", "hour", "minute", "second", "timestamp", "timer", "duration", "interval", "frequency", "schedule", "deadline", "pending", "delayed", "watch", "history", "alarm"), listOf("time"), LucideIcons.All.ClockDefinition),
     
-    LucideIconMetadata("EthernetPort", listOf("internet", "network", "connection", "cable", "lan", "port", "router", "switch", "hub", "modem", "web", "online", "networking", "communication", "socket", "plug", "slot", "controller", "connector", "interface", "console", "signal", "data", "input", "output"), listOf("communication", "devices", "multimedia", "gaming"), LucideIcons.All.EthernetPortDefinition),
+    LucideIconMetadata("ClosedCaption", listOf("alphabet", "character", "text", "font", "typography", "tv", "movie", "video", "closed captions", "subtitles", "subhead", "transcription", "transcribe", "dialogue", "accessibility"), listOf("accessibility", "multimedia"), LucideIcons.All.ClosedCaptionDefinition),
     
-    LucideIconMetadata("Euro", listOf("currency", "money", "payment"), listOf("finance"), LucideIcons.All.EuroDefinition),
+    LucideIconMetadata("ClothesIron", listOf("ironing", "flat iron", "laundry", "press", "wrinkles", "hotel", "hospitality", "housekeeping", "room service", "amenities", "accommodation", "dry cleaning"), listOf("home", "tools", "travel"), LucideIcons.All.ClothesIronDefinition),
     
-    LucideIconMetadata("EvCharger", listOf("electric", "charger", "station", "vehicle", "fast", "plug", "ev", "power", "electricity", "energy", "accumulator", "charge"), listOf("transportation", "navigation"), LucideIcons.All.EvChargerDefinition),
+    LucideIconMetadata("CloudBackup", listOf("storage", "memory", "bytes", "servers", "backup", "time machine", "rotate", "synchronize", "synchronise", "refresh", "reconnect", "transfer", "data", "security", "upload", "save", "remote", "safety"), listOf("arrows", "files"), LucideIcons.All.CloudBackupDefinition),
     
-    LucideIconMetadata("Expand", listOf("scale", "fullscreen", "maximize", "minimize", "contract"), listOf("text", "arrows"), LucideIcons.All.ExpandDefinition),
+    LucideIconMetadata("CloudCheck", listOf("checkmark", "done", "completed", "finished", "successful", "confirmed", "verified", "validated", "approved", "accepted", "correct", "valid", "ticked", "task", "todo", "selected", "okay", "ok", "enabled", "sync", "network", "saved", "persisted"), listOf("development"), LucideIcons.All.CloudCheckDefinition),
     
-    LucideIconMetadata("ExternalLink", listOf("outbound", "open", "share"), listOf("arrows", "text", "social"), LucideIcons.All.ExternalLinkDefinition),
+    LucideIconMetadata("CloudCog", listOf("cog", "cogwheel", "gear", "pinion", "sprocket", "settings", "configuration", "preferences", "options", "customization", "controls", "control panel", "edit", "tools", "computing", "ai", "cluster", "network"), listOf("development"), LucideIcons.All.CloudCogDefinition),
     
-    LucideIconMetadata("EyeClosed", listOf("view", "watch", "see", "hide", "conceal", "mask", "hidden", "visibility", "vision"), listOf("accessibility", "photography", "design", "security"), LucideIcons.All.EyeClosedDefinition),
+    LucideIconMetadata("CloudDownload", listOf("import", "install", "installation"), listOf("arrows", "files"), LucideIcons.All.CloudDownloadDefinition),
     
-    LucideIconMetadata("EyeOff", listOf("view", "watch", "see", "hide", "conceal", "mask", "hidden", "visibility", "vision"), listOf("accessibility", "photography", "design", "security"), LucideIcons.All.EyeOffDefinition),
+    LucideIconMetadata("CloudDrizzle", listOf("weather", "shower"), listOf("weather"), LucideIcons.All.CloudDrizzleDefinition),
     
-    LucideIconMetadata("Eye", listOf("view", "watch", "see", "show", "expose", "reveal", "display", "visible", "visibility", "vision", "preview", "read"), listOf("accessibility", "photography", "design", "security"), LucideIcons.All.EyeDefinition),
+    LucideIconMetadata("CloudExclamationPoint", listOf("weather", "alert", "warning", "danger", "caution", "notice", "error", "risk", "concern", "hazard", "exclamation mark", "exclamation point", "!", "critical", "urgent", "severity", "punctuation", "symbol", "sync", "network"), listOf("development", "notifications", "weather"), LucideIcons.All.CloudExclamationPointDefinition),
     
-    LucideIconMetadata("Factory", listOf("building", "business", "energy", "industry", "manufacture", "sector"), listOf("buildings", "navigation"), LucideIcons.All.FactoryDefinition),
+    LucideIconMetadata("CloudFog", listOf("weather", "mist"), listOf("weather"), LucideIcons.All.CloudFogDefinition),
     
-    LucideIconMetadata("Fan", listOf("air", "cooler", "ventilation", "ventilator", "blower"), listOf("home"), LucideIcons.All.FanDefinition),
+    LucideIconMetadata("CloudHail", listOf("weather", "rainfall"), listOf("weather"), LucideIcons.All.CloudHailDefinition),
     
-    LucideIconMetadata("FastForward", listOf("music"), listOf("multimedia", "arrows"), LucideIcons.All.FastForwardDefinition),
+    LucideIconMetadata("CloudLightning", listOf("weather", "bolt", "thunder", "thunderstorm", "thunderbolt"), listOf("weather"), LucideIcons.All.CloudLightningDefinition),
     
-    LucideIconMetadata("Feather", listOf("logo"), listOf("gaming"), LucideIcons.All.FeatherDefinition),
+    LucideIconMetadata("CloudMoonRain", listOf("weather", "night", "partly", "rainfall"), listOf("weather"), LucideIcons.All.CloudMoonRainDefinition),
     
-    LucideIconMetadata("Fence", listOf("picket", "panels", "woodwork", "diy", "materials", "suburban", "garden", "property", "territory"), listOf("home", "buildings"), LucideIcons.All.FenceDefinition),
+    LucideIconMetadata("CloudMoon", listOf("weather", "night"), listOf("weather"), LucideIcons.All.CloudMoonDefinition),
     
-    LucideIconMetadata("FerrisWheel", listOf("big wheel", "daisy wheel", "observation", "attraction", "entertainment", "amusement park", "theme park", "funfair"), listOf("navigation"), LucideIcons.All.FerrisWheelDefinition),
+    LucideIconMetadata("CloudOff", listOf("off", "disable", "hide", "restricted", "turn off", "block", "/", "cancel", "cancelled", "disabled", "inactive", "unavailable", "deactivated", "slash", "blocked", "ban", "prohibited", "forbidden", "disallowed", "hidden", "invisible", "strikethrough", "crossed out", "diagonal line", "disconnect"), listOf("weather", "connectivity"), LucideIcons.All.CloudOffDefinition),
     
-    LucideIconMetadata("FileArchive", listOf("zip", "package", "archive"), listOf("files"), LucideIcons.All.FileArchiveDefinition),
+    LucideIconMetadata("CloudRainWind", listOf("weather", "rainfall"), listOf("weather"), LucideIcons.All.CloudRainWindDefinition),
     
-    LucideIconMetadata("FileAxis3d", listOf("model", "3d", "axis", "coordinates"), listOf("design", "files"), LucideIcons.All.FileAxis3dDefinition),
+    LucideIconMetadata("CloudRain", listOf("weather", "rainfall"), listOf("weather"), LucideIcons.All.CloudRainDefinition),
     
-    LucideIconMetadata("FileBadge", listOf("award", "achievement", "badge", "rosette", "prize", "winner"), listOf("files"), LucideIcons.All.FileBadgeDefinition),
+    LucideIconMetadata("CloudSnow", listOf("weather", "blizzard"), listOf("weather"), LucideIcons.All.CloudSnowDefinition),
     
-    LucideIconMetadata("FileBox", listOf("box", "package", "model"), listOf("files"), LucideIcons.All.FileBoxDefinition),
+    LucideIconMetadata("CloudSunRain", listOf("weather", "partly", "rainfall"), listOf("weather"), LucideIcons.All.CloudSunRainDefinition),
     
-    LucideIconMetadata("FileBracesCorner", listOf("code", "json", "curly braces", "curly brackets"), listOf("files", "development"), LucideIcons.All.FileBracesCornerDefinition),
+    LucideIconMetadata("CloudSun", listOf("weather", "partly"), listOf("weather"), LucideIcons.All.CloudSunDefinition),
     
-    LucideIconMetadata("FileBraces", listOf("code", "json", "curly braces", "curly brackets"), listOf("files", "development"), LucideIcons.All.FileBracesDefinition),
+    LucideIconMetadata("CloudSync", listOf("synchronize", "synchronise", "refresh", "reload", "update", "reconnect", "retry", "renew", "rerun", "repeat", "cycle", "transfer", "backup", "storage", "upload", "download", "connection", "network", "data"), listOf("arrows", "files"), LucideIcons.All.CloudSyncDefinition),
     
-    LucideIconMetadata("FileChartColumnIncreasing", listOf("statistics", "analytics", "diagram", "graph", "presentation", "trending up"), listOf("files"), LucideIcons.All.FileChartColumnIncreasingDefinition),
+    LucideIconMetadata("CloudUpload", listOf("file", "deploy", "deployment"), listOf("arrows", "files"), LucideIcons.All.CloudUploadDefinition),
     
-    LucideIconMetadata("FileChartColumn", listOf("statistics", "analytics", "diagram", "graph", "presentation"), listOf("files"), LucideIcons.All.FileChartColumnDefinition),
+    LucideIconMetadata("Cloud", listOf("weather"), listOf("weather"), LucideIcons.All.CloudDefinition),
     
-    LucideIconMetadata("FileChartLine", listOf("statistics", "analytics", "diagram", "graph", "presentation"), listOf("files"), LucideIcons.All.FileChartLineDefinition),
+    LucideIconMetadata("Cloudy", listOf("weather", "clouds"), listOf("weather"), LucideIcons.All.CloudyDefinition),
     
-    LucideIconMetadata("FileChartPie", listOf("statistics", "analytics", "diagram", "graph", "presentation"), listOf("files"), LucideIcons.All.FileChartPieDefinition),
+    LucideIconMetadata("Clover", listOf("leaf", "luck", "plant"), listOf("gaming", "nature"), LucideIcons.All.CloverDefinition),
     
-    LucideIconMetadata("FileCheckCorner", listOf("done", "document", "todo", "tick", "complete", "task"), listOf("files"), LucideIcons.All.FileCheckCornerDefinition),
+    LucideIconMetadata("Club", listOf("shape", "suit", "playing", "cards"), listOf("shapes", "gaming"), LucideIcons.All.ClubDefinition),
     
-    LucideIconMetadata("FileCheck", listOf("done", "document", "todo", "tick", "complete", "task"), listOf("files"), LucideIcons.All.FileCheckDefinition),
+    LucideIconMetadata("CodeXml", listOf("coding", "programming", "development", "developer", "dev", "source", "html", "xml"), listOf("text", "development"), LucideIcons.All.CodeXmlDefinition),
     
-    LucideIconMetadata("FileClock", listOf("history", "log", "clock"), listOf("files", "time"), LucideIcons.All.FileClockDefinition),
+    LucideIconMetadata("Code", listOf("coding", "programming", "development", "developer", "dev", "source", "html", "xml"), listOf("text", "development"), LucideIcons.All.CodeDefinition),
     
-    LucideIconMetadata("FileCodeCorner", listOf("script", "document", "html", "xml", "property list", "plist"), listOf("files", "development"), LucideIcons.All.FileCodeCornerDefinition)
+    LucideIconMetadata("Coffee", listOf("drink", "cup", "mug", "tea", "cafe", "hot", "beverage"), listOf("food-beverage"), LucideIcons.All.CoffeeDefinition)
     
 )

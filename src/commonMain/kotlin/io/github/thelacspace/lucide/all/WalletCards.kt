@@ -9,32 +9,30 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("WalletCards") { strokeWidth ->
     lucidePath(strokeWidth) {
+                moveTo(3f, 11f)
+                horizontalLineToRelative(3.75f)
+                arcToRelative(2f, 2f, 0f, false, true, 1.6f, .8f)
+                lineToRelative(.45f, .6f)
+                arcToRelative(4f, 4f, 0f, false, false, 6.4f, 0f)
+                lineToRelative(.45f, -.6f)
+                arcToRelative(2f, 2f, 0f, false, true, 1.6f, -.8f)
+                horizontalLineTo(21f)
+            }
+            lucidePath(strokeWidth) {
+                moveTo(3f, 7f)
+                horizontalLineToRelative(18f)
+            }
+            lucidePath(strokeWidth) {
                 moveTo(5.0f, 3.0f)
                 horizontalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
-            }
-            lucidePath(strokeWidth) {
-                moveTo(3f, 9f)
-                arcToRelative(2f, 2f, 0f, false, true, 2f, -2f)
-                horizontalLineToRelative(14f)
-                arcToRelative(2f, 2f, 0f, false, true, 2f, 2f)
-            }
-            lucidePath(strokeWidth) {
-                moveTo(3f, 11f)
-                horizontalLineToRelative(3f)
-                curveToRelative(.8f, 0f, 1.6f, .3f, 2.1f, .9f)
-                lineToRelative(1.1f, .9f)
-                curveToRelative(1.6f, 1.6f, 4.1f, 1.6f, 5.7f, 0f)
-                lineToRelative(1.1f, -.9f)
-                curveToRelative(.5f, -.5f, 1.3f, -.9f, 2.1f, -.9f)
-                horizontalLineTo(21f)
             }
 }
 

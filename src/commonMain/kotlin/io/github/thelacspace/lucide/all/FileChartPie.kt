@@ -46,3 +46,12 @@ public val LucideIcons.All.FileChartPieDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FileChartPie: ImageVector
     @Composable get() = FileChartPieDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FileChartPie. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartPieDefinition", "io.github.thelacspace.lucide.all.FileChartPieDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.FilePieChartDefinition: LucideIconDefinition
+    get() = FileChartPieDefinition
+
+@Deprecated("Renamed to FileChartPie. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileChartPie", "io.github.thelacspace.lucide.all.FileChartPie"), DeprecationLevel.WARNING)
+public val LucideIcons.All.FilePieChart: ImageVector
+    @Composable get() = FileChartPie

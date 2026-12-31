@@ -75,3 +75,21 @@ public val LucideIcons.All.SquareDashedTextDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareDashedText: ImageVector
     @Composable get() = SquareDashedTextDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareDashedText. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareDashedTextDefinition", "io.github.thelacspace.lucide.all.SquareDashedTextDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.TextSelectDefinition: LucideIconDefinition
+    get() = SquareDashedTextDefinition
+
+@Deprecated("Renamed to SquareDashedText. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareDashedText", "io.github.thelacspace.lucide.all.SquareDashedText"), DeprecationLevel.WARNING)
+public val LucideIcons.All.TextSelect: ImageVector
+    @Composable get() = SquareDashedText
+
+
+@Deprecated("Renamed to SquareDashedText. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareDashedTextDefinition", "io.github.thelacspace.lucide.all.SquareDashedTextDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.TextSelectionDefinition: LucideIconDefinition
+    get() = SquareDashedTextDefinition
+
+@Deprecated("Renamed to SquareDashedText. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareDashedText", "io.github.thelacspace.lucide.all.SquareDashedText"), DeprecationLevel.WARNING)
+public val LucideIcons.All.TextSelection: ImageVector
+    @Composable get() = SquareDashedText

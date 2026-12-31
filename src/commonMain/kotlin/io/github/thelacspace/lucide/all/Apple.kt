@@ -12,7 +12,6 @@ private val _ActivityDefinition = LucideIconDefinition("Apple") { strokeWidth ->
                 moveTo(12f, 6.528f)
                 verticalLineTo(3f)
                 arcToRelative(1f, 1f, 0f, false, true, 1f, -1f)
-                horizontalLineToRelative(0f)
             }
             lucidePath(strokeWidth) {
                 moveTo(18.237f, 21f)

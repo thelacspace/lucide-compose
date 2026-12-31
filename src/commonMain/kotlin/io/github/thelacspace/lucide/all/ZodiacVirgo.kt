@@ -24,7 +24,6 @@ private val _ActivityDefinition = LucideIconDefinition("ZodiacVirgo") { strokeWi
                 moveTo(6f, 19f)
                 verticalLineTo(6f)
                 arcToRelative(3f, 3f, 0f, false, false, -3f, -3f)
-                horizontalLineToRelative(0f)
             }
             lucidePath(strokeWidth) {
                 moveTo(6f, 5.5f)

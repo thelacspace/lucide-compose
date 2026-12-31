@@ -20,7 +20,6 @@ private val _ActivityDefinition = LucideIconDefinition("SquaresExclude") { strok
                 arcToRelative(2f, 2f, 0f, false, false, 2f, -2f)
                 verticalLineTo(10f)
                 arcToRelative(2f, 2f, 0f, false, false, -2f, -2f)
-                horizontalLineToRelative(0f)
             }
             lucidePath(strokeWidth) {
                 moveTo(4f, 16f)

@@ -7,6 +7,9 @@ import io.github.thelacspace.lucide.all.*
 
 object LucideIconsMath {
     
+    val AngleDefinition get() = LucideIcons.All.AngleDefinition
+    val Angle: ImageVector @Composable get() = LucideIcons.All.Angle
+    
     val AsteriskDefinition get() = LucideIcons.All.AsteriskDefinition
     val Asterisk: ImageVector @Composable get() = LucideIcons.All.Asterisk
     
@@ -19,8 +22,23 @@ object LucideIconsMath {
     val BoxDefinition get() = LucideIcons.All.BoxDefinition
     val Box: ImageVector @Composable get() = LucideIcons.All.Box
     
+    val BoxDashedDefinition get() = LucideIcons.All.BoxDashedDefinition
+    val BoxDashed: ImageVector @Composable get() = LucideIcons.All.BoxDashed
+    
+    val BracesSigmaDefinition get() = LucideIcons.All.BracesSigmaDefinition
+    val BracesSigma: ImageVector @Composable get() = LucideIcons.All.BracesSigma
+    
     val CalculatorDefinition get() = LucideIcons.All.CalculatorDefinition
     val Calculator: ImageVector @Composable get() = LucideIcons.All.Calculator
+    
+    val ChartBellCurveDefinition get() = LucideIcons.All.ChartBellCurveDefinition
+    val ChartBellCurve: ImageVector @Composable get() = LucideIcons.All.ChartBellCurve
+    
+    val ChartQuadrantDefinition get() = LucideIcons.All.ChartQuadrantDefinition
+    val ChartQuadrant: ImageVector @Composable get() = LucideIcons.All.ChartQuadrant
+    
+    val ChevronLeftDefinition get() = LucideIcons.All.ChevronLeftDefinition
+    val ChevronLeft: ImageVector @Composable get() = LucideIcons.All.ChevronLeft
     
     val ChevronRightDefinition get() = LucideIcons.All.ChevronRightDefinition
     val ChevronRight: ImageVector @Composable get() = LucideIcons.All.ChevronRight
@@ -55,18 +73,6 @@ object LucideIconsMath {
     val ConeDefinition get() = LucideIcons.All.ConeDefinition
     val Cone: ImageVector @Composable get() = LucideIcons.All.Cone
     
-    val CopyMinusDefinition get() = LucideIcons.All.CopyMinusDefinition
-    val CopyMinus: ImageVector @Composable get() = LucideIcons.All.CopyMinus
-    
-    val CopyPlusDefinition get() = LucideIcons.All.CopyPlusDefinition
-    val CopyPlus: ImageVector @Composable get() = LucideIcons.All.CopyPlus
-    
-    val CopySlashDefinition get() = LucideIcons.All.CopySlashDefinition
-    val CopySlash: ImageVector @Composable get() = LucideIcons.All.CopySlash
-    
-    val CopyXDefinition get() = LucideIcons.All.CopyXDefinition
-    val CopyX: ImageVector @Composable get() = LucideIcons.All.CopyX
-    
     val CuboidDefinition get() = LucideIcons.All.CuboidDefinition
     val Cuboid: ImageVector @Composable get() = LucideIcons.All.Cuboid
     
@@ -97,23 +103,20 @@ object LucideIconsMath {
     val EqualApproximatelyDefinition get() = LucideIcons.All.EqualApproximatelyDefinition
     val EqualApproximately: ImageVector @Composable get() = LucideIcons.All.EqualApproximately
     
+    val EqualApproximatelyNotDefinition get() = LucideIcons.All.EqualApproximatelyNotDefinition
+    val EqualApproximatelyNot: ImageVector @Composable get() = LucideIcons.All.EqualApproximatelyNot
+    
     val EqualNotDefinition get() = LucideIcons.All.EqualNotDefinition
     val EqualNot: ImageVector @Composable get() = LucideIcons.All.EqualNot
     
-    val Grid2x2Definition get() = LucideIcons.All.Grid2x2Definition
-    val Grid2x2: ImageVector @Composable get() = LucideIcons.All.Grid2x2
+    val GridLinesDefinition get() = LucideIcons.All.GridLinesDefinition
+    val GridLines: ImageVector @Composable get() = LucideIcons.All.GridLines
     
-    val Grid2x2CheckDefinition get() = LucideIcons.All.Grid2x2CheckDefinition
-    val Grid2x2Check: ImageVector @Composable get() = LucideIcons.All.Grid2x2Check
+    val InfinityDefinition get() = LucideIcons.All.InfinityDefinition
+    val Infinity: ImageVector @Composable get() = LucideIcons.All.Infinity
     
-    val Grid2x2PlusDefinition get() = LucideIcons.All.Grid2x2PlusDefinition
-    val Grid2x2Plus: ImageVector @Composable get() = LucideIcons.All.Grid2x2Plus
-    
-    val Grid2x2XDefinition get() = LucideIcons.All.Grid2x2XDefinition
-    val Grid2x2X: ImageVector @Composable get() = LucideIcons.All.Grid2x2X
-    
-    val Grid3x2Definition get() = LucideIcons.All.Grid3x2Definition
-    val Grid3x2: ImageVector @Composable get() = LucideIcons.All.Grid3x2
+    val LambdaDefinition get() = LucideIcons.All.LambdaDefinition
+    val Lambda: ImageVector @Composable get() = LucideIcons.All.Lambda
     
     val LandPlotDefinition get() = LucideIcons.All.LandPlotDefinition
     val LandPlot: ImageVector @Composable get() = LucideIcons.All.LandPlot
@@ -124,17 +127,23 @@ object LucideIconsMath {
     val MinusDefinition get() = LucideIcons.All.MinusDefinition
     val Minus: ImageVector @Composable get() = LucideIcons.All.Minus
     
-    val OctagonXDefinition get() = LucideIcons.All.OctagonXDefinition
-    val OctagonX: ImageVector @Composable get() = LucideIcons.All.OctagonX
+    val NumbersDefinition get() = LucideIcons.All.NumbersDefinition
+    val Numbers: ImageVector @Composable get() = LucideIcons.All.Numbers
     
     val OmegaDefinition get() = LucideIcons.All.OmegaDefinition
     val Omega: ImageVector @Composable get() = LucideIcons.All.Omega
+    
+    val ParallelogramDefinition get() = LucideIcons.All.ParallelogramDefinition
+    val Parallelogram: ImageVector @Composable get() = LucideIcons.All.Parallelogram
     
     val ParenthesesDefinition get() = LucideIcons.All.ParenthesesDefinition
     val Parentheses: ImageVector @Composable get() = LucideIcons.All.Parentheses
     
     val PercentDefinition get() = LucideIcons.All.PercentDefinition
     val Percent: ImageVector @Composable get() = LucideIcons.All.Percent
+    
+    val PhiDefinition get() = LucideIcons.All.PhiDefinition
+    val Phi: ImageVector @Composable get() = LucideIcons.All.Phi
     
     val PiDefinition get() = LucideIcons.All.PiDefinition
     val Pi: ImageVector @Composable get() = LucideIcons.All.Pi
@@ -150,6 +159,15 @@ object LucideIconsMath {
     
     val RadiusDefinition get() = LucideIcons.All.RadiusDefinition
     val Radius: ImageVector @Composable get() = LucideIcons.All.Radius
+    
+    val RectangleHorizontalPlusDefinition get() = LucideIcons.All.RectangleHorizontalPlusDefinition
+    val RectangleHorizontalPlus: ImageVector @Composable get() = LucideIcons.All.RectangleHorizontalPlus
+    
+    val RulerDefinition get() = LucideIcons.All.RulerDefinition
+    val Ruler: ImageVector @Composable get() = LucideIcons.All.Ruler
+    
+    val RulerDimensionLineDefinition get() = LucideIcons.All.RulerDimensionLineDefinition
+    val RulerDimensionLine: ImageVector @Composable get() = LucideIcons.All.RulerDimensionLine
     
     val SigmaDefinition get() = LucideIcons.All.SigmaDefinition
     val Sigma: ImageVector @Composable get() = LucideIcons.All.Sigma
@@ -184,6 +202,9 @@ object LucideIconsMath {
     val SquarePlusDefinition get() = LucideIcons.All.SquarePlusDefinition
     val SquarePlus: ImageVector @Composable get() = LucideIcons.All.SquarePlus
     
+    val SquarePlusCornerDefinition get() = LucideIcons.All.SquarePlusCornerDefinition
+    val SquarePlusCorner: ImageVector @Composable get() = LucideIcons.All.SquarePlusCorner
+    
     val SquareRadicalDefinition get() = LucideIcons.All.SquareRadicalDefinition
     val SquareRadical: ImageVector @Composable get() = LucideIcons.All.SquareRadical
     
@@ -214,11 +235,17 @@ object LucideIconsMath {
     val TangentDefinition get() = LucideIcons.All.TangentDefinition
     val Tangent: ImageVector @Composable get() = LucideIcons.All.Tangent
     
+    val TorusDefinition get() = LucideIcons.All.TorusDefinition
+    val Torus: ImageVector @Composable get() = LucideIcons.All.Torus
+    
     val TriangleRightDefinition get() = LucideIcons.All.TriangleRightDefinition
     val TriangleRight: ImageVector @Composable get() = LucideIcons.All.TriangleRight
     
     val VariableDefinition get() = LucideIcons.All.VariableDefinition
     val Variable: ImageVector @Composable get() = LucideIcons.All.Variable
+    
+    val VectorPolygonDefinition get() = LucideIcons.All.VectorPolygonDefinition
+    val VectorPolygon: ImageVector @Composable get() = LucideIcons.All.VectorPolygon
     
     val VectorSquareDefinition get() = LucideIcons.All.VectorSquareDefinition
     val VectorSquare: ImageVector @Composable get() = LucideIcons.All.VectorSquare
@@ -234,5 +261,101 @@ object LucideIconsMath {
     
     val XLineTopDefinition get() = LucideIcons.All.XLineTopDefinition
     val XLineTop: ImageVector @Composable get() = LucideIcons.All.XLineTop
+    
+    
+    @Deprecated("Renamed to SquareAsterisk. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAsteriskDefinition"), DeprecationLevel.WARNING)
+    val AsteriskSquareDefinition get() = LucideIcons.All.SquareAsteriskDefinition
+    @Deprecated("Renamed to SquareAsterisk. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareAsterisk"), DeprecationLevel.WARNING)
+    val AsteriskSquare: ImageVector @Composable get() = LucideIcons.All.SquareAsterisk
+    
+    @Deprecated("Renamed to SquareChevronUp. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareChevronUpDefinition"), DeprecationLevel.WARNING)
+    val ChevronUpSquareDefinition get() = LucideIcons.All.SquareChevronUpDefinition
+    @Deprecated("Renamed to SquareChevronUp. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareChevronUp"), DeprecationLevel.WARNING)
+    val ChevronUpSquare: ImageVector @Composable get() = LucideIcons.All.SquareChevronUp
+    
+    @Deprecated("Renamed to CircleSlash2. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleSlash2Definition"), DeprecationLevel.WARNING)
+    val CircleSlashedDefinition get() = LucideIcons.All.CircleSlash2Definition
+    @Deprecated("Renamed to CircleSlash2. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleSlash2"), DeprecationLevel.WARNING)
+    val CircleSlashed: ImageVector @Composable get() = LucideIcons.All.CircleSlash2
+    
+    @Deprecated("Renamed to CircleDivide. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleDivideDefinition"), DeprecationLevel.WARNING)
+    val DivideCircleDefinition get() = LucideIcons.All.CircleDivideDefinition
+    @Deprecated("Renamed to CircleDivide. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleDivide"), DeprecationLevel.WARNING)
+    val DivideCircle: ImageVector @Composable get() = LucideIcons.All.CircleDivide
+    
+    @Deprecated("Renamed to SquareDivide. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareDivideDefinition"), DeprecationLevel.WARNING)
+    val DivideSquareDefinition get() = LucideIcons.All.SquareDivideDefinition
+    @Deprecated("Renamed to SquareDivide. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareDivide"), DeprecationLevel.WARNING)
+    val DivideSquare: ImageVector @Composable get() = LucideIcons.All.SquareDivide
+    
+    @Deprecated("Renamed to SquareEqual. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareEqualDefinition"), DeprecationLevel.WARNING)
+    val EqualSquareDefinition get() = LucideIcons.All.SquareEqualDefinition
+    @Deprecated("Renamed to SquareEqual. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareEqual"), DeprecationLevel.WARNING)
+    val EqualSquare: ImageVector @Composable get() = LucideIcons.All.SquareEqual
+    
+    @Deprecated("Renamed to SquareFunction. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareFunctionDefinition"), DeprecationLevel.WARNING)
+    val FunctionSquareDefinition get() = LucideIcons.All.SquareFunctionDefinition
+    @Deprecated("Renamed to SquareFunction. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareFunction"), DeprecationLevel.WARNING)
+    val FunctionSquare: ImageVector @Composable get() = LucideIcons.All.SquareFunction
+    
+    @Deprecated("Renamed to CircleMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleMinusDefinition"), DeprecationLevel.WARNING)
+    val MinusCircleDefinition get() = LucideIcons.All.CircleMinusDefinition
+    @Deprecated("Renamed to CircleMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleMinus"), DeprecationLevel.WARNING)
+    val MinusCircle: ImageVector @Composable get() = LucideIcons.All.CircleMinus
+    
+    @Deprecated("Renamed to SquareMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareMinusDefinition"), DeprecationLevel.WARNING)
+    val MinusSquareDefinition get() = LucideIcons.All.SquareMinusDefinition
+    @Deprecated("Renamed to SquareMinus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareMinus"), DeprecationLevel.WARNING)
+    val MinusSquare: ImageVector @Composable get() = LucideIcons.All.SquareMinus
+    
+    @Deprecated("Renamed to CirclePercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePercentDefinition"), DeprecationLevel.WARNING)
+    val PercentCircleDefinition get() = LucideIcons.All.CirclePercentDefinition
+    @Deprecated("Renamed to CirclePercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePercent"), DeprecationLevel.WARNING)
+    val PercentCircle: ImageVector @Composable get() = LucideIcons.All.CirclePercent
+    
+    @Deprecated("Renamed to DiamondPercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("DiamondPercentDefinition"), DeprecationLevel.WARNING)
+    val PercentDiamondDefinition get() = LucideIcons.All.DiamondPercentDefinition
+    @Deprecated("Renamed to DiamondPercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("DiamondPercent"), DeprecationLevel.WARNING)
+    val PercentDiamond: ImageVector @Composable get() = LucideIcons.All.DiamondPercent
+    
+    @Deprecated("Renamed to SquarePercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePercentDefinition"), DeprecationLevel.WARNING)
+    val PercentSquareDefinition get() = LucideIcons.All.SquarePercentDefinition
+    @Deprecated("Renamed to SquarePercent. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePercent"), DeprecationLevel.WARNING)
+    val PercentSquare: ImageVector @Composable get() = LucideIcons.All.SquarePercent
+    
+    @Deprecated("Renamed to SquarePi. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePiDefinition"), DeprecationLevel.WARNING)
+    val PiSquareDefinition get() = LucideIcons.All.SquarePiDefinition
+    @Deprecated("Renamed to SquarePi. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePi"), DeprecationLevel.WARNING)
+    val PiSquare: ImageVector @Composable get() = LucideIcons.All.SquarePi
+    
+    @Deprecated("Renamed to CirclePlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePlusDefinition"), DeprecationLevel.WARNING)
+    val PlusCircleDefinition get() = LucideIcons.All.CirclePlusDefinition
+    @Deprecated("Renamed to CirclePlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CirclePlus"), DeprecationLevel.WARNING)
+    val PlusCircle: ImageVector @Composable get() = LucideIcons.All.CirclePlus
+    
+    @Deprecated("Renamed to SquarePlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePlusDefinition"), DeprecationLevel.WARNING)
+    val PlusSquareDefinition get() = LucideIcons.All.SquarePlusDefinition
+    @Deprecated("Renamed to SquarePlus. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquarePlus"), DeprecationLevel.WARNING)
+    val PlusSquare: ImageVector @Composable get() = LucideIcons.All.SquarePlus
+    
+    @Deprecated("Renamed to SquareSigma. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareSigmaDefinition"), DeprecationLevel.WARNING)
+    val SigmaSquareDefinition get() = LucideIcons.All.SquareSigmaDefinition
+    @Deprecated("Renamed to SquareSigma. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareSigma"), DeprecationLevel.WARNING)
+    val SigmaSquare: ImageVector @Composable get() = LucideIcons.All.SquareSigma
+    
+    @Deprecated("Renamed to SquareSlash. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareSlashDefinition"), DeprecationLevel.WARNING)
+    val SlashSquareDefinition get() = LucideIcons.All.SquareSlashDefinition
+    @Deprecated("Renamed to SquareSlash. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareSlash"), DeprecationLevel.WARNING)
+    val SlashSquare: ImageVector @Composable get() = LucideIcons.All.SquareSlash
+    
+    @Deprecated("Renamed to CircleX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleXDefinition"), DeprecationLevel.WARNING)
+    val XCircleDefinition get() = LucideIcons.All.CircleXDefinition
+    @Deprecated("Renamed to CircleX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleX"), DeprecationLevel.WARNING)
+    val XCircle: ImageVector @Composable get() = LucideIcons.All.CircleX
+    
+    @Deprecated("Renamed to SquareX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareXDefinition"), DeprecationLevel.WARNING)
+    val XSquareDefinition get() = LucideIcons.All.SquareXDefinition
+    @Deprecated("Renamed to SquareX. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareX"), DeprecationLevel.WARNING)
+    val XSquare: ImageVector @Composable get() = LucideIcons.All.SquareX
     
 }

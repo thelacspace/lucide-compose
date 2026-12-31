@@ -26,7 +26,6 @@ private val _ActivityDefinition = LucideIconDefinition("Utensils") { strokeWidth
                 arcToRelative(5f, 5f, 0f, false, false, -5f, 5f)
                 verticalLineToRelative(6f)
                 curveToRelative(0f, 1.1f, .9f, 2f, 2f, 2f)
-                horizontalLineToRelative(3f)
                 close()
                 moveToRelative(0f, 0f)
                 verticalLineToRelative(7f)
@@ -38,3 +37,12 @@ public val LucideIcons.All.UtensilsDefinition: LucideIconDefinition
 
 public val LucideIcons.All.Utensils: ImageVector
     @Composable get() = UtensilsDefinition.asImageVector()
+
+
+@Deprecated("Renamed to Utensils. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("UtensilsDefinition", "io.github.thelacspace.lucide.all.UtensilsDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ForkKnifeDefinition: LucideIconDefinition
+    get() = UtensilsDefinition
+
+@Deprecated("Renamed to Utensils. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Utensils", "io.github.thelacspace.lucide.all.Utensils"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ForkKnife: ImageVector
+    @Composable get() = Utensils

@@ -11,13 +11,13 @@ private val _ActivityDefinition = LucideIconDefinition("SquareArrowUp") { stroke
     lucidePath(strokeWidth) {
                 moveTo(5.0f, 3.0f)
                 horizontalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
             lucidePath(strokeWidth) {
@@ -36,3 +36,12 @@ public val LucideIcons.All.SquareArrowUpDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareArrowUp: ImageVector
     @Composable get() = SquareArrowUpDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareArrowUp. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareArrowUpDefinition", "io.github.thelacspace.lucide.all.SquareArrowUpDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ArrowUpSquareDefinition: LucideIconDefinition
+    get() = SquareArrowUpDefinition
+
+@Deprecated("Renamed to SquareArrowUp. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareArrowUp", "io.github.thelacspace.lucide.all.SquareArrowUp"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ArrowUpSquare: ImageVector
+    @Composable get() = SquareArrowUp

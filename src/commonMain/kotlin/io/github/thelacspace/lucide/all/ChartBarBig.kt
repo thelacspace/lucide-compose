@@ -17,25 +17,25 @@ private val _ActivityDefinition = LucideIconDefinition("ChartBarBig") { strokeWi
             lucidePath(strokeWidth) {
                 moveTo(8.0f, 13.0f)
                 horizontalLineToRelative(7.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, 1.0f, 0.0f)
-                verticalLineToRelative(4.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, -1.0f, 0.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, 1.0f, 1.0f)
+                verticalLineToRelative(2.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, -1.0f, 1.0f)
                 horizontalLineToRelative(-7.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, -1.0f, -0.0f)
-                verticalLineToRelative(-4.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, 1.0f, -0.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, -1.0f, -1.0f)
+                verticalLineToRelative(-2.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, 1.0f, -1.0f)
                 close()
             }
             lucidePath(strokeWidth) {
                 moveTo(8.0f, 5.0f)
                 horizontalLineToRelative(10.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, 1.0f, 0.0f)
-                verticalLineToRelative(4.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, -1.0f, 0.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, 1.0f, 1.0f)
+                verticalLineToRelative(2.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, -1.0f, 1.0f)
                 horizontalLineToRelative(-10.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, -1.0f, -0.0f)
-                verticalLineToRelative(-4.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, 1.0f, -0.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, -1.0f, -1.0f)
+                verticalLineToRelative(-2.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, 1.0f, -1.0f)
                 close()
             }
 }
@@ -45,3 +45,12 @@ public val LucideIcons.All.ChartBarBigDefinition: LucideIconDefinition
 
 public val LucideIcons.All.ChartBarBig: ImageVector
     @Composable get() = ChartBarBigDefinition.asImageVector()
+
+
+@Deprecated("Renamed to ChartBarBig. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartBarBigDefinition", "io.github.thelacspace.lucide.all.ChartBarBigDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.BarChartHorizontalBigDefinition: LucideIconDefinition
+    get() = ChartBarBigDefinition
+
+@Deprecated("Renamed to ChartBarBig. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("ChartBarBig", "io.github.thelacspace.lucide.all.ChartBarBig"), DeprecationLevel.WARNING)
+public val LucideIcons.All.BarChartHorizontalBig: ImageVector
+    @Composable get() = ChartBarBig

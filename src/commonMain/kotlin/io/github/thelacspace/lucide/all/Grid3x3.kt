@@ -11,13 +11,13 @@ private val _ActivityDefinition = LucideIconDefinition("Grid3x3") { strokeWidth 
     lucidePath(strokeWidth) {
                 moveTo(5.0f, 3.0f)
                 horizontalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
             lucidePath(strokeWidth) {
@@ -43,3 +43,21 @@ public val LucideIcons.All.Grid3x3Definition: LucideIconDefinition
 
 public val LucideIcons.All.Grid3x3: ImageVector
     @Composable get() = Grid3x3Definition.asImageVector()
+
+
+@Deprecated("Renamed to Grid3x3. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid3x3Definition", "io.github.thelacspace.lucide.all.Grid3x3Definition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.GridDefinition: LucideIconDefinition
+    get() = Grid3x3Definition
+
+@Deprecated("Renamed to Grid3x3. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid3x3", "io.github.thelacspace.lucide.all.Grid3x3"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Grid: ImageVector
+    @Composable get() = Grid3x3
+
+
+@Deprecated("Renamed to Grid3x3. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid3x3Definition", "io.github.thelacspace.lucide.all.Grid3x3Definition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Grid3X3Definition: LucideIconDefinition
+    get() = Grid3x3Definition
+
+@Deprecated("Renamed to Grid3x3. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("Grid3x3", "io.github.thelacspace.lucide.all.Grid3x3"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Grid3X3: ImageVector
+    @Composable get() = Grid3x3

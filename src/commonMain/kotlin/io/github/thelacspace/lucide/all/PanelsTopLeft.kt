@@ -11,13 +11,13 @@ private val _ActivityDefinition = LucideIconDefinition("PanelsTopLeft") { stroke
     lucidePath(strokeWidth) {
                 moveTo(5.0f, 3.0f)
                 horizontalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
             lucidePath(strokeWidth) {
@@ -35,3 +35,12 @@ public val LucideIcons.All.PanelsTopLeftDefinition: LucideIconDefinition
 
 public val LucideIcons.All.PanelsTopLeft: ImageVector
     @Composable get() = PanelsTopLeftDefinition.asImageVector()
+
+
+@Deprecated("Renamed to PanelsTopLeft. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelsTopLeftDefinition", "io.github.thelacspace.lucide.all.PanelsTopLeftDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.LayoutDefinition: LucideIconDefinition
+    get() = PanelsTopLeftDefinition
+
+@Deprecated("Renamed to PanelsTopLeft. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("PanelsTopLeft", "io.github.thelacspace.lucide.all.PanelsTopLeft"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Layout: ImageVector
+    @Composable get() = PanelsTopLeft

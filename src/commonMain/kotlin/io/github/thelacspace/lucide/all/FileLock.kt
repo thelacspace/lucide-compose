@@ -35,13 +35,13 @@ private val _ActivityDefinition = LucideIconDefinition("FileLock") { strokeWidth
             lucidePath(strokeWidth) {
                 moveTo(4.0f, 17.0f)
                 horizontalLineToRelative(6.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, 1.0f, 0.0f)
-                verticalLineToRelative(5.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, -1.0f, 0.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, 1.0f, 1.0f)
+                verticalLineToRelative(3.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, -1.0f, 1.0f)
                 horizontalLineToRelative(-6.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, -1.0f, -0.0f)
-                verticalLineToRelative(-5.0f)
-                arcToRelative(1.0f, 0.0f, 0f, false, true, 1.0f, -0.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, -1.0f, -1.0f)
+                verticalLineToRelative(-3.0f)
+                arcToRelative(1.0f, 1.0f, 0f, false, true, 1.0f, -1.0f)
                 close()
             }
 }
@@ -51,3 +51,12 @@ public val LucideIcons.All.FileLockDefinition: LucideIconDefinition
 
 public val LucideIcons.All.FileLock: ImageVector
     @Composable get() = FileLockDefinition.asImageVector()
+
+
+@Deprecated("Renamed to FileLock. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileLockDefinition", "io.github.thelacspace.lucide.all.FileLockDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.FileLock2Definition: LucideIconDefinition
+    get() = FileLockDefinition
+
+@Deprecated("Renamed to FileLock. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("FileLock", "io.github.thelacspace.lucide.all.FileLock"), DeprecationLevel.WARNING)
+public val LucideIcons.All.FileLock2: ImageVector
+    @Composable get() = FileLock

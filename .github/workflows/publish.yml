@@ -4,11 +4,16 @@ on:
     branches:
       - main
     types: [closed]
+  workflow_dispatch:
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
 
 jobs:
   publish:
-    # Only run if the PR was merged
-    if: github.event.pull_request.merged == true
+    # Only run if the PR was merged, or when started by hand
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.merged == true
     name: Release build and publish
     runs-on: macos-latest
     permissions:
@@ -17,30 +22,49 @@ jobs:
       - name: Check out code
         uses: actions/checkout@v4
         with:
+          ref: main
           fetch-depth: 0 # Important for generating release notes
 
+      - name: Resolve version
+        id: version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          lucide=$(grep "^lucide =" gradle/libs.versions.toml | cut -d '"' -f 2)
+          postfix=$(sed -n 's/^val libraryPostfix = "\(.*\)".*/\1/p' build.gradle.kts)
+          version="$lucide$postfix"
+
+          # Not every merged PR changes the version, and Maven Central versions cannot be replaced.
+          publish=true
+          if gh release view "v$version" > /dev/null 2>&1; then
+            publish=false
+            echo "v$version is already released, nothing to publish." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+          echo "lucide=$lucide" >> "$GITHUB_OUTPUT"
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "publish=$publish" >> "$GITHUB_OUTPUT"
+
+      - name: Check generated icons
+        if: steps.version.outputs.publish == 'true'
+        env:
+          LUCIDE: ${{ steps.version.outputs.lucide }}
+        run: |
+          dir=src/commonMain/kotlin/io/github/thelacspace/lucide
+          count=$(find "$dir/all" -name '*.kt' | wc -l | tr -d ' ')
+          [ "$count" -ge 1500 ] || { echo "::error::Only $count icons in $dir/all"; exit 1; }
+          grep -qF "VERSION = \"$LUCIDE\"" "$dir/LucideMetadata.kt" \
+            || { echo "::error::Icons were not generated from Lucide $LUCIDE"; exit 1; }
+
       - name: Set up JDK 21
+        if: steps.version.outputs.publish == 'true'
         uses: actions/setup-java@v4
         with:
           distribution: 'zulu'
           java-version: 21
 
-      - name: Extract Lucide version
-        id: lucide_version
-        run: |
-          LUCIDE_VER=$(grep "^lucide =" gradle/libs.versions.toml | cut -d '"' -f 2)
-          echo "version=$LUCIDE_VER" >> $GITHUB_OUTPUT
-
-      - name: Create GitHub Release
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: v${{ steps.lucide_version.outputs.version }}
-          target_commitish: main
-          body: |
-            This release includes icons from **Lucide v${{ steps.lucide_version.outputs.version }}**.
-          generate_release_notes: true
-
       - name: Publish to Maven Central
+        if: steps.version.outputs.publish == 'true'
         run: ./gradlew publishToMavenCentral --no-configuration-cache
         env:
           ORG_GRADLE_PROJECT_mavenCentralUsername: ${{ secrets.MAVEN_CENTRAL_USERNAME }}
@@ -48,3 +72,14 @@ jobs:
           ORG_GRADLE_PROJECT_signingInMemoryKeyId: ${{ secrets.SIGNING_KEY_ID }}
           ORG_GRADLE_PROJECT_signingInMemoryKeyPassword: ${{ secrets.SIGNING_PASSWORD }}
           ORG_GRADLE_PROJECT_signingInMemoryKey: ${{ secrets.GPG_KEY_CONTENTS }}
+
+      # Created after the upload, so a failed upload can simply be run again.
+      - name: Create GitHub Release
+        if: steps.version.outputs.publish == 'true'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.version.outputs.version }}
+          target_commitish: main
+          body: |
+            This release includes icons from **Lucide v${{ steps.version.outputs.lucide }}**.
+          generate_release_notes: true

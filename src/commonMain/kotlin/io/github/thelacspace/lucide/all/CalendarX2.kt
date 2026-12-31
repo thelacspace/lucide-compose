@@ -9,16 +9,20 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("CalendarX2") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(8f, 2f)
-                verticalLineToRelative(4f)
-            }
-            lucidePath(strokeWidth) {
                 moveTo(16f, 2f)
-                verticalLineToRelative(4f)
+                verticalLineToRelative(3f)
             }
             lucidePath(strokeWidth) {
-                moveTo(21f, 13f)
-                verticalLineTo(6f)
+                moveToRelative(17f, 16f)
+                lineToRelative(5f, 5f)
+            }
+            lucidePath(strokeWidth) {
+                moveToRelative(17f, 21f)
+                lineToRelative(5f, -5f)
+            }
+            lucidePath(strokeWidth) {
+                moveTo(21f, 12f)
+                verticalLineTo(5f)
                 arcToRelative(2f, 2f, 0f, false, false, -2f, -2f)
                 horizontalLineTo(5f)
                 arcToRelative(2f, 2f, 0f, false, false, -2f, 2f)
@@ -27,16 +31,12 @@ private val _ActivityDefinition = LucideIconDefinition("CalendarX2") { strokeWid
                 horizontalLineToRelative(8f)
             }
             lucidePath(strokeWidth) {
-                moveTo(3f, 10f)
+                moveTo(3f, 9f)
                 horizontalLineToRelative(18f)
             }
             lucidePath(strokeWidth) {
-                moveToRelative(17f, 22f)
-                lineToRelative(5f, -5f)
-            }
-            lucidePath(strokeWidth) {
-                moveToRelative(17f, 17f)
-                lineToRelative(5f, 5f)
+                moveTo(8f, 2f)
+                verticalLineToRelative(3f)
             }
 }
 

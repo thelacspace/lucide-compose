@@ -9,15 +9,16 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("RussianRuble") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(6f, 11f)
-                horizontalLineToRelative(8f)
-                arcToRelative(4f, 4f, 0f, false, false, 0f, -8f)
-                horizontalLineTo(9f)
-                verticalLineToRelative(18f)
+                moveTo(4f, 16f)
+                horizontalLineToRelative(6f)
             }
             lucidePath(strokeWidth) {
-                moveTo(6f, 15f)
-                horizontalLineToRelative(8f)
+                moveTo(7f, 20f)
+                verticalLineTo(5f)
+                arcToRelative(1f, 1f, 0f, false, true, 1f, -1f)
+                horizontalLineToRelative(6f)
+                arcToRelative(4f, 4f, 0f, false, true, 0f, 8f)
+                horizontalLineTo(4f)
             }
 }
 

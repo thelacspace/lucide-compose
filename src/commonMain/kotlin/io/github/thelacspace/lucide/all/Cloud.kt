@@ -14,7 +14,6 @@ private val _ActivityDefinition = LucideIconDefinition("Cloud") { strokeWidth ->
                 arcToRelative(7f, 7f, 0f, true, true, 6.71f, -9f)
                 horizontalLineToRelative(1.79f)
                 arcToRelative(4.5f, 4.5f, 0f, true, true, 0f, 9f)
-                close()
             }
 }
 

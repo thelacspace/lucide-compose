@@ -12,7 +12,7 @@ private val _ActivityDefinition = LucideIconDefinition("EyeOff") { strokeWidth -
                 moveTo(10.733f, 5.076f)
                 arcToRelative(10.744f, 10.744f, 0f, false, true, 11.205f, 6.575f)
                 arcToRelative(1f, 1f, 0f, false, true, 0f, .696f)
-                arcToRelative(10.747f, 10.747f, 0f, false, true, -1.444f, 2.49f)
+                arcToRelative(10.8f, 10.8f, 0f, false, true, -1.444f, 2.49f)
             }
             lucidePath(strokeWidth) {
                 moveTo(14.084f, 14.158f)

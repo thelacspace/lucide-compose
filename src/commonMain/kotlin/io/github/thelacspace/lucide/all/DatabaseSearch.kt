@@ -30,6 +30,11 @@ private val _ActivityDefinition = LucideIconDefinition("DatabaseSearch") { strok
                 arcToRelative(3.0f, 3.0f, 0f, true, false, 6.0f, 0f)
                 arcToRelative(3.0f, 3.0f, 0f, true, false, -6.0f, 0f)
             }
+            lucidePath(strokeWidth) {
+                moveTo(3.0f, 5.0f)
+                arcToRelative(9.0f, 3.0f, 0f, true, false, 18.0f, 0f)
+                arcToRelative(9.0f, 3.0f, 0f, true, false, -18.0f, 0f)
+            }
 }
 
 public val LucideIcons.All.DatabaseSearchDefinition: LucideIconDefinition

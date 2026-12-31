@@ -31,3 +31,12 @@ public val LucideIcons.All.LaptopMinimalDefinition: LucideIconDefinition
 
 public val LucideIcons.All.LaptopMinimal: ImageVector
     @Composable get() = LaptopMinimalDefinition.asImageVector()
+
+
+@Deprecated("Renamed to LaptopMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LaptopMinimalDefinition", "io.github.thelacspace.lucide.all.LaptopMinimalDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Laptop2Definition: LucideIconDefinition
+    get() = LaptopMinimalDefinition
+
+@Deprecated("Renamed to LaptopMinimal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("LaptopMinimal", "io.github.thelacspace.lucide.all.LaptopMinimal"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Laptop2: ImageVector
+    @Composable get() = LaptopMinimal

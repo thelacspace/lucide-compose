@@ -11,13 +11,13 @@ private val _ActivityDefinition = LucideIconDefinition("SquareEqual") { strokeWi
     lucidePath(strokeWidth) {
                 moveTo(5.0f, 3.0f)
                 horizontalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
             lucidePath(strokeWidth) {
@@ -35,3 +35,12 @@ public val LucideIcons.All.SquareEqualDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareEqual: ImageVector
     @Composable get() = SquareEqualDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareEqual. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareEqualDefinition", "io.github.thelacspace.lucide.all.SquareEqualDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.EqualSquareDefinition: LucideIconDefinition
+    get() = SquareEqualDefinition
+
+@Deprecated("Renamed to SquareEqual. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareEqual", "io.github.thelacspace.lucide.all.SquareEqual"), DeprecationLevel.WARNING)
+public val LucideIcons.All.EqualSquare: ImageVector
+    @Composable get() = SquareEqual

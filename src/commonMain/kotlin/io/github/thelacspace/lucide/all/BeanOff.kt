@@ -23,7 +23,7 @@ private val _ActivityDefinition = LucideIconDefinition("BeanOff") { strokeWidth 
                 moveTo(5.341f, 10.62f)
                 arcToRelative(4f, 4f, 0f, false, false, 6.487f, 1.208f)
                 moveTo(10.62f, 5.341f)
-                arcToRelative(4.015f, 4.015f, 0f, false, true, 2.039f, 2.04f)
+                arcToRelative(4f, 4f, 0f, false, true, 2.039f, 2.04f)
             }
             lucidePath(strokeWidth) {
                 moveTo(2f, 2f)

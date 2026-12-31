@@ -30,3 +30,12 @@ public val LucideIcons.All.SquareCheckBigDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareCheckBig: ImageVector
     @Composable get() = SquareCheckBigDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareCheckBig. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareCheckBigDefinition", "io.github.thelacspace.lucide.all.SquareCheckBigDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.CheckSquareDefinition: LucideIconDefinition
+    get() = SquareCheckBigDefinition
+
+@Deprecated("Renamed to SquareCheckBig. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareCheckBig", "io.github.thelacspace.lucide.all.SquareCheckBig"), DeprecationLevel.WARNING)
+public val LucideIcons.All.CheckSquare: ImageVector
+    @Composable get() = SquareCheckBig

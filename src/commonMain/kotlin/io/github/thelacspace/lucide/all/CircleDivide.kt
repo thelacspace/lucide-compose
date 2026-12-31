@@ -32,3 +32,12 @@ public val LucideIcons.All.CircleDivideDefinition: LucideIconDefinition
 
 public val LucideIcons.All.CircleDivide: ImageVector
     @Composable get() = CircleDivideDefinition.asImageVector()
+
+
+@Deprecated("Renamed to CircleDivide. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleDivideDefinition", "io.github.thelacspace.lucide.all.CircleDivideDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.DivideCircleDefinition: LucideIconDefinition
+    get() = CircleDivideDefinition
+
+@Deprecated("Renamed to CircleDivide. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("CircleDivide", "io.github.thelacspace.lucide.all.CircleDivide"), DeprecationLevel.WARNING)
+public val LucideIcons.All.DivideCircle: ImageVector
+    @Composable get() = CircleDivide

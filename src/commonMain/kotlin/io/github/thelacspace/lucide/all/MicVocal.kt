@@ -20,7 +20,7 @@ private val _ActivityDefinition = LucideIconDefinition("MicVocal") { strokeWidth
                 moveTo(16.5f, 21.174f)
                 curveTo(15.5f, 20.5f, 14.372f, 20f, 13f, 20f)
                 curveToRelative(-2.058f, 0f, -3.928f, 2.356f, -6f, 2f)
-                curveToRelative(-2.072f, -.356f, -2.775f, -3.369f, -1.5f, -4.5f)
+                reflectiveCurveToRelative(-2.775f, -3.369f, -1.5f, -4.5f)
             }
             lucidePath(strokeWidth) {
                 moveTo(11.0f, 7.0f)
@@ -34,3 +34,12 @@ public val LucideIcons.All.MicVocalDefinition: LucideIconDefinition
 
 public val LucideIcons.All.MicVocal: ImageVector
     @Composable get() = MicVocalDefinition.asImageVector()
+
+
+@Deprecated("Renamed to MicVocal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MicVocalDefinition", "io.github.thelacspace.lucide.all.MicVocalDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Mic2Definition: LucideIconDefinition
+    get() = MicVocalDefinition
+
+@Deprecated("Renamed to MicVocal. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("MicVocal", "io.github.thelacspace.lucide.all.MicVocal"), DeprecationLevel.WARNING)
+public val LucideIcons.All.Mic2: ImageVector
+    @Composable get() = MicVocal

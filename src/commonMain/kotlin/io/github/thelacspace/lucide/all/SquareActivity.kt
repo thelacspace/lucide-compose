@@ -11,13 +11,13 @@ private val _ActivityDefinition = LucideIconDefinition("SquareActivity") { strok
     lucidePath(strokeWidth) {
                 moveTo(5.0f, 3.0f)
                 horizontalLineToRelative(14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, 0.0f)
-                verticalLineToRelative(18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, 0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, 2.0f)
+                verticalLineToRelative(14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, 2.0f)
                 horizontalLineToRelative(-14.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, -2.0f, -0.0f)
-                verticalLineToRelative(-18.0f)
-                arcToRelative(2.0f, 0.0f, 0f, false, true, 2.0f, -0.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, -2.0f, -2.0f)
+                verticalLineToRelative(-14.0f)
+                arcToRelative(2.0f, 2.0f, 0f, false, true, 2.0f, -2.0f)
                 close()
             }
             lucidePath(strokeWidth) {
@@ -35,3 +35,12 @@ public val LucideIcons.All.SquareActivityDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareActivity: ImageVector
     @Composable get() = SquareActivityDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareActivity. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareActivityDefinition", "io.github.thelacspace.lucide.all.SquareActivityDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ActivitySquareDefinition: LucideIconDefinition
+    get() = SquareActivityDefinition
+
+@Deprecated("Renamed to SquareActivity. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareActivity", "io.github.thelacspace.lucide.all.SquareActivity"), DeprecationLevel.WARNING)
+public val LucideIcons.All.ActivitySquare: ImageVector
+    @Composable get() = SquareActivity

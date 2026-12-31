@@ -9,20 +9,21 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("JapaneseYen") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveTo(12f, 9.5f)
-                verticalLineTo(21f)
-                moveToRelative(0f, -11.5f)
-                lineTo(6f, 3f)
-                moveToRelative(6f, 6.5f)
-                lineTo(18f, 3f)
+                moveTo(12f, 12f)
+                verticalLineToRelative(8f)
             }
             lucidePath(strokeWidth) {
-                moveTo(6f, 15f)
-                horizontalLineToRelative(12f)
+                moveToRelative(6f, 4f)
+                lineToRelative(6f, 8f)
+                lineToRelative(6f, -8f)
             }
             lucidePath(strokeWidth) {
-                moveTo(6f, 11f)
-                horizontalLineToRelative(12f)
+                moveTo(8f, 13f)
+                horizontalLineToRelative(8f)
+            }
+            lucidePath(strokeWidth) {
+                moveTo(8f, 17f)
+                horizontalLineToRelative(8f)
             }
 }
 

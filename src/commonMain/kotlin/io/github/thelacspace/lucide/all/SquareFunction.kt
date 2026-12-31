@@ -37,3 +37,12 @@ public val LucideIcons.All.SquareFunctionDefinition: LucideIconDefinition
 
 public val LucideIcons.All.SquareFunction: ImageVector
     @Composable get() = SquareFunctionDefinition.asImageVector()
+
+
+@Deprecated("Renamed to SquareFunction. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareFunctionDefinition", "io.github.thelacspace.lucide.all.SquareFunctionDefinition"), DeprecationLevel.WARNING)
+public val LucideIcons.All.FunctionSquareDefinition: LucideIconDefinition
+    get() = SquareFunctionDefinition
+
+@Deprecated("Renamed to SquareFunction. Compile error from 2027-06-30, removed from 2027-09-30.", ReplaceWith("SquareFunction", "io.github.thelacspace.lucide.all.SquareFunction"), DeprecationLevel.WARNING)
+public val LucideIcons.All.FunctionSquare: ImageVector
+    @Composable get() = SquareFunction

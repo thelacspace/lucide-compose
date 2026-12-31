@@ -9,13 +9,8 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("SquareArrowRightEnter") { strokeWidth ->
     lucidePath(strokeWidth) {
-                moveToRelative(10f, 16f)
-                lineToRelative(4f, -4f)
-                lineToRelative(-4f, -4f)
-            }
-            lucidePath(strokeWidth) {
                 moveTo(3f, 12f)
-                horizontalLineToRelative(11f)
+                horizontalLineToRelative(10f)
             }
             lucidePath(strokeWidth) {
                 moveTo(3f, 8f)
@@ -28,6 +23,11 @@ private val _ActivityDefinition = LucideIconDefinition("SquareArrowRightEnter") 
                 horizontalLineTo(5f)
                 arcToRelative(2f, 2f, 0f, false, true, -2f, -2f)
                 verticalLineToRelative(-3f)
+            }
+            lucidePath(strokeWidth) {
+                moveToRelative(9f, 16f)
+                lineToRelative(4f, -4f)
+                lineToRelative(-4f, -4f)
             }
 }
 

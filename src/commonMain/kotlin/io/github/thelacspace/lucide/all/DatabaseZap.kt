@@ -9,23 +9,28 @@ import io.github.thelacspace.lucide.lucidePath
 
 private val _ActivityDefinition = LucideIconDefinition("DatabaseZap") { strokeWidth ->
     lucidePath(strokeWidth) {
+                moveTo(3.0f, 5.0f)
+                arcToRelative(9.0f, 3.0f, 0f, true, false, 18.0f, 0f)
+                arcToRelative(9.0f, 3.0f, 0f, true, false, -18.0f, 0f)
+            }
+            lucidePath(strokeWidth) {
                 moveTo(3f, 5f)
-                verticalLineTo(19f)
-                arcTo(9f, 3f, 0f, false, false, 15f, 21.84f)
+                verticalLineToRelative(14f)
+                arcToRelative(9f, 3f, 0f, false, false, 12f, 2.84f)
             }
             lucidePath(strokeWidth) {
                 moveTo(21f, 5f)
-                verticalLineTo(8f)
+                verticalLineToRelative(3f)
             }
             lucidePath(strokeWidth) {
-                moveTo(21f, 12f)
-                lineTo(18f, 17f)
-                horizontalLineTo(22f)
-                lineTo(19f, 22f)
+                moveToRelative(21f, 12f)
+                lineToRelative(-3f, 5f)
+                horizontalLineToRelative(4f)
+                lineToRelative(-3f, 5f)
             }
             lucidePath(strokeWidth) {
                 moveTo(3f, 12f)
-                arcTo(9f, 3f, 0f, false, false, 14.59f, 14.87f)
+                arcToRelative(9f, 3f, 0f, false, false, 11.59f, 2.87f)
             }
 }
 
