@@ -1,99 +1,141 @@
 # Lucide Compose
 
-[![Publish to Maven Central](https://github.com/thelacspace/lucide-compose/actions/workflows/publish.yml/badge.svg)](https://github.com/thelacspace/lucide-compose/actions/workflows/publish.yml)
+[![Maven Central](https://img.shields.io/maven-central/v/io.github.thelacspace/lucide-compose)](https://central.sonatype.com/artifact/io.github.thelacspace/lucide-compose)
+[![Publish](https://github.com/thelacspace/lucide-compose/actions/workflows/publish.yml/badge.svg)](https://github.com/thelacspace/lucide-compose/actions/workflows/publish.yml)
+[![License](https://img.shields.io/github/license/thelacspace/lucide-compose)](LICENSE)
 
-A Kotlin Multiplatform library providing [Lucide Icons](https://lucide.dev/) (v1.98.0) as `ImageVector`s for Jetpack Compose and Compose Multiplatform.
+[Lucide](https://lucide.dev/) icons as `ImageVector`s for Jetpack Compose and Compose Multiplatform.
 
-## Features
-
-- **Up-to-date**: Includes icons from **Lucide v1.98.0**.
-- **Multiplatform support**: Works on Android, iOS, JVM (Desktop), and Web (Wasm).
-- **Fully Customizable**: Adjust stroke width, color, and size globally or per icon.
-- **Categorized**: Icons are organized into categories for easier discovery.
-- **Type-safe**: Use icons directly as `ImageVector` objects.
+- Android, desktop, iOS and web from one dependency
+- Stroke width and size can be changed at runtime
+- Icons grouped by category, with names and tags you can search
+- Updated automatically from Lucide releases
 
 ## Installation
 
-### For Compose Multiplatform (Common)
-
-Add the following to your `commonMain` dependencies in `build.gradle.kts`:
+The library is on Maven Central. Replace `<version>` with the latest one, shown in the Maven Central badge above:
 
 ```kotlin
-sourceSets {
-    commonMain.dependencies {
-        implementation("io.github.thelacspace:lucide-compose:1.98.0")
+repositories {
+    mavenCentral()
+}
+```
+
+Compose Multiplatform:
+
+```kotlin
+kotlin {
+    sourceSets {
+        commonMain.dependencies {
+            implementation("io.github.thelacspace:lucide-compose:<version>")
+        }
     }
 }
 ```
 
-### For Jetpack Compose (Android only)
-
-Add the dependency to your app's `build.gradle.kts`:
+Android only:
 
 ```kotlin
 dependencies {
-    implementation("io.github.thelacspace:lucide-compose:1.98.0")
+    implementation("io.github.thelacspace:lucide-compose:<version>")
 }
 ```
 
-*(Note: The version follows the format `[lucide-version]-[library-patch]`, e.g., `1.98.0`)*
+Version catalog (`gradle/libs.versions.toml`):
 
-## Usage
+```toml
+[libraries]
+lucide-compose = "io.github.thelacspace:lucide-compose:<version>"
+```
 
-### Basic Usage
+## Supported platforms
 
-Use icons directly from the `LucideIcons` object. Each icon is available as a `@Composable` property that automatically resolves its configuration.
+| Platform | Targets | Minimum |
+| --- | --- | --- |
+| Android | `android` | API 24 |
+| Desktop | `jvm` | Java 11 |
+| iOS | `iosArm64`, `iosSimulatorArm64`, `iosX64` | |
+| Web | `wasmJs` (browser) | |
+
+Built with Kotlin 2.3 and Compose Multiplatform 1.10.
+
+## Quick start
 
 ```kotlin
 import androidx.compose.material3.Icon
-import dev.lucide.LucideIcons
-import dev.lucide.categories.Animals
+import androidx.compose.runtime.Composable
+import io.github.thelacspace.lucide.LucideIcons
+import io.github.thelacspace.lucide.all.House
 
 @Composable
-fun MyScreen() {
-    Icon(
-        imageVector = LucideIcons.Animals.Cat,
-        contentDescription = "Cat Icon"
-    )
+fun HomeIcon() {
+    Icon(imageVector = LucideIcons.All.House, contentDescription = "Home")
 }
 ```
 
-### Global Customization
+The examples use `Icon` from Material 3, which this library does not depend on.
 
-You can customize the appearance of all icons in a sub-tree using `LocalLucideIconConfig`:
+## Usage
+
+### All icons or by category
+
+Every icon is in `LucideIcons.All`. Each one needs its own import from `io.github.thelacspace.lucide.all`.
+
+Icons are also grouped by category, which only needs the `LucideIcons` import:
 
 ```kotlin
-import dev.lucide.LocalLucideIconConfig
-import dev.lucide.LucideIconConfig
+Icon(imageVector = LucideIcons.Animals.Cat, contentDescription = "Cat")
+```
 
+Prefer `LucideIcons.All` in code you want to keep stable: Lucide sometimes moves icons between categories.
+
+### Color
+
+Use the `tint` of `Icon`:
+
+```kotlin
+Icon(imageVector = LucideIcons.Animals.Dog, contentDescription = "Dog", tint = Color.Blue)
+```
+
+### Size and stroke width
+
+Set defaults for everything below a point in your UI:
+
+```kotlin
 CompositionLocalProvider(
-    LocalLucideIconConfig provides LucideIconConfig(
-        strokeWidth = 1.5f,
-        color = Color.Blue,
-        size = 32.dp
-    )
+    LocalLucideIconConfig provides LucideIconConfig(strokeWidth = 1.5f, size = 32.dp)
 ) {
-    // Icons inside this provider will use the custom configuration
     Icon(imageVector = LucideIcons.Animals.Dog, contentDescription = "Dog")
 }
 ```
 
-### Individual Customization
-
-If you need a specific icon with unique settings, you can use its `Definition` and convert it manually:
+Or for a single icon, through its definition:
 
 ```kotlin
-import dev.lucide.asImageVector
+import io.github.thelacspace.lucide.all.BirdDefinition
+import io.github.thelacspace.lucide.asImageVector
 
-val customIcon = LucideIcons.Animals.BirdDefinition.asImageVector(
-    size = 48.dp,
-    strokeWidth = 3f
-)
-
-Icon(imageVector = customIcon, contentDescription = "Custom Bird")
+val bird = LucideIcons.All.BirdDefinition.asImageVector(size = 48.dp, strokeWidth = 3f)
 ```
 
-## Renamed Icons
+With `absoluteStrokeWidth = true`, lines keep the same thickness at any size.
+
+### Search by name or tag
+
+```kotlin
+import io.github.thelacspace.lucide.LucideMetadata
+
+val results = LucideMetadata.allIcons.filter { icon ->
+    icon.name.contains(query, ignoreCase = true) || query in icon.tags
+}
+// In a composable: Icon(imageVector = results.first().vector, contentDescription = null)
+```
+
+## Versions
+
+The version is the Lucide version, followed by `-1`, `-2` and so on when the library itself is fixed. See the [releases](https://github.com/thelacspace/lucide-compose/releases) for what changed.
+
+## Renamed icons
 
 When Lucide renames an icon, the old name stays for 9 months as a `@Deprecated` alias, so your IDE can replace it.
 
@@ -104,72 +146,56 @@ When Lucide renames an icon, the old name stays for 9 months as a `@Deprecated` 
 | After 9 months | Removed |
 
 Each step takes effect with the first release on or after its date, which is written in the deprecation message.
-The dates come from [`generator/aliases.json`](generator/aliases.json), and the periods are set in
-[`AliasSchedule.kt`](generator/src/main/kotlin/io/github/thelacspace/lucide/generator/AliasSchedule.kt).
-
-## Categories
-
-Icons are grouped into various categories including:
-
-- **Accessibility**: `LucideIcons.Accessibility`
-- **Animals**: `LucideIcons.Animals`
-- **Arrows**: `LucideIcons.Arrows`
-- **Buildings**: `LucideIcons.Buildings`
-- **Communication**: `LucideIcons.Communication`
-- **Devices**: `LucideIcons.Devices`
-- **Finance**: `LucideIcons.Finance`
-- **Navigation**: `LucideIcons.Navigation`
-- **Weather**: `LucideIcons.Weather`
-- ...and many more.
-
-## Why Lucide Compose?
-
-- **Type-safe**: Avoid string-based resource lookups.
-- **Dynamic**: Change stroke width and size at runtime without extra XML assets.
-- **Native**: Built using `ImageVector`, ensuring smooth integration with Compose's rendering engine.
 
 ## Development
 
-### Generating Icons
+You need JDK 17 and the Android SDK.
 
-The icons are generated from SVG files and metadata provided by the [Lucide project](https://github.com/lucide-icons/lucide).
-The generated sources are committed to this repository.
+The sources under `src/commonMain` are generated and committed. To generate them from a local
+[Lucide](https://github.com/lucide-icons/lucide) checkout:
 
-#### Automatic updates
+```bash
+git clone https://github.com/lucide-icons/lucide.git ../lucide
+./gradlew generateLucide -PlucideIconsDir=../lucide/icons
+```
 
-The [Update Lucide icons](https://github.com/thelacspace/lucide-compose/actions/workflows/update-lucide.yml) workflow checks for a new Lucide release every day.
-To update right away, open it and click **Run workflow** (leave the version empty for the latest one).
-It opens a pull request. Click **Approve workflows to run** on the PR, then merge it once the checks pass.
+You can also set `lucideIconsDir=../lucide/icons` in `local.properties`. Set the `lucide` version in
+`gradle/libs.versions.toml` to match the checkout.
 
-The repository setting **Allow GitHub Actions to create and approve pull requests** must be enabled.
+Tests:
 
-#### Running locally
+```bash
+./gradlew :generator:test                              # the generator
+./gradlew jvmTest -PlucideIconsDir=../lucide/icons     # compares every icon with its SVG
+```
 
-1.  **Clone the Lucide repository**:
-    ```bash
-    git clone https://github.com/lucide-icons/lucide.git ../lucide
-    ```
-2.  **Configure the source directory**:
-    Add `lucideIconsDir` to your `local.properties` pointing to the cloned repository:
-    ```properties
-    lucideIconsDir=../lucide/icons
-    ```
-    Alternatively, you can pass it via command line:
-    ```bash
-    ./gradlew generateLucide -PlucideIconsDir=../lucide/icons
-    ```
-3.  **Run Generation**:
-    ```bash
-    ./gradlew generateLucide
-    ```
+### Automatic updates
 
-## Publishing
+The [Update Lucide icons](https://github.com/thelacspace/lucide-compose/actions/workflows/update-lucide.yml) workflow
+checks for a new Lucide release every day. It can also be started with **Run workflow** (leave the version empty
+for the latest one). It opens a pull request: click **Approve workflows to run** on it, then merge once the checks pass.
 
-Merging a pull request into `main` publishes a new version when `v<version>` has no GitHub release yet.
-The workflow uploads to Maven Central and releases it right away. A released version cannot be changed or removed.
+The workflow fails, and leaves `main` untouched, when Lucide's files contain something the generator does not know,
+or when a generated icon does not look like its SVG.
 
-To release a fix for the same Lucide version, set `libraryPostfix` in `build.gradle.kts` (for example `-1`).
+It needs the repository setting **Allow GitHub Actions to create and approve pull requests**.
+
+The retention periods for old names are set in
+[`AliasSchedule.kt`](generator/src/main/kotlin/io/github/thelacspace/lucide/generator/AliasSchedule.kt),
+and the dates are kept in [`generator/aliases.json`](generator/aliases.json).
+
+### Releasing
+
+Merging a pull request into `main` publishes to Maven Central when `v<version>` has no GitHub release yet.
+A released version cannot be changed or removed. To release a fix for the same Lucide version,
+set `libraryPostfix` in `build.gradle.kts` (for example `-1`).
+
+Publishing also tells [klibs.io](https://klibs.io) about the new version.
 
 ## License
 
-This library is based on [Lucide Icons](https://lucide.dev/), which is licensed under the [ISC License](https://github.com/lucide-icons/lucide/blob/main/LICENSE).
+The library is licensed under the [Apache License 2.0](LICENSE).
+
+The icons come from [Lucide](https://lucide.dev/) and are licensed under the ISC License. Some of them are derived
+from [Feather](https://feathericons.com/) and are under the MIT License. Both notices are in
+[LICENSE-LUCIDE](LICENSE-LUCIDE).

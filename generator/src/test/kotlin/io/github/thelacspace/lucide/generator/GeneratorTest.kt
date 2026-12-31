@@ -95,6 +95,8 @@ class GeneratorTest {
         val shape = """<svg><path d="M 1 1 L 2 2" /></svg>"""
         File(source, "letter-s.svg").writeText(shape)
         File(source, "letters.svg").writeText(shape)
+        File(source, "letter-s.json").writeText("{}")
+        File(source, "letters.json").writeText("{}")
 
         LucideGenerator(source, tempOutputDir, templateDir, "1.0.0").generate()
 
@@ -144,6 +146,7 @@ class GeneratorTest {
             ]}"""
         )
         File(source, "hut.svg").writeText(shape)
+        File(source, "hut.json").writeText("{}")
 
         LucideGenerator(source, tempOutputDir, templateDir, "1.0.0").generate()
 
@@ -182,6 +185,55 @@ class GeneratorTest {
         metadata.writeText("""{"aliases": [{"name": "home"}]}""")
         val expired = generateOn("2026-10-01")
         assertTrue("LucideIcons.All.Home" !in expired, expired)
+    }
+
+    @Test
+    fun testUnknownPathDataFails() {
+        listOf(
+            "M 1 1 B 2 2",        // unknown command
+            "M 1e-5 1",           // exponent
+            "M 1 1 L 2",          // missing number
+            "M 1 1 Z 2 2",        // numbers after close
+            "M 1 1 a 2 2 0 012 2 2", // flags written together
+            "M 1 1 # L 2 2"       // stray text
+        ).forEach { d ->
+            assertFailsWith<IllegalStateException>(d) { generator.convertPathDataToCompose(d) }
+        }
+    }
+
+    @Test
+    fun testRepeatedArgumentsAreKept() {
+        assertEquals(
+            "moveTo(1f, 1f)\nlineTo(2f, 2f)\nlineToRelative(-.5f, .5f)\nlineToRelative(1f, 0f)",
+            generator.convertPathDataToCompose("M1 1 2 2l-.5.5 1 0")
+        )
+    }
+
+    @Test
+    fun testUnknownSvgAttributeFails() {
+        listOf(
+            """<path d="M 1 1" transform="rotate(45)" />""",
+            """<circle cx="12" cy="12" r="9" fill="currentColor" />""",
+            """<path d="M 1 1"><animate /></path>"""
+        ).forEach { body ->
+            assertFailsWith<IllegalStateException>(body) { generator.parseSvg(svg(body)) }
+        }
+        val scaled = File(tempOutputDir, "scaled.svg").apply { writeText("""<svg viewBox="0 0 48 48" />""") }
+        assertFailsWith<IllegalStateException> { generator.parseSvg(scaled) }
+    }
+
+    @Test
+    fun testBrokenOrMissingMetadataKeepsExistingOutput() {
+        val existing = File(tempOutputDir, "all/Keep.kt").apply { parentFile.mkdirs(); writeText("") }
+        val source = File(tempOutputDir, "broken").apply { mkdirs() }
+        File(source, "house.svg").writeText("""<svg><path d="M 1 1 L 2 2" /></svg>""")
+
+        fun generate() = LucideGenerator(source, tempOutputDir, templateDir, "1.0.0").generate()
+
+        assertFailsWith<IllegalArgumentException> { generate() }
+        File(source, "house.json").writeText("{ not json")
+        assertFailsWith<IllegalStateException> { generate() }
+        assertTrue(existing.exists())
     }
 
     private fun svg(body: String) =

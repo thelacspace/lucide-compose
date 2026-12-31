@@ -50,3 +50,22 @@ jobs:
     - name: Test icon generator
       if: matrix.target == 'jvmTest'
       run: ./gradlew :generator:test
+
+    - name: Find the Lucide version
+      if: matrix.target == 'jvmTest'
+      id: lucide
+      run: echo "version=$(grep '^lucide =' gradle/libs.versions.toml | cut -d '"' -f 2)" >> "$GITHUB_OUTPUT"
+
+    - name: Check out Lucide
+      if: matrix.target == 'jvmTest'
+      uses: actions/checkout@v4
+      with:
+        repository: lucide-icons/lucide
+        ref: ${{ steps.lucide.outputs.version }}
+        path: lucide-upstream
+        sparse-checkout: icons
+        persist-credentials: false
+
+    - name: Compare icons with their SVG
+      if: matrix.target == 'jvmTest'
+      run: ./gradlew jvmTest -PlucideIconsDir=lucide-upstream/icons

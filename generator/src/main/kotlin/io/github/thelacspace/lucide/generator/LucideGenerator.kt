@@ -30,6 +30,44 @@ class LucideGenerator(
 
     private companion object {
         val MARKER = Regex("^\\$[a-zA-Z]+:")
+
+        // Anything not listed here stops the generator, so a change in Lucide's files
+        // cannot quietly produce a wrong icon.
+        val ROOT_ATTRIBUTES = mapOf(
+            "width" to "24",
+            "height" to "24",
+            "viewBox" to "0 0 24 24",
+            "fill" to "none",
+            "stroke" to "currentColor",
+            "stroke-width" to "2",
+            "stroke-linecap" to "round",
+            "stroke-linejoin" to "round"
+        )
+        val SHAPE_ATTRIBUTES = mapOf(
+            "path" to setOf("d"),
+            "circle" to setOf("cx", "cy", "r", "fill"),
+            "ellipse" to setOf("cx", "cy", "rx", "ry"),
+            "rect" to setOf("x", "y", "width", "height", "rx", "ry"),
+            "line" to setOf("x1", "y1", "x2", "y2"),
+            "polyline" to setOf("points"),
+            "polygon" to setOf("points")
+        )
+
+        val PATH_TOKEN = Regex("([a-zA-Z])|([-+]?\\d*\\.?\\d+)")
+
+        /** SVG path command to the PathBuilder function and its number of arguments. */
+        val PATH_COMMANDS = mapOf(
+            "M" to ("moveTo" to 2), "m" to ("moveToRelative" to 2),
+            "L" to ("lineTo" to 2), "l" to ("lineToRelative" to 2),
+            "H" to ("horizontalLineTo" to 1), "h" to ("horizontalLineToRelative" to 1),
+            "V" to ("verticalLineTo" to 1), "v" to ("verticalLineToRelative" to 1),
+            "C" to ("curveTo" to 6), "c" to ("curveToRelative" to 6),
+            "S" to ("reflectiveCurveTo" to 4), "s" to ("reflectiveCurveToRelative" to 4),
+            "Q" to ("quadTo" to 4), "q" to ("quadToRelative" to 4),
+            "T" to ("reflectiveQuadTo" to 2), "t" to ("reflectiveQuadToRelative" to 2),
+            "A" to ("arcTo" to 7), "a" to ("arcToRelative" to 7),
+            "Z" to ("close" to 0), "z" to ("close" to 0)
+        )
     }
 
     fun generate() {
@@ -37,19 +75,24 @@ class LucideGenerator(
         // Check the input before deleting anything, so a wrong path cannot wipe the library.
         require(svgFiles.isNotEmpty()) { "No SVG files found in ${sourceDir.absolutePath}" }
 
-        prepareOutputDirectories()
-
         val jsonFiles = sourceDir.listFiles { file -> file.extension == "json" }
             ?.associateBy { it.nameWithoutExtension } ?: emptyMap()
 
         println("Found ${svgFiles.size} icons.")
 
-        val rawMetadata = jsonFiles.mapValues { parseIconMetadata(it.value.readText()) }
+        val withoutMetadata = svgFiles.map { it.nameWithoutExtension }.filter { it !in jsonFiles }
+        require(withoutMetadata.isEmpty()) {
+            "No metadata file for ${withoutMetadata.size} icons, such as ${withoutMetadata.first()}"
+        }
+
+        val rawMetadata = jsonFiles.mapValues { readMetadata(it.value) }
         // Lucide keeps tag groups in a folder next to the icons folder.
         val groups = File(sourceDir.absoluteFile.parentFile, "groups")
             .listFiles { file -> file.extension == "json" }
-            ?.associate { it.nameWithoutExtension to parseIconMetadata(it.readText()).tags }
+            ?.associate { it.nameWithoutExtension to readMetadata(it).tags }
             ?: emptyMap()
+
+        prepareOutputDirectories()
 
         val categoryMap = mutableMapOf<String, MutableList<String>>()
         val allIconsMetadata = mutableListOf<Map<String, Any>>()
@@ -70,14 +113,10 @@ class LucideGenerator(
             val originalName = svgFile.nameWithoutExtension
             val iconName = originalName.toPascalCase()
 
-            val metadata = if (originalName in rawMetadata) {
-                IconMetadata(
-                    tags = expand(originalName, rawMetadata, groups) { it.tags },
-                    categories = expand(originalName, rawMetadata, groups) { it.categories }
-                )
-            } else {
-                IconMetadata()
-            }
+            val metadata = IconMetadata(
+                tags = expand(originalName, rawMetadata, groups) { it.tags },
+                categories = expand(originalName, rawMetadata, groups) { it.categories }
+            )
 
             metadata.categories.forEach { category ->
                 categoryMap.getOrPut(category) { mutableListOf() }.add(iconName)
@@ -148,21 +187,24 @@ class LucideGenerator(
         File(outputDir, "metadata").mkdirs()
     }
 
-    fun parseIconMetadata(jsonContent: String): IconMetadata {
-        return try {
-            val element = Json.parseToJsonElement(jsonContent).jsonObject
-            val tags = element["tags"]?.jsonArray?.map { it.jsonPrimitive.content } ?: emptyList()
-            val categories =
-                element["categories"]?.jsonArray?.map { it.jsonPrimitive.content } ?: emptyList()
-            // Aliases are former names. Recent renames are not flagged as deprecated yet, so take all.
-            val aliases = element["aliases"]?.jsonArray.orEmpty().mapNotNull { alias ->
-                val name = if (alias is JsonObject) alias["name"] else alias
-                name?.jsonPrimitive?.content
-            }
-            IconMetadata(tags, categories, aliases)
-        } catch (_: Exception) {
-            IconMetadata()
+    private fun readMetadata(file: File): IconMetadata =
+        try {
+            parseIconMetadata(file.readText())
+        } catch (e: Exception) {
+            throw IllegalStateException("Cannot read ${file.name}: ${e.message}", e)
         }
+
+    fun parseIconMetadata(jsonContent: String): IconMetadata {
+        val element = Json.parseToJsonElement(jsonContent).jsonObject
+        val tags = element["tags"]?.jsonArray?.map { it.jsonPrimitive.content } ?: emptyList()
+        val categories =
+            element["categories"]?.jsonArray?.map { it.jsonPrimitive.content } ?: emptyList()
+        // Aliases are former names. Recent renames are not flagged as deprecated yet, so take all.
+        val aliases = element["aliases"]?.jsonArray.orEmpty().mapNotNull { alias ->
+            val name = if (alias is JsonObject) alias["name"] else alias
+            name?.jsonPrimitive?.content
+        }
+        return IconMetadata(tags, categories, aliases)
     }
 
     private fun OldName.toTemplateData() = mapOf(
@@ -182,10 +224,13 @@ class LucideGenerator(
         fileName: String,
         aliases: List<Map<String, String>>
     ) {
-        val pathsData = parseSvg(svgFile)
+        val pathsData = try {
+            parseSvg(svgFile).map(::convertPathDataToCompose)
+        } catch (e: Exception) {
+            throw IllegalStateException("${svgFile.name}: ${e.message}", e)
+        }
         val pathsCode = pathsData.joinToString("\n            ") { path ->
-            val indentedPath =
-                convertPathDataToCompose(path).lines().joinToString("\n                ")
+            val indentedPath = path.lines().joinToString("\n                ")
             """lucidePath(strokeWidth) {
                 $indentedPath
             }"""
@@ -208,12 +253,20 @@ class LucideGenerator(
         val db = dbf.newDocumentBuilder()
         val doc = db.parse(file)
         val svgElement = doc.documentElement
+        val rootAttributes = svgElement.attributes
+        for (i in 0 until rootAttributes.length) {
+            val (name, value) = rootAttributes.item(i).let { it.nodeName to it.nodeValue }
+            check(name == "xmlns" || ROOT_ATTRIBUTES[name] == value) {
+                "Unsupported <svg> attribute $name=\"$value\""
+            }
+        }
 
         val paths = mutableListOf<String>()
         val nodes = svgElement.childNodes
         for (i in 0 until nodes.length) {
             val node = nodes.item(i)
             if (node is Element) {
+                checkShape(node)
                 when (node.tagName) {
                     "path" -> paths.add(node.getAttribute("d"))
                     "circle" -> {
@@ -262,140 +315,86 @@ class LucideGenerator(
                         val pointsAttr = node.getAttribute("points").trim()
                         if (pointsAttr.isNotEmpty()) {
                             val points = pointsAttr.split(Regex("[\\s,]+"))
-                            if (points.size >= 2) {
-                                var d = "M ${points[0]},${points[1]}"
-                                for (j in 2 until points.size step 2) {
-                                    d += " L ${points[j]},${points[j + 1]}"
-                                }
-                                if (node.tagName == "polygon") d += " Z"
-                                paths.add(d)
+                            check(points.size >= 4 && points.size % 2 == 0) {
+                                "Unsupported points: $pointsAttr"
                             }
+                            var d = "M ${points[0]},${points[1]}"
+                            for (j in 2 until points.size step 2) {
+                                d += " L ${points[j]},${points[j + 1]}"
+                            }
+                            if (node.tagName == "polygon") d += " Z"
+                            paths.add(d)
                         }
                     }
-
-                    // Fail loudly instead of publishing an icon with a missing shape.
-                    else -> error("Unsupported SVG element <${node.tagName}> in ${file.name}")
                 }
             }
         }
         return paths
     }
 
-    fun convertPathDataToCompose(d: String): String {
-        val tokens = Regex("([a-zA-Z])|([-+]?\\d*\\.?\\d+)").findAll(d).map { it.value }.toList()
-        val sb = StringBuilder()
-        var i = 0
-        var currentCommand = ""
+    private fun checkShape(shape: Element) {
+        val tag = shape.tagName
+        val allowed = SHAPE_ATTRIBUTES[tag] ?: error("Unsupported SVG element <$tag>")
 
-        while (i < tokens.size) {
-            val token = tokens[i]
-            if (token[0].isLetter()) {
-                currentCommand = token
-                i++
-            }
-
-            if (i >= tokens.size && currentCommand.lowercase() != "z") break
-
-            try {
-                when (currentCommand) {
-                    "M" -> {
-                        sb.append("moveTo(${tokens[i]}f, ${tokens[i + 1]}f)\n"); i += 2
-                    }
-
-                    "m" -> {
-                        sb.append("moveToRelative(${tokens[i]}f, ${tokens[i + 1]}f)\n"); i += 2
-                    }
-
-                    "L" -> {
-                        sb.append("lineTo(${tokens[i]}f, ${tokens[i + 1]}f)\n"); i += 2
-                    }
-
-                    "l" -> {
-                        sb.append("lineToRelative(${tokens[i]}f, ${tokens[i + 1]}f)\n"); i += 2
-                    }
-
-                    "H" -> {
-                        sb.append("horizontalLineTo(${tokens[i]}f)\n"); i += 1
-                    }
-
-                    "h" -> {
-                        sb.append("horizontalLineToRelative(${tokens[i]}f)\n"); i += 1
-                    }
-
-                    "V" -> {
-                        sb.append("verticalLineTo(${tokens[i]}f)\n"); i += 1
-                    }
-
-                    "v" -> {
-                        sb.append("verticalLineToRelative(${tokens[i]}f)\n"); i += 1
-                    }
-
-                    "C" -> {
-                        sb.append("curveTo(${tokens[i]}f, ${tokens[i + 1]}f, ${tokens[i + 2]}f, ${tokens[i + 3]}f, ${tokens[i + 4]}f, ${tokens[i + 5]}f)\n"); i += 6
-                    }
-
-                    "c" -> {
-                        sb.append("curveToRelative(${tokens[i]}f, ${tokens[i + 1]}f, ${tokens[i + 2]}f, ${tokens[i + 3]}f, ${tokens[i + 4]}f, ${tokens[i + 5]}f)\n"); i += 6
-                    }
-
-                    "S" -> {
-                        sb.append("reflectiveCurveTo(${tokens[i]}f, ${tokens[i + 1]}f, ${tokens[i + 2]}f, ${tokens[i + 3]}f)\n"); i += 4
-                    }
-
-                    "s" -> {
-                        sb.append("reflectiveCurveToRelative(${tokens[i]}f, ${tokens[i + 1]}f, ${tokens[i + 2]}f, ${tokens[i + 3]}f)\n"); i += 4
-                    }
-
-                    "Q" -> {
-                        sb.append("quadTo(${tokens[i]}f, ${tokens[i + 1]}f, ${tokens[i + 2]}f, ${tokens[i + 3]}f)\n"); i += 4
-                    }
-
-                    "q" -> {
-                        sb.append("quadToRelative(${tokens[i]}f, ${tokens[i + 1]}f, ${tokens[i + 2]}f, ${tokens[i + 3]}f)\n"); i += 4
-                    }
-
-                    "T" -> {
-                        sb.append("reflectiveQuadTo(${tokens[i]}f, ${tokens[i + 1]}f)\n"); i += 2
-                    }
-
-                    "t" -> {
-                        sb.append("reflectiveQuadToRelative(${tokens[i]}f, ${tokens[i + 1]}f)\n"); i += 2
-                    }
-
-                    "A" -> {
-                        val largeArc = tokens[i + 3].toFloat().toInt() == 1
-                        val sweep = tokens[i + 4].toFloat().toInt() == 1
-                        sb.append("arcTo(${tokens[i]}f, ${tokens[i + 1]}f, ${tokens[i + 2]}f, $largeArc, $sweep, ${tokens[i + 5]}f, ${tokens[i + 6]}f)\n")
-                        i += 7
-                    }
-
-                    "a" -> {
-                        val largeArc = tokens[i + 3].toFloat().toInt() == 1
-                        val sweep = tokens[i + 4].toFloat().toInt() == 1
-                        sb.append("arcToRelative(${tokens[i]}f, ${tokens[i + 1]}f, ${tokens[i + 2]}f, $largeArc, $sweep, ${tokens[i + 5]}f, ${tokens[i + 6]}f)\n")
-                        i += 7
-                    }
-
-                    "Z", "z" -> {
-                        sb.append("close()\n")
-                    }
-
-                    else -> {
-                        i++
-                    }
-                }
-            } catch (e: Exception) {
-                throw IllegalArgumentException("Cannot parse command $currentCommand in path: $d", e)
-            }
-
-            if (i < tokens.size && !tokens[i][0].isLetter() && currentCommand.lowercase() != "z") {
-                if (currentCommand.lowercase() == "m") currentCommand =
-                    if (currentCommand == "m") "l" else "L"
-            } else {
-                currentCommand = ""
+        val attributes = shape.attributes
+        for (i in 0 until attributes.length) {
+            val name = attributes.item(i).nodeName
+            check(name in allowed) { "Unsupported attribute $name on <$tag>" }
+        }
+        // Icons are only stroked. A filled dot looks right because the stroke covers it,
+        // a larger filled shape would come out as an outline.
+        if (shape.hasAttribute("fill")) {
+            check(shape.getAttribute("fill") == "currentColor" && shape.getAttribute("r").toFloat() <= 1f) {
+                "Unsupported fill on <$tag>"
             }
         }
-        return sb.toString().trim()
+        val children = shape.childNodes
+        check((0 until children.length).none { children.item(it) is Element }) {
+            "Unsupported elements inside <$tag>"
+        }
+    }
+
+    fun convertPathDataToCompose(d: String): String {
+        val tokens = PATH_TOKEN.findAll(d).map { it.value }.toList()
+        // Text that is not a token would be dropped without a trace.
+        check(tokens.isNotEmpty() && d.replace(PATH_TOKEN, "").all { it.isWhitespace() || it == ',' }) {
+            "Unsupported path data: $d"
+        }
+
+        val lines = mutableListOf<String>()
+        var i = 0
+        var command = ""
+        while (i < tokens.size) {
+            if (tokens[i][0].isLetter()) command = tokens[i++]
+            val (function, arity) = PATH_COMMANDS[command]
+                ?: error("Unsupported path command '$command' in: $d")
+
+            val args = tokens.drop(i).take(arity)
+            check(args.size == arity && args.none { it[0].isLetter() }) {
+                "Command $command needs $arity numbers in: $d"
+            }
+            i += arity
+
+            val values = args.mapIndexed { index, value ->
+                // The 4th and 5th arguments of an arc are flags.
+                if (arity == 7 && (index == 3 || index == 4)) {
+                    check(value == "0" || value == "1") { "Unsupported arc flag $value in: $d" }
+                    (value == "1").toString()
+                } else {
+                    "${value}f"
+                }
+            }
+            lines.add("$function(${values.joinToString(", ")})")
+
+            // Numbers that follow without a letter repeat the command; a move repeats as a line.
+            command = when (command) {
+                "M" -> "L"
+                "m" -> "l"
+                "Z", "z" -> ""
+                else -> command
+            }
+        }
+        return lines.joinToString("\n")
     }
 
     private fun generateCategories(
