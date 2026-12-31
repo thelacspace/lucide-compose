@@ -166,8 +166,7 @@ The repository setting **Allow GitHub Actions to create and approve pull request
 ## Publishing
 
 Merging a pull request into `main` publishes a new version when `v<version>` has no GitHub release yet.
-The workflow uploads to Maven Central. Finish the release by clicking **Publish** on the
-[deployments page](https://central.sonatype.com/publishing/deployments).
+The workflow uploads to Maven Central and releases it right away. A released version cannot be changed or removed.
 
 To release a fix for the same Lucide version, set `libraryPostfix` in `build.gradle.kts` (for example `-1`).
 
