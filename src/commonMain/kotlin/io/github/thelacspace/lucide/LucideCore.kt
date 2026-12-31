@@ -13,6 +13,10 @@ import androidx.compose.ui.graphics.vector.path
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 
+/**
+ * @property color tints the icon; unspecified leaves it black. A tint given where the icon is drawn wins,
+ * so with Material's `Icon` this only shows with `tint = Color.Unspecified`.
+ */
 data class LucideIconConfig(
     val strokeWidth: Float = 2f,
     val absoluteStrokeWidth: Boolean = false,
@@ -44,13 +48,14 @@ fun LucideIconDefinition.asImageVector(
         finalStrokeWidth
     }
 
-    return remember(this, actualStroke, finalSize) {
+    return remember(this, actualStroke, finalSize, config.color) {
         ImageVector.Builder(
             name = name,
             defaultWidth = finalSize,
             defaultHeight = finalSize,
             viewportWidth = 24f,
-            viewportHeight = 24f
+            viewportHeight = 24f,
+            tintColor = config.color
         ).apply {
             paths(this, actualStroke)
         }.build()
