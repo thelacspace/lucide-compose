@@ -24,6 +24,8 @@ jobs:
             os: ubuntu-latest
           - target: testAndroidHostTest
             os: ubuntu-latest
+          - target: compileKotlinWasmJs
+            os: ubuntu-latest
     runs-on: ${{ matrix.os }}
 
     steps:
